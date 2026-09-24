@@ -1,0 +1,31 @@
+name: Unpack initial project source
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "venture-sourcing-lab-source.zip"
+      - ".github/workflows/unpack-source.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    if: ${{ hashFiles('venture-sourcing-lab-source.zip') != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Unpack project
+        run: |
+          unzip -o venture-sourcing-lab-source.zip -d .
+          rm venture-sourcing-lab-source.zip
+      - name: Commit source tree
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Initialize Venture Sourcing Lab source"
+          git push
