@@ -13,7 +13,6 @@ permissions:
 
 jobs:
   unpack:
-    if: ${{ hashFiles('venture-sourcing-lab-source.zip') != '' }}
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
