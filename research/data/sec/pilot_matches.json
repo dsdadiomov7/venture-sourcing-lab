@@ -1,0 +1,2978 @@
+{
+  "method": "Legal-suffix-normalized exact, prefix and SequenceMatcher >=0.88; previous names included; no automatic merges",
+  "timing_window_days_for_flag_only": 180,
+  "coverage": [
+    {
+      "announcement_id": "P001",
+      "company": "Sprinter Health",
+      "candidate_count": 1,
+      "status": "candidates_require_review"
+    },
+    {
+      "announcement_id": "P002",
+      "company": "Epicore Biosystems",
+      "candidate_count": 2,
+      "status": "candidates_require_review"
+    },
+    {
+      "announcement_id": "P003",
+      "company": "Lindus Health",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P004",
+      "company": "Vori Health",
+      "candidate_count": 1,
+      "status": "candidates_require_review"
+    },
+    {
+      "announcement_id": "P005",
+      "company": "Paradigm Health",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P006",
+      "company": "Epicore Biosystems",
+      "candidate_count": 2,
+      "status": "candidates_require_review"
+    },
+    {
+      "announcement_id": "P007",
+      "company": "Brook.ai",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P008",
+      "company": "Plenful",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P009",
+      "company": "Arbital Health",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P010",
+      "company": "Prenuvo",
+      "candidate_count": 1,
+      "status": "candidates_require_review"
+    },
+    {
+      "announcement_id": "P011",
+      "company": "Contoro Robotics",
+      "candidate_count": 1,
+      "status": "candidates_require_review"
+    },
+    {
+      "announcement_id": "P012",
+      "company": "Tacta Systems",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P013",
+      "company": "Dyna Robotics",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P014",
+      "company": "Chef Robotics",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P015",
+      "company": "Summer Robotics",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P016",
+      "company": "Milvus Robotics",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P017",
+      "company": "Origin",
+      "candidate_count": 3,
+      "status": "candidates_require_review"
+    },
+    {
+      "announcement_id": "P018",
+      "company": "Kota",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P019",
+      "company": "Irys",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P020",
+      "company": "FIDx",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P021",
+      "company": "Tyba",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P022",
+      "company": "Origen",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P023",
+      "company": "Chloris Geospatial",
+      "candidate_count": 1,
+      "status": "candidates_require_review"
+    },
+    {
+      "announcement_id": "P024",
+      "company": "NRN",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P025",
+      "company": "Gravity",
+      "candidate_count": 3,
+      "status": "candidates_require_review"
+    },
+    {
+      "announcement_id": "P026",
+      "company": "Definite",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P027",
+      "company": "Soter Insure",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P028",
+      "company": "Arlo",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P029",
+      "company": "Supper",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P030",
+      "company": "Paid",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P031",
+      "company": "CompScience",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P032",
+      "company": "Kin",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P033",
+      "company": "Runloop",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P034",
+      "company": "Ropes",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P035",
+      "company": "Reserv",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P036",
+      "company": "Sola",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P037",
+      "company": "Rocket",
+      "candidate_count": 6,
+      "status": "candidates_require_review"
+    },
+    {
+      "announcement_id": "P038",
+      "company": "Moment Energy",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P039",
+      "company": "Climatiq",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P040",
+      "company": "Octolane",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P041",
+      "company": "1up",
+      "candidate_count": 1,
+      "status": "candidates_require_review"
+    },
+    {
+      "announcement_id": "P042",
+      "company": "Bito",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P043",
+      "company": "Goodpath",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P044",
+      "company": "Marble",
+      "candidate_count": 1,
+      "status": "candidates_require_review"
+    },
+    {
+      "announcement_id": "P045",
+      "company": "Truemed",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P046",
+      "company": "Nest Health",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P047",
+      "company": "Nest Health",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P048",
+      "company": "Axle Health",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    },
+    {
+      "announcement_id": "P049",
+      "company": "TadHealth",
+      "candidate_count": 3,
+      "status": "candidates_require_review"
+    },
+    {
+      "announcement_id": "P050",
+      "company": "LightSpun",
+      "candidate_count": 0,
+      "status": "no_name_candidate_in_loaded_scope"
+    }
+  ],
+  "candidates": [
+    {
+      "announcement_id": "P001",
+      "company": "Sprinter Health",
+      "sec_record_id": "0001470831-25-000094:101",
+      "name_rule": "normalized_exact_name",
+      "name_similarity": 1.0,
+      "matched_name": "Sprinter Health, Inc.",
+      "filing_minus_announcement_days": 64,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "provisional_difference",
+        "reasons": [
+          "entity_and_round_unconfirmed",
+          "sec_sale_amount_is_as_filed_not_final_close"
+        ],
+        "difference_usd": "11"
+      }
+    },
+    {
+      "announcement_id": "P002",
+      "company": "Epicore Biosystems",
+      "sec_record_id": "0001755876-25-000001:101",
+      "name_rule": "normalized_exact_name",
+      "name_similarity": 1.0,
+      "matched_name": "Epicore Biosystems, Inc.",
+      "filing_minus_announcement_days": -35,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "provisional_difference",
+        "reasons": [
+          "entity_and_round_unconfirmed",
+          "sec_sale_amount_is_as_filed_not_final_close"
+        ],
+        "difference_usd": "-313896"
+      }
+    },
+    {
+      "announcement_id": "P002",
+      "company": "Epicore Biosystems",
+      "sec_record_id": "0001755876-25-000003:101",
+      "name_rule": "normalized_exact_name",
+      "name_similarity": 1.0,
+      "matched_name": "Epicore Biosystems, Inc.",
+      "filing_minus_announcement_days": 56,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "provisional_difference",
+        "reasons": [
+          "entity_and_round_unconfirmed",
+          "sec_sale_amount_is_as_filed_not_final_close"
+        ],
+        "difference_usd": "-313896"
+      }
+    },
+    {
+      "announcement_id": "P004",
+      "company": "Vori Health",
+      "sec_record_id": "0001858891-25-000001:101",
+      "name_rule": "normalized_exact_name",
+      "name_similarity": 1.0,
+      "matched_name": "Vori Health Inc.",
+      "filing_minus_announcement_days": 7,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "reasons": [
+          "sec_security_or_transaction_basis_not_comparable"
+        ],
+        "difference_usd": null
+      }
+    },
+    {
+      "announcement_id": "P006",
+      "company": "Epicore Biosystems",
+      "sec_record_id": "0001755876-25-000001:101",
+      "name_rule": "normalized_exact_name",
+      "name_similarity": 1.0,
+      "matched_name": "Epicore Biosystems, Inc.",
+      "filing_minus_announcement_days": -115,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "provisional_difference",
+        "reasons": [
+          "entity_and_round_unconfirmed",
+          "sec_sale_amount_is_as_filed_not_final_close"
+        ],
+        "difference_usd": "-6313896"
+      }
+    },
+    {
+      "announcement_id": "P006",
+      "company": "Epicore Biosystems",
+      "sec_record_id": "0001755876-25-000003:101",
+      "name_rule": "normalized_exact_name",
+      "name_similarity": 1.0,
+      "matched_name": "Epicore Biosystems, Inc.",
+      "filing_minus_announcement_days": -24,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "provisional_difference",
+        "reasons": [
+          "entity_and_round_unconfirmed",
+          "sec_sale_amount_is_as_filed_not_final_close"
+        ],
+        "difference_usd": "-6313896"
+      }
+    },
+    {
+      "announcement_id": "P010",
+      "company": "Prenuvo",
+      "sec_record_id": "0002028955-25-000001:101",
+      "name_rule": "normalized_exact_name",
+      "name_similarity": 1.0,
+      "matched_name": "Prenuvo, Inc.",
+      "filing_minus_announcement_days": 1,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "reasons": [
+          "announcement_basis_not_comparable"
+        ],
+        "difference_usd": null
+      }
+    },
+    {
+      "announcement_id": "P011",
+      "company": "Contoro Robotics",
+      "sec_record_id": "0001980558-25-000001:101",
+      "name_rule": "name_prefix_review_only",
+      "name_similarity": 0.6087,
+      "matched_name": "Contoro Inc.",
+      "filing_minus_announcement_days": -5,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P017",
+      "company": "Origin",
+      "sec_record_id": "0002039132-25-000001:101",
+      "name_rule": "name_prefix_review_only",
+      "name_similarity": 0.5455,
+      "matched_name": "Origin Endoscopy Inc.",
+      "filing_minus_announcement_days": 27,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P017",
+      "company": "Origin",
+      "sec_record_id": "0001976949-25-000003:101",
+      "name_rule": "name_prefix_review_only",
+      "name_similarity": 0.4286,
+      "matched_name": "Origin Medical Systems, Inc.",
+      "filing_minus_announcement_days": 113,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P017",
+      "company": "Origin",
+      "sec_record_id": "0001214659-25-017590:101",
+      "name_rule": "name_prefix_review_only",
+      "name_similarity": 0.4444,
+      "matched_name": "Origin Speech Therapy Inc.",
+      "filing_minus_announcement_days": 204,
+      "timing_flag": "outside_180_days",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P023",
+      "company": "Chloris Geospatial",
+      "sec_record_id": "0001888565-25-000003:101",
+      "name_rule": "normalized_exact_name",
+      "name_similarity": 1.0,
+      "matched_name": "Chloris Geospatial Inc.",
+      "filing_minus_announcement_days": -6,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "provisional_difference",
+        "reasons": [
+          "entity_and_round_unconfirmed",
+          "sec_sale_amount_is_as_filed_not_final_close"
+        ],
+        "difference_usd": "6257996.0"
+      }
+    },
+    {
+      "announcement_id": "P025",
+      "company": "Gravity",
+      "sec_record_id": "0002085175-25-000002:101",
+      "name_rule": "name_prefix_review_only",
+      "name_similarity": 0.5385,
+      "matched_name": "Gravity West Mining Corp.",
+      "filing_minus_announcement_days": 234,
+      "timing_flag": "outside_180_days",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P025",
+      "company": "Gravity",
+      "sec_record_id": "0001957256-25-000006:101",
+      "name_rule": "name_prefix_review_only",
+      "name_similarity": 0.56,
+      "matched_name": "Gravity Platform I LLC",
+      "filing_minus_announcement_days": 321,
+      "timing_flag": "outside_180_days",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P025",
+      "company": "Gravity",
+      "sec_record_id": "0001957256-25-000005:101",
+      "name_rule": "name_prefix_review_only",
+      "name_similarity": 0.56,
+      "matched_name": "Gravity Platform I LLC",
+      "filing_minus_announcement_days": 307,
+      "timing_flag": "outside_180_days",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P037",
+      "company": "Rocket",
+      "sec_record_id": "0002072508-25-000003:101",
+      "name_rule": "name_prefix_review_only",
+      "name_similarity": 0.5455,
+      "matched_name": "Rocket Slingshot Inc.",
+      "filing_minus_announcement_days": -88,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P037",
+      "company": "Rocket",
+      "sec_record_id": "0002045955-25-000001:101",
+      "name_rule": "name_prefix_review_only",
+      "name_similarity": 0.6,
+      "matched_name": "Rocket Carwash, LLC",
+      "filing_minus_announcement_days": -145,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P037",
+      "company": "Rocket",
+      "sec_record_id": "0002060755-25-000033:101",
+      "name_rule": "name_prefix_review_only",
+      "name_similarity": 0.5455,
+      "matched_name": "ROCKET DOCTOR AI INC.",
+      "filing_minus_announcement_days": -20,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P037",
+      "company": "Rocket",
+      "sec_record_id": "0002025881-25-000002:101",
+      "name_rule": "name_prefix_review_only",
+      "name_similarity": 0.4615,
+      "matched_name": "Rocket Fuel Recharge Inc.",
+      "filing_minus_announcement_days": -53,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P037",
+      "company": "Rocket",
+      "sec_record_id": "0002100698-25-000001:101",
+      "name_rule": "name_prefix_review_only",
+      "name_similarity": 0.6,
+      "matched_name": "Rocket Lodging, LLC",
+      "filing_minus_announcement_days": 83,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P037",
+      "company": "Rocket",
+      "sec_record_id": "0002045955-25-000004:101",
+      "name_rule": "name_prefix_review_only",
+      "name_similarity": 0.6,
+      "matched_name": "Rocket Carwash, LLC",
+      "filing_minus_announcement_days": 59,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P041",
+      "company": "1up",
+      "sec_record_id": "0002051442-25-000001:101",
+      "name_rule": "normalized_exact_name",
+      "name_similarity": 1.0,
+      "matched_name": "1up Corp.",
+      "filing_minus_announcement_days": -5,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "provisional_difference",
+        "reasons": [
+          "entity_and_round_unconfirmed",
+          "sec_sale_amount_is_as_filed_not_final_close"
+        ],
+        "difference_usd": "3372291.00"
+      }
+    },
+    {
+      "announcement_id": "P044",
+      "company": "Marble",
+      "sec_record_id": "0002097084-25-000001:101",
+      "name_rule": "name_prefix_review_only",
+      "name_similarity": 0.48,
+      "matched_name": "Marble Therapeutics, Inc.",
+      "filing_minus_announcement_days": 51,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P049",
+      "company": "TadHealth",
+      "sec_record_id": "0001919917-25-000001:101",
+      "name_rule": "fuzzy_name_review_only",
+      "name_similarity": 0.9474,
+      "matched_name": "TAD HEALTH INC.",
+      "filing_minus_announcement_days": -38,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P049",
+      "company": "TadHealth",
+      "sec_record_id": "0001919917-25-000002:101",
+      "name_rule": "fuzzy_name_review_only",
+      "name_similarity": 0.9474,
+      "matched_name": "TAD HEALTH INC.",
+      "filing_minus_announcement_days": -20,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    },
+    {
+      "announcement_id": "P049",
+      "company": "TadHealth",
+      "sec_record_id": "0002082340-25-000003:101",
+      "name_rule": "fuzzy_name_review_only",
+      "name_similarity": 0.8889,
+      "matched_name": "AndHealth LLC",
+      "filing_minus_announcement_days": 118,
+      "timing_flag": "within_180_days_not_round_confirmation",
+      "entity_match_status": "human_review_required",
+      "same_round_status": "unconfirmed",
+      "amount_comparison": {
+        "status": "not_compared",
+        "difference_usd": null,
+        "reasons": [
+          "name_or_timing_requires_review_before_amount_comparison"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pilot_announcements": 50,
+    "pilot_companies": 48,
+    "announcements_with_candidates": 13,
+    "companies_with_candidates": 12,
+    "companies_with_exact_name_candidates": 6,
+    "candidate_pairs": 26,
+    "candidate_filings": 24,
+    "confirmed_entity_matches": 0,
+    "confirmed_round_matches": 0,
+    "name_rule_counts": {
+      "normalized_exact_name": 9,
+      "name_prefix_review_only": 14,
+      "fuzzy_name_review_only": 3
+    },
+    "model_metrics": null,
+    "loaded_submissions": 56519,
+    "loaded_live_issuer_rows": 57321,
+    "pooled_fund_issuer_rows_excluded": 37966
+  },
+  "dataset_id": "sec-form-d-pilot-v0.3",
+  "scope": [
+    "2025q1",
+    "2025q2",
+    "2025q3",
+    "2025q4"
+  ],
+  "pilot_sha256": "8e03c9b9760edc457a268a49bbed77bc3d27f1918cf2ffc1a9619a67b92ccfba",
+  "archives": [
+    {
+      "quarter": "2025q1",
+      "source_url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q1_d.zip",
+      "archive_sha256": "d98c166e1b7995a2daf0632028825cd3217186299912ae4cdee0e1e3dd7c281c",
+      "archive_bytes": 3519235,
+      "archive_local_mtime_utc": "2026-09-24T18:43:43.832423+00:00",
+      "submission_rows": 14757,
+      "issuer_rows": 14973,
+      "offering_rows": 14757,
+      "retained_live_issuer_rows": 14973,
+      "pooled_fund_issuer_rows": 10036
+    },
+    {
+      "quarter": "2025q2",
+      "source_url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q2_d.zip",
+      "archive_sha256": "ea133398badf32d0abf6ecc92bdcd7db4c6daafd901f007b380dc5fccee64ff2",
+      "archive_bytes": 3171828,
+      "archive_local_mtime_utc": "2026-09-24T18:44:09.753152+00:00",
+      "submission_rows": 13146,
+      "issuer_rows": 13325,
+      "offering_rows": 13146,
+      "retained_live_issuer_rows": 13325,
+      "pooled_fund_issuer_rows": 8812
+    },
+    {
+      "quarter": "2025q3",
+      "source_url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q3_d.zip",
+      "archive_sha256": "18c57a72d6d19b65b51ad55a43c18bfd78aadf88643437fcfca2a279a9f0a26b",
+      "archive_bytes": 3358303,
+      "archive_local_mtime_utc": "2026-09-24T18:44:16.169333+00:00",
+      "submission_rows": 13979,
+      "issuer_rows": 14138,
+      "offering_rows": 13979,
+      "retained_live_issuer_rows": 14138,
+      "pooled_fund_issuer_rows": 9152
+    },
+    {
+      "quarter": "2025q4",
+      "source_url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q4_d.zip",
+      "archive_sha256": "74cd9fc70ef008e5cbd27ffa7fab7c715947d8a712d3a28dcda98790248a0f29",
+      "archive_bytes": 3490382,
+      "archive_local_mtime_utc": "2026-09-24T18:44:21.209475+00:00",
+      "submission_rows": 14637,
+      "issuer_rows": 14885,
+      "offering_rows": 14637,
+      "retained_live_issuer_rows": 14885,
+      "pooled_fund_issuer_rows": 9966
+    }
+  ],
+  "filings": [
+    {
+      "record_id": "0001214659-25-017590:101",
+      "accession": "0001214659-25-017590",
+      "cik": "0002098687",
+      "issuer_name": "Origin Speech Therapy Inc.",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "SAN FRANCISCO",
+      "state_or_country": "CA",
+      "filing_date": "2025-12-04",
+      "form_type": "D",
+      "first_sale_date": "2025-11-20",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Other Health Care",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "2834991",
+        "usd": "2834991",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "2634991",
+        "usd": "2634991",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "200000",
+        "usd": "200000",
+        "status": "reported"
+      },
+      "investor_count_raw": "20",
+      "source_quarter": "2025q4",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2098687/000121465925017590/0001214659-25-017590-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0001214659-25-017590",
+          "FILING_DATE": "04-DEC-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0001214659-25-017590",
+          "CIK": "0002098687",
+          "CITY": "SAN FRANCISCO",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Origin Speech Therapy Inc.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "CA"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0001214659-25-017590",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other Health Care",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2025-11-20",
+          "TOTALAMOUNTSOLD": "2634991",
+          "TOTALNUMBERALREADYINVESTED": "20",
+          "TOTALOFFERINGAMOUNT": "2834991",
+          "TOTALREMAINING": "200000",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0001214659-25-017590",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0001470831-25-000094:101",
+      "accession": "0001470831-25-000094",
+      "cik": "0002074871",
+      "issuer_name": "Sprinter Health, Inc.",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "MENLO PARK",
+      "state_or_country": "CA",
+      "filing_date": "2025-07-18",
+      "form_type": "D",
+      "first_sale_date": "2025-04-04",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Other Technology",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "55000011",
+        "usd": "55000011",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "55000011",
+        "usd": "55000011",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "0",
+        "usd": "0",
+        "status": "reported"
+      },
+      "investor_count_raw": "9",
+      "source_quarter": "2025q3",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2074871/000147083125000094/0001470831-25-000094-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0001470831-25-000094",
+          "FILING_DATE": "18-JUL-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0001470831-25-000094",
+          "CIK": "0002074871",
+          "CITY": "MENLO PARK",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Sprinter Health, Inc.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "CA"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0001470831-25-000094",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other Technology",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2025-04-04",
+          "TOTALAMOUNTSOLD": "55000011",
+          "TOTALNUMBERALREADYINVESTED": "9",
+          "TOTALOFFERINGAMOUNT": "55000011",
+          "TOTALREMAINING": "0",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0001470831-25-000094",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0001755876-25-000001:101",
+      "accession": "0001755876-25-000001",
+      "cik": "0001755876",
+      "issuer_name": "Epicore Biosystems, Inc.",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "CAMBRIDGE",
+      "state_or_country": "MA",
+      "filing_date": "2025-01-06",
+      "form_type": "D",
+      "first_sale_date": "2024-12-11",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Biotechnology",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "35000000",
+        "usd": "35000000",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "25686104",
+        "usd": "25686104",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "9313896",
+        "usd": "9313896",
+        "status": "reported"
+      },
+      "investor_count_raw": "44",
+      "source_quarter": "2025q1",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1755876/000175587625000001/0001755876-25-000001-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0001755876-25-000001",
+          "FILING_DATE": "06-JAN-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0001755876-25-000001",
+          "CIK": "0001755876",
+          "CITY": "CAMBRIDGE",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Epicore Biosystems, Inc.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "MA"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0001755876-25-000001",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Biotechnology",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2024-12-11",
+          "TOTALAMOUNTSOLD": "25686104",
+          "TOTALNUMBERALREADYINVESTED": "44",
+          "TOTALOFFERINGAMOUNT": "35000000",
+          "TOTALREMAINING": "9313896",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0001755876-25-000001",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0001755876-25-000003:101",
+      "accession": "0001755876-25-000003",
+      "cik": "0001755876",
+      "issuer_name": "Epicore Biosystems, Inc.",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "CAMBRIDGE",
+      "state_or_country": "MA",
+      "filing_date": "2025-04-07",
+      "form_type": "D/A",
+      "first_sale_date": "2024-12-11",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": true,
+      "previous_accession": "0001755876-25-000001",
+      "industry": "Biotechnology",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "35000000",
+        "usd": "35000000",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "25686104",
+        "usd": "25686104",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "9313896",
+        "usd": "9313896",
+        "status": "reported"
+      },
+      "investor_count_raw": "4",
+      "source_quarter": "2025q2",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1755876/000175587625000003/0001755876-25-000003-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0001755876-25-000003",
+          "FILING_DATE": "07-APR-2025",
+          "SUBMISSIONTYPE": "D/A"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0001755876-25-000003",
+          "CIK": "0001755876",
+          "CITY": "CAMBRIDGE",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Epicore Biosystems, Inc.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "MA"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0001755876-25-000003",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Biotechnology",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "true",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "0001755876-25-000001",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2024-12-11",
+          "TOTALAMOUNTSOLD": "25686104",
+          "TOTALNUMBERALREADYINVESTED": "4",
+          "TOTALOFFERINGAMOUNT": "35000000",
+          "TOTALREMAINING": "9313896",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0001755876-25-000001",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0001858891-25-000001:101",
+      "accession": "0001858891-25-000001",
+      "cik": "0001858891",
+      "issuer_name": "Vori Health Inc.",
+      "primary_issuer": true,
+      "previous_names": [
+        "Voya Health Inc."
+      ],
+      "city": "Nashville",
+      "state_or_country": "TN",
+      "filing_date": "2025-03-18",
+      "form_type": "D",
+      "first_sale_date": "2025-01-07",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Other",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": true,
+      "offering_amount": {
+        "raw": "33407340",
+        "usd": "33407340",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "32696903",
+        "usd": "32696903",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "710437",
+        "usd": "710437",
+        "status": "reported"
+      },
+      "investor_count_raw": "18",
+      "source_quarter": "2025q1",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1858891/000185889125000001/0001858891-25-000001-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0001858891-25-000001",
+          "FILING_DATE": "18-MAR-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0001858891-25-000001",
+          "CIK": "0001858891",
+          "CITY": "Nashville",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Vori Health Inc.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "Voya Health Inc.",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "TN"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0001858891-25-000001",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "true",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2025-01-07",
+          "TOTALAMOUNTSOLD": "32696903",
+          "TOTALNUMBERALREADYINVESTED": "18",
+          "TOTALOFFERINGAMOUNT": "33407340",
+          "TOTALREMAINING": "710437",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0001858891-25-000001",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0001888565-25-000003:101",
+      "accession": "0001888565-25-000003",
+      "cik": "0001888565",
+      "issuer_name": "Chloris Geospatial Inc.",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "BOSTON",
+      "state_or_country": "MA",
+      "filing_date": "2025-07-01",
+      "form_type": "D",
+      "first_sale_date": "2025-05-23",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Other Technology",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "16240000",
+        "usd": "16240000",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "14757996",
+        "usd": "14757996",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "1482004",
+        "usd": "1482004",
+        "status": "reported"
+      },
+      "investor_count_raw": "8",
+      "source_quarter": "2025q3",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1888565/000188856525000003/0001888565-25-000003-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0001888565-25-000003",
+          "FILING_DATE": "01-JUL-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0001888565-25-000003",
+          "CIK": "0001888565",
+          "CITY": "BOSTON",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Chloris Geospatial Inc.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "MA"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0001888565-25-000003",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other Technology",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2025-05-23",
+          "TOTALAMOUNTSOLD": "14757996",
+          "TOTALNUMBERALREADYINVESTED": "8",
+          "TOTALOFFERINGAMOUNT": "16240000",
+          "TOTALREMAINING": "1482004",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0001888565-25-000003",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0001919917-25-000001:101",
+      "accession": "0001919917-25-000001",
+      "cik": "0001919917",
+      "issuer_name": "TAD HEALTH INC.",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "NEWPORT BEACH",
+      "state_or_country": "CA",
+      "filing_date": "2025-03-17",
+      "form_type": "D",
+      "first_sale_date": "2025-02-28",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Other Technology",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "8000000",
+        "usd": "8000000",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "7854950",
+        "usd": "7854950",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "145050",
+        "usd": "145050",
+        "status": "reported"
+      },
+      "investor_count_raw": "23",
+      "source_quarter": "2025q1",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1919917/000191991725000001/0001919917-25-000001-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0001919917-25-000001",
+          "FILING_DATE": "17-MAR-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0001919917-25-000001",
+          "CIK": "0001919917",
+          "CITY": "NEWPORT BEACH",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "TAD HEALTH INC.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "CA"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0001919917-25-000001",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other Technology",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "true",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "Total amount sold includes $2,855,000 of converted SAFE agreements.",
+          "SALE_DATE": "2025-02-28",
+          "TOTALAMOUNTSOLD": "7854950",
+          "TOTALNUMBERALREADYINVESTED": "23",
+          "TOTALOFFERINGAMOUNT": "8000000",
+          "TOTALREMAINING": "145050",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0001919917-25-000001",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0001919917-25-000002:101",
+      "accession": "0001919917-25-000002",
+      "cik": "0001919917",
+      "issuer_name": "TAD HEALTH INC.",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "NEWPORT BEACH",
+      "state_or_country": "CA",
+      "filing_date": "2025-04-04",
+      "form_type": "D/A",
+      "first_sale_date": "2025-02-28",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": true,
+      "previous_accession": "0001919917-25-000001",
+      "industry": "Other Technology",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "8354963",
+        "usd": "8354963",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "8354963",
+        "usd": "8354963",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "0",
+        "usd": "0",
+        "status": "reported"
+      },
+      "investor_count_raw": "26",
+      "source_quarter": "2025q2",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1919917/000191991725000002/0001919917-25-000002-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0001919917-25-000002",
+          "FILING_DATE": "04-APR-2025",
+          "SUBMISSIONTYPE": "D/A"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0001919917-25-000002",
+          "CIK": "0001919917",
+          "CITY": "NEWPORT BEACH",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "TAD HEALTH INC.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "CA"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0001919917-25-000002",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other Technology",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "true",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "true",
+          "PREVIOUSACCESSIONNUMBER": "0001919917-25-000001",
+          "SALESAMTCLARIFICATIONOFRESP": "Total amount sold includes $2,855,000 of converted SAFE agreements.",
+          "SALE_DATE": "2025-02-28",
+          "TOTALAMOUNTSOLD": "8354963",
+          "TOTALNUMBERALREADYINVESTED": "26",
+          "TOTALOFFERINGAMOUNT": "8354963",
+          "TOTALREMAINING": "0",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0001919917-25-000001",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0001957256-25-000005:101",
+      "accession": "0001957256-25-000005",
+      "cik": "0001957256",
+      "issuer_name": "Gravity Platform I LLC",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "WILMINGTON",
+      "state_or_country": "DE",
+      "filing_date": "2025-11-24",
+      "form_type": "D",
+      "first_sale_date": null,
+      "first_sale_yet_to_occur": true,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Other Real Estate",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "200000000",
+        "usd": "200000000",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "0",
+        "usd": "0",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "200000000",
+        "usd": "200000000",
+        "status": "reported"
+      },
+      "investor_count_raw": "0",
+      "source_quarter": "2025q4",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1957256/000195725625000005/0001957256-25-000005-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0001957256-25-000005",
+          "FILING_DATE": "24-NOV-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0001957256-25-000005",
+          "CIK": "0001957256",
+          "CITY": "WILMINGTON",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Gravity Platform I LLC",
+          "ENTITYTYPE": "Limited Liability Company",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "DE"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0001957256-25-000005",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other Real Estate",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "",
+          "TOTALAMOUNTSOLD": "0",
+          "TOTALNUMBERALREADYINVESTED": "0",
+          "TOTALOFFERINGAMOUNT": "200000000",
+          "TOTALREMAINING": "200000000",
+          "YETTOOCCUR": "true"
+        }
+      },
+      "offering_chain_id": "0001957256-25-000005",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0001957256-25-000006:101",
+      "accession": "0001957256-25-000006",
+      "cik": "0001957256",
+      "issuer_name": "Gravity Platform I LLC",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "WILMINGTON",
+      "state_or_country": "DE",
+      "filing_date": "2025-12-08",
+      "form_type": "D/A",
+      "first_sale_date": null,
+      "first_sale_yet_to_occur": true,
+      "is_amendment": true,
+      "previous_accession": "0001957256-25-000005",
+      "industry": "Other Real Estate",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "5000000",
+        "usd": "5000000",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "0",
+        "usd": "0",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "5000000",
+        "usd": "5000000",
+        "status": "reported"
+      },
+      "investor_count_raw": "0",
+      "source_quarter": "2025q4",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1957256/000195725625000006/0001957256-25-000006-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0001957256-25-000006",
+          "FILING_DATE": "08-DEC-2025",
+          "SUBMISSIONTYPE": "D/A"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0001957256-25-000006",
+          "CIK": "0001957256",
+          "CITY": "WILMINGTON",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Gravity Platform I LLC",
+          "ENTITYTYPE": "Limited Liability Company",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "DE"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0001957256-25-000006",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other Real Estate",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "true",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "0001957256-25-000005",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "",
+          "TOTALAMOUNTSOLD": "0",
+          "TOTALNUMBERALREADYINVESTED": "0",
+          "TOTALOFFERINGAMOUNT": "5000000",
+          "TOTALREMAINING": "5000000",
+          "YETTOOCCUR": "true"
+        }
+      },
+      "offering_chain_id": "0001957256-25-000005",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0001976949-25-000003:101",
+      "accession": "0001976949-25-000003",
+      "cik": "0001976949",
+      "issuer_name": "Origin Medical Systems, Inc.",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "CAMBRIDGE",
+      "state_or_country": "MA",
+      "filing_date": "2025-09-04",
+      "form_type": "D",
+      "first_sale_date": "2025-07-30",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Other Technology",
+      "pooled_fund_excluded": false,
+      "equity": null,
+      "debt": true,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "750000",
+        "usd": "750000",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "550000",
+        "usd": "550000",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "200000",
+        "usd": "200000",
+        "status": "reported"
+      },
+      "investor_count_raw": "1",
+      "source_quarter": "2025q3",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1976949/000197694925000003/0001976949-25-000003-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0001976949-25-000003",
+          "FILING_DATE": "04-SEP-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0001976949-25-000003",
+          "CIK": "0001976949",
+          "CITY": "CAMBRIDGE",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Origin Medical Systems, Inc.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "MA"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0001976949-25-000003",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other Technology",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "true",
+          "ISEQUITYTYPE": "",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "true",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2025-07-30",
+          "TOTALAMOUNTSOLD": "550000",
+          "TOTALNUMBERALREADYINVESTED": "1",
+          "TOTALOFFERINGAMOUNT": "750000",
+          "TOTALREMAINING": "200000",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0001976949-25-000003",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0001980558-25-000001:101",
+      "accession": "0001980558-25-000001",
+      "cik": "0001980558",
+      "issuer_name": "Contoro Inc.",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "AUSTIN",
+      "state_or_country": "TX",
+      "filing_date": "2025-03-20",
+      "form_type": "D",
+      "first_sale_date": "2025-03-05",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Other Technology",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "13500060",
+        "usd": "13500060",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "13500060",
+        "usd": "13500060",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "0",
+        "usd": "0",
+        "status": "reported"
+      },
+      "investor_count_raw": "11",
+      "source_quarter": "2025q1",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1980558/000198055825000001/0001980558-25-000001-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0001980558-25-000001",
+          "FILING_DATE": "20-MAR-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0001980558-25-000001",
+          "CIK": "0001980558",
+          "CITY": "AUSTIN",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Contoro Inc.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "TX"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0001980558-25-000001",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other Technology",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2025-03-05",
+          "TOTALAMOUNTSOLD": "13500060",
+          "TOTALNUMBERALREADYINVESTED": "11",
+          "TOTALOFFERINGAMOUNT": "13500060",
+          "TOTALREMAINING": "0",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0001980558-25-000001",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0002025881-25-000002:101",
+      "accession": "0002025881-25-000002",
+      "cik": "0002025881",
+      "issuer_name": "Rocket Fuel Recharge Inc.",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "PROVO",
+      "state_or_country": "UT",
+      "filing_date": "2025-08-01",
+      "form_type": "D/A",
+      "first_sale_date": "2024-05-17",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": true,
+      "previous_accession": "0001976323-24-000001",
+      "industry": "Other Technology",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "600000",
+        "usd": "600000",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "600000",
+        "usd": "600000",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "0",
+        "usd": "0",
+        "status": "reported"
+      },
+      "investor_count_raw": "2",
+      "source_quarter": "2025q3",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2025881/000202588125000002/0002025881-25-000002-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0002025881-25-000002",
+          "FILING_DATE": "01-AUG-2025",
+          "SUBMISSIONTYPE": "D/A"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0002025881-25-000002",
+          "CIK": "0002025881",
+          "CITY": "PROVO",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Rocket Fuel Recharge Inc.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "UT"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0002025881-25-000002",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other Technology",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "true",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "0001976323-24-000001",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2024-05-17",
+          "TOTALAMOUNTSOLD": "600000",
+          "TOTALNUMBERALREADYINVESTED": "2",
+          "TOTALOFFERINGAMOUNT": "600000",
+          "TOTALREMAINING": "0",
+          "YETTOOCCUR": ""
+        }
+      },
+      "amendment_chain_status": "predecessor_outside_loaded_data",
+      "offering_chain_id": "0001976323-24-000001"
+    },
+    {
+      "record_id": "0002028955-25-000001:101",
+      "accession": "0002028955-25-000001",
+      "cik": "0002028955",
+      "issuer_name": "Prenuvo, Inc.",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "LOS ANGELES",
+      "state_or_country": "CA",
+      "filing_date": "2025-02-14",
+      "form_type": "D",
+      "first_sale_date": "2024-06-20",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Other Health Care",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "90000000",
+        "usd": "90000000",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "84959280",
+        "usd": "84959280",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "5040720",
+        "usd": "5040720",
+        "status": "reported"
+      },
+      "investor_count_raw": "13",
+      "source_quarter": "2025q1",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2028955/000202895525000001/0002028955-25-000001-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0002028955-25-000001",
+          "FILING_DATE": "14-FEB-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0002028955-25-000001",
+          "CIK": "0002028955",
+          "CITY": "LOS ANGELES",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Prenuvo, Inc.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "CA"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0002028955-25-000001",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other Health Care",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2024-06-20",
+          "TOTALAMOUNTSOLD": "84959280",
+          "TOTALNUMBERALREADYINVESTED": "13",
+          "TOTALOFFERINGAMOUNT": "90000000",
+          "TOTALREMAINING": "5040720",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0002028955-25-000001",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0002039132-25-000001:101",
+      "accession": "0002039132-25-000001",
+      "cik": "0002039132",
+      "issuer_name": "Origin Endoscopy Inc.",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "ENGLEWOOD",
+      "state_or_country": "CO",
+      "filing_date": "2025-06-10",
+      "form_type": "D/A",
+      "first_sale_date": "2024-09-18",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": true,
+      "previous_accession": "0002039132-24-000001",
+      "industry": "Biotechnology",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "2639279",
+        "usd": "2639279",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "2340326",
+        "usd": "2340326",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "298953",
+        "usd": "298953",
+        "status": "reported"
+      },
+      "investor_count_raw": "5",
+      "source_quarter": "2025q2",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2039132/000203913225000001/0002039132-25-000001-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0002039132-25-000001",
+          "FILING_DATE": "10-JUN-2025",
+          "SUBMISSIONTYPE": "D/A"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0002039132-25-000001",
+          "CIK": "0002039132",
+          "CITY": "ENGLEWOOD",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Origin Endoscopy Inc.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "CO"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0002039132-25-000001",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Biotechnology",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "true",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "0002039132-24-000001",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2024-09-18",
+          "TOTALAMOUNTSOLD": "2340326",
+          "TOTALNUMBERALREADYINVESTED": "5",
+          "TOTALOFFERINGAMOUNT": "2639279",
+          "TOTALREMAINING": "298953",
+          "YETTOOCCUR": ""
+        }
+      },
+      "amendment_chain_status": "predecessor_outside_loaded_data",
+      "offering_chain_id": "0002039132-24-000001"
+    },
+    {
+      "record_id": "0002045955-25-000001:101",
+      "accession": "0002045955-25-000001",
+      "cik": "0002045955",
+      "issuer_name": "Rocket Carwash, LLC",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "LAVISTA",
+      "state_or_country": "NE",
+      "filing_date": "2025-05-01",
+      "form_type": "D",
+      "first_sale_date": null,
+      "first_sale_yet_to_occur": true,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Other",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "Indefinite",
+        "usd": null,
+        "status": "indefinite"
+      },
+      "amount_sold": {
+        "raw": "0",
+        "usd": "0",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "Indefinite",
+        "usd": null,
+        "status": "indefinite"
+      },
+      "investor_count_raw": "0",
+      "source_quarter": "2025q2",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2045955/000204595525000001/0002045955-25-000001-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0002045955-25-000001",
+          "FILING_DATE": "01-MAY-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0002045955-25-000001",
+          "CIK": "0002045955",
+          "CITY": "LAVISTA",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Rocket Carwash, LLC",
+          "ENTITYTYPE": "Limited Liability Company",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "NE"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0002045955-25-000001",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "",
+          "TOTALAMOUNTSOLD": "0",
+          "TOTALNUMBERALREADYINVESTED": "0",
+          "TOTALOFFERINGAMOUNT": "Indefinite",
+          "TOTALREMAINING": "Indefinite",
+          "YETTOOCCUR": "true"
+        }
+      },
+      "offering_chain_id": "0002045955-25-000001",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0002045955-25-000004:101",
+      "accession": "0002045955-25-000004",
+      "cik": "0002045955",
+      "issuer_name": "Rocket Carwash, LLC",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "LAVISTA",
+      "state_or_country": "NE",
+      "filing_date": "2025-11-21",
+      "form_type": "D/A",
+      "first_sale_date": "2025-01-10",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": true,
+      "previous_accession": "0002045955-24-000001",
+      "industry": "Other",
+      "pooled_fund_excluded": false,
+      "equity": null,
+      "debt": true,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "Indefinite",
+        "usd": null,
+        "status": "indefinite"
+      },
+      "amount_sold": {
+        "raw": "1000000",
+        "usd": "1000000",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "Indefinite",
+        "usd": null,
+        "status": "indefinite"
+      },
+      "investor_count_raw": "3",
+      "source_quarter": "2025q4",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2045955/000204595525000004/0002045955-25-000004-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0002045955-25-000004",
+          "FILING_DATE": "21-NOV-2025",
+          "SUBMISSIONTYPE": "D/A"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0002045955-25-000004",
+          "CIK": "0002045955",
+          "CITY": "LAVISTA",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Rocket Carwash, LLC",
+          "ENTITYTYPE": "Limited Liability Company",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "NE"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0002045955-25-000004",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "true",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "true",
+          "ISEQUITYTYPE": "",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "0002045955-24-000001",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2025-01-10",
+          "TOTALAMOUNTSOLD": "1000000",
+          "TOTALNUMBERALREADYINVESTED": "3",
+          "TOTALOFFERINGAMOUNT": "Indefinite",
+          "TOTALREMAINING": "Indefinite",
+          "YETTOOCCUR": ""
+        }
+      },
+      "amendment_chain_status": "predecessor_outside_loaded_data",
+      "offering_chain_id": "0002045955-24-000001"
+    },
+    {
+      "record_id": "0002051442-25-000001:101",
+      "accession": "0002051442-25-000001",
+      "cik": "0002051442",
+      "issuer_name": "1up Corp.",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "REGO PARK",
+      "state_or_country": "NY",
+      "filing_date": "2025-01-17",
+      "form_type": "D",
+      "first_sale_date": "2024-12-27",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Other Technology",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "8622291",
+        "usd": "8622291",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "8622291",
+        "usd": "8622291",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "0",
+        "usd": "0",
+        "status": "reported"
+      },
+      "investor_count_raw": "31",
+      "source_quarter": "2025q1",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2051442/000205144225000001/0002051442-25-000001-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0002051442-25-000001",
+          "FILING_DATE": "17-JAN-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0002051442-25-000001",
+          "CIK": "0002051442",
+          "CITY": "REGO PARK",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "1up Corp.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "NY"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0002051442-25-000001",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other Technology",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "The Total Offering and Amount Sold includes the issuance of stock upon the conversion of outstanding convertible securities.",
+          "SALE_DATE": "2024-12-27",
+          "TOTALAMOUNTSOLD": "8622291",
+          "TOTALNUMBERALREADYINVESTED": "31",
+          "TOTALOFFERINGAMOUNT": "8622291",
+          "TOTALREMAINING": "0",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0002051442-25-000001",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0002060755-25-000033:101",
+      "accession": "0002060755-25-000033",
+      "cik": "0001997846",
+      "issuer_name": "ROCKET DOCTOR AI INC.",
+      "primary_issuer": true,
+      "previous_names": [
+        "TREATMENT.COM AI INC.",
+        "Treatment.com International Inc."
+      ],
+      "city": "VANCOUVER",
+      "state_or_country": "A1",
+      "filing_date": "2025-09-03",
+      "form_type": "D",
+      "first_sale_date": "2025-08-21",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Other Technology",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "285300",
+        "usd": "285300",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "114120",
+        "usd": "114120",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "171180",
+        "usd": "171180",
+        "status": "reported"
+      },
+      "investor_count_raw": "8",
+      "source_quarter": "2025q3",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1997846/000206075525000033/0002060755-25-000033-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0002060755-25-000033",
+          "FILING_DATE": "03-SEP-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0002060755-25-000033",
+          "CIK": "0001997846",
+          "CITY": "VANCOUVER",
+          "EDGAR_PREVIOUSNAME_1": "TREATMENT.COM AI INC.",
+          "EDGAR_PREVIOUSNAME_2": "Treatment.com International Inc.",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "ROCKET DOCTOR AI INC.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "A1"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0002060755-25-000033",
+          "DESCRIPTIONOFOTHERTYPE": "(1) Units, each consisting of one common share and one common share purchase Warrant; and (2) Special Warrants, each automatically convert into one Unit.",
+          "INDUSTRYGROUPTYPE": "Other Technology",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "true",
+          "ISOTHERTYPE": "true",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "true",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "Total Offering Amount represents aggregate price of 297000 Units & 20000 Special Warrants (317000 x $0.36*|C$0.50) plus exercise price of 317000 Warrants. Each Warrant is exercisable to purchase one share at $0.54*|C$0.75 until Aug 21, 2026. *C$1=$0.7196",
+          "SALE_DATE": "2025-08-21",
+          "TOTALAMOUNTSOLD": "114120",
+          "TOTALNUMBERALREADYINVESTED": "8",
+          "TOTALOFFERINGAMOUNT": "285300",
+          "TOTALREMAINING": "171180",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0002060755-25-000033",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0002072508-25-000003:101",
+      "accession": "0002072508-25-000003",
+      "cik": "0002072508",
+      "issuer_name": "Rocket Slingshot Inc.",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "WESTLAKE VILLAGE",
+      "state_or_country": "CA",
+      "filing_date": "2025-06-27",
+      "form_type": "D",
+      "first_sale_date": null,
+      "first_sale_yet_to_occur": true,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Other Technology",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": true,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "Indefinite",
+        "usd": null,
+        "status": "indefinite"
+      },
+      "amount_sold": {
+        "raw": "0",
+        "usd": "0",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "Indefinite",
+        "usd": null,
+        "status": "indefinite"
+      },
+      "investor_count_raw": "0",
+      "source_quarter": "2025q2",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2072508/000207250825000003/0002072508-25-000003-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0002072508-25-000003",
+          "FILING_DATE": "27-JUN-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0002072508-25-000003",
+          "CIK": "0002072508",
+          "CITY": "WESTLAKE VILLAGE",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Rocket Slingshot Inc.",
+          "ENTITYTYPE": "Limited Liability Company",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "CA"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0002072508-25-000003",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other Technology",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "true",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "",
+          "TOTALAMOUNTSOLD": "0",
+          "TOTALNUMBERALREADYINVESTED": "0",
+          "TOTALOFFERINGAMOUNT": "Indefinite",
+          "TOTALREMAINING": "Indefinite",
+          "YETTOOCCUR": "true"
+        }
+      },
+      "offering_chain_id": "0002072508-25-000003",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0002082340-25-000003:101",
+      "accession": "0002082340-25-000003",
+      "cik": "0002082340",
+      "issuer_name": "AndHealth LLC",
+      "primary_issuer": true,
+      "previous_names": [
+        "A N D Health LLC",
+        "AND Health LLC"
+      ],
+      "city": "COLUMBUS",
+      "state_or_country": "OH",
+      "filing_date": "2025-08-20",
+      "form_type": "D",
+      "first_sale_date": "2025-08-04",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Hospitals and Physicians",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "15000000",
+        "usd": "15000000",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "15000000",
+        "usd": "15000000",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "0",
+        "usd": "0",
+        "status": "reported"
+      },
+      "investor_count_raw": "12",
+      "source_quarter": "2025q3",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2082340/000208234025000003/0002082340-25-000003-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0002082340-25-000003",
+          "FILING_DATE": "20-AUG-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0002082340-25-000003",
+          "CIK": "0002082340",
+          "CITY": "COLUMBUS",
+          "EDGAR_PREVIOUSNAME_1": "AND Health LLC",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "AndHealth LLC",
+          "ENTITYTYPE": "Limited Liability Company",
+          "ISSUER_PREVIOUSNAME_1": "A N D Health LLC",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "OH"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0002082340-25-000003",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Hospitals and Physicians",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2025-08-04",
+          "TOTALAMOUNTSOLD": "15000000",
+          "TOTALNUMBERALREADYINVESTED": "12",
+          "TOTALOFFERINGAMOUNT": "15000000",
+          "TOTALREMAINING": "0",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0002082340-25-000003",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0002085175-25-000002:101",
+      "accession": "0002085175-25-000002",
+      "cik": "0001843542",
+      "issuer_name": "Rock Tech Lithium Inc.",
+      "primary_issuer": true,
+      "previous_names": [
+        "Gravity West Mining Corp.",
+        "Rock Tech Resources Inc.",
+        "Staccato's Inc."
+      ],
+      "city": "Toronto",
+      "state_or_country": "A6",
+      "filing_date": "2025-09-12",
+      "form_type": "D",
+      "first_sale_date": "2025-09-04",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Other",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "363499",
+        "usd": "363499",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "363499",
+        "usd": "363499",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "0",
+        "usd": "0",
+        "status": "reported"
+      },
+      "investor_count_raw": "2",
+      "source_quarter": "2025q3",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1843542/000208517525000002/0002085175-25-000002-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0002085175-25-000002",
+          "FILING_DATE": "12-SEP-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0002085175-25-000002",
+          "CIK": "0001843542",
+          "CITY": "Toronto",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Rock Tech Lithium Inc.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "Gravity West Mining Corp.",
+          "ISSUER_PREVIOUSNAME_2": "Staccato's Inc.",
+          "ISSUER_PREVIOUSNAME_3": "Rock Tech Resources Inc.",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "A6"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0002085175-25-000002",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Other",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "true",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "true",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "CDN$499,999.50 based on Bank of Canada Exchange Rate $0.727 on August 28, 2025. Units consists of one share and one warrant. Each warrant is exercisable into one share at CDN$1.17 per share until September 4, 2028.",
+          "SALE_DATE": "2025-09-04",
+          "TOTALAMOUNTSOLD": "363499",
+          "TOTALNUMBERALREADYINVESTED": "2",
+          "TOTALOFFERINGAMOUNT": "363499",
+          "TOTALREMAINING": "0",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0002085175-25-000002",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0002097084-25-000001:101",
+      "accession": "0002097084-25-000001",
+      "cik": "0002097084",
+      "issuer_name": "Medici Therapeutics, Inc.",
+      "primary_issuer": true,
+      "previous_names": [
+        "Marble Therapeutics, Inc."
+      ],
+      "city": "BOSTON",
+      "state_or_country": "MA",
+      "filing_date": "2025-12-04",
+      "form_type": "D",
+      "first_sale_date": "2025-11-20",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Biotechnology",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": true,
+      "offering_amount": {
+        "raw": "14791454",
+        "usd": "14791454",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "14791454",
+        "usd": "14791454",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "0",
+        "usd": "0",
+        "status": "reported"
+      },
+      "investor_count_raw": "11",
+      "source_quarter": "2025q4",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2097084/000209708425000001/0002097084-25-000001-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0002097084-25-000001",
+          "FILING_DATE": "04-DEC-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0002097084-25-000001",
+          "CIK": "0002097084",
+          "CITY": "BOSTON",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Medici Therapeutics, Inc.",
+          "ENTITYTYPE": "Corporation",
+          "ISSUER_PREVIOUSNAME_1": "Marble Therapeutics, Inc.",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "MA"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0002097084-25-000001",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Biotechnology",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "true",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2025-11-20",
+          "TOTALAMOUNTSOLD": "14791454",
+          "TOTALNUMBERALREADYINVESTED": "11",
+          "TOTALOFFERINGAMOUNT": "14791454",
+          "TOTALREMAINING": "0",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0002097084-25-000001",
+      "amendment_chain_status": "root_present"
+    },
+    {
+      "record_id": "0002100698-25-000001:101",
+      "accession": "0002100698-25-000001",
+      "cik": "0002100698",
+      "issuer_name": "Rocket Lodging, LLC",
+      "primary_issuer": true,
+      "previous_names": [],
+      "city": "CHATTANOOGA",
+      "state_or_country": "TN",
+      "filing_date": "2025-12-15",
+      "form_type": "D",
+      "first_sale_date": "2025-12-01",
+      "first_sale_yet_to_occur": null,
+      "is_amendment": false,
+      "previous_accession": null,
+      "industry": "Commercial",
+      "pooled_fund_excluded": false,
+      "equity": true,
+      "debt": null,
+      "business_combination": false,
+      "offering_amount": {
+        "raw": "7000000",
+        "usd": "7000000",
+        "status": "reported"
+      },
+      "amount_sold": {
+        "raw": "7000000",
+        "usd": "7000000",
+        "status": "reported"
+      },
+      "remaining_amount": {
+        "raw": "0",
+        "usd": "0",
+        "status": "reported"
+      },
+      "investor_count_raw": "7",
+      "source_quarter": "2025q4",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2100698/000210069825000001/0002100698-25-000001-index.html",
+      "raw_source_fields": {
+        "submission": {
+          "ACCESSIONNUMBER": "0002100698-25-000001",
+          "FILING_DATE": "15-DEC-2025",
+          "SUBMISSIONTYPE": "D"
+        },
+        "issuer": {
+          "ACCESSIONNUMBER": "0002100698-25-000001",
+          "CIK": "0002100698",
+          "CITY": "CHATTANOOGA",
+          "EDGAR_PREVIOUSNAME_1": "",
+          "EDGAR_PREVIOUSNAME_2": "",
+          "EDGAR_PREVIOUSNAME_3": "",
+          "ENTITYNAME": "Rocket Lodging, LLC",
+          "ENTITYTYPE": "Limited Liability Company",
+          "ISSUER_PREVIOUSNAME_1": "",
+          "ISSUER_PREVIOUSNAME_2": "",
+          "ISSUER_PREVIOUSNAME_3": "",
+          "ISSUER_SEQ_KEY": "101",
+          "IS_PRIMARYISSUER_FLAG": "YES",
+          "STATEORCOUNTRY": "TN"
+        },
+        "offering": {
+          "ACCESSIONNUMBER": "0002100698-25-000001",
+          "DESCRIPTIONOFOTHERTYPE": "",
+          "INDUSTRYGROUPTYPE": "Commercial",
+          "INVESTMENTFUNDTYPE": "",
+          "ISAMENDMENT": "false",
+          "ISBUSINESSCOMBINATIONTRANS": "false",
+          "ISDEBTTYPE": "",
+          "ISEQUITYTYPE": "true",
+          "ISOPTIONTOACQUIRETYPE": "",
+          "ISOTHERTYPE": "",
+          "ISPOOLEDINVESTMENTFUNDTYPE": "",
+          "ISSECURITYTOBEACQUIREDTYPE": "",
+          "PREVIOUSACCESSIONNUMBER": "",
+          "SALESAMTCLARIFICATIONOFRESP": "",
+          "SALE_DATE": "2025-12-01",
+          "TOTALAMOUNTSOLD": "7000000",
+          "TOTALNUMBERALREADYINVESTED": "7",
+          "TOTALOFFERINGAMOUNT": "7000000",
+          "TOTALREMAINING": "0",
+          "YETTOOCCUR": ""
+        }
+      },
+      "offering_chain_id": "0002100698-25-000001",
+      "amendment_chain_status": "root_present"
+    }
+  ],
+  "collection_method": "Official SEC quarterly bulk ZIP download; local TSV join; selected business fields only",
+  "human_verification_status": "pending",
+  "model_input_eligible": false,
+  "limitations": [
+    "No name candidate is not evidence of no filing or no funding.",
+    "Legal names and brands may differ; short or generic names can produce false positives.",
+    "Only supplied quarters are searched; amounts and dates may relate to different rounds.",
+    "Amendments are retained and explicitly linked, never summed.",
+    "Issuer-reported data is not SEC verification; amount sold need not be final cash proceeds.",
+    "This is a source-linkage pilot, not a labeled NLP corpus or model evaluation."
+  ]
+}

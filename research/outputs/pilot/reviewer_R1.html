@@ -1,0 +1,1113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Independent sourcing review</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#152a38;background:#f3f5f7}*{box-sizing:border-box}body{margin:0}main{max-width:1040px;margin:auto;padding:32px}h1{font-size:30px;margin:8px 0}h2{font-size:22px}.muted{color:#506575;line-height:1.6}.notice{background:#fff2d5;border-left:4px solid #ac7106;padding:16px;line-height:1.5}section{background:white;border:1px solid #d9e1e6;border-radius:10px;padding:24px;margin:20px 0}.row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}label{display:block;font-weight:600;margin:16px 0 7px}select,textarea,button,input{font:inherit}select,textarea{width:100%;border:1px solid #9aabb5;border-radius:6px;padding:10px;background:white;color:#152a38}textarea{min-height:85px}button{border:0;border-radius:6px;padding:11px 18px;background:#155d69;color:white;cursor:pointer}button.secondary{background:#e5edf0;color:#152a38}a{color:#075e8b}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}#status{padding:12px 0;white-space:pre-line}details{line-height:1.6}summary{cursor:pointer;font-weight:600}.check{display:flex;align-items:center;gap:8px;font-weight:400}.progress{font-size:14px;font-weight:600}.actions{position:sticky;bottom:0;background:#f3f5f7;padding:16px 0;border-top:1px solid #d9e1e6}@media(max-width:650px){main{padding:16px}.grid{grid-template-columns:1fr}section{padding:16px}h1{font-size:25px}}
+</style></head><body><main>
+<p class="muted">VENTURE SOURCING LAB · RESEARCH PILOT</p><h1>Independent source review</h1>
+<p id="identity" class="muted"></p>
+<div class="notice">Draft rubric, not a final benchmark. Read the linked original announcement before labeling. Do not consult model predictions or the other reviewer's work. This page does not upload or automatically save your answers. Export progress before closing it.</div>
+<section><details><summary>Read the thesis and scoring anchors</summary>
+<p><b>Generalized thesis:</b> Software, data or technology-enabled services that can support insurers, benefits providers, employers, brokers or the workforce ecosystem. Focus areas include employee benefits, workforce health, insurance operations, financial wellness and adjacent enterprise AI. Preferred stages are pre-seed through Series C. Geography is a filter, not a relevance score.</p>
+<p>Score each dimension 0 (clear mismatch), 1 (credible adjacency or partial fit), or 2 (direct, evidenced fit). An unknown is not a mismatch: choose insufficient evidence if you cannot score a required dimension.</p>
+<ul><li><b>Sector:</b> 0 unrelated; 1 adjacent market; 2 directly within the stated focus areas.</li><li><b>Strategic:</b> 0 no supported use case; 1 plausible indirect use; 2 explicit use case for an insurer, employer, benefits provider or broker.</li><li><b>Technology:</b> 0 no evidenced technology-enabled offering; 1 enabling technology with limited detail; 2 clearly described software, data or technology-enabled service. Generic AI marketing alone is not sufficient.</li><li><b>Customer:</b> 0 no relevant enterprise buyer; 1 indirect or mixed enterprise route; 2 explicit relevant enterprise or B2B2C buyer.</li><li><b>Stage:</b> 0 clearly outside the preferred range; 1 uncertain boundary or unspecified growth; 2 pre-seed through Series C, including an extension. Undisclosed stage is insufficient evidence.</li></ul>
+<p><b>Overall:</b> High = strategic score 2, all other dimensions at least 1, total at least 7. Low = sector and strategic both 0. Otherwise medium. If source evidence cannot support the scores, leave the label blank and mark insufficient evidence. These are proposed anchors to calibrate with two reviewers before freezing.</p>
+<p>Use only information available at the announcement date. For later round updates, the earlier linked announcement may provide context. Record short source passages and where to locate them. Treat performance claims as issuer claims, not independently proven facts. Note factual corrections without changing the original dataset.</p>
+</details></section>
+<section><label for="record">Choose a company-round</label><select id="record"></select><p id="progress" class="progress"></p><h2 id="company"></h2><p id="date" class="muted"></p><p><a id="source" target="_blank" rel="noopener noreferrer">Open primary announcement ↗</a></p><div id="related"></div>
+<label class="check"><input type="checkbox" id="verified"> I opened and checked the original source</label>
+<div id="dimensions" class="grid"></div>
+<div class="grid"><div><label for="label">Overall relevance</label><select id="label"><option value="">Not labeled</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></div><div><label for="reviewStatus">Review status</label><select id="reviewStatus"><option value="pending">Pending / in progress</option><option value="insufficient_evidence">Insufficient evidence</option><option value="complete">Complete</option></select></div></div>
+<label for="evidence">Source evidence and passage location</label><textarea id="evidence" placeholder="Short supporting passage(s), with paragraph or section location"></textarea>
+<label for="rationale">Why this relevance label?</label><textarea id="rationale" placeholder="Explain the scores using source evidence"></textarea>
+<label class="check"><input type="checkbox" id="uncertain"> Uncertainty or disagreement should be adjudicated</label>
+<label for="correction">Factual corrections or source-date issues (optional)</label><textarea id="correction" placeholder="Describe a correction and its supporting source; original data is preserved"></textarea>
+<div id="status" role="status" aria-live="polite"></div>
+<div class="row"><button id="previous" class="secondary">Previous</button><button id="save">Save entry in this session</button><button id="next" class="secondary">Next</button></div></section>
+<div class="actions"><div class="row"><button id="export">Download review progress</button><label class="check" style="margin:0">Restore your prior export <input type="file" id="restore" accept=".json"></label></div><p class="muted">Files remain on your device. Send each reviewer's export separately for agreement analysis. Separate people must complete R1 and R2.</p></div>
+</main><script id="packet" type="application/json">{
+  "schema_version": 1,
+  "dataset_id": "public-discovery-pilot-v0.2",
+  "dataset_sha256": "8e03c9b9760edc457a268a49bbed77bc3d27f1918cf2ffc1a9619a67b92ccfba",
+  "reviewer_id": "R1",
+  "rubric_version": "0.2-draft",
+  "phase": "rubric_calibration_pilot",
+  "records": [
+    {
+      "record_id": "P014",
+      "company": "Chef Robotics",
+      "source_url": "https://www.prnewswire.com/news-releases/chef-robotics-announces-43m-series-a-round-led-by-avataar-ventures-to-scale-the-deployment-of-ai-enabled-robotics-302416039.html",
+      "publication_date": "2025-03-31",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P018",
+      "company": "Kota",
+      "source_url": "https://www.kota.io/blog/series-a-announcement",
+      "publication_date": "2025-05-22",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P023",
+      "company": "Chloris Geospatial",
+      "source_url": "https://www.prnewswire.com/news-releases/chloris-geospatial-raises-8-5-million-series-a-to-scale-satellite-based-forest-carbon-monitoring-302498338.html",
+      "publication_date": "2025-07-07",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P047",
+      "company": "Nest Health",
+      "source_url": "https://www.prnewswire.com/news-releases/nest-health-finishes-series-a-round-22-5-million-strong-302623286.html",
+      "publication_date": "2025-11-21",
+      "source_verified": false,
+      "related_sources": [
+        "https://www.prnewswire.com/news-releases/nest-health-raises-series-a-to-expand-nations-leading-in-home-family-care-model-for-medicaid-amid-historic-policy-shifts-302537253.html"
+      ],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P004",
+      "company": "Vori Health",
+      "source_url": "https://www.prnewswire.com/news-releases/vori-health-secures-53-million-in-series-b-funding-to-transform-value-based-musculoskeletal-care-302398315.html",
+      "publication_date": "2025-03-11",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P038",
+      "company": "Moment Energy",
+      "source_url": "https://www.prnewswire.com/news-releases/moment-energy-secures-us15-million-series-a-funding-to-build-worlds-first-second-life-gigafactory-in-the-us-302352972.html",
+      "publication_date": "2025-01-16",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P041",
+      "company": "1up",
+      "source_url": "https://www.prweb.com/releases/1up-raises-5-25m-seed-round-to-automate-knowledge-for-sales-teams-302357313.html",
+      "publication_date": "2025-01-22",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P005",
+      "company": "Paradigm Health",
+      "source_url": "https://www.prnewswire.com/news-releases/paradigm-health-raises-78-million-series-b-to-make-clinical-trials-part-of-routine-care-across-the-us-and-globally-302632924.html",
+      "publication_date": "2025-12-04",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P036",
+      "company": "Sola",
+      "source_url": "https://www.prnewswire.com/news-releases/sola-closes-8m-series-a-to-build-the-first-vertically-integrated-insurance-company-302537943.html",
+      "publication_date": "2025-08-26",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P010",
+      "company": "Prenuvo",
+      "source_url": "https://prenuvo.com/au/announcements/prenuvo-announces-it-had-raised-120m-to-advance-preventative-health-launches-novel-fda-cleared-ai-powered-products",
+      "publication_date": "2025-02-13",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P012",
+      "company": "Tacta Systems",
+      "source_url": "https://www.prnewswire.com/news-releases/tacta-systems-announces-75-million-in-funding-to-bring-dextrous-intelligence-to-robots-302492467.html",
+      "publication_date": "2025-06-26",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P049",
+      "company": "TadHealth",
+      "source_url": "https://www.tadhealth.com/blog/tadhealth-announces-5-5-million-dollar-series-a-funding-to-expand-mental-health-services-in-schools",
+      "publication_date": "2025-04-24",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P031",
+      "company": "CompScience",
+      "source_url": "https://www.prnewswire.com/news-releases/compscience-secures-27-6m-series-b-to-advance-ai-driven-insurtech-for-workplace-safety-302387103.html",
+      "publication_date": "2025-02-27",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P024",
+      "company": "NRN",
+      "source_url": "https://www.prnewswire.com/news-releases/nrn-secures-67m-in-one-of-australias-largest-climate-tech-series-a-deals-302526355.html",
+      "publication_date": "2025-08-11",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P043",
+      "company": "Goodpath",
+      "source_url": "https://www.prnewswire.com/news-releases/goodpath-accelerates-ai-development-and-expands-care-offerings-following-18m-series-a-302553174.html",
+      "publication_date": "2025-09-11",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P039",
+      "company": "Climatiq",
+      "source_url": "https://www.climatiq.io/blog/series-a-investment",
+      "publication_date": "2025-07-02",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P006",
+      "company": "Epicore Biosystems",
+      "source_url": "https://www.prnewswire.com/news-releases/epicore-biosystems-expands-series-b-to-32m-to-power-global-growth-of-sweat-sensing-wearable-technology-302443704.html",
+      "publication_date": "2025-05-01",
+      "source_verified": false,
+      "related_sources": [
+        "https://www.prnewswire.com/news-releases/epicore-biosystems-raises-26m-series-b-to-scale-its-sweat-sensing-wearables-and-cloud-analytics-platform-302371475.html"
+      ],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P048",
+      "company": "Axle Health",
+      "source_url": "https://www.prnewswire.com/news-releases/axle-health-secures-10m-in-series-a-financing-to-revolutionize-home-health-operations-302462151.html",
+      "publication_date": "2025-05-22",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P009",
+      "company": "Arbital Health",
+      "source_url": "https://arbitalhealth.com/blog/31m-seriesb-to-scale-infrastructure-for-value-based-care-risk-contracting",
+      "publication_date": "2025-07-29",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P035",
+      "company": "Reserv",
+      "source_url": "https://www.prnewswire.com/news-releases/reserv-raises-25m-series-b-to-support-rapid-scaling-302472775.html",
+      "publication_date": "2025-06-04",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P042",
+      "company": "Bito",
+      "source_url": "https://www.prnewswire.com/news-releases/bito-raises-5-7m-seed-extension-to-expand-ai-code-review-platform-with-codebase-awareness-302464654.html",
+      "publication_date": "2025-05-27",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P022",
+      "company": "Origen",
+      "source_url": "https://www.prnewswire.com/news-releases/origen-secures-13-million-series-a-to-deploy-limestone-based-direct-air-capture-technology-302352613.html",
+      "publication_date": "2025-01-16",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P050",
+      "company": "LightSpun",
+      "source_url": "https://www.lightspun.com/blog/seriesa-fundraise",
+      "publication_date": "2025-09-04",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P033",
+      "company": "Runloop",
+      "source_url": "https://www.prnewswire.com/news-releases/runloop-raises-7m-seed-round-to-bring-enterprise-grade-infrastructure-to-ai-coding-agents-302516898.html",
+      "publication_date": "2025-07-30",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P011",
+      "company": "Contoro Robotics",
+      "source_url": "https://www.globenewswire.com/news-release/2025/03/25/3049120/0/en/Contoro-Robotics-Secures-12M-Series-A-to-Bring-AI-Powered-Trailer-Unloading-to-Scale.html",
+      "publication_date": "2025-03-25",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P032",
+      "company": "Kin",
+      "source_url": "https://www.prnewswire.com/news-releases/kin-raises-50m-series-e-at-2b-valuation-to-help-homeowners-adapt-to-increased-extreme-weather-302549024.html",
+      "publication_date": "2025-09-08",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P044",
+      "company": "Marble",
+      "source_url": "https://www.prnewswire.com/news-releases/marble-raises-15-5m-series-a-to-scale-access-to-youth-mental-health-care-302583202.html",
+      "publication_date": "2025-10-14",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P027",
+      "company": "Soter Insure",
+      "source_url": "https://www.prnewswire.com/news-releases/soter-insure-closes-series-a-funding-led-by-galaxy-to-expand-digital-asset-insurance-solutions-302376317.html",
+      "publication_date": "2025-02-13",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P040",
+      "company": "Octolane",
+      "source_url": "https://rss.globenewswire.com/news-release/2025/04/14/3061144/0/en/yc-backed-startup-octolane-raises-seed-round-to-challenge-salesforce-with-the-first-self-driving-ai-crm-that-automates-sales-actions-and-manual-crm-updates.html",
+      "publication_date": "2025-04-14",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P030",
+      "company": "Paid",
+      "source_url": "https://www.prnewswire.com/news-releases/paid-raises-21-million-seed-to-build-infrastructure-for-the-ai-agent-economy-302569185.html",
+      "publication_date": "2025-09-29",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P001",
+      "company": "Sprinter Health",
+      "source_url": "https://www.prnewswire.com/news-releases/sprinter-health-raises-55-million-to-expand-access-to-preventive-care-and-close-critical-care-gaps-for-people-nationwide-302456041.html",
+      "publication_date": "2025-05-15",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P003",
+      "company": "Lindus Health",
+      "source_url": "https://www.prnewswire.com/news-releases/anti-cro-lindus-health-raises-55m-in-series-b-funding-to-transform-the-clinical-trial-landscape-302357125.html",
+      "publication_date": "2025-01-22",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P034",
+      "company": "Ropes",
+      "source_url": "https://www.prnewswire.com/news-releases/ropes-raises-3-1m-seed-round-to-scale-skills-based-hiring-with-ai-302417403.html",
+      "publication_date": "2025-04-02",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P015",
+      "company": "Summer Robotics",
+      "source_url": "https://www.prnewswire.com/news-releases/summer-robotics-raises-series-a-financing-led-by-applied-ventures-llc-302571134.html",
+      "publication_date": "2025-09-30",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P045",
+      "company": "Truemed",
+      "source_url": "https://www.prnewswire.com/news-releases/truemed-closes-34-million-series-a-to-unlock-hsafsa-funds-for-lifestyle-interventions-302647740.html",
+      "publication_date": "2025-12-22",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P028",
+      "company": "Arlo",
+      "source_url": "https://www.prnewswire.com/news-releases/arlo-announces-4m-seed-funding-to-help-small-business-offer-affordable-health-insurance-302410722.html",
+      "publication_date": "2025-03-25",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P017",
+      "company": "Origin",
+      "source_url": "https://originbenefits.com/pressrelease/seriesa",
+      "publication_date": "2025-05-14",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P037",
+      "company": "Rocket",
+      "source_url": "https://www.prnewswire.com/in/news-releases/surat-based-rocket-raises-15m-to-redefine-production-ready-application-development-302563926.html",
+      "publication_date": "2025-09-23",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P008",
+      "company": "Plenful",
+      "source_url": "https://www.prnewswire.com/news-releases/plenful-raises-50m-series-b-to-expand-ai-powered-healthcare-automation-platform-302442027.html",
+      "publication_date": "2025-04-30",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P025",
+      "company": "Gravity",
+      "source_url": "https://www.prnewswire.com/news-releases/gravity-announces-13m-in-series-a-funding-to-automate-reporting-and-accelerate-energy-optimization-302355444.html",
+      "publication_date": "2025-01-21",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P016",
+      "company": "Milvus Robotics",
+      "source_url": "https://milvusrobotics.com/blog/series-a-funding-to-5-5-million",
+      "publication_date": "2025-07-21",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P019",
+      "company": "Irys",
+      "source_url": "https://www.prnewswire.com/news-releases/investors-back-irys-insurtech-with-12-5-million-to-reinvent-insurance-software-302581215.html",
+      "publication_date": "2025-10-13",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P013",
+      "company": "Dyna Robotics",
+      "source_url": "https://www.prnewswire.com/news-releases/dyna-robotics-raises-120-million-to-advance-robotic-foundation-models-on-the-path-to-physical-artificial-general-intelligence-302556817.html",
+      "publication_date": "2025-09-15",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P020",
+      "company": "FIDx",
+      "source_url": "https://www.prnewswire.com/news-releases/fidx-secures-equity-capital-to-accelerate-growth-302483608.html",
+      "publication_date": "2025-06-17",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P007",
+      "company": "Brook.ai",
+      "source_url": "https://www.prnewswire.com/news-releases/brookai-secures-28-million-in-series-b-funding-led-by-umass-memorial-health-and-morningside-to-accelerate-next-phase-of-growth-and-innovation-in-remote-care-302585888.html",
+      "publication_date": "2025-10-16",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P029",
+      "company": "Supper",
+      "source_url": "https://www.prnewswire.com/news-releases/supper-raises-11m-seed-round-to-deliver-an-ai-native-data-platform-that-makes-data-access-effortless-fast-and-reliable-302630889.html",
+      "publication_date": "2025-12-03",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P021",
+      "company": "Tyba",
+      "source_url": "https://www.prnewswire.com/news-releases/tyba-raises-13-9m-series-a-to-improve-the-profitability-of-energy-storage-projects-302369741.html",
+      "publication_date": "2025-02-06",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    },
+    {
+      "record_id": "P026",
+      "company": "Definite",
+      "source_url": "https://www.prnewswire.com/news-releases/definite-raises-10-million-seed-round-to-deliver-ai-native-data-stack-for-modern-businesses-302535919.html",
+      "publication_date": "2025-08-21",
+      "source_verified": false,
+      "related_sources": [],
+      "dimension_scores": {
+        "sector_fit": null,
+        "strategic_fit": null,
+        "technology_fit": null,
+        "customer_fit": null,
+        "stage_fit": null
+      },
+      "relevance_label": null,
+      "evidence": "",
+      "rationale": "",
+      "uncertainty_flag": false,
+      "metadata_correction": "",
+      "review_status": "pending",
+      "reviewed_at": null
+    }
+  ]
+}</script><script>
+"use strict";
+let packet=JSON.parse(document.getElementById('packet').textContent);
+const initial=JSON.parse(JSON.stringify(packet)), dims=['sector_fit','strategic_fit','technology_fit','customer_fit','stage_fit'];
+const $=id=>document.getElementById(id);let index=0;
+$('identity').textContent=`Reviewer ${packet.reviewer_id} · ${packet.records.length} company-rounds · rubric ${packet.rubric_version}`;
+for(const d of dims){const box=document.createElement('div'), label=document.createElement('label'), s=document.createElement('select');label.htmlFor=d;label.textContent=d.replace('_fit',' fit').replace(/^./,x=>x.toUpperCase());s.id=d;for(const [v,t] of [['','Unscored'],['0','0 · Clear mismatch'],['1','1 · Partial / adjacent'],['2','2 · Direct fit']])s.add(new Option(t,v));box.append(label,s);$('dimensions').append(box);}
+function valid(r){return r.source_verified&&['low','medium','high'].includes(r.relevance_label)&&r.evidence.trim()&&r.rationale.trim()&&dims.every(d=>Number.isInteger(r.dimension_scores[d])&&[0,1,2].includes(r.dimension_scores[d]));}
+function refresh(){const selected=index;$('record').replaceChildren();packet.records.forEach((r,i)=>$('record').add(new Option(`${r.review_status==='complete'?'✓ ':''}${r.record_id} · ${r.company}`,i)));$('record').value=selected;$('progress').textContent=`${packet.records.filter(r=>r.review_status==='complete'&&valid(r)).length} of ${packet.records.length} complete in this session`;}
+function save(){const r=packet.records[index];r.source_verified=$('verified').checked;r.dimension_scores=Object.fromEntries(dims.map(d=>[d,$(d).value===''?null:Number($(d).value)]));r.relevance_label=$('label').value||null;r.evidence=$('evidence').value;r.rationale=$('rationale').value;r.uncertainty_flag=$('uncertain').checked;r.metadata_correction=$('correction').value;r.review_status=$('reviewStatus').value;r.reviewed_at=new Date().toISOString();if(r.review_status==='complete'&&!valid(r)){r.review_status='pending';$('reviewStatus').value='pending';$('status').textContent='Still pending: completion requires source verification, all five scores, a label, evidence and rationale.';}else{$('status').textContent='Entry retained in this session. Download progress to keep it.';}refresh();}
+function show(){const r=packet.records[index];$('company').textContent=r.company;$('date').textContent=`${r.record_id} · Source publication date: ${r.publication_date} (verify against original)`;$('source').href=r.source_url;$('related').replaceChildren();for(const url of r.related_sources||[]){const p=document.createElement('p'),a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Earlier announcement for this round ↗';p.append(a);$('related').append(p);}$('verified').checked=r.source_verified;dims.forEach(d=>$(d).value=r.dimension_scores[d]??'');$('label').value=r.relevance_label||'';$('reviewStatus').value=r.review_status;$('evidence').value=r.evidence;$('rationale').value=r.rationale;$('uncertain').checked=r.uncertainty_flag;$('correction').value=r.metadata_correction;$('status').textContent='';refresh();}
+$('reviewStatus').onchange=()=>{if($('reviewStatus').value==='insufficient_evidence'){$('label').value='';$('status').textContent='Final label cleared because evidence is insufficient.';}};
+$('save').onclick=save;$('next').onclick=()=>{save();index=Math.min(index+1,packet.records.length-1);show();};$('previous').onclick=()=>{save();index=Math.max(index-1,0);show();};$('record').onchange=()=>{const next=Number($('record').value);save();index=next;show();};
+$('export').onclick=()=>{save();const blob=new Blob([JSON.stringify(packet,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`${packet.dataset_id}-${packet.reviewer_id}-review.json`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('status').textContent='Download requested. Confirm that the JSON file was saved before closing.';};
+$('restore').onchange=async event=>{try{const file=event.target.files[0];if(!file)return;if(file.size>2000000)throw Error('File is too large');const next=JSON.parse(await file.text());for(const k of ['schema_version','dataset_id','dataset_sha256','reviewer_id','rubric_version','phase'])if(next[k]!==initial[k])throw Error(`Mismatched ${k}`);if(!Array.isArray(next.records)||next.records.length!==initial.records.length)throw Error('Record count differs');const byId=new Map(next.records.map(r=>[r.record_id,r]));if(byId.size!==initial.records.length)throw Error('Duplicate IDs');const restored=initial.records.map(base=>{const r=byId.get(base.record_id);if(!r)throw Error('Missing record');if(!r.dimension_scores||!dims.every(d=>r.dimension_scores[d]===null||Number.isInteger(r.dimension_scores[d])&&[0,1,2].includes(r.dimension_scores[d])))throw Error('Invalid dimension score');if(![null,'low','medium','high'].includes(r.relevance_label)||!['pending','complete','insufficient_evidence'].includes(r.review_status))throw Error('Invalid label/status');for(const k of ['evidence','rationale','metadata_correction'])if(typeof r[k]!=='string')throw Error('Invalid note');if(typeof r.source_verified!=='boolean'||typeof r.uncertainty_flag!=='boolean')throw Error('Invalid checkbox');return {...base,dimension_scores:r.dimension_scores,relevance_label:r.relevance_label,review_status:r.review_status,source_verified:r.source_verified,uncertainty_flag:r.uncertainty_flag,evidence:r.evidence,rationale:r.rationale,metadata_correction:r.metadata_correction,reviewed_at:r.reviewed_at};});if(restored.some(r=>r.review_status==='complete'&&!valid(r)))throw Error('Incomplete record marked complete');if(!confirm('Replace this session with the selected export? Download current progress first if needed.'))return;packet={...initial,records:restored};index=0;show();$('status').textContent='Your export was restored. Original source links were preserved.';}catch(e){$('status').textContent=`Could not restore: ${e.message}`;}event.target.value='';};
+show();
+</script></body></html>

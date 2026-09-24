@@ -44,3 +44,6 @@ next-env.d.ts
 /.codex/
 /outputs/
 /work/
+
+# SEC bulk caches contain unrelated issuers; retain selected business fields only.
+/research/data/sec/archives/

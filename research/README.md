@@ -8,6 +8,48 @@ Can an NLP- and machine-learning-based system identify and rank strategically re
 
 ## Current milestone
 
+### Version 0.3: SEC Form D ingestion and source linkage
+
+Official 2025 Q1–Q4 bulk data are joined and checked against the existing pilot.
+The output retains 24 distinct candidate filings for 12 of 48 pilot companies;
+only six companies have exact normalized-name candidates. **No entity or round
+match is confirmed.** Broad candidates include unrelated name lookalikes.
+
+See `data/sec/review.md` for the source-linked review queue, `data/sec/pilot_matches.json`
+for provenance and diagnostics, and `data/sec/README.md` for reproducible download
+and import commands. Amendments, amount sold versus offered, pooled funds,
+missing values and source conflicts are handled explicitly. The website is unchanged.
+
+### Version 0.2: real-source metadata pilot
+
+50 individually opened issuer announcements from 2025 represent 48 companies and
+48 round families. The manifest contains source links, factual metadata, explicitly
+marked assistant paraphrases and funding-quality notes. It is a convenience sample
+for schema testing and rubric calibration, **not a full-text model corpus or ground truth**.
+
+From this directory, rebuild the EDA and two blank independent reviewer packets:
+
+```bash
+PYTHONPATH=src python scripts/build_pilot.py
+PYTHONPATH=src python -m unittest discover -s tests -v
+```
+
+Open `outputs/pilot/pilot_report.html` for the descriptive report and
+`outputs/pilot/reviewer_R1.html` / `reviewer_R2.html` for local review. Reviewer pages
+do not upload or automatically persist responses: download JSON before closing.
+Different people must complete the two packets. The 48 review items include links
+to related earlier announcements but hide summaries, sector tags and model scores.
+
+The protocol now requires independent double-labeling of the entire pilot and test
+set and at least 25% of train/validation. The thesis and rubric remain drafts.
+See `docs/labeling_guide.md`, `config/study_protocol.json` and `PROJECT_STATUS.md`.
+
+Original source text, collection permissions, human labels, final split and the
+three non-baseline model implementations remain outstanding. Do not report pilot
+metadata or software test results as evidence of model performance.
+
+### Version 0.1: synthetic software foundation
+
 Version 0.1 implements the Week 1–2 foundation:
 
 - a documented announcement schema;

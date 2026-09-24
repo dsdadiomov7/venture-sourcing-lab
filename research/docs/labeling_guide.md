@@ -1,57 +1,102 @@
-# Relevance Labeling Guide v0.1
+# Relevance Labeling Guide v0.2 (draft)
+
+Status: proposed, not approved or frozen. Calibrate with two independent people,
+document changes, then freeze before main annotation. This supersedes the earlier
+15–20% double-labeling suggestion to match the latest proposal.
 
 ## Unit of analysis
 
-Label the company at the time of the financing round, using only evidence available in the retained public announcement and linked public sources. Multiple articles about the same round receive one company-round label.
+Label the company at the financing round using that announcement and earlier linked
+public evidence. Multiple articles about the same round receive one company-round
+label. This 50-announcement pilot has 48 company-round review items, with earlier
+related sources linked. Ignore later product claims in navigation or subsequent news.
 
-## Generalized thesis dimensions
+## Generalized thesis (awaiting David's approval)
 
-Review five dimensions:
+Software, data or technology-enabled services supporting insurers, benefits providers,
+employers, brokers or the workforce ecosystem. Focus areas: employee benefits,
+workforce health, insurance operations, benefits administration, financial wellness
+and adjacent enterprise AI. Preferred stages: pre-seed through Series C.
+Geography is a display filter in this pilot, not a relevance score.
 
-1. **Sector fit:** employee benefits, workforce health, insurance technology or operations, benefits administration, financial wellness, or adjacent enterprise AI.
-2. **Strategic relevance:** credible application to an insurer, benefits provider, employer, broker, or workforce ecosystem.
-3. **Technology relevance:** differentiated software, data, automation, AI, or technology-enabled service.
-4. **Target customer fit:** primarily B2B or B2B2C, with a plausible enterprise buyer.
-5. **Stage fit:** generally pre-seed through Series C; later stages may remain relevant but should be noted.
+## Proposed dimension anchors
 
-## Labels
+| Dimension | 0 | 1 | 2 |
+| --- | --- | --- | --- |
+| Sector | Clearly outside focus areas | Adjacent market | Direct fit with stated focus areas |
+| Strategic | No supported use case | Plausible indirect use | Explicit insurer, employer, benefits-provider or broker use case |
+| Technology | No evidenced technology-enabled offering | Enabling technology, limited detail | Clearly described software, data or technology-enabled service |
+| Customer | No relevant enterprise buyer | Indirect or mixed enterprise route | Explicit relevant enterprise or B2B2C buyer |
+| Stage | Clearly outside range | Unspecified growth or uncertain boundary | Pre-seed through Series C, including an extension |
 
-### High
+Unknown is not zero. If evidence cannot support a required score, select
+`insufficient_evidence`, leave the final label unset and explain the gap. Generic
+AI marketing is not sufficient evidence of differentiated technology.
 
-The company clearly satisfies sector and strategic relevance, has a plausible target customer, and presents enough evidence to justify active review. A high label should be understandable without relying on confidential context.
+## Proposed overall labels
 
-### Medium
+- High: strategic score 2, all other dimensions at least 1, total at least 7.
+- Low: sector and strategic scores both 0.
+- Medium: evidence supports all five scores, but neither high nor low applies.
+- Insufficient evidence is a review status, not a fourth relevance class.
 
-The company has a credible adjacency or incomplete fit. One or more dimensions are promising, but the use case, buyer, stage, or strategic connection is uncertain.
+### Synthetic anchors (not ground truth)
 
-### Low
+- Benefits software explicitly sold to employers, a described product and Series A:
+  scores 2/2/2/2/2, high.
+- Carbon-removal equipment with no supported insurer, benefits or workforce use
+  case: sector 0 and strategic 0, low, regardless of the word AI.
+- Enterprise software with plausible but unproven benefits use: potentially medium,
+  depending on all five evidence-backed scores.
+- A name and amount with no product details: insufficient evidence, not low.
 
-The company is outside the thesis, lacks a plausible strategic use case, or matches only generic terms without substantive relevance.
+## Annotation and audit fields
 
-## Required annotation fields
+Retain dataset ID and SHA-256, rubric version, pseudonymous reviewer ID, record ID,
+source URL, publication date, five scores, label, short source evidence and passage
+location, rationale, source-verification checkbox, uncertainty flag, correction
+notes and timezone-aware timestamp. Do not infer products or buyers from a name.
+Treat issuer performance claims as claims, not independently verified findings.
 
-Each label should include:
+Keep each reviewer's unmodified export. Store adjudicator, date, final label,
+rationale and evidence separately. Never overwrite original judgments or metadata.
+Do not use confidential employer criteria or data.
 
-- `relevance_label`: high, medium, or low;
-- `label_rationale`: one or two evidence-based sentences;
-- `evidence_quote_or_field`: short source-supported evidence or field reference;
-- `labeler_id`: pseudonymous reviewer identifier;
-- `label_timestamp`: UTC timestamp;
-- `uncertainty_flag`: yes or no;
-- `adjudication_status`: not-needed, pending, or resolved.
+## Independent reviewers and agreement
 
-## Ambiguity rules
+1. Two different people independently label the entire 30–50-record pilot. Current
+   packets cover 48 company-rounds. Reconcile anchors, then freeze the rubric.
+2. Main study: independently double-label the entire held-out test set and at least
+   25% of the training/validation sample.
+3. Report percent agreement and linearly weighted Cohen's kappa before adjudication,
+   with confusion matrix and coverage denominator. No complete pairs means no
+   measured agreement. Constant-label undefined kappa is null, not zero.
+4. Resolve disagreements, uncertainty and corrections in an adjudication log.
+5. Reviewers must not see predictions, assistant summaries, provisional sector tags
+   or each other's labels. Original announcements and company names remain visible.
 
-- Do not infer a product, customer, or strategic application from a company name alone.
-- Promotional use of “AI” is not sufficient for relevance.
-- If two labels are equally plausible, select the lower label and set the uncertainty flag.
-- If the announcement lacks enough product information, use medium only when other evidence supports an adjacency; otherwise use low.
-- Record factual uncertainty separately from thesis uncertainty.
-
-## Reviewer agreement
-
-Invite a second reviewer to label at least 15–20% of the manually reviewed sample, stratified across preliminary labels. Report raw agreement and Cohen's kappa. Resolve disagreements through documented adjudication, while retaining both original labels.
+R1 and R2 are blank packet identifiers, not two actual reviewers. David must identify
+an independent second person. AI-generated labels are not independent human truth.
 
 ## Leakage control
 
-All articles and records for the same company or financing round must remain in the same train, validation, or test partition. Prefer time-based evaluation when sample size permits.
+Keep every article and financing round for a company in the same partition. Prefer
+earlier training and later testing when coverage permits. The convenience pilot is
+for development and rubric calibration: exclude all its company groups from final
+held-out testing. Freeze the split manifest before model comparison.
+
+## Using the local review files
+
+Open `outputs/pilot/reviewer_R1.html` or `reviewer_R2.html` in a browser. Read original
+sources, enter scores and evidence, and download JSON progress before closing.
+There is no server upload or automatic persistence. Restore only your own export.
+Send the two exports separately to the study coordinator.
+
+From `research/`, after both exports are available:
+
+```bash
+PYTHONPATH=src python scripts/compare_reviewers.py /path/to/R1-review.json /path/to/R2-review.json --output outputs/reviews/agreement-001.json
+```
+
+The command refuses to overwrite an existing output. Pilot reliability does not
+substitute for final test-set reliability. Never train on unresolved labels.

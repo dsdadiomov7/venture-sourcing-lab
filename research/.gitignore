@@ -5,3 +5,5 @@ __pycache__/
 data/processed/*.csv
 outputs/*.csv
 outputs/*.json
+outputs/reviews/
+*-review.json

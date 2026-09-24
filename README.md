@@ -51,7 +51,23 @@ python scripts/run_pipeline.py
 python -m unittest discover -s tests
 ```
 
-The included data is synthetic and exists only to verify the workflow. Its scores and metrics are not academic results.
+The original 10-record dataset is synthetic and exists only to verify software.
+Milestone 0.2 adds 50 real-source announcement metadata records, reproducible EDA
+and two independent reviewer packets covering 48 company-rounds. Original article
+texts and human labels are not yet collected. Neither dataset establishes model
+performance, and assistant summaries are excluded from the model corpus.
+
+Milestone 0.3 adds SEC Form D bulk ingestion and a source-linked review queue from
+all four 2025 quarters. The 24 candidate filings are not confirmed entity/round
+matches. See `research/data/sec/README.md` for reproducibility and limitations.
+This research extension is not yet connected to live website results.
+
+```bash
+PYTHONPATH=src python scripts/build_pilot.py
+```
+
+Open `research/outputs/pilot/pilot_report.html` and read
+`research/PROJECT_STATUS.md` for research scope, limitations and remaining work.
 
 ## Research question
 

@@ -1,27 +1,84 @@
-# Project Status — Initial Build
+# Project Status — SEC Source-Linkage Pilot v0.3
 
-## Completed
+Updated: September 24, 2026.
 
-- Converted the approved proposal into a reproducible project structure.
-- Defined the canonical announcement schema and audit fields.
-- Drafted a generalized, non-confidential investment thesis.
-- Implemented JSONL/CSV ingestion, normalization, duplicate grouping, baseline scoring, and evaluation.
-- Created the labeling guide, source register, data dictionary, methodology, and milestone tracker.
-- Added a 10-record synthetic dataset that includes one duplicate announcement.
-- Verified the end-to-end pipeline and automated tests.
+## SEC extension completed
 
-## Important interpretation note
+- Downloaded all four official 2025 Form D quarterly bulk archives.
+- Joined 56,519 submission rows to issuer/offering data; excluded pooled funds
+  from candidate generation, without calling every other issuer a startup.
+- Retained 24 distinct candidate filings across 12 of 48 pilot companies, with
+  source hashes, selected raw business fields, URLs, amendment links and timing flags.
+- Six companies have exact normalized-name candidates. All entity and round
+  matches remain unconfirmed; broad candidates visibly include false positives.
+- Added provisional amount comparisons with currency, security, basis, name and
+  timing gates. No announcement values are overwritten and no amendments summed.
+- Added explicit cached downloads with fair-access throttling, plus offline import.
+- `data/sec/README.md` documents reproduction, review requirements and limitations.
+- Original pilot labels, original-text status, model results and website are unchanged.
+- GitHub synchronization uses the authorized signed-in browser and the repository's
+  existing source-import workflow; website deployment is a separate step.
 
-The synthetic sample is designed to test behavior, so its model metrics are not research results and must not be reported as evidence of performance. Formal results begin only after the thesis, sources, labels, and test partition are frozen.
+## Completed in this milestone
 
-## Next milestone
+- Individually opened 50 issuer announcements published in 2025.
+- Preserved source URLs, publication dates, collection date, factual metadata,
+  funding interpretation and explicitly flagged assistant-written paraphrases.
+- Identified 48 company/round families; retained earlier Epicore and Nest updates.
+- Built reproducible metadata EDA, source/sector/stage/date diagnostics and a
+  disclosed-amount distribution with explicit exclusions and denominators.
+- Created separate R1/R2 browser review packets for 48 company-rounds, randomized
+  reproducibly and blinded to summaries, sector tags and model predictions.
+- Added validation and pre-adjudication percent agreement, linear weighted Cohen's
+  kappa, confusion matrix and an unresolved-review/adjudication queue.
+- Updated the protocol to require two reviewers for the full pilot and test set
+  and at least 25% of train/validation.
+- Added tests for provenance, packet completeness, blinding, round updates,
+  missing/noncomparable amounts and honest absence of model/label metrics.
 
-The next build should complete source selection and create the first real, provenance-preserving collection batch of approximately 50 announcements. That batch will expose schema gaps before scaling collection to 500–1,000 announcements.
+## What these data are, and are not
 
-## Decisions needed from David
+This is a search-selected convenience sample for schema testing and rubric
+calibration. It is not the final research corpus, a market census or independent
+verification of issuer claims. Metadata still needs human checking. No original
+full text has been retained, and source-specific automated-access/retention
+permission has not been established. Full-text records: 0. Human labels: 0.
+Model evaluation results: none. The synthetic v0.1 tests remain separate.
 
-1. Approve or edit the generalized thesis in `config/investment_thesis.json`.
-2. Decide whether geography should affect relevance or remain a dashboard filter.
-3. Choose dashboard, digest, or both for the final prototype.
-4. Confirm candidate sources and their permitted collection methods.
-5. Identify a possible second reviewer for 15–20% of the labeled sample.
+Currency codes based on release context remain provisional. Publication dates
+are not funding-close dates. Headlines may combine rounds, mix debt and equity or
+describe cumulative totals. The report preserves these limitations. No ROI,
+company-quality or investment-return conclusions follow from the pilot.
+
+## Validation
+
+- Python suite: 33 tests passed, including SEC normalization, joins, provenance,
+  amendment chains, candidate boundaries and reproducibility checks.
+- Original pilot rebuilds and SEC import require no network calls or API credentials.
+  SEC bulk download is a separate explicit command; source ZIPs must be available
+  for a full import. The checked-in selected-field extract supports offline review.
+- Browser visual/interaction verification is incomplete: the cloud browser
+  prohibits navigation to local-file URLs. Do not claim browser QA passed.
+- The website and its production deployment are unchanged.
+- Source changes are versioned in Git. GitHub synchronization does not publish
+  website changes or confirm the candidate entity/round matches.
+
+## Decisions and human work needed
+
+1. David approves or edits the generalized thesis; it is not frozen.
+2. Identify an independent second reviewer (not a second AI run).
+3. Independently review the 48 company-rounds, resolve rubric ambiguity, then freeze
+   the rubric and retain adjudication history.
+4. Choose permitted sources and establish original-text retention for the full corpus.
+5. Freeze the full sampling frame and company-level train/validation/test manifest.
+   Exclude pilot company groups from the final test.
+
+## Next research milestone
+
+Collect permitted original announcement texts and scale toward 500–1,000
+announcements with approximately 300 reviewed company-rounds. Complete the source
+and field audits, then compare keywords, TF-IDF/logistic regression, embeddings and
+LLM-assisted approaches on the same held-out human-labeled set. Metrics must include
+both K=10 and K=20, macro F1, factuality, runtime, cost and review-time tradeoffs.
+
+Do not skip this evidence-building phase in favor of website features.
