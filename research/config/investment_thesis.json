@@ -1,0 +1,30 @@
+{
+  "name": "Generalized workforce and insurance technology thesis",
+  "version": "0.1-draft",
+  "description": "A public, academic approximation of a strategic investment thesis. It contains no proprietary employer criteria.",
+  "positive_keywords": {
+    "employee benefits": 3.0,
+    "benefits navigation": 4.0,
+    "leave management": 4.0,
+    "return to work": 4.0,
+    "workforce health": 3.0,
+    "insurance operations": 3.0,
+    "insurtech": 3.0,
+    "healthtech": 2.0,
+    "fintech": 1.5,
+    "enterprise ai": 2.5,
+    "artificial intelligence": 2.0,
+    "workflow automation": 2.0,
+    "benefits administration": 3.5,
+    "dental": 2.0
+  },
+  "negative_keywords": {
+    "consumer gaming": -4.0,
+    "cryptocurrency exchange": -3.0,
+    "defense weapons": -5.0
+  },
+  "preferred_stages": ["pre-seed", "seed", "series a", "series b", "series c"],
+  "stage_fit_weight": 1.5,
+  "high_threshold": 7.0,
+  "medium_threshold": 3.0
+}
