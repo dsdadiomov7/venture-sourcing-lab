@@ -1,5 +1,6 @@
 import { ArrowUpRight, Database, FileSearch, ShieldCheck } from "lucide-react";
 import { SourcingForm } from "./sourcing-form";
+import Link from "next/link";
 
 const workflow = [
   { number: "01", label: "Define the thesis", detail: "Tell us what a strong fit looks like." },
@@ -22,8 +23,9 @@ export default function Home() {
             </span>
           </a>
           <div className="flex items-center gap-3 text-sm font-semibold text-[#405173]">
+            <Link className="rounded-lg px-3 py-2 text-[#175bc7] transition hover:bg-[#f0f4fa]" href="/companies">Company profiles</Link>
             <a className="hidden rounded-lg px-3 py-2 transition hover:bg-[#f0f4fa] sm:block" href="#methodology">Methodology</a>
-            <span className="inline-flex items-center gap-2 rounded-full border border-[#cfe0db] bg-[#eff8f5] px-3 py-1.5 text-xs font-bold text-[#17624f]">
+            <span className="hidden items-center gap-2 rounded-full border border-[#cfe0db] bg-[#eff8f5] px-3 py-1.5 text-xs font-bold text-[#17624f] sm:inline-flex">
               <span className="h-2 w-2 rounded-full bg-[#16a47d]" aria-hidden="true" />
               Intake open
             </span>

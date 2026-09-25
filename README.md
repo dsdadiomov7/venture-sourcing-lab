@@ -13,7 +13,11 @@ The web application lets a user:
 - choose a ranked shortlist of 5–100 companies;
 - save the sourcing brief and uploaded file for later processing.
 
-This release completes the intake and durable storage layer. Automated company matching and results delivery are the next integration.
+The intake has durable storage. `/companies` now provides three initial sourced
+company profiles with founder biographies, named investors, official firm links,
+funding context and source dates. These are research profiles, not personalized
+ranked results. Automated company matching and results delivery remain the next
+integration. See `research/data/enrichment/README.md` for coverage and the data audit.
 
 ## Repository structure
 

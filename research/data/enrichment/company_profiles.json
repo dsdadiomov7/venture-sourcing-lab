@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "checkedDate": "2026-09-25",
+  "collectionMethod": "Assistant-curated public source review; biographies are paraphrases.",
+  "humanVerificationStatus": "pending",
+  "modelInputEligible": false,
+  "sources": {
+    "sprinter-team": {
+      "title": "Sprinter Health · leadership",
+      "url": "https://www.sprinterhealth.com/about",
+      "publishedDate": null,
+      "checkedDate": "2026-09-25"
+    },
+    "sprinter-b": {
+      "title": "Sprinter Health · Series B announcement",
+      "url": "https://www.prnewswire.com/news-releases/sprinter-health-raises-55-million-to-expand-access-to-preventive-care-and-close-critical-care-gaps-for-people-nationwide-302456041.html",
+      "publishedDate": "2025-05-15",
+      "checkedDate": "2026-09-25"
+    },
+    "sprinter-a": {
+      "title": "Sprinter Health · republished Series A release",
+      "url": "https://www.healthcareittoday.com/2021/10/14/sprinter-health-raises-33-million-in-series-a-funding-to-eliminate-barriers-to-healthcare-through-in-home-lab-draws-vitals-checks-and-covid-19-testing/",
+      "publishedDate": "2021-10-14",
+      "checkedDate": "2026-09-25"
+    },
+    "vori-team": {
+      "title": "Vori Health · leadership",
+      "url": "https://www.vorihealth.com/about",
+      "publishedDate": null,
+      "checkedDate": "2026-09-25"
+    },
+    "vori-b": {
+      "title": "Vori Health · Series B announcement",
+      "url": "https://www.vorihealth.com/resource/vori-health-secures-53-million-in-series-b-funding",
+      "publishedDate": "2025-03-11",
+      "checkedDate": "2026-09-25"
+    },
+    "mary-bio": {
+      "title": "Mary O’Connor · founding story",
+      "url": "https://www.vorihealth.com/resource/building-the-future-of-better-care",
+      "publishedDate": null,
+      "checkedDate": "2026-09-25"
+    },
+    "ryan-bio": {
+      "title": "Ryan Grant · founding story",
+      "url": "https://www.vorihealth.com/resource/why-i-stopped-operating-to-fix-the-way-we-treat-patients",
+      "publishedDate": null,
+      "checkedDate": "2026-09-25"
+    },
+    "epicore-team": {
+      "title": "Epicore Biosystems · leadership",
+      "url": "https://epicorebiosystems.com/about/",
+      "publishedDate": null,
+      "checkedDate": "2026-09-25"
+    },
+    "epicore-b": {
+      "title": "Epicore Biosystems · Series B expansion",
+      "url": "https://www.prnewswire.com/news-releases/epicore-biosystems-expands-series-b-to-32m-to-power-global-growth-of-sweat-sensing-wearable-technology-302443704.html",
+      "publishedDate": "2025-05-01",
+      "checkedDate": "2026-09-25"
+    },
+    "epicore-strategic": {
+      "title": "Epicore Biosystems · strategic investment",
+      "url": "https://www.prnewswire.com/news-releases/epicore-biosystems-secures-strategic-investment-from-pegasus-tech-ventures-and-denka-corporation-to-scale-its-personalized-hydration-wearable-across-asia-302037230.html",
+      "publishedDate": "2024-01-17",
+      "checkedDate": "2026-09-25"
+    },
+    "epicore-a": {
+      "title": "Epicore Biosystems · Series A announcement",
+      "url": "https://www.prnewswire.com/news-releases/epicore-biosystems-announces-10m-series-a-investment-for-personalized-hydration-and-metabolic-health-301478309.html",
+      "publishedDate": "2022-02-09",
+      "checkedDate": "2026-09-25"
+    },
+    "jeff-founder": {
+      "title": "Epicore Biosystems · manufacturing announcement",
+      "url": "https://www.prnewswire.com/news-releases/epicore-biosystems-partners-with-3m-and-innovize-to-scale-development-of-its-sweat-sensing-wearable-technology-301635356.html",
+      "publishedDate": "2022-09-29",
+      "checkedDate": "2026-09-25"
+    },
+    "jeff-bio": {
+      "title": "Northwestern · Jeffrey Model biography",
+      "url": "https://bioelectronics.northwestern.edu/people/model-jeffrey.html",
+      "publishedDate": null,
+      "checkedDate": "2026-09-25"
+    },
+    "aj-bio": {
+      "title": "Northwestern · AJ Aranyosi biography",
+      "url": "https://bioelectronics.northwestern.edu/people/aranyosi-aj.html",
+      "publishedDate": null,
+      "checkedDate": "2026-09-25"
+    },
+    "stephen-bio": {
+      "title": "Northwestern · Stephen Lee biography",
+      "url": "https://bioelectronics.northwestern.edu/people/lee-stephen.html",
+      "publishedDate": null,
+      "checkedDate": "2026-09-25"
+    },
+    "rooz-bio": {
+      "title": "Rhaeos · Roozbeh Ghaffari biography",
+      "url": "https://www.rhaeos.com/our-team/",
+      "publishedDate": null,
+      "checkedDate": "2026-09-25"
+    },
+    "john-bio": {
+      "title": "Epicore Biosystems · John A. Rogers biography",
+      "url": "https://epicorebiosystems.com/team/john-a-rogers-phd/",
+      "publishedDate": "2025-04-05",
+      "checkedDate": "2026-09-25"
+    }
+  },
+  "profiles": [
+    {
+      "slug": "sprinter-health",
+      "name": "Sprinter Health",
+      "website": "https://www.sprinterhealth.com/",
+      "pilotRecordIds": [
+        "P001"
+      ],
+      "description": "In-home preventive care paired with remote clinical services.",
+      "sector": "Healthcare",
+      "checkedDate": "2026-09-25",
+      "fundraisingStatus": "unknown",
+      "capTableStatus": "not_publicly_available_in_reviewed_sources",
+      "coverageNote": "Named investors from the reviewed 2021 and 2025 releases. The 2021 release also mentions unnamed Oculus founders and other investors; this is a partial historical list.",
+      "featuredRound": {
+        "label": "Series B",
+        "amountUsd": 55000000,
+        "announcedDate": "2025-05-15",
+        "status": "Announced as closed",
+        "sourceId": "sprinter-b",
+        "note": "Featured 2025 pilot announcement. This does not establish current fundraising activity."
+      },
+      "founders": [
+        {
+          "name": "Max Cohen",
+          "role": "Co-founder & CEO",
+          "bio": "Co-founded Sprinter Health in 2021. Previously VP of Mobile at Oculus and later held product leadership positions at Facebook, bringing a technology and product background to in-home healthcare.",
+          "sourceIds": [
+            "sprinter-team",
+            "sprinter-a",
+            "sprinter-b"
+          ]
+        },
+        {
+          "name": "Cameron Behar",
+          "role": "Co-founder & CTO",
+          "bio": "Co-founded Sprinter Health in 2021 after engineering roles at Facebook and Google. His background spans software engineering and the technology behind the company’s in-home care service.",
+          "sourceIds": [
+            "sprinter-team",
+            "sprinter-a",
+            "sprinter-b"
+          ]
+        }
+      ],
+      "investors": [
+        {
+          "name": "General Catalyst",
+          "website": "https://www.generalcatalyst.com/",
+          "type": "Venture firm",
+          "round": "2025 Series B",
+          "role": "Lead investor",
+          "sourceIds": [
+            "sprinter-b"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Andreessen Horowitz · Bio + Health",
+          "website": "https://a16z.com/",
+          "type": "Venture firm",
+          "round": "2025 Series B",
+          "role": "Participant",
+          "sourceIds": [
+            "sprinter-b"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Regents of the University of California",
+          "website": "https://www.ucop.edu/investment-office/index.html",
+          "type": "Institutional investor",
+          "round": "2025 Series B",
+          "role": "Participant",
+          "sourceIds": [
+            "sprinter-b"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "GV",
+          "website": "https://www.gv.com/",
+          "type": "Venture firm",
+          "round": "2025 Series B",
+          "role": "Participant",
+          "sourceIds": [
+            "sprinter-b"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Accel",
+          "website": "https://www.accel.com/",
+          "type": "Venture firm",
+          "round": "2025 Series B",
+          "role": "Participant",
+          "sourceIds": [
+            "sprinter-b"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Tony Xu",
+          "website": null,
+          "type": "Angel investor",
+          "round": "2021 Series A",
+          "role": "Earlier investor",
+          "sourceIds": [
+            "sprinter-a"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Bill Frist",
+          "website": null,
+          "type": "Angel investor",
+          "round": "2021 Series A",
+          "role": "Earlier investor",
+          "sourceIds": [
+            "sprinter-a"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Kevin Lin",
+          "website": null,
+          "type": "Angel investor",
+          "round": "2021 seed",
+          "role": "Earlier investor",
+          "sourceIds": [
+            "sprinter-a"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Jason Rubin",
+          "website": null,
+          "type": "Angel investor",
+          "round": "2021 seed",
+          "role": "Earlier investor",
+          "sourceIds": [
+            "sprinter-a"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "John Lagerling",
+          "website": null,
+          "type": "Angel investor",
+          "round": "2021 seed",
+          "role": "Earlier investor",
+          "sourceIds": [
+            "sprinter-a"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        }
+      ]
+    },
+    {
+      "slug": "vori-health",
+      "name": "Vori Health",
+      "website": "https://www.vorihealth.com/",
+      "pilotRecordIds": [
+        "P004"
+      ],
+      "description": "Physician-led care for back, neck, muscle, and joint conditions.",
+      "sector": "Healthcare",
+      "checkedDate": "2026-09-25",
+      "fundraisingStatus": "unknown",
+      "capTableStatus": "not_publicly_available_in_reviewed_sources",
+      "coverageNote": "Named investors in the reviewed 2025 announcement. Current ownership and a complete shareholder register were not available in these sources.",
+      "featuredRound": {
+        "label": "Series B",
+        "amountUsd": 53000000,
+        "announcedDate": "2025-03-11",
+        "status": "Funding announced",
+        "sourceId": "vori-b",
+        "note": "Featured 2025 pilot announcement. This does not establish current fundraising activity."
+      },
+      "founders": [
+        {
+          "name": "Mary O’Connor, MD",
+          "role": "Co-founder & Chief Medical Officer",
+          "bio": "An orthopedic surgeon who trained at Mayo Clinic and chaired its orthopedic surgery department in Florida. She later directed musculoskeletal care at Yale before co-founding Vori Health with Ryan Grant.",
+          "sourceIds": [
+            "vori-team",
+            "mary-bio"
+          ]
+        },
+        {
+          "name": "Ryan Grant, MD",
+          "role": "Co-founder · Strategic advisor",
+          "bio": "A board-certified, fellowship-trained spine neurosurgeon who co-founded Vori Health to improve musculoskeletal care. Previously CEO; the company’s current leadership page lists him as a strategic advisor.",
+          "sourceIds": [
+            "vori-team",
+            "ryan-bio",
+            "vori-b"
+          ]
+        }
+      ],
+      "investors": [
+        {
+          "name": "New Enterprise Associates (NEA)",
+          "website": "https://www.nea.com/",
+          "type": "Venture firm",
+          "round": "2025 Series B",
+          "role": "Lead investor",
+          "sourceIds": [
+            "vori-b"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "AlleyCorp",
+          "website": "https://alleycorp.com/",
+          "type": "Venture firm",
+          "round": "2025 Series B",
+          "role": "Participant",
+          "sourceIds": [
+            "vori-b"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Intermountain Ventures",
+          "website": "https://intermountainventures.com/",
+          "type": "Corporate venture",
+          "round": "2025 Series B",
+          "role": "Participant",
+          "sourceIds": [
+            "vori-b"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Echo Health Ventures",
+          "website": "https://www.echohealthventures.com/",
+          "type": "Venture firm",
+          "round": "2025 Series B",
+          "role": "Participant",
+          "sourceIds": [
+            "vori-b"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Max Ventures",
+          "website": "https://www.maxventures.vc/",
+          "type": "Venture firm",
+          "round": "2025 Series B",
+          "role": "Participant",
+          "sourceIds": [
+            "vori-b"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        }
+      ]
+    },
+    {
+      "slug": "epicore-biosystems",
+      "name": "Epicore Biosystems",
+      "website": "https://epicorebiosystems.com/",
+      "pilotRecordIds": [
+        "P002",
+        "P006"
+      ],
+      "description": "Wearable sweat sensors and analytics for hydration and heat safety.",
+      "sector": "Healthcare",
+      "checkedDate": "2026-09-25",
+      "fundraisingStatus": "unknown",
+      "capTableStatus": "not_publicly_available_in_reviewed_sources",
+      "coverageNote": "Named investors from reviewed 2022, 2024 and 2025 releases. The Series B expansion also describes an unnamed San Francisco investor and unnamed angels. Commercial partners are not treated as investors.",
+      "featuredRound": {
+        "label": "Series B · expanded round",
+        "amountUsd": 32000000,
+        "announcedDate": "2025-05-01",
+        "status": "Round expansion announced",
+        "sourceId": "epicore-b",
+        "note": "$32M is the updated round total, including the earlier $26M announcement; it is not $32M of additional funding."
+      },
+      "founders": [
+        {
+          "name": "Roozbeh Ghaffari, PhD",
+          "role": "Co-founder & CEO · Board member",
+          "bio": "An engineer and entrepreneur who previously co-founded MC10. He earned electrical engineering degrees at MIT and a biomedical engineering doctorate through the Harvard–MIT program, with research spanning wearable bioelectronics and neuroscience.",
+          "sourceIds": [
+            "epicore-team",
+            "rooz-bio"
+          ]
+        },
+        {
+          "name": "AJ Aranyosi, PhD",
+          "role": "Co-founder & Chief Digital Officer",
+          "bio": "A biomedical engineer with a Boston University bachelor’s degree and a Harvard–MIT doctorate. His research experience at MIT, Massachusetts General Hospital and MC10 includes microfluidics, imaging, software and computational modeling.",
+          "sourceIds": [
+            "epicore-team",
+            "aj-bio"
+          ]
+        },
+        {
+          "name": "Stephen Lee",
+          "role": "Co-founder & Chief Technology Officer",
+          "bio": "An electrical engineer educated at Dartmouth and Northeastern. Previously worked on low-power wearable circuits at MC10 and managed an advanced development team before his work at Epicore.",
+          "sourceIds": [
+            "epicore-team",
+            "stephen-bio"
+          ]
+        },
+        {
+          "name": "John A. Rogers, PhD",
+          "role": "Co-founder · Board member",
+          "bio": "A materials scientist and Northwestern professor who founded its Center on Bio-Integrated Electronics. Earlier worked at Bell Laboratories and the University of Illinois; his research underpins skin-interfaced electronic devices.",
+          "sourceIds": [
+            "epicore-team",
+            "john-bio"
+          ]
+        },
+        {
+          "name": "Jeffrey Model",
+          "role": "Co-founder · Current operating role unconfirmed",
+          "bio": "A mechanical engineer with a degree from Worcester Polytechnic Institute and experience developing medical devices at MC10, AngioDynamics and Hologic. Epicore identified him as co-founder and chief product officer in 2022; its current team page does not list him.",
+          "sourceIds": [
+            "jeff-founder",
+            "jeff-bio",
+            "epicore-team"
+          ]
+        }
+      ],
+      "investors": [
+        {
+          "name": "Steele Foundation for Hope",
+          "website": "https://www.steelefoundationforhope.org/",
+          "type": "Foundation",
+          "round": "2025 Series B",
+          "role": "Lead investor",
+          "sourceIds": [
+            "epicore-b"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Alumni Ventures",
+          "website": "https://www.av.vc/",
+          "type": "Venture firm",
+          "round": "2025 Series B expansion",
+          "role": "Participant",
+          "sourceIds": [
+            "epicore-b"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Joyance Partners",
+          "website": "https://www.joyancepartners.com/",
+          "type": "Venture firm",
+          "round": "2025 Series B expansion",
+          "role": "Participant",
+          "sourceIds": [
+            "epicore-b"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Pegasus Tech Ventures",
+          "website": "https://www.pegasustechventures.com/",
+          "type": "Venture firm",
+          "round": "2024 strategic investment",
+          "role": "Earlier investor",
+          "sourceIds": [
+            "epicore-strategic"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Denka Company Limited",
+          "website": "https://www.denka.co.jp/eng/",
+          "type": "Corporate investor",
+          "round": "2024 strategic investment",
+          "role": "Earlier investor",
+          "sourceIds": [
+            "epicore-strategic"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        },
+        {
+          "name": "Chevron Technology Ventures",
+          "website": "https://www.chevron.com/what-we-do/technology-and-innovation/technology-ventures",
+          "type": "Corporate venture",
+          "round": "2022 Series A",
+          "role": "Earlier investor",
+          "sourceIds": [
+            "epicore-a"
+          ],
+          "ownershipPercent": null,
+          "currentHoldingStatus": "unconfirmed"
+        }
+      ]
+    }
+  ]
+}

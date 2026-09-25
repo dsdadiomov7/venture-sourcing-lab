@@ -1,6 +1,22 @@
-# Project Status — SEC Source-Linkage Pilot v0.3
+# Project Status — Company Profile Extension
 
-Updated: September 24, 2026.
+Updated: September 25, 2026.
+
+## Company profiles added
+
+- Added three sourced website profiles: Sprinter Health, Vori Health and Epicore
+  Biosystems, with nine founder bios and 21 named investor relationships.
+- Linked all 16 disclosed organizations to official websites; distinguished five
+  individual angels, prior-round investors, unknown current ownership and unknown
+  current fundraising. Full cap tables remain unavailable in reviewed sources.
+- Structured source records and pilot IDs support reproducible joins and data
+  quality analysis. `scripts/audit_company_profiles.py` reports coverage and
+  missing source publication dates. Human verification is pending.
+- Profiles are current product enrichment, excluded from historical model inputs
+  and blinded labeling packets to prevent temporal leakage. The other 45 pilot
+  companies have not yet been researched for profile enrichment.
+- These product additions do not change the research milestone: original texts,
+  human labels and held-out model evaluation remain outstanding.
 
 ## SEC extension completed
 
@@ -15,7 +31,7 @@ Updated: September 24, 2026.
   timing gates. No announcement values are overwritten and no amendments summed.
 - Added explicit cached downloads with fair-access throttling, plus offline import.
 - `data/sec/README.md` documents reproduction, review requirements and limitations.
-- Original pilot labels, original-text status, model results and website are unchanged.
+- Original pilot labels, original-text status and model results are unchanged.
 - GitHub synchronization uses the authorized signed-in browser and the repository's
   existing source-import workflow; website deployment is a separate step.
 
@@ -59,7 +75,7 @@ company-quality or investment-return conclusions follow from the pilot.
   for a full import. The checked-in selected-field extract supports offline review.
 - Browser visual/interaction verification is incomplete: the cloud browser
   prohibits navigation to local-file URLs. Do not claim browser QA passed.
-- The website and its production deployment are unchanged.
+- The website now includes the initial company profiles described above.
 - Source changes are versioned in Git. GitHub synchronization does not publish
   website changes or confirm the candidate entity/round matches.
 
