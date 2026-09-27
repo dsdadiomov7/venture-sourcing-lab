@@ -6,18 +6,27 @@ Venture Sourcing Lab is a thesis-led deal-sourcing and ranking platform develope
 
 The web application lets a user:
 
+- immediately search 48 pilot companies by company, sector, keywords, founder, or investor;
+- expand Advanced search for sectors, stages, USD round size, announcement dates, founders, investors, exclusions, and profile coverage;
+- sort by announcement date or company name and select a result limit;
 - provide their name, organization, and role;
 - describe an investment thesis or upload a PDF, DOCX, TXT, CSV, or Markdown file;
 - select sectors, funding stages, and geography;
 - add required keywords, exclusions, and round-size preferences;
-- choose a ranked shortlist of 5–100 companies;
+- request a shortlist of 5–100 companies;
 - save the sourcing brief and uploaded file for later processing.
 
 The intake has durable storage. `/companies` now provides three initial sourced
 company profiles with founder biographies, named investors, official firm links,
 funding context and source dates. These are research profiles, not personalized
-ranked results. Automated company matching and results delivery remain the next
-integration. See `research/data/enrichment/README.md` for coverage and the data audit.
+ranked results. Search uses deterministic keyword matching over the 2025 announcement
+pilot, with current founder/investor enrichment available for only three companies.
+Round updates are deduplicated, and amount filters exclude incomparable or missing
+amounts. This browser search is separate from the historical model evaluation.
+Personalized thesis ranking and results delivery remain future integrations.
+The secondary Save sourcing brief dialog includes applied filters in its description
+and retains contact details and document upload. See `research/data/enrichment/README.md`
+for coverage and the data audit. Run `node scripts/test-company-search.mjs` for search checks.
 
 ## Repository structure
 

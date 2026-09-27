@@ -103,6 +103,6 @@ export async function POST(request: Request) {
   return NextResponse.json({
     requestId: id,
     status: "received",
-    message: `We saved your criteria for a ${companyCount}-company shortlist. Automated matching will be connected in the next release.`,
+    message: `We saved your criteria for a ${companyCount}-company shortlist. Personalized ranking and delivery are not yet automated.`,
   }, { status: 201 });
 }

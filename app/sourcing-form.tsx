@@ -45,8 +45,8 @@ const INITIAL_STATE: FormState = {
 
 type SubmitResult = { requestId: string; status: string; message: string };
 
-export function SourcingForm() {
-  const [form, setForm] = useState<FormState>(INITIAL_STATE);
+export function SourcingForm({ initialCriteria }: { initialCriteria?: Partial<FormState> }) {
+  const [form, setForm] = useState<FormState>(() => ({ ...INITIAL_STATE, ...initialCriteria }));
   const [file, setFile] = useState<File | null>(null);
   const [submitState, setSubmitState] = useState<"idle" | "submitting" | "success" | "error">("idle");
   const [message, setMessage] = useState("");
@@ -114,6 +114,7 @@ export function SourcingForm() {
       setMessage("Please choose a file smaller than 10 MB.");
       setSubmitState("error");
       event.target.value = "";
+      setFile(null);
       return;
     }
     setFile(selected);
@@ -234,7 +235,7 @@ export function SourcingForm() {
 
         <div className="mt-7 rounded-2xl bg-[#f3f6fb] p-5 sm:p-6">
           <div className="flex items-end justify-between gap-4">
-            <div><span className="field-label">How many companies?</span><p className="mt-1 text-sm text-[#687690]">Choose the size of the ranked shortlist.</p></div>
+            <div><span className="field-label">How many companies?</span><p className="mt-1 text-sm text-[#687690]">Choose your requested shortlist size.</p></div>
             <output className="rounded-xl bg-white px-4 py-2 text-2xl font-bold tabular-nums text-[#175bc7] shadow-sm">{form.companyCount}</output>
           </div>
           <Slider aria-label="Number of companies" min={5} max={100} step={5} value={[form.companyCount]} onValueChange={(value) => update("companyCount", value[0] ?? 25)} className="mt-6" />
@@ -245,7 +246,7 @@ export function SourcingForm() {
       <div className="bg-[#f8faff] p-6 sm:p-8">
         {submitState === "error" && <p role="alert" className="mb-4 rounded-xl border border-[#f0caca] bg-[#fff5f5] px-4 py-3 text-sm font-semibold text-[#9f3030]">{message}</p>}
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          <p className="flex max-w-md items-start gap-2 text-xs leading-5 text-[#6b7890]"><LockKeyhole size={15} className="mt-0.5 shrink-0 text-[#175bc7]" /> Only upload information you are authorized to share. This first release saves the brief; live company matching is the next integration.</p>
+          <p className="flex max-w-md items-start gap-2 text-xs leading-5 text-[#6b7890]"><LockKeyhole size={15} className="mt-0.5 shrink-0 text-[#175bc7]" /> Only upload information you are authorized to share. Saving a brief records your request; personalized ranking and delivery are not yet automated.</p>
           <button disabled={submitState === "submitting"} type="submit" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#175bc7] px-6 py-3 text-sm font-bold text-white shadow-[0_10px_24px_rgba(23,91,199,0.24)] transition hover:bg-[#124ba8] focus:outline-none focus:ring-4 focus:ring-[#b8d0ff] disabled:cursor-wait disabled:opacity-70">
             {submitState === "submitting" ? <><LoaderCircle size={17} className="animate-spin" /> Saving request</> : <>Save sourcing request <span aria-hidden="true">→</span></>}
           </button>

@@ -1,0 +1,74 @@
+"use client";
+
+import { FormEvent, useMemo, useState } from "react";
+import Link from "next/link";
+import { ArrowRight, ArrowUpRight, BookmarkPlus, ChevronDown, Search, SlidersHorizontal, X } from "lucide-react";
+import { Checkbox } from "@/components/ui/checkbox";
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
+import { companies, EMPTY_FILTERS, filterError, fundingBasis, fundingLabel, SEARCH_SECTORS, SEARCH_STAGES, searchCompanies, SearchFilters } from "@/lib/company-search";
+import { displayDate } from "@/lib/company-profiles";
+import { SourcingForm } from "./sourcing-form";
+
+function filterLabels(f: SearchFilters) {
+  return [f.query && `“${f.query}”`, ...f.sectors, ...f.stages, f.minAmount && `Min $${f.minAmount}M`, f.maxAmount && `Max $${f.maxAmount}M`, f.after && `From ${f.after}`, f.before && `Through ${f.before}`, f.founder && `Founder: ${f.founder}`, f.investor && `Investor: ${f.investor}`, f.exclude && `Exclude: ${f.exclude}`, f.profilesOnly && "With profiles"].filter(Boolean) as string[];
+}
+
+export function CompanySearch() {
+  const [draft, setDraft] = useState<SearchFilters>(EMPTY_FILTERS);
+  const [applied, setApplied] = useState<SearchFilters>(EMPTY_FILTERS);
+  const [advanced, setAdvanced] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [limit, setLimit] = useState(10);
+  const [sort, setSort] = useState("newest");
+  const labels = filterLabels(applied);
+  const matches = useMemo(() => searchCompanies(applied).sort((a, b) => sort === "name" ? a.company.localeCompare(b.company) : b.date.localeCompare(a.date) || a.company.localeCompare(b.company)), [applied, sort]);
+  const shown = matches.slice(0, limit);
+  function update<K extends keyof SearchFilters>(key: K, value: SearchFilters[K]) { setDraft(previous => ({ ...previous, [key]: value })); }
+  function toggle(key: "sectors" | "stages", value: string) { update(key, draft[key].includes(value) ? draft[key].filter(item => item !== value) : [...draft[key], value]); }
+  function submit(event: FormEvent) { event.preventDefault(); const problem = filterError(draft); setError(problem); if (!problem) setApplied({ ...draft }); }
+  function reset() { setDraft(EMPTY_FILTERS); setApplied(EMPTY_FILTERS); setError(null); }
+  const sectorMap: Record<string, string> = { Healthcare: "HealthTech", "Insurance technology": "InsurTech", "Workforce software": "Future of work", "Employee benefits": "Future of work", "Enterprise software": "Enterprise software" };
+  const brief = {
+    thesis: `Search brief\n${labels.length ? labels.join("\n") : "All companies in the announcement pilot"}\nRequested companies: ${limit}\nOrder: ${sort === "newest" ? "Newest announcement" : "Company name"}`,
+    sectors: applied.sectors.length ? [...new Set(applied.sectors.map(s => sectorMap[s] ?? "Other"))] : ["AI", "Enterprise software", "InsurTech", "HealthTech", "FinTech", "Future of work", "Data infrastructure", "Other"],
+    stages: applied.stages.length ? [...new Set(applied.stages.map(s => s === "Seed extension" ? "Seed" : s === "Series E" ? "Growth" : s))] : ["Pre-seed", "Seed", "Series A", "Series B", "Series C", "Growth"],
+    region: "Global / no restriction", mustHaveKeywords: applied.query, exclusions: applied.exclude,
+    minRoundSize: applied.minAmount ? `$${applied.minAmount}M` : "", maxRoundSize: applied.maxAmount ? `$${applied.maxAmount}M` : "", companyCount: limit,
+  };
+
+  return <main className="mx-auto max-w-7xl px-5 pb-12 pt-10 sm:px-8 sm:pt-14">
+    <div className="mb-8 flex flex-wrap items-end justify-between gap-5">
+      <div><p className="mb-3 text-xs font-semibold uppercase tracking-[.18em] text-primary">Company discovery</p><h1 className="text-3xl font-semibold tracking-[-.04em] sm:text-[2.75rem]">Your next opportunity starts here.</h1><p className="mt-3 text-muted-foreground">Search companies. Explore the people and funding behind them.</p></div>
+      <Dialog><DialogTrigger asChild><button className="quiet-button border border-border bg-white"><BookmarkPlus size={16} /> Save sourcing brief</button></DialogTrigger><DialogContent className="max-h-[90vh] overflow-y-auto p-0 sm:max-w-3xl"><DialogHeader className="border-b border-border px-6 pb-5 pt-7 sm:px-8"><DialogTitle className="text-xl">Save your sourcing brief</DialogTitle><DialogDescription>Your applied search is included below. Add your details, refine your thesis, or upload a document. This saves a research request.</DialogDescription></DialogHeader><SourcingForm initialCriteria={brief} /></DialogContent></Dialog>
+    </div>
+
+    <section aria-label="Company search" className="rounded-2xl border border-border bg-white shadow-[0_8px_35px_rgba(16,27,53,0.035)]">
+      <form onSubmit={submit} className="p-5 sm:p-7">
+        <label htmlFor="company-query" className="sr-only">Company, sector, founder, or investor</label>
+        <div className="flex flex-col gap-3 sm:flex-row"><div className="relative flex-1"><Search className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground" size={21} /><input id="company-query" type="search" value={draft.query} onChange={e => update("query", e.target.value)} placeholder="Company, sector, founder, or investor" className="h-14 w-full rounded-xl border border-border bg-[#f9fafc] pl-12 pr-4 text-base outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/15" /></div><button className="primary-button h-14 sm:min-w-32" type="submit">Search <ArrowRight size={17} /></button></div>
+        <Collapsible open={advanced} onOpenChange={setAdvanced}>
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3"><p className="text-xs text-muted-foreground">{companies.length} companies <span className="px-1.5">·</span> 2025 announcement pilot</p><CollapsibleTrigger asChild><button type="button" className="quiet-button -mr-2"><SlidersHorizontal size={15} /> Advanced search <ChevronDown size={15} className={`transition ${advanced ? "rotate-180" : ""}`} /></button></CollapsibleTrigger></div>
+          <CollapsibleContent><div className="mt-5 space-y-6 border-t border-border pt-6">
+            <div className="grid gap-6 lg:grid-cols-2">{([{ key: "sectors", title: "Sectors", options: SEARCH_SECTORS }, { key: "stages", title: "Funding stages", options: SEARCH_STAGES }] as const).map(group => <fieldset key={group.key}><legend className="mb-3 text-sm font-semibold">{group.title} <span className="font-normal text-muted-foreground">· Any if empty</span></legend><div className="flex flex-wrap gap-2">{group.options.map(option => <label key={option} className={`flex cursor-pointer items-center gap-2 rounded-lg border px-3 py-2 text-xs transition ${draft[group.key].includes(option) ? "border-primary/35 bg-secondary text-secondary-foreground" : "border-border text-muted-foreground hover:bg-muted"}`}><Checkbox checked={draft[group.key].includes(option)} onCheckedChange={() => toggle(group.key, option)} />{option}</label>)}</div></fieldset>)}</div>
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4"><label className="search-label">Minimum round ($M)<input type="number" min="0" step="any" placeholder="No minimum" className="search-control" value={draft.minAmount} onChange={e => update("minAmount", e.target.value)} /></label><label className="search-label">Maximum round ($M)<input type="number" min="0" step="any" placeholder="No maximum" className="search-control" value={draft.maxAmount} onChange={e => update("maxAmount", e.target.value)} /></label><label className="search-label">Announced from<input type="date" className="search-control" value={draft.after} onChange={e => update("after", e.target.value)} /></label><label className="search-label">Announced through<input type="date" className="search-control" value={draft.before} onChange={e => update("before", e.target.value)} /></label></div>
+            <p className="!mt-2 text-xs leading-5 text-muted-foreground">Round-size filters use disclosed USD round totals or components. Undisclosed amounts, lower bounds, mixed debt/equity, and other currencies are excluded.</p>
+            <div className="grid gap-4 sm:grid-cols-3"><label className="search-label">Founder<input className="search-control" placeholder="e.g. Max Cohen" value={draft.founder} onChange={e => update("founder", e.target.value)} /></label><label className="search-label">Investor<input className="search-control" placeholder="e.g. General Catalyst" value={draft.investor} onChange={e => update("investor", e.target.value)} /></label><label className="search-label">Exclude keywords<input className="search-control" placeholder="Separate with commas" value={draft.exclude} onChange={e => update("exclude", e.target.value)} /></label></div>
+            <div className="flex flex-wrap items-center justify-between gap-4"><div><label className="flex items-center gap-2 text-sm"><Checkbox checked={draft.profilesOnly} onCheckedChange={checked => update("profilesOnly", checked === true)} /> Only companies with researched profiles</label><p className="mt-2 text-xs text-muted-foreground">Founder and investor coverage currently spans 3 companies.</p></div><div className="flex gap-2"><button type="button" onClick={reset} className="quiet-button">Reset all</button><button type="submit" className="primary-button">Apply filters</button></div></div>
+          </div></CollapsibleContent>
+        </Collapsible>
+        {error && <p role="alert" className="mt-4 text-sm text-destructive">{error}</p>}
+      </form>
+    </section>
+
+    <section aria-labelledby="results-title" className="mt-9">
+      <div className="mb-5 flex flex-wrap items-center justify-between gap-4"><div aria-live="polite" aria-atomic="true"><h2 id="results-title" className="text-lg font-semibold">{matches.length} {matches.length === 1 ? "company" : "companies"}{labels.length ? " found" : " to explore"}</h2><p className="mt-1 text-xs text-muted-foreground">Showing {shown.length} · Keyword matching in the current dataset</p></div><div className="flex flex-wrap gap-3"><label className="flex items-center gap-2 text-xs text-muted-foreground">Show<select className="search-control !w-auto !min-h-9 !py-1.5 text-sm" value={limit} onChange={e => setLimit(Number(e.target.value))}>{[5, 10, 25, 50, 100].map(n => <option key={n} value={n}>{n}</option>)}</select></label><label className="flex items-center gap-2 text-xs text-muted-foreground">Sort<select className="search-control !w-auto !min-h-9 !py-1.5 text-sm" value={sort} onChange={e => setSort(e.target.value)}><option value="newest">Newest announcement</option><option value="name">Company name</option></select></label></div></div>
+      {!!labels.length && <div className="mb-5 flex flex-wrap items-center gap-2">{labels.map((label, index) => <span key={`${label}-${index}`} className="max-w-full break-words rounded-md bg-secondary px-2.5 py-1.5 text-xs text-secondary-foreground">{label}</span>)}<button onClick={reset} className="quiet-button !min-h-8 !text-xs"><X size={13} /> Clear search</button></div>}
+      <div className="overflow-hidden rounded-xl border border-border bg-white">{shown.length ? shown.map(company => <article key={company.id} className="grid gap-5 border-b border-border p-5 last:border-b-0 sm:p-6 lg:grid-cols-[1fr_180px] lg:gap-10">
+        <div><div className="flex flex-wrap items-center gap-x-3 gap-y-2"><h3 className="text-lg font-semibold tracking-tight">{company.profile ? <Link className="hover:text-primary" href={`/companies/${company.profile.slug}`}>{company.company}</Link> : company.company}</h3><span className="rounded-md bg-muted px-2 py-1 text-[11px] font-medium text-muted-foreground">{company.stage}</span><span className="text-xs text-muted-foreground">{company.sector}</span></div><p className="mt-2 max-w-3xl text-sm leading-6 text-muted-foreground">{company.summary}</p><div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs">{company.profile ? <Link href={`/companies/${company.profile.slug}`} className="inline-flex items-center gap-1 font-semibold text-primary">{company.profile.founders.length} founders · {company.profile.investors.length} disclosed investors <ArrowRight size={13} /></Link> : <span className="text-muted-foreground">Founder/investor profile not yet researched</span>}<a href={company.source_url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-muted-foreground hover:text-primary">Source announcement <ArrowUpRight size={13} /><span className="sr-only"> for {company.company}</span></a></div></div>
+        <div className="flex items-center justify-between gap-3 border-t border-border pt-4 lg:block lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0"><div><p className="text-xl font-semibold tracking-tight">{fundingLabel(company)}</p><p className="mt-1 text-xs text-muted-foreground">{fundingBasis(company)}</p></div><p className="text-xs text-muted-foreground lg:mt-4">{displayDate(company.date)}</p></div>
+      </article>) : <div className="px-6 py-16 text-center"><Search size={26} className="mx-auto mb-4 text-muted-foreground" /><h3 className="font-semibold">No companies match this search</h3><p className="mx-auto mt-2 max-w-md text-sm leading-6 text-muted-foreground">Try fewer keywords or broader filters. Founder and investor searches are limited to the three researched profiles.</p><button onClick={reset} className="quiet-button mt-4 text-primary">Clear search and browse all</button></div>}</div>
+      <p className="mt-5 text-xs leading-6 text-muted-foreground">Research pilot · Announcement summaries are AI-assisted and await independent verification. Historical funding does not establish that a company is raising today. Disclosed investors are a partial list, not a complete or current cap table.</p>
+    </section>
+  </main>;
+}

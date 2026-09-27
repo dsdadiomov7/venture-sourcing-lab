@@ -1,6 +1,6 @@
-import Link from "next/link";
+import { SiteHeader } from "@/components/site-header";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight, BookOpen, Users, Building2 } from "lucide-react";
+import { ArrowUpRight, BookOpen, Users, Building2 } from "lucide-react";
 import { profiles, profileSources, displayDate, roundAmount } from "@/lib/company-profiles";
 
 function Evidence({ ids }: { ids: string[] }) {
@@ -12,8 +12,8 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
   const p = profiles.find(profile=>profile.slug===slug);
   if (!p) notFound();
   const sourceIds = [...new Set([p.featuredRound.sourceId, ...p.founders.flatMap(f=>f.sourceIds), ...p.investors.flatMap(i=>i.sourceIds)])];
-  return <main className="min-h-screen bg-[#f4f7fb] text-[#0b1739]">
-    <header className="border-b border-[#dce3ef] bg-white"><div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-5 sm:px-8"><Link href="/" className="font-bold">Venture Sourcing Lab</Link><Link href="/companies" className="flex items-center gap-2 text-sm font-semibold text-[#175bc7]"><ArrowLeft size={16} /> All company profiles</Link></div></header>
+  return <main className="min-h-screen bg-background text-foreground">
+    <SiteHeader active="profiles" />
     <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8">
       <div className="flex flex-wrap items-start justify-between gap-5"><div><p className="text-xs font-bold uppercase tracking-[.18em] text-[#175bc7]">{p.sector} · Company profile</p><h1 className="mt-3 text-4xl font-semibold tracking-tight sm:text-5xl">{p.name}</h1><p className="mt-4 max-w-2xl leading-7 text-[#53627f]">{p.description}</p></div><a href={p.website} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg border border-[#cdd8e9] bg-white px-4 py-3 text-sm font-semibold text-[#175bc7]">Company website <ArrowUpRight size={16} /></a></div>
       <p className="mt-5 text-xs text-[#64728c]">Sources checked {displayDate(p.checkedDate)} · Public-source profile · Human verification pending</p>
