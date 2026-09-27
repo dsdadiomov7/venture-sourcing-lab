@@ -2,12 +2,22 @@
 
 Venture Sourcing Lab is a thesis-led deal-sourcing and ranking platform developed as a Northeastern University Master of Data Science project. The repository combines a public-facing web intake with the reproducible research engine used to compare keyword rules, traditional machine learning, semantic embeddings, and LLM-assisted classification.
 
+## Product direction
+
+The primary task is finding companies with recent funding announcements and emerging
+businesses. Keep keyword search and advanced filters together on one page, with all
+filters visible; do not use a dropdown, collapsible panel, or separate advanced-search
+page. Put funding dates and source coverage first. A recently announced round does not
+establish an active raise, and an early funding stage does not establish founding date.
+The current dataset remains a 2025 historical pilot, not a current funding feed.
+
 ## Current product
 
 The web application lets a user:
 
 - immediately search 48 pilot companies by company, sector, keywords, founder, or investor;
-- expand Advanced search for sectors, stages, USD round size, announcement dates, founders, investors, exclusions, and profile coverage;
+- use always-visible filters for sectors, stages, USD round size, announcement dates, founders, investors, exclusions, and profile coverage;
+- choose last-7/30/90-day date presets or a Seed / Series A stage preset;
 - sort by announcement date or company name and select a result limit;
 - provide their name, organization, and role;
 - describe an investment thesis or upload a PDF, DOCX, TXT, CSV, or Markdown file;
