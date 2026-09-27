@@ -18,8 +18,16 @@ for (const record of pilot.records) {
 }
 export const companies = [...latest.values()].map(record => ({
   ...record, profile: enrichment.profiles.find(p => p.name === record.company),
+  capabilityText: pilot.records.filter(r => r.company === record.company).map(r => r.summary).join(" "),
 }));
-export type SearchCompany = (typeof companies)[number];
+export type SearchCompany = {
+  id: string; company: string; date: string; stage: string; sector: string; summary: string;
+  amount_millions: number | null; currency: string | null; amount_basis: string; source_url: string;
+  profile?: (typeof enrichment.profiles)[number]; capabilityText?: string;
+  kind?: "announcement" | "sec_filing" | "pilot"; title?: string;
+  amendment?: boolean; firstSaleDate?: string | null; offeringAmount?: number | null;
+  companyKey?: string; extractionNote?: string;
+};
 export const SEARCH_SECTORS = [...new Set(companies.map(c => c.sector))].sort();
 export const SEARCH_STAGES = ["Seed", "Seed extension", "Series A", "Series B", "Series E", "Growth"].filter(s => companies.some(c => c.stage === s));
 const SECTOR_ALIASES: Record<string, string> = { Healthcare: "healthtech health care", "Insurance technology": "insurtech insurance", "Employee benefits": "benefits", "Workforce software": "future of work" };
@@ -35,15 +43,15 @@ export function filterError(f: SearchFilters): string | null {
   if (f.after && f.before && f.after > f.before) return "The start date must be on or before the end date.";
   return null;
 }
-export function searchCompanies(f: SearchFilters): SearchCompany[] {
+export function searchCompanies(f: SearchFilters, dataset: SearchCompany[] = companies): SearchCompany[] {
   if (filterError(f)) return [];
-  return companies.filter(c => {
+  return dataset.filter(c => {
     const founders = c.profile?.founders.map(p => `${p.name} ${p.bio}`).join(" ") ?? "";
     const investors = c.profile?.investors.map(i => i.name).join(" ") ?? "";
     const text = `${c.company} ${c.sector} ${SECTOR_ALIASES[c.sector] ?? ""} ${c.stage} ${c.summary} ${founders} ${investors}`;
     // Theme discovery uses business descriptions, not company or people names.
     // Retain descriptions from earlier announcements when the latest is a round update.
-    const capabilityText = `${c.sector} ${SECTOR_ALIASES[c.sector] ?? ""} ${c.profile?.description ?? ""} ${pilot.records.filter(record => record.company === c.company).map(record => record.summary).join(" ")}`;
+    const capabilityText = `${c.sector} ${SECTOR_ALIASES[c.sector] ?? ""} ${c.profile?.description ?? ""} ${c.capabilityText ?? c.summary}`;
     if (!contains(capabilityText, f.query)) return false;
     if (f.sectors.length && !f.sectors.includes(c.sector)) return false;
     if (f.stages.length && !f.stages.includes(c.stage)) return false;
@@ -66,6 +74,6 @@ export function fundingLabel(c: SearchCompany) {
   return `${c.amount_basis.startsWith("lower_bound") ? "Over " : ""}${prefix}${c.amount_millions}M${!c.currency ? " · currency unconfirmed" : ""}`;
 }
 export function fundingBasis(c: SearchCompany) {
-  const labels: Record<string, string> = { round: "Announced round", round_total_update: "Updated round total", round_component: "Disclosed round component", mixed_debt_equity: "Combined debt & equity", prior_year_round: "Prior-year round", incremental_extension: "Additional funding", lower_bound: "Reported lower bound", lower_bound_round_update: "Updated lower bound", undisclosed: "Amount unavailable" };
+  const labels: Record<string, string> = { sec_amount_sold: "SEC amount sold · cumulative", round: "Announced round", round_total_update: "Updated round total", round_component: "Disclosed round component", mixed_debt_equity: "Combined debt & equity", prior_year_round: "Prior-year round", incremental_extension: "Additional funding", lower_bound: "Reported lower bound", lower_bound_round_update: "Updated lower bound", undisclosed: "Amount unavailable" };
   return labels[c.amount_basis] ?? "Reported funding";
 }

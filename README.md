@@ -12,13 +12,13 @@ filters visible; do not use a dropdown, collapsible panel, or separate advanced-
 page. The opening page must not list companies before a search is submitted. Keep
 the investment-thesis text box and document upload directly on this main page. Put funding dates and source coverage first. A recently announced round does not
 establish an active raise, and an early funding stage does not establish founding date.
-The current dataset remains a 2025 historical pilot, not a current funding feed.
+The stored current feed is separate from the optional 2025 historical pilot.
 
 ## Current product
 
 The web application lets a user:
 
-- discover companies across the 48-company pilot by theme or capability, using business descriptions and sectors;
+- discover companies across stored public funding signals by theme or capability, using business descriptions and sectors;
 - use always-visible filters for sectors, stages, USD round size, announcement dates, founders, investors, exclusions, and profile coverage;
 - choose last-7/30/90-day date presets or a Seed / Series A stage preset;
 - sort by announcement date or company name and select a result limit;
@@ -33,10 +33,12 @@ The intake has durable storage. `/companies` now provides three initial sourced
 company profiles with founder biographies, named investors, official firm links,
 funding context and source dates. These are research profiles, not personalized
 ranked results. Theme search uses deterministic keyword matching over business descriptions
-and sectors in the 2025 announcement
-pilot, with current founder/investor enrichment available for only three companies.
-Round updates are deduplicated, and amount filters exclude incomparable or missing
-amounts. This browser search is separate from the historical model evaluation.
+and sectors in the
+public feeds stored in the hosted database. New SEC Form D notices and funding
+announcement candidates are labeled separately, with source health and collection
+times visible in the search form. Historical 2025 pilot records require opt-in.
+Round-size filters exclude SEC cumulative amounts sold and unknown currencies.
+This operational feed is separate from the historical model evaluation.
 Personalized thesis ranking and results delivery remain future integrations.
 The main-page thesis upload and text are carried into the Save sourcing brief dialog
 alongside the search criteria. Files are uploaded only when that request is submitted.
@@ -88,7 +90,7 @@ performance, and assistant summaries are excluded from the model corpus.
 Milestone 0.3 adds SEC Form D bulk ingestion and a source-linked review queue from
 all four 2025 quarters. The 24 candidate filings are not confirmed entity/round
 matches. See `research/data/sec/README.md` for reproducibility and limitations.
-This research extension is not yet connected to live website results.
+The historical SEC research queue remains separate from the new operational feed.
 
 ```bash
 PYTHONPATH=src python scripts/build_pilot.py

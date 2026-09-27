@@ -1,4 +1,4 @@
-import { integer, sqliteTable, text } from "drizzle-orm/sqlite-core";
+import { index, integer, sqliteTable, text } from "drizzle-orm/sqlite-core";
 
 export const sourcingRequests = sqliteTable("sourcing_requests", {
   id: text("id").primaryKey(),
@@ -15,4 +15,23 @@ export const sourcingRequests = sqliteTable("sourcing_requests", {
   fileSize: integer("file_size"),
   status: text("status").notNull().default("received"),
   createdAt: text("created_at").notNull(),
+});
+
+export const fundingSignals = sqliteTable("funding_signals", {
+  id: text("id").primaryKey(),
+  source: text("source").notNull(),
+  companyKey: text("company_key").notNull(),
+  eventDate: text("event_date").notNull(),
+  payload: text("payload").notNull(),
+  collectedAt: text("collected_at").notNull(),
+}, table => [index("funding_signals_date_idx").on(table.eventDate), index("funding_signals_company_idx").on(table.companyKey)]);
+
+export const fundingSources = sqliteTable("funding_sources", {
+  id: text("id").primaryKey(),
+  lastAttempt: text("last_attempt"),
+  lastSuccess: text("last_success"),
+  lastError: text("last_error"),
+  seenCount: integer("seen_count").notNull().default(0),
+  savedCount: integer("saved_count").notNull().default(0),
+  leaseUntil: text("lease_until"),
 });

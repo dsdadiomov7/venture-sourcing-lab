@@ -1,0 +1,26 @@
+import { env } from "cloudflare:workers";
+import type { SearchCompany } from "./company-search";
+
+export function fundingDb() { if (!env.DB) throw new Error("Funding storage unavailable"); return env.DB; }
+export async function saveSignal(source: string, record: SearchCompany, at: string) {
+  return fundingDb().prepare(`INSERT INTO funding_signals (id,source,company_key,event_date,payload,collected_at) VALUES (?,?,?,?,?,?)
+    ON CONFLICT(id) DO NOTHING`).bind(record.id, source, record.companyKey ?? record.company, record.date, JSON.stringify(record), at).run();
+}
+export async function hasSignal(id: string) { return !!await fundingDb().prepare("SELECT id FROM funding_signals WHERE id=?").bind(id).first(); }
+export async function fundingSnapshot() {
+  const db = fundingDb();
+  const [rows, sources, count] = await Promise.all([
+    db.prepare("SELECT payload,collected_at FROM funding_signals WHERE source != 'sec-excluded' AND COALESCE(json_extract(payload, '$.amendment'), 0) = 0 ORDER BY event_date DESC,id LIMIT 1500").all<{ payload: string; collected_at: string }>(),
+    db.prepare("SELECT id,last_attempt,last_success,last_error,seen_count,saved_count FROM funding_sources WHERE id != 'refresh-lock' ORDER BY id").all(),
+    db.prepare("SELECT COUNT(*) AS count FROM funding_signals WHERE source != 'sec-excluded' AND COALESCE(json_extract(payload, '$.amendment'), 0) = 0").first<{ count: number }>(),
+  ]);
+  const latest = new Map<string, SearchCompany>();
+  for (const row of rows.results) {
+    const record = JSON.parse(row.payload) as SearchCompany;
+    if (record.amendment) continue; // Amendments stay in storage, not the new-funding results.
+    const key = record.companyKey ?? record.id;
+    if (!latest.has(key)) latest.set(key, record);
+  }
+  return { records: [...latest.values()], sources: sources.results, storedRecords: count?.count ?? 0,
+    truncated: (count?.count ?? 0) > 1500, generatedAt: new Date().toISOString() };
+}

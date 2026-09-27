@@ -1,0 +1,91 @@
+import { env } from "cloudflare:workers";
+import { companies } from "./company-search";
+import { canonicalUrl, filingItems, newsItems, parseAnnouncement, parseFiling } from "./funding-parser";
+import { fundingDb, hasSignal, saveSignal } from "./funding-store";
+
+export const NEWS_FEED = "https://www.prnewswire.com/rss/news-releases-list.rss";
+export const SEC_FEED = "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=D&count=100&output=atom";
+const pause = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
+
+async function download(url: string, sec = false): Promise<string> {
+  const host = new URL(url).hostname;
+  if (!(sec ? ["www.sec.gov"] : ["www.prnewswire.com", "www.globenewswire.com"]).includes(host)) throw new Error("Source host is not allowed");
+  const parsed = new URL(url);
+  if (parsed.protocol !== "https:" || parsed.hostname !== host || parsed.username || parsed.password) throw new Error("Source host is not allowed");
+  const response = await fetch(url, { redirect: "error", headers: { "User-Agent": sec ? env.SEC_USER_AGENT ?? "VentureSourcingLab/1.0 https://github.com/dsdadiomov7/venture-sourcing-lab" : "VentureSourcingLab/1.0", Accept: "application/xml,text/xml,text/html" }, signal: AbortSignal.timeout(20000) });
+  if (!response.ok) throw new Error(`Source returned HTTP ${response.status}`);
+  if (Number(response.headers.get("content-length") ?? 0) > 2_000_000) throw new Error("Source exceeded size limit");
+  const reader = response.body?.getReader(); if (!reader) throw new Error("Empty source response");
+  const chunks: Uint8Array[] = []; let size = 0;
+  while (true) { const part = await reader.read(); if (part.done) break; size += part.value.length; if (size > 2_000_000) { await reader.cancel(); throw new Error("Source exceeded size limit"); } chunks.push(part.value); }
+  const bytes = new Uint8Array(size); let offset = 0; for (const chunk of chunks) { bytes.set(chunk, offset); offset += chunk.length; }
+  return new TextDecoder().decode(bytes);
+}
+
+async function collectNews(at: string, source = "prnewswire") {
+  const url = source === "globenewswire" ? "https://www.globenewswire.com/RssFeed/subjectcode/17-Financing%20Agreements/feedTitle/GlobeNewswire%20-%20Financing%20Agreements" : NEWS_FEED;
+  const body = await download(url);
+  const items = newsItems(body, new URL(url).hostname); let saved = 0;
+  for (const item of items) {
+    if (item.date > at.slice(0, 10)) continue;
+    const record = parseAnnouncement(item, source); if (!record) continue;
+    const result = await saveSignal(source, record, at); saved += result.meta.changes;
+  }
+  return { seen: items.length, saved, warning: null as string | null };
+}
+async function collectSec(at: string) {
+  const entries = filingItems(await download(SEC_FEED, true)); let saved = 0; let attempted = 0;
+  const warnings: string[] = [];
+  // Bounded window, explicit coverage. Fail closed on rate limits; no retry or alternate-host bypass.
+  for (const item of entries) {
+    if (item.date > at.slice(0, 10) || await hasSignal(`sec:${item.accession}`)) continue;
+    if (attempted >= 100) break;
+    attempted++;
+    try {
+      await pause(550);
+      const index = await download(item.url, true);
+      const links = [...index.matchAll(/href=["']([^"']+\.xml)["']/gi)].map(m => new URL(m[1], item.url));
+      const document = links.find(u => u.hostname === "www.sec.gov" && u.pathname.startsWith(new URL(item.url).pathname.slice(0, new URL(item.url).pathname.lastIndexOf("/") + 1)) && !u.pathname.includes("/xsl"));
+      if (!document) throw new Error("Form D XML document not found");
+      await pause(550);
+      const record = parseFiling(await download(canonicalUrl(document.href, "www.sec.gov"), true), item);
+      if (record) { const result = await saveSignal("sec", record, at); saved += result.meta.changes; }
+      else {
+        // Remember exclusions so funds/debt-only filings do not consume every refresh window.
+        await saveSignal("sec-excluded", { id: `sec:${item.accession}`, company: item.company, companyKey: `excluded:${item.accession}`, date: item.date, stage: "Unspecified", sector: "Excluded", summary: "Excluded pooled fund or debt-only offering", amount_millions: null, currency: null, amount_basis: "undisclosed", source_url: item.url, kind: "sec_filing", amendment: true }, at);
+      }
+    } catch (error) {
+      const message = error instanceof Error ? error.message : "Source processing failed";
+      warnings.push(`${item.accession}: ${message}`);
+      if (/HTTP (403|429)|timeout|aborted/i.test(message)) break;
+    }
+  }
+  const remaining = (await Promise.all(entries.map(item => hasSignal(`sec:${item.accession}`)))).filter(done => !done).length;
+  if (remaining) warnings.push(`${remaining} recent filings remain unprocessed in the bounded 100-filing source window.`);
+  return { seen: entries.length, saved, warning: warnings.length ? warnings.slice(0, 4).join(" ") : null };
+}
+
+export async function refreshFunding() {
+  const db = fundingDb(); const at = new Date().toISOString(); const until = new Date(Date.now() + 10 * 60_000).toISOString();
+  const lease = await db.prepare(`INSERT INTO funding_sources (id,lease_until) VALUES ('refresh-lock',?)
+    ON CONFLICT(id) DO UPDATE SET lease_until=excluded.lease_until WHERE funding_sources.lease_until IS NULL OR funding_sources.lease_until < ? RETURNING id`).bind(until, at).first();
+  if (!lease) return { busy: true, sources: [] };
+  const results: Array<{ source: string; seen: number; saved: number; warning: string | null }> = [];
+  try {
+    // Explicit runtime bootstrap, separate from schema migrations. Never mix pilot with current coverage.
+    for (const company of companies) await saveSignal("pilot", { ...company, kind: "pilot", companyKey: `pilot:${company.company}` }, at);
+    for (const [source, collect] of [["prnewswire", collectNews], ["globenewswire", (at: string) => collectNews(at, "globenewswire")], ["sec", collectSec]] as const) {
+      await db.prepare("INSERT INTO funding_sources (id,last_attempt) VALUES (?,?) ON CONFLICT(id) DO UPDATE SET last_attempt=excluded.last_attempt").bind(source, at).run();
+      try {
+        const result = await collect(at);
+        await db.prepare(`UPDATE funding_sources SET last_success=CASE WHEN ? IS NULL THEN ? ELSE last_success END,last_error=?,seen_count=?,saved_count=? WHERE id=?`).bind(result.warning, at, result.warning, result.seen, result.saved, source).run();
+        results.push({ source, ...result });
+      } catch (error) {
+        const warning = error instanceof Error ? error.message.slice(0, 600) : "Source collection failed";
+        await db.prepare("UPDATE funding_sources SET last_error=?,saved_count=0 WHERE id=?").bind(warning, source).run();
+        results.push({ source, seen: 0, saved: 0, warning });
+      }
+    }
+    return { busy: false, checkedAt: at, sources: results };
+  } finally { await db.prepare("UPDATE funding_sources SET lease_until=NULL WHERE id='refresh-lock' AND lease_until=?").bind(until).run(); }
+}
