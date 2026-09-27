@@ -9,8 +9,13 @@ export async function saveSignal(source: string, record: SearchCompany, at: stri
 export async function hasSignal(id: string) { return !!await fundingDb().prepare("SELECT id FROM funding_signals WHERE id=?").bind(id).first(); }
 export async function knownSignals(ids: string[]) {
   if (!ids.length) return new Set<string>();
-  const rows = await fundingDb().prepare(`SELECT id FROM funding_signals WHERE id IN (${ids.map(() => "?").join(",")})`).bind(...ids).all<{ id: string }>();
-  return new Set(rows.results.map(r => r.id));
+  const known = new Set<string>();
+  for (let offset = 0; offset < ids.length; offset += 90) {
+    const batch = ids.slice(offset, offset + 90);
+    const rows = await fundingDb().prepare(`SELECT id FROM funding_signals WHERE id IN (${batch.map(() => "?").join(",")})`).bind(...batch).all<{ id: string }>();
+    for (const row of rows.results) known.add(row.id);
+  }
+  return known;
 }
 export async function saveSignals(source: string, records: SearchCompany[], at: string) {
   if (!records.length) return 0;
@@ -23,7 +28,7 @@ export async function fundingSnapshot() {
   const db = fundingDb();
   const [rows, sources, count] = await Promise.all([
     db.prepare("SELECT payload,collected_at FROM funding_signals WHERE source != 'sec-excluded' AND COALESCE(json_extract(payload, '$.amendment'), 0) = 0 ORDER BY event_date DESC,id LIMIT 1500").all<{ payload: string; collected_at: string }>(),
-    db.prepare("SELECT id,last_attempt,last_success,last_error,seen_count,saved_count FROM funding_sources WHERE id != 'refresh-lock' ORDER BY id").all(),
+    db.prepare("SELECT id,last_attempt,last_success,last_error,seen_count,saved_count,status,retry_after,pending_count FROM funding_sources WHERE id != 'refresh-lock' ORDER BY id").all(),
     db.prepare("SELECT COUNT(*) AS count FROM funding_signals WHERE source != 'sec-excluded' AND COALESCE(json_extract(payload, '$.amendment'), 0) = 0").first<{ count: number }>(),
   ]);
   const latest = new Map<string, SearchCompany>();

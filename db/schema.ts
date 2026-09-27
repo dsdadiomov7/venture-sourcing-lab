@@ -34,4 +34,8 @@ export const fundingSources = sqliteTable("funding_sources", {
   seenCount: integer("seen_count").notNull().default(0),
   savedCount: integer("saved_count").notNull().default(0),
   leaseUntil: text("lease_until"),
+  status: text("status").notNull().default("idle"),
+  retryAfter: text("retry_after"),
+  configurationHash: text("configuration_hash"),
+  pendingCount: integer("pending_count").notNull().default(0),
 });

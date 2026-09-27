@@ -18,6 +18,6 @@ export async function POST(request: Request) {
   if (!owner && !scheduledAccess(request)) return NextResponse.json({ error: "Owner access required" }, { status: 403 });
   const origin = request.headers.get("origin");
   if (origin && origin !== new URL(request.url).origin) return NextResponse.json({ error: "Cross-origin refresh is not allowed" }, { status: 403 });
-  try { const result = await refreshFunding(); return NextResponse.json(result, { status: result.busy ? 409 : 200 }); }
+  try { const result = await refreshFunding(new URL(request.url).searchParams.get("source") === "sec"); return NextResponse.json(result, { status: result.busy ? 409 : 200 }); }
   catch (error) { console.error("Funding refresh failed", error); return NextResponse.json({ error: "Refresh failed. Existing records have been preserved." }, { status: 503 }); }
 }

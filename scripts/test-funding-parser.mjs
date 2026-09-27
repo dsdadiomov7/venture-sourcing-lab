@@ -43,3 +43,19 @@ for (const [path, host, source] of process.argv.slice(2).map(v => v.split(",")))
   const candidates = source === "sec" ? items : items.map(i => p.parseAnnouncement(i, source)).filter(Boolean);
   console.log(JSON.stringify({ source, items: items.length, candidates: candidates.length, sample: candidates.slice(0, 3) }));
 }
+const index = `Form Type   Company Name   CIK   Date Filed   File Name
+D    Example Health, Inc.    123    2026-09-25    edgar/data/123/0000000123-26-000001.txt
+D/A  Example Health, Inc.    123    2026-09-25    edgar/data/123/0000000123-26-000002.txt
+10-K Public Co               456    2026-09-25    edgar/data/456/0000000456-26-000001.txt
+D    Mismatched CIK           999    2026-09-25    edgar/data/123/0000000123-26-000003.txt`;
+assert.equal(p.dailyFilingItems(index, "2026-09-25").length, 2);
+assert.equal(p.dailyFilingItems(index, "2026-09-25")[1].amendment, true);
+assert.equal(p.dailyFilingItems(index, "2026-09-24").length, 0);
+assert.throws(() => p.dailyFilingItems("<html>Access denied</html>", "2026-09-25"));
+assert.deepEqual(p.settledDates(new Date("2026-09-27T20:00:00Z")), ["2026-09-25", "2026-09-24", "2026-09-23"]);
+assert.deepEqual(p.settledDates(new Date("2026-09-28T01:00:00Z")), ["2026-09-25", "2026-09-24", "2026-09-23"], "Use SEC's Eastern calendar rather than UTC");
+assert.equal(p.parseAnnouncement({ ...item, title: "Example Raises $10M" }, "finsmes").company, "Example");
+assert.equal(p.parseAnnouncement({ ...item, title: "Example announces US$5 billion valuation" }, "finsmes"), null);
+assert.equal(p.parseAnnouncement({ ...item, title: "Healthtech startup Example lands US$5M seed funding" }, "finsmes").company, "Example");
+assert.equal(p.parseAnnouncement({ ...item, title: "Example reports US$5M revenues" }, "finsmes"), null);
+console.log("Daily-index, Eastern-date and broader-headline regression checks passed.");

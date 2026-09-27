@@ -103,8 +103,9 @@ Do not skip this evidence-building phase in favor of website features.
 ### Operational public funding feed
 
 The website now has a D1-backed feed separate from research datasets and evaluation.
-It collects the current SEC Form D Atom snapshot (up to 100 entries), PR Newswire's
-main RSS snapshot and GlobeNewswire's financing RSS snapshot. Source URLs, dates,
+It collects a rolling four-day SEC Form D daily-index window in resumable batches,
+PR Newswire and GlobeNewswire RSS, targeted funding-publication RSS and a Google
+News funding query. Source URLs, dates,
 collection timestamps and failures are retained. SEC amendments, pooled funds and
 debt-only offerings are excluded from new-company results. Matching remains keyword
 and rule based; it is not a validated NLP model. SEC industry labels rarely support

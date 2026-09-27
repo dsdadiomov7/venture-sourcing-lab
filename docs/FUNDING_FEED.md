@@ -15,18 +15,35 @@ check for browser requests. A ten-minute D1 lease prevents overlapping refreshes
 
 Sources:
 
-- SEC latest Form D Atom feed, bounded to 100 entries. Documents are retrieved at
-  fewer than two requests per second. HTTP 403/429 and timeouts stop SEC collection;
-  they are reported in the UI, without retries or alternate-host workarounds.
-- PR Newswire main RSS snapshot, conservatively filtered to funding candidates.
-- GlobeNewswire financing RSS snapshot, with the same candidate rules.
+- SEC daily Form D indexes for the preceding four calendar days, excluding weekends.
+  Today's index is excluded because it is not settled until overnight. Holiday 404s
+  are skipped. Each request processes up to 40 previously unseen accessions, fetching
+  their primary XML documents at fewer than two requests per second. The refresh
+  client can continue for up to six batches; pending counts are visible. This is a
+  rolling window, not a comprehensive historical backfill.
+- PR Newswire main RSS and GlobeNewswire financing RSS.
+- FinSMEs, Tech Funding News and TechCrunch venture RSS.
+- A Google News RSS funding query spanning healthtech, insurtech, fintech, AI and
+  workforce. Google results link to the aggregator; original publisher identity and
+  extracted amounts still require verification.
 
-These feeds have limited windows. A daily collection can miss releases between
-snapshots. Zero matches is valid. No comprehensive provider coverage or historical
-backfill is implied. News descriptions come from RSS excerpts; SEC theme matching
-uses issuer-reported industry only. Stage/sector rules require review. Amounts from
-news are numeric only when the title explicitly identifies USD. SEC amount sold is
-cumulative and is never treated as a round size or proof of current fundraising.
+`SEC_USER_AGENT` must identify the application and a real contact email; invalid or
+example contacts fail before a request is sent. Production keeps this value secret.
+The downloader follows at most three same-origin HTTPS redirects, uses edge-compatible
+manual redirect handling and bounds time and response size. HTTP 403 pauses that
+source until its configuration changes; 429 honors Retry-After with a minimum one-hour
+cooldown. Other HTTP failures receive a 15-minute cooldown. There are no automatic
+request retries or proxy/alternate-host workarounds. Each source has an independent
+status: idle, running, complete, partial or failed, plus attempt and success timestamps.
+A changed source configuration permits a fresh validation, not a repeated loop.
+
+News snapshots retain 30 days of available entries. RSS windows vary and may miss
+releases between collections. Zero matches is valid. No comprehensive provider
+coverage is implied. Business descriptions use feed excerpts or publisher RSS article
+content. SEC theme matching uses issuer-reported industry only. Stage/sector rules
+require review. News amounts are numeric only when the title explicitly identifies
+USD. SEC amount sold is cumulative and never treated as a round size or proof of
+current fundraising.
 
 Duplicate source URLs/accessions are idempotent. SEC amendments and excluded funds
 stay in storage but are hidden from new-funding search. Results show the latest
@@ -53,6 +70,6 @@ the connected ChatGPT task, not a GitHub Actions workflow or an embedded Worker 
 
 ## Verification
 
-Run `node scripts/test-company-search.mjs`, `node scripts/test-funding-parser.mjs`
+Run `node scripts/test-company-search.mjs`, `node scripts/test-funding-parser.mjs`, `node scripts/test-funding-http.mjs`
 and `pnpm exec tsc --noEmit --incremental false`. Schema migrations live in `drizzle/`.
 Deploy with Sites so database migrations and runtime bindings are applied together.

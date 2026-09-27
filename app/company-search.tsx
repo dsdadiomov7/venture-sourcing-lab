@@ -9,9 +9,9 @@ import { SearchCompany, EMPTY_FILTERS, filterError, fundingBasis, fundingLabel, 
 import { displayDate } from "@/lib/company-profiles";
 import { SourcingForm } from "./sourcing-form";
 
-type SourceHealth = { id: string; last_attempt: string | null; last_success: string | null; last_error: string | null; saved_count: number };
+type SourceHealth = { id: string; last_attempt: string | null; last_success: string | null; last_error: string | null; saved_count: number; seen_count: number; status: string; pending_count: number };
 type FundingData = { records: SearchCompany[]; sources: SourceHealth[]; truncated: boolean };
-const sourceNames: Record<string, string> = { sec: "SEC Form D", prnewswire: "PR Newswire", globenewswire: "GlobeNewswire" };
+const sourceNames: Record<string, string> = { sec: "SEC Form D", prnewswire: "PR Newswire", globenewswire: "GlobeNewswire", finsmes: "FinSMEs", techfundingnews: "Tech Funding News", techcrunch: "TechCrunch", "google-news": "Google News funding search" };
 function checkedAt(value: string | null) { return value ? new Date(value).toLocaleString() : "Not checked yet"; }
 
 function filterLabels(f: SearchFilters) {
@@ -22,6 +22,7 @@ export function CompanySearch() {
   const [data, setData] = useState<FundingData>({ records: [], sources: [], truncated: false });
   const [loading, setLoading] = useState(true);
   const [dataError, setDataError] = useState("");
+  const [refreshError, setRefreshError] = useState("");
   const [refreshing, setRefreshing] = useState(false);
   const [includePilot, setIncludePilot] = useState(false);
   async function loadData() {
@@ -34,13 +35,16 @@ export function CompanySearch() {
   }
   useEffect(() => { void loadData(); }, []);
   async function refresh() {
-    setRefreshing(true); setDataError("");
+    setRefreshing(true); setRefreshError("");
     try {
-      const response = await fetch("/api/funding/refresh", { method: "POST" });
-      const result = await response.json() as { error?: string };
-      if (!response.ok) throw new Error(result.error ?? (response.status === 409 ? "A refresh is already running." : "Refresh failed."));
-      await loadData();
-    } catch (e) { setDataError(e instanceof Error ? e.message : "Refresh failed."); }
+      for (let batch = 0; batch < 6; batch++) {
+        const response = await fetch("/api/funding/refresh" + (batch ? "?source=sec" : ""), { method: "POST" });
+        const result = await response.json() as { error?: string; continueSec?: boolean };
+        if (!response.ok) throw new Error(result.error ?? (response.status === 409 ? "A refresh is already running." : "Refresh failed."));
+        await loadData();
+        if (!result.continueSec) break;
+      }
+    } catch (e) { setRefreshError(e instanceof Error ? e.message : "Refresh failed."); }
     finally { setRefreshing(false); }
   }
   const dataset = useMemo(() => data.records.filter(c => includePilot || c.kind !== "pilot"), [data.records, includePilot]);
@@ -112,7 +116,8 @@ export function CompanySearch() {
           <div className="flex flex-wrap items-center justify-between gap-3"><p className="text-sm font-medium">{loading ? "Loading funding data…" : `${data.records.filter(c => c.kind !== "pilot").length} stored funding signals`}</p><button type="button" disabled={refreshing || loading} onClick={refresh} className="quiet-button border border-border disabled:opacity-50">{refreshing ? "Collecting sources…" : "Refresh sources"}</button></div>
           <p className="mt-2 text-xs leading-5 text-muted-foreground">Public feed snapshots, with limited coverage. SEC notices describe securities offerings; they do not confirm an open raise. Detailed theme matching depends on the descriptions available.</p>
           {!loading && !data.sources.length && <p className="mt-2 text-xs text-muted-foreground">Initial collection has not completed.</p>}
-          <ul className="mt-3 space-y-2 text-xs">{data.sources.map(source => <li key={source.id}><span className="font-medium">{sourceNames[source.id] ?? source.id}</span><span className="text-muted-foreground"> · Checked {checkedAt(source.last_attempt)} · {source.saved_count} new records</span>{source.last_error ? <p className="mt-1 text-amber-800">Incomplete collection: {source.last_error} Last complete check: {checkedAt(source.last_success)}.</p> : <span className="text-emerald-700"> · Collection complete</span>}</li>)}</ul>
+          <ul className="mt-3 space-y-2 text-xs">{data.sources.map(source => <li key={source.id}><span className="font-medium">{sourceNames[source.id] ?? source.id}</span><span className="text-muted-foreground"> · Checked {checkedAt(source.last_attempt)} · {source.seen_count} items checked · {source.saved_count} new records</span>{source.last_error ? <p className="mt-1 text-amber-800">Incomplete collection: {source.last_error} Last complete check: {checkedAt(source.last_success)}.</p> : <span className={source.status === "complete" ? "text-emerald-700" : "text-muted-foreground"}> · {source.status === "complete" ? "Collection complete" : source.status === "running" ? "Collecting…" : "Awaiting collection"}</span>}</li>)}</ul>
+          {refreshError && <p role="alert" className="mt-3 text-sm text-destructive">{refreshError} Stored records remain searchable.</p>}
           {data.truncated && <p className="mt-2 text-xs text-amber-800">Search covers the newest 1,500 stored records. Older records remain in storage.</p>}
           {dataError && <p role="alert" className="mt-3 text-sm text-destructive">{dataError} <button type="button" onClick={loadData} className="underline">Retry loading</button></p>}
           <label className="mt-4 flex items-center gap-2 text-xs"><Checkbox checked={includePilot} onCheckedChange={v => setIncludePilot(v === true)} /> Include historical 2025 pilot records</label>

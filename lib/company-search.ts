@@ -69,7 +69,7 @@ export function searchCompanies(f: SearchFilters, dataset: SearchCompany[] = com
   });
 }
 export function fundingLabel(c: SearchCompany) {
-  if (c.amount_millions === null) return "Not disclosed";
+  if (c.amount_millions === null) return c.kind === "announcement" ? "Amount unverified" : "Not disclosed";
   const prefix = c.currency === "USD" ? "$" : c.currency === "EUR" ? "€" : "";
   return `${c.amount_basis.startsWith("lower_bound") ? "Over " : ""}${prefix}${c.amount_millions}M${!c.currency ? " · currency unconfirmed" : ""}`;
 }
