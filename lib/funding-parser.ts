@@ -107,8 +107,12 @@ export function dailyFilingItems(body: string, expectedDate: string): FilingItem
   return [...found.values()];
 }
 export function settledDates(now = new Date(), count = 4): string[] {
-  const eastern = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(now);
+  // Some edge runtimes fall back to US locale ordering; never parse formatted display text.
+  const parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now);
+  const field = (type: string) => parts.find(part => part.type === type)?.value;
+  const eastern = `${field("year")}-${field("month")}-${field("day")}`;
   const end = new Date(`${eastern}T12:00:00Z`), dates: string[] = [];
+  if (Number.isNaN(end.getTime())) throw new Error("Could not determine SEC index dates");
   // Prior days only: today's daily index is not complete until overnight.
   for (let offset = 1; offset <= count; offset++) {
     const d = new Date(end); d.setUTCDate(d.getUTCDate() - offset);

@@ -1,4 +1,4 @@
-// Pass a single JSON line {token, action?: "status"} via stdin. Never use CLI secrets.
+// Pass a single JSON line {token, action?: "status" | "sec"} via stdin. Never use CLI secrets.
 import readline from "node:readline";
 const origin = "https://venture-sourcing-lab.dsdadio.chatgpt.site";
 if (process.stdin.isTTY) process.stdin.setRawMode(true);
@@ -11,7 +11,7 @@ input.once("line", async line => {
     const { token, action, batchOnly } = JSON.parse(line);
     if (typeof token !== "string" || !token) throw new Error("Missing credential");
     for (let batch = 0; batch < (action === "status" || batchOnly ? 1 : 6); batch++) {
-      const response = await fetch(origin + "/api/funding" + (action === "status" ? "" : "/refresh" + (batch ? "?source=sec" : "")), {
+      const response = await fetch(origin + "/api/funding" + (action === "status" ? "" : "/refresh" + (batch || action === "sec" ? "?source=sec" : "")), {
         method: action === "status" ? "GET" : "POST", redirect: "error",
         headers: { "OAI-Sites-Authorization": `Bearer ${token}`, "X-Funding-Refresh-Token": token }, signal: AbortSignal.timeout(300000),
       });

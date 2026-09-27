@@ -13,7 +13,7 @@ const NEWS_SOURCES = [
   { id: "google-news", url: "https://news.google.com/rss/search?q=" + encodeURIComponent('(raises OR raised OR secures) (funding OR seed OR "Series A" OR "Series B") (healthtech OR insurtech OR fintech OR AI OR workforce) when:7d') + "&hl=en-US&gl=US&ceid=US:en" },
 ];
 const pause = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
-type Collection = { seen: number; saved: number; pending: number; warning: string | null; retryAt?: string | null };
+type Collection = { seen: number; saved: number; pending: number; warning: string | null; retryAt?: string | null; indexDates?: string[] };
 function validContact(value: string) { return /[^\s@()]+@[^\s@()]+\.[^\s@()]+/.test(value) && !/@(?:example\.com|yourdomain\.com)/i.test(value); }
 async function fingerprint(value: string) { const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value)); return [...new Uint8Array(bytes)].map(b => b.toString(16).padStart(2, "0")).join(""); }
 
@@ -29,18 +29,20 @@ async function collectNews(source: typeof NEWS_SOURCES[number], at: string): Pro
 async function collectSec(at: string): Promise<Collection> {
   const userAgent = env.SEC_USER_AGENT ?? "";
   if (!validContact(userAgent)) throw new SourceError("SEC contact configuration is missing a real email address. No request was sent.");
-  const entries: FilingItem[] = [], warnings: string[] = [];
+  const entries: FilingItem[] = [], warnings: string[] = [], indexDates: string[] = [];
   for (const date of settledDates(new Date(at))) {
     const [year, month] = date.split("-");
     const url = `https://www.sec.gov/Archives/edgar/daily-index/${year}/QTR${Math.ceil(Number(month) / 3)}/form.${date.replace(/-/g, "")}.idx`;
     try {
       await pause(550);
       entries.push(...dailyFilingItems(await downloadSource(url, { host: "www.sec.gov", userAgent }), date));
+      indexDates.push(date);
     } catch (error) {
       if (error instanceof SourceError && error.status === 404) continue; // Holiday/no published daily index.
       throw error; // Access refusals stop the source; do not try another day or endpoint.
     }
   }
+  if (!indexDates.length) throw new SourceError("No SEC daily indexes were available in the four-day window. Collection could not be verified.");
   const unique = [...new Map(entries.map(item => [item.accession, item])).values()];
   const known = await knownSignals(unique.map(item => `sec:${item.accession}`));
   const todo = unique.filter(item => !known.has(`sec:${item.accession}`));
@@ -66,7 +68,7 @@ async function collectSec(at: string): Promise<Collection> {
   await flush();
   const remaining = todo.length - completed;
   if (remaining) warnings.push(`${remaining} filings pending in the four-day index window.`);
-  return { seen: unique.length, saved, pending: remaining, warning: warnings.length ? warnings.slice(0,4).join(" ") : null, retryAt };
+  return { seen: unique.length, saved, pending: remaining, warning: warnings.length ? warnings.slice(0,4).join(" ") : null, retryAt, indexDates };
 }
 
 export async function refreshFunding(onlySec = false) {

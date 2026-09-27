@@ -54,6 +54,12 @@ assert.equal(p.dailyFilingItems(index, "2026-09-24").length, 0);
 assert.throws(() => p.dailyFilingItems("<html>Access denied</html>", "2026-09-25"));
 assert.deepEqual(p.settledDates(new Date("2026-09-27T20:00:00Z")), ["2026-09-25", "2026-09-24", "2026-09-23"]);
 assert.deepEqual(p.settledDates(new Date("2026-09-28T01:00:00Z")), ["2026-09-25", "2026-09-24", "2026-09-23"], "Use SEC's Eastern calendar rather than UTC");
+const DateTimeFormat = Intl.DateTimeFormat;
+try {
+  Intl.DateTimeFormat = function (_locale, options) { return new DateTimeFormat("en-US", options); };
+  assert.deepEqual(p.settledDates(new Date("2026-09-27T20:00:00Z")), ["2026-09-25", "2026-09-24", "2026-09-23"], "Locale fallback must not silently skip SEC collection");
+} finally { Intl.DateTimeFormat = DateTimeFormat; }
+assert.throws(() => p.settledDates(new Date("invalid")));
 assert.equal(p.parseAnnouncement({ ...item, title: "Example Raises $10M" }, "finsmes").company, "Example");
 assert.equal(p.parseAnnouncement({ ...item, title: "Example announces US$5 billion valuation" }, "finsmes"), null);
 assert.equal(p.parseAnnouncement({ ...item, title: "Healthtech startup Example lands US$5M seed funding" }, "finsmes").company, "Example");
