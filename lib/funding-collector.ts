@@ -82,11 +82,25 @@ export async function collectSec(at: string): Promise<Collection> {
   return { seen: unique.length, saved, pending: remaining, warning: warnings.length ? warnings.slice(0,4).join(" ") : null, retryAt, indexDates, reviewCount, deferredCount, canContinue: remaining > 0 && !retryAt };
 }
 
+export async function releaseRefreshLease(db: ReturnType<typeof fundingDb>, until: string) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      await db.prepare("UPDATE funding_sources SET lease_until=NULL WHERE id='refresh-lock' AND lease_until=?").bind(until).run();
+      return true;
+    } catch (error) {
+      if (attempt === 2) console.error("Funding lock release failed", error instanceof Error ? error.message : "Database request failed");
+      else await pause(250 * (attempt + 1));
+    }
+  }
+  return false;
+}
+
 export async function refreshFunding(onlySec = false) {
   const db = fundingDb(), at = new Date().toISOString(), until = new Date(Date.now() + 10 * 60_000).toISOString();
   const lease = await db.prepare(`INSERT INTO funding_sources (id,lease_until) VALUES ('refresh-lock',?) ON CONFLICT(id) DO UPDATE SET lease_until=excluded.lease_until WHERE funding_sources.lease_until IS NULL OR funding_sources.lease_until < ? RETURNING id`).bind(until, at).first();
   if (!lease) return { busy: true, sources: [], continueSec: false };
   const results: Array<Collection & { source: string; status: string }> = [];
+  const response = { busy: false, checkedAt: at, sources: results, continueSec: false, cleanupWarning: null as string | null };
   try {
     if (!await hasSignal(companies[0].id)) await saveSignals("pilot", companies.map(company => ({ ...company, kind: "pilot", companyKey: `pilot:${company.company}` })), at);
     const collectors = [...(onlySec ? [] : NEWS_SOURCES.map(source => ({ id: source.id, configuration: source.url, fallbackFor: source.fallbackFor, run: () => collectNews(source, at) }))), ...(onlySec ? [{ id: "sec", configuration: "daily-index-v1:" + (env.SEC_USER_AGENT ?? ""), run: () => collectSec(at) }] : [])];
@@ -111,6 +125,12 @@ export async function refreshFunding(onlySec = false) {
       }
     }
     const sec = results.find(r => r.source === "sec");
-    return { busy: false, checkedAt: at, sources: results, continueSec: !onlySec || !!sec && sec.status === "partial" && sec.pending > 0 && !sec.retryAt && sec.canContinue === true };
-  } finally { await db.prepare("UPDATE funding_sources SET lease_until=NULL WHERE id='refresh-lock' AND lease_until=?").bind(until).run(); }
+    response.continueSec = !onlySec || !!sec && sec.status === "partial" && sec.pending > 0 && !sec.retryAt && sec.canContinue === true;
+    return response;
+  } finally {
+    if (!await releaseRefreshLease(db, until)) {
+      response.continueSec = false;
+      response.cleanupWarning = `Records were saved, but the refresh lock could not be released. Retry after ${until}.`;
+    }
+  }
 }

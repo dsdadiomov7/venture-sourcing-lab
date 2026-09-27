@@ -46,9 +46,10 @@ export function CompanySearch() {
       for (let batch = 0; batch < 7; batch++) {
         const response = await fetch("/api/funding/refresh" + (batch ? "?source=sec" : ""), { method: "POST" });
         if (!response.headers.get("content-type")?.includes("application/json")) throw new Error("Collection was interrupted. Saved records are preserved; try refreshing again shortly.");
-        const result = await response.json() as { error?: string; continueSec?: boolean };
+        const result = await response.json() as { error?: string; continueSec?: boolean; cleanupWarning?: string | null };
         if (!response.ok) throw new Error(result.error ?? (response.status === 409 ? "A refresh is already running." : "Refresh failed."));
         await loadData();
+        if (result.cleanupWarning) setRefreshError(result.cleanupWarning);
         if (!result.continueSec) break;
       }
     } catch (e) { setRefreshError(e instanceof Error ? e.message : "Refresh failed."); }

@@ -56,4 +56,8 @@ requests.length = 0;
 result = await module.exports.refreshFunding();
 assert.equal(requests.length, 0, "The initial news request must not also run SEC downloads");
 assert.equal(result.continueSec, true, "News completion asks the client for a separate SEC batch");
+let attempts = 0;
+const flakyDb = { prepare: () => ({ bind(value) { assert.equal(value, "lease-token"); return this; }, run: async () => { if (++attempts === 1) throw new Error("Temporary database failure"); } }) };
+assert.equal(await module.exports.releaseRefreshLease(flakyDb, "lease-token"), true);
+assert.equal(attempts, 2, "Retry an idempotent lock release after a transient database failure");
 console.log("Recovery checks passed: bad-record isolation, cooldown, no repeated filing loop, and stop on refusal.");
