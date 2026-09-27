@@ -2,7 +2,7 @@
 
 Updated September 27, 2026. David confirmed recently raised, pre-seed through
 Series B companies in life and health insurance. The initial recency window is
-configurable at 90 days, with global coverage. Scope is confirmed; scoring anchors
+configurable at 90 days, with global geographic scope (current news discovery is English-language and US-edition). Scope is confirmed; scoring anchors
 still require independent calibration.
 
 Implemented a separate focused thesis, stage/date gates, original-text and human-label
@@ -11,11 +11,19 @@ comparison, local embedding integration, provenance-checked LLM prediction impor
 and shared held-out classification/ranking metrics. The website's live ranking has
 not been replaced by an unvalidated model.
 
-Collected 199 RSS discovery records, including broad controls. 113 pass provisional
-stage/date gates and 86 need review; these counts do not imply insurance relevance
-or unique verified companies. Prepared two blinded 48-record review forms. No original
-full text or human ground truth has been added, and no real model scores have been
-reported. See `docs/life_health_study.md` and the blocked readiness report.
+Expanded discovery from 199 to 2,488 distinct RSS URLs across 72 date-windowed
+queries; all original records are retained. All 72 queries succeeded, though eight
+may be capped. 898 headlines show a financing signal: 616 pass provisional stage/date
+gates, 252 require stage review, and 30 are excluded. Broad controls are included;
+these are not counts of relevant life/health companies.
+
+Prepared 278 additional blinded source-screening candidates in six R1/R2 batches:
+218 from insurance-related queries and 60 controls. Provisional deduplication and
+known pilot exclusions leave a 22-candidate shortfall against the 300-review target.
+The prior 48-record calibration pilot remains unchanged. Alias/round resolution,
+source verification, permitted original text and human labels are still outstanding.
+No real model metrics are reported. See `docs/life_health_study.md` for audit counts,
+limitations and reproduction commands. The 45-test research suite passes.
 
 The prior generalized thesis is preserved, with thesis/protocol snapshots in
 `config/archive/`. Historical pilot outputs retain their original rubric. The

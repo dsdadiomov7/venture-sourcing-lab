@@ -27,25 +27,89 @@ investment-return prediction model.
   and human review time remain separate measurements. No score predicts investment
   returns; cosine scores and ordinal gain are not calibrated probabilities.
 
-## Current snapshot
+## Expanded snapshot — September 27, 2026
 
-`data/life_health/discovery_2026-09-27.json` contains 199 distinct discovery URLs
-from two bounded Google News queries: insurance focus and broad early-stage controls.
-113 pass provisional headline-stage/date gates; 86 require review, mainly for
-unspecified stage. These are announcement candidates, not 113 verified relevant
-companies. Company extraction and round grouping are unverified. Source feeds are
-convenience samples and can contain duplicates, syndication, secondary coverage,
-false positives and stale announcements. They are not a market census.
+`data/life_health/expanded_2026-09-27.json` contains **2,488 distinct discovery
+URLs**, retaining all 199 records from the original snapshot. Collection used 72
+queries across 11 insurance capability/market topics and a separate early-stage
+control query, each divided into six disjoint 15-day publication windows. The
+scope remains June 30–September 27, 2026, inclusive. Explicit date filters reject
+out-of-window articles. Collection succeeded for all 72 queries; eight returned
+at least 100 items and may be capped. Raw responses contributed 3,670 items before
+URL deduplication and earlier-snapshot merging. Counts are not a market census.
 
-Only titles and factual discovery metadata are retained. Original article text has
-not been collected or approved for model use. No human labels or measured model
-performance exist. `model_readiness/comparison.json` correctly reports blocked.
+| Measure | Count | Meaning |
+|---|---:|---|
+| Distinct discovery URLs | 2,488 | Includes noise and repeated company coverage |
+| Normalized headline groups | 2,453 | Removes 35 repeated-headline records; not semantic deduplication |
+| Headlines with a financing signal | 898 | Heuristic screening, not verified rounds |
+| Financing signals passing provisional date/stage gates | 616 | Includes broader relevance controls |
+| Financing signals requiring stage review | 252 | Not automatically treated as early-stage |
+| Financing signals excluded by gates | 30 | Such as later stages, IPOs or debt |
+| Insurance-query financing signals | 366 | Query membership does not prove life/health fit |
+| Additional blinded review candidates | 278 | 218 insurance-query candidates and 60 controls |
+| Actual human labels / verified company-rounds | 0 / 0 | No real model performance is reported |
 
-A reproducible 48-record calibration sample includes 24 insurance-query candidates
-and 24 broader controls when available. R1 and R2 receive identical source records
-in different orders, with no scores, predicted classes, sampling tags or summaries.
-The remainder are unassigned, not silently considered training data. Pilot identity
-resolution is required, and pilot company groups must not enter final test data.
+`outputs/life_health_expanded_2026-09-27/` contains six new review batches (five
+of 50 and one of 28), with independent R1/R2 packets. Selection targets 300, with
+20% controls. The focus pool has only 218 distinct provisional candidates after
+screening and known pilot/name/headline/group exclusions, leaving a **22-candidate
+shortfall**. Extra unrelated controls are not used to fill that gap. In the queue,
+130 candidates pass provisional date/stage gates; 148 need stage verification.
+21 company names remain unresolved. The reviewers must consolidate aliases,
+syndication and actual company-rounds before any train/test split. The 278 queue
+entries are not a guarantee of 278 eligible, independent labeled examples.
+
+The existing 48-record focused calibration pilot and historical 2025 pilot are
+unchanged. New sampling excludes their known IDs, URLs and extracted company names;
+unresolved identities may still overlap and need review. Selection is deterministic,
+includes unknown-stage focus candidates for resolution, and never uses predicted
+relevance labels. The new packets include original headlines and provisional
+related-coverage links, with no scores or sampling tags. Complete calibration before
+final labeling; the research target remains 300 adjudicated company-rounds.
+
+All counts and selection provenance are available in `collection_audit.json` and
+`review_plan.json`. Company and round counts are explicitly provisional. Source
+queries include P&C and general technology false positives that can serve as
+adjacent/negative examples, not claimed life/health opportunities. Although the
+geographic scope is global, discovery uses the English-language US Google News
+edition and does not establish global or multilingual coverage.
+
+Only headline metadata is retained. Original article text and human ground truth
+remain outstanding. Discovery growth is not training-data growth. Neither the
+planning target nor the raw sample size establishes statistical adequacy: assess
+final class counts, independent company groups, source concentration and temporal
+coverage before freezing evaluation. The existing model readiness report remains
+blocked; no live website model is replaced.
+
+### Reproduce the expanded collection and review queue
+
+From the repository root:
+
+```bash
+PYTHONPATH=research/src python research/scripts/collect_expanded_discovery.py \
+  --as-of 2026-09-27 \
+  --seed-snapshot research/data/life_health/discovery_2026-09-27.json \
+  --checkpoint /tmp/venture-discovery-checkpoints \
+  --output research/data/life_health/my_new_snapshot.json
+
+PYTHONPATH=research/src python research/scripts/prepare_expanded_review.py \
+  --dataset research/data/life_health/my_new_snapshot.json \
+  --output research/outputs/my_new_expanded_review --target 300 --batch-size 50
+```
+
+Use today's as-of date for ongoing collection. Rerunning an old date can retrieve
+revised index results; the saved snapshot is the reproducible evidence. Outputs
+refuse overwrite. Per-query checkpoints allow resumption; HTTP 403/429 stops
+collection without repeated access attempts. Each source log retains query,
+publication window, fetch time, response hash, item count and cap/failure status.
+RSS links do not establish permission to retain full article text.
+
+Download each batch's HTML forms for local review and export progress before closing.
+Validate paired exports with `scripts/compare_focused_reviewers.py`, passing that
+batch directory as `--blank-packets`. Keep independent exports and adjudicate after
+measuring agreement. The original two-query snapshot and its commands below remain
+available for historical reproduction.
 
 ## Labeling rubric to calibrate
 

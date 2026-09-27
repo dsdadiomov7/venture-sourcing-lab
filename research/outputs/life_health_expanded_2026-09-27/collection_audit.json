@@ -1,0 +1,31 @@
+{
+  "unique_discovery_urls": 2488,
+  "normalized_headline_groups": 2453,
+  "repeated_headline_records": 35,
+  "provisional_round_groups": 2262,
+  "provisional_named_companies": 979,
+  "unresolved_company_records": 1266,
+  "scope_counts": {
+    "control": 541,
+    "focus": 1947
+  },
+  "eligibility_counts": {
+    "eligible": 630,
+    "review": 1796,
+    "excluded": 62
+  },
+  "focus_eligibility_counts": {
+    "review": 1757,
+    "eligible": 131,
+    "excluded": 59
+  },
+  "headline_financing_candidates": 898,
+  "focus_financing_candidates": 366,
+  "human_labels": 0,
+  "verified_company_rounds": 0,
+  "caveat": "Queries are convenience samples. Focus query membership is not verified sector fit. Company extraction and round groups require human resolution; unresolved headlines can still duplicate named companies. No count here establishes relevant companies or training examples.",
+  "queries": 72,
+  "failed_queries": 0,
+  "possibly_capped_queries": 8,
+  "raw_items": 3670
+}

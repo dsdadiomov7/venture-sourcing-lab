@@ -33,13 +33,13 @@ def eligibility(row, thesis, as_of):
     except ValueError: return {'status': 'review', 'reason': 'missing_or_invalid_date'}
     if published > end: return {'status': 'excluded', 'reason': 'future_announcement'}
     if published < start: return {'status': 'excluded', 'reason': 'outside_recent_window'}
+    if re.search(r'\b(debt|credit facility|loan|ipo|initial public offering|public offering|fund [ivx]+|fund closing)\b', row.get('title', ''), re.I):
+        return {'status': 'excluded', 'reason': 'ineligible_transaction'}
     funding_stage = stage(row.get('stage') or row.get('title'))
     if funding_stage == 'unknown': return {'status': 'review', 'reason': 'unknown_stage'}
     if funding_stage not in thesis['preferred_stages']: return {'status': 'excluded', 'reason': 'stage_later_than_series_b'}
     if row.get('kind') in ('sec_filing', 'pilot') or row.get('amendment'):
         return {'status': 'review', 'reason': 'not_a_confirmed_new_round_announcement'}
-    if re.search(r'\b(debt|credit facility|loan|public offering|fund [ivx]+|fund closing)\b', row.get('title', ''), re.I):
-        return {'status': 'excluded', 'reason': 'ineligible_transaction'}
     return {'status': 'eligible', 'reason': 'date_and_disclosed_stage_pass_subject_to_source_review'}
 
 def prepare(dataset, thesis, as_of, output):

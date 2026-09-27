@@ -4,11 +4,16 @@ The active scope is pre-seed through Series B, announced in the last 90 days by
 default. See [the focused study guide](docs/life_health_study.md) for the dataset,
 review forms, training/evaluation commands and remaining human work.
 
-The September 27 discovery snapshot has 199 source candidates. A blinded 48-record
-pilot is ready in `outputs/life_health_2026-09-27/reviewer_R1.html` and `reviewer_R2.html`.
+The expanded September 27 snapshot contains **2,488 discovery URLs**, including
+898 headlines with a financing signal. These are unverified sources, not that many
+relevant companies. [Six new review batches](outputs/life_health_expanded_2026-09-27/README.md)
+contain **278 additional candidates** (218 insurance-query candidates, 60 controls),
+with a 22-candidate shortfall against the 300-review target. The original 48-record
+calibration pilot is preserved. Unknown stages and company aliases require review.
+
 TF-IDF/logistic regression code and embedding/LLM comparison adapters are implemented.
-They have **not** been evaluated on human-labeled real data. The current model report
-is intentionally blocked pending verified texts, adjudicated labels and a frozen split.
+They have **not** been evaluated on human-labeled real data. Training requires verified
+original text, adjudicated human labels and a frozen company-separated split.
 
 ## Historical implementation and generalized pilot
 
