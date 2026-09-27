@@ -41,7 +41,10 @@ export function searchCompanies(f: SearchFilters): SearchCompany[] {
     const founders = c.profile?.founders.map(p => `${p.name} ${p.bio}`).join(" ") ?? "";
     const investors = c.profile?.investors.map(i => i.name).join(" ") ?? "";
     const text = `${c.company} ${c.sector} ${SECTOR_ALIASES[c.sector] ?? ""} ${c.stage} ${c.summary} ${founders} ${investors}`;
-    if (!contains(text, f.query)) return false;
+    // Theme discovery uses business descriptions, not company or people names.
+    // Retain descriptions from earlier announcements when the latest is a round update.
+    const capabilityText = `${c.sector} ${SECTOR_ALIASES[c.sector] ?? ""} ${c.profile?.description ?? ""} ${pilot.records.filter(record => record.company === c.company).map(record => record.summary).join(" ")}`;
+    if (!contains(capabilityText, f.query)) return false;
     if (f.sectors.length && !f.sectors.includes(c.sector)) return false;
     if (f.stages.length && !f.stages.includes(c.stage)) return false;
     if ((f.after && c.date < f.after) || (f.before && c.date > f.before)) return false;

@@ -5,7 +5,9 @@ Venture Sourcing Lab is a thesis-led deal-sourcing and ranking platform develope
 ## Product direction
 
 The primary task is finding companies with recent funding announcements and emerging
-businesses. Keep keyword search and advanced filters together on one page, with all
+businesses. The main search is for themes, problem areas, and capabilities, not
+specific company or person names. Match it against business descriptions and sectors.
+Keep theme search and advanced filters together on one page, with all
 filters visible; do not use a dropdown, collapsible panel, or separate advanced-search
 page. The opening page must not list companies before a search is submitted. Keep
 the investment-thesis text box and document upload directly on this main page. Put funding dates and source coverage first. A recently announced round does not
@@ -16,7 +18,7 @@ The current dataset remains a 2025 historical pilot, not a current funding feed.
 
 The web application lets a user:
 
-- immediately search 48 pilot companies by company, sector, keywords, founder, or investor;
+- discover companies across the 48-company pilot by theme or capability, using business descriptions and sectors;
 - use always-visible filters for sectors, stages, USD round size, announcement dates, founders, investors, exclusions, and profile coverage;
 - choose last-7/30/90-day date presets or a Seed / Series A stage preset;
 - sort by announcement date or company name and select a result limit;
@@ -30,7 +32,8 @@ The web application lets a user:
 The intake has durable storage. `/companies` now provides three initial sourced
 company profiles with founder biographies, named investors, official firm links,
 funding context and source dates. These are research profiles, not personalized
-ranked results. Search uses deterministic keyword matching over the 2025 announcement
+ranked results. Theme search uses deterministic keyword matching over business descriptions
+and sectors in the 2025 announcement
 pilot, with current founder/investor enrichment available for only three companies.
 Round updates are deduplicated, and amount filters exclude incomparable or missing
 amounts. This browser search is separate from the historical model evaluation.
