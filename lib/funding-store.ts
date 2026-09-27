@@ -7,6 +7,18 @@ export async function saveSignal(source: string, record: SearchCompany, at: stri
     ON CONFLICT(id) DO NOTHING`).bind(record.id, source, record.companyKey ?? record.company, record.date, JSON.stringify(record), at).run();
 }
 export async function hasSignal(id: string) { return !!await fundingDb().prepare("SELECT id FROM funding_signals WHERE id=?").bind(id).first(); }
+export async function knownSignals(ids: string[]) {
+  if (!ids.length) return new Set<string>();
+  const rows = await fundingDb().prepare(`SELECT id FROM funding_signals WHERE id IN (${ids.map(() => "?").join(",")})`).bind(...ids).all<{ id: string }>();
+  return new Set(rows.results.map(r => r.id));
+}
+export async function saveSignals(source: string, records: SearchCompany[], at: string) {
+  if (!records.length) return 0;
+  const db = fundingDb();
+  const results = await db.batch(records.map(record => db.prepare(`INSERT INTO funding_signals (id,source,company_key,event_date,payload,collected_at) VALUES (?,?,?,?,?,?) ON CONFLICT(id) DO NOTHING`)
+    .bind(record.id, source, record.companyKey ?? record.company, record.date, JSON.stringify(record), at)));
+  return results.reduce((n, result) => n + result.meta.changes, 0);
+}
 export async function fundingSnapshot() {
   const db = fundingDb();
   const [rows, sources, count] = await Promise.all([

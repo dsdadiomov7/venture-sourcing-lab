@@ -1,7 +1,7 @@
 import { env } from "cloudflare:workers";
 import { companies } from "./company-search";
 import { canonicalUrl, filingItems, newsItems, parseAnnouncement, parseFiling } from "./funding-parser";
-import { fundingDb, hasSignal, saveSignal } from "./funding-store";
+import { fundingDb, hasSignal, knownSignals, saveSignal, saveSignals } from "./funding-store";
 
 export const NEWS_FEED = "https://www.prnewswire.com/rss/news-releases-list.rss";
 export const SEC_FEED = "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=D&count=100&output=atom";
@@ -12,7 +12,7 @@ async function download(url: string, sec = false): Promise<string> {
   if (!(sec ? ["www.sec.gov"] : ["www.prnewswire.com", "www.globenewswire.com"]).includes(host)) throw new Error("Source host is not allowed");
   const parsed = new URL(url);
   if (parsed.protocol !== "https:" || parsed.hostname !== host || parsed.username || parsed.password) throw new Error("Source host is not allowed");
-  const response = await fetch(url, { redirect: "error", headers: { "User-Agent": sec ? env.SEC_USER_AGENT ?? "VentureSourcingLab/1.0 https://github.com/dsdadiomov7/venture-sourcing-lab" : "VentureSourcingLab/1.0", Accept: "application/xml,text/xml,text/html" }, signal: AbortSignal.timeout(20000) });
+  const response = await fetch(url, { redirect: "manual", headers: { "User-Agent": sec ? env.SEC_USER_AGENT ?? "VentureSourcingLab/1.0 https://github.com/dsdadiomov7/venture-sourcing-lab" : "VentureSourcingLab/1.0", Accept: "application/xml,text/xml,text/html" }, signal: AbortSignal.timeout(20000) });
   if (!response.ok) throw new Error(`Source returned HTTP ${response.status}`);
   if (Number(response.headers.get("content-length") ?? 0) > 2_000_000) throw new Error("Source exceeded size limit");
   const reader = response.body?.getReader(); if (!reader) throw new Error("Empty source response");
@@ -36,9 +36,13 @@ async function collectNews(at: string, source = "prnewswire") {
 async function collectSec(at: string) {
   const entries = filingItems(await download(SEC_FEED, true)); let saved = 0; let attempted = 0;
   const warnings: string[] = [];
+  const known = await knownSignals(entries.map(item => `sec:${item.accession}`));
+  const pending: Array<NonNullable<ReturnType<typeof parseFiling>>> = [];
+  const excluded: Array<NonNullable<ReturnType<typeof parseFiling>>> = [];
+  async function flush() { saved += await saveSignals("sec", pending, at); pending.length = 0; await saveSignals("sec-excluded", excluded, at); excluded.length = 0; }
   // Bounded window, explicit coverage. Fail closed on rate limits; no retry or alternate-host bypass.
   for (const item of entries) {
-    if (item.date > at.slice(0, 10) || await hasSignal(`sec:${item.accession}`)) continue;
+    if (item.date > at.slice(0, 10) || known.has(`sec:${item.accession}`)) continue;
     if (attempted >= 100) break;
     attempted++;
     try {
@@ -49,18 +53,21 @@ async function collectSec(at: string) {
       if (!document) throw new Error("Form D XML document not found");
       await pause(550);
       const record = parseFiling(await download(canonicalUrl(document.href, "www.sec.gov"), true), item);
-      if (record) { const result = await saveSignal("sec", record, at); saved += result.meta.changes; }
+      if (record) pending.push(record);
       else {
         // Remember exclusions so funds/debt-only filings do not consume every refresh window.
-        await saveSignal("sec-excluded", { id: `sec:${item.accession}`, company: item.company, companyKey: `excluded:${item.accession}`, date: item.date, stage: "Unspecified", sector: "Excluded", summary: "Excluded pooled fund or debt-only offering", amount_millions: null, currency: null, amount_basis: "undisclosed", source_url: item.url, kind: "sec_filing", amendment: true }, at);
+        excluded.push({ id: `sec:${item.accession}`, company: item.company, companyKey: `excluded:${item.accession}`, date: item.date, stage: "Unspecified", sector: "Excluded", summary: "Excluded pooled fund or debt-only offering", amount_millions: null, currency: null, amount_basis: "undisclosed", source_url: item.url, kind: "sec_filing", amendment: true });
       }
+      known.add(`sec:${item.accession}`);
+      if (pending.length + excluded.length >= 10) await flush();
     } catch (error) {
       const message = error instanceof Error ? error.message : "Source processing failed";
       warnings.push(`${item.accession}: ${message}`);
       if (/HTTP (403|429)|timeout|aborted/i.test(message)) break;
     }
   }
-  const remaining = (await Promise.all(entries.map(item => hasSignal(`sec:${item.accession}`)))).filter(done => !done).length;
+  await flush();
+  const remaining = entries.filter(item => !known.has(`sec:${item.accession}`)).length;
   if (remaining) warnings.push(`${remaining} recent filings remain unprocessed in the bounded 100-filing source window.`);
   return { seen: entries.length, saved, warning: warnings.length ? warnings.slice(0, 4).join(" ") : null };
 }
@@ -73,7 +80,7 @@ export async function refreshFunding() {
   const results: Array<{ source: string; seen: number; saved: number; warning: string | null }> = [];
   try {
     // Explicit runtime bootstrap, separate from schema migrations. Never mix pilot with current coverage.
-    for (const company of companies) await saveSignal("pilot", { ...company, kind: "pilot", companyKey: `pilot:${company.company}` }, at);
+    if (!await hasSignal(companies[0].id)) await saveSignals("pilot", companies.map(company => ({ ...company, kind: "pilot", companyKey: `pilot:${company.company}` })), at);
     for (const [source, collect] of [["prnewswire", collectNews], ["globenewswire", (at: string) => collectNews(at, "globenewswire")], ["sec", collectSec]] as const) {
       await db.prepare("INSERT INTO funding_sources (id,last_attempt) VALUES (?,?) ON CONFLICT(id) DO UPDATE SET last_attempt=excluded.last_attempt").bind(source, at).run();
       try {
