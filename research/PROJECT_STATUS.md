@@ -1,3 +1,28 @@
+# Current milestone — Life and health insurance ranking
+
+Updated September 27, 2026. David confirmed recently raised, pre-seed through
+Series B companies in life and health insurance. The initial recency window is
+configurable at 90 days, with global coverage. Scope is confirmed; scoring anchors
+still require independent calibration.
+
+Implemented a separate focused thesis, stage/date gates, original-text and human-label
+validation, company-group split guards, keyword and TF-IDF/logistic-regression
+comparison, local embedding integration, provenance-checked LLM prediction import,
+and shared held-out classification/ranking metrics. The website's live ranking has
+not been replaced by an unvalidated model.
+
+Collected 199 RSS discovery records, including broad controls. 113 pass provisional
+stage/date gates and 86 need review; these counts do not imply insurance relevance
+or unique verified companies. Prepared two blinded 48-record review forms. No original
+full text or human ground truth has been added, and no real model scores have been
+reported. See `docs/life_health_study.md` and the blocked readiness report.
+
+The prior generalized thesis is preserved, with thesis/protocol snapshots in
+`config/archive/`. Historical pilot outputs retain their original rubric. The
+focused pilot is an additional calibration sample and is excluded from final test.
+
+---
+
 # Project Status — Company Profile Extension
 
 Updated: September 25, 2026.

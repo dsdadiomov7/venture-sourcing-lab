@@ -1,29 +1,72 @@
 {
-  "version": "0.2-draft",
-  "status": "awaiting_thesis_and_rubric_approval",
+  "version": "0.3-draft",
+  "status": "scope_confirmed_rubric_pending",
   "research_question": "Can NLP and machine-learning methods identify and rank strategically relevant venture opportunities more accurately than keyword monitoring?",
-  "thesis_file": "config/investment_thesis.json",
-  "thesis_version": "0.1-draft",
+  "thesis_file": "config/life_health_thesis.json",
+  "thesis_version": "life-health-0.3",
   "geography_role": "filter_only_for_pilot",
-  "corpus_target_announcements": [500, 1000],
+  "corpus_target_announcements": [
+    500,
+    1000
+  ],
   "labeled_target_company_rounds": 300,
   "pilot_target_announcements": 50,
   "pilot_purpose": "Rubric calibration and schema testing; exclude pilot company groups from final held-out testing",
   "pilot_double_label_fraction": 1.0,
   "held_out_test_double_label_fraction": 1.0,
   "train_validation_minimum_double_label_fraction": 0.25,
-  "agreement": {"metrics": ["percent_agreement", "linear_weighted_cohens_kappa"], "computed_before_adjudication": true},
+  "agreement": {
+    "metrics": [
+      "percent_agreement",
+      "linear_weighted_cohens_kappa"
+    ],
+    "computed_before_adjudication": true
+  },
   "split_unit": "company_group_including_all_rounds_and_articles",
   "split_strategy": "Prefer earlier training and later testing with no company overlap; exact dates and sizes set after coverage review and before final evaluation",
   "primary_classification_metric": "macro_f1",
-  "ranking_cutoffs": [10, 20],
-  "ranking_metrics": ["precision_at_k", "recall_at_k", "ndcg_at_k"],
+  "ranking_cutoffs": [
+    10,
+    20
+  ],
+  "ranking_metrics": [
+    "precision_at_k",
+    "recall_at_k",
+    "ndcg_at_k"
+  ],
   "binary_relevant_class": "high",
-  "ordinal_gains": {"low": 0, "medium": 1, "high": 2},
+  "ordinal_gains": {
+    "low": 0,
+    "medium": 1,
+    "high": 2
+  },
   "dcg_gain_transform": "2**gain - 1",
-  "models": ["keyword_rules", "tfidf_logistic_regression", "semantic_embeddings", "llm_assisted"],
+  "models": [
+    "keyword_rules",
+    "tfidf_logistic_regression",
+    "semantic_embeddings",
+    "llm_assisted"
+  ],
   "full_text_permission_required": true,
   "assistant_summaries_allowed_as_model_inputs": false,
   "human_label_required": true,
-  "decisions_pending": ["David approves generalized thesis", "David approves scoring anchors after pilot", "Identify independent second reviewer", "Source-specific permission and retention review for original texts", "Freeze full-corpus sampling frame and train/validation/test manifest"]
+  "decisions_pending": [
+    "David approves scoring anchors after pilot",
+    "Identify independent second reviewer",
+    "Source-specific permission and retention review for original texts",
+    "Freeze full-corpus sampling frame and train/validation/test manifest"
+  ],
+  "eligibility": {
+    "stages": [
+      "pre-seed",
+      "seed",
+      "series a",
+      "series b"
+    ],
+    "recency_days": 90,
+    "date_basis": "announcement publication, not verified funding close",
+    "unknown_stage": "separate review queue",
+    "geography": "global"
+  },
+  "sampling_notes": "Include unrelated and adjacent early-stage announcements as relevance controls. Discovery feeds are convenience samples, not a population sampling frame."
 }

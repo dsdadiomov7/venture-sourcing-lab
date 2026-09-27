@@ -1,0 +1,1001 @@
+{
+  "dataset_sha256": "4adf7488c086d7422f977055026e0f1b4dbece65e8bc75651ef3a1f307d13f7b",
+  "frozen_at": null,
+  "assignments": [
+    {
+      "id": "rss:363086fa6ffcd89fd3616dac",
+      "company_group": "digital insurer honeycomb",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:6ac597ae9eea162bd58e7203",
+      "company_group": "insurtech luzern risk",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:207050c301f913cb3cacf8a6",
+      "company_group": "insurtech coverwatch",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:25fd43f0a527e50a996449ce",
+      "company_group": "columbus insurtech",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:61af9f59d4a3108632d24b04",
+      "company_group": "insurtech coverwatch",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:c80e65d299b35c3d94730bf6",
+      "company_group": "parametric insurtech inrisk labs",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:00ad630fa760457aff1539ea",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:0aabcbaf6ef6d3c74cca8b08",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:0c085313e821b871d2d98c0e",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:1a70ccb979d958a356829dc8",
+      "company_group": "tn govt",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:1ae658f2df91c236f2af39b0",
+      "company_group": "web poll should california",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:1e9c8d4e654e98a1a6a5abc0",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:1f00ea6b519e87f2d80462a1",
+      "company_group": "tag ashia",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:21031f618a29fe7093aaad6f",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:30bf9fcaea1504a84486711d",
+      "company_group": "sanlam",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:3497be8a622bccdba8ec73d3",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:60ca9788d53f69a08f17bc88",
+      "company_group": "ttd",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:68a380d5fe2325665303dbd3",
+      "company_group": "ag davenport -leads demand to reverse trump administration plan that",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:73e027d12a148a31b50bc741",
+      "company_group": "ashia",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:7e959a664c5f923601aa6616",
+      "company_group": "starbucks",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:8bb0eeb26daad152fd6d41b1",
+      "company_group": "pencom",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:8c22d6ac1811f96655771e72",
+      "company_group": null,
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:8fca64e78c5e2fae608e55f8",
+      "company_group": null,
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:b39cd1ffce473dad9ff7ee2c",
+      "company_group": "tamil nadu",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:cb42ab59ac1b0ea555c0d46b",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:d1d6bc16de6aa4abb0c0c388",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:d25d39d02b96fb6193f6db03",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:d38dd1fa7e263a8e3bb6793e",
+      "company_group": "german health insurance overhaul scraps homeopathy",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:d45a828bff8c43be60ac71bc",
+      "company_group": "nj banking department",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:e8b4c4abbb59baf9c124dfd4",
+      "company_group": "nara health",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:f2169de088b7e9bf81ddd33c",
+      "company_group": "ai-driven medical coding",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:fa7befb142fea84d59f5e561",
+      "company_group": "tamil nadu cm vijay",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:fb374a0f2549b1afa0f0e6ce",
+      "company_group": "orange county teachers union says proposed health insurance changes could outweigh pay",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:558eb8473da723d0fdfecbe2",
+      "company_group": "onos health",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:1a82716cfb5b76a2892ae65a",
+      "company_group": "amazon",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:2b1212b42be59b722cd5b73d",
+      "company_group": "kita",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:5c0759ab66ae0648f2a561aa",
+      "company_group": "amerant",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:a62de38f4e52fa2218bf513f",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:c9b11eef4140df78fb54b386",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:d47ad379ee3ab423d055cb48",
+      "company_group": "beagle labs",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:f13aa6c2ebe2ae85202419f2",
+      "company_group": "artificial intelligence underwriting",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:126e37495213de6118704533",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:1ff57592d7ad375a10b9486e",
+      "company_group": "ai insurtech startup neuralkart",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:21ee2efacd5d76b8910a3d9c",
+      "company_group": "bahraini insurtech soor",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:2611e29d57bb11f2833a7669",
+      "company_group": null,
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:45dcf4739d848d60e8541c13",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:4a61c28391ce699d50a71df2",
+      "company_group": null,
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:587aee2fc032e79da1306f48",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:5e0ea63dfdac6f047a59170a",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:663b68f79972994324ae6d89",
+      "company_group": null,
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:6f65ed7de2d7bb6d79210cce",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:7825182e5a1d1635b90632b3",
+      "company_group": "insurtech klaimee",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:7c8518225b1ada089e39f0e4",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:81cf8ca58519fb0aecca68ab",
+      "company_group": null,
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:86ce3ab3eb4e6e5c612fbbe2",
+      "company_group": "insurtech cover genius hits 19bn valuation following 100m capital",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:8c1b1c5cbcceb12ab97acfe5",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:8fb74acaf2f132b03889c789",
+      "company_group": null,
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:93003c9c9c8e09911ba56edc",
+      "company_group": null,
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:976a99ff2c3be3bc2fe266a2",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:a1cc70365965b4426418a964",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:a60b4e3efa69bb4be2e1a225",
+      "company_group": "axle",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:a984db212475f8d2d6f139dc",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:acdb483815cb3514454b9b84",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:bd7d860e06b24da54a4aaa03",
+      "company_group": "ahmedabad-based insurtech startup inrisk labs",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:c04b848fcee1d761ea254481",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:d0061b6501a3310c085a6e3b",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:d1594bad46ace8ee03b4da58",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:e841861d54764edf30ff924b",
+      "company_group": "ai-insurtech neuralkart",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:f9baa0886972f064ffeca15d",
+      "company_group": "insurtech investment hit highest quarterly total since 2022 with 244 billion",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:ff1cc545e0201f5dc0f30e1c",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:02d6328c7555c82bcf0a62ce",
+      "company_group": "pave finance",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:03d304a60528ab2ddb8c54d2",
+      "company_group": "beagle labs",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:05826149257bd3ac273bdad2",
+      "company_group": "neuralkart",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:06468cd092634748a62dd71f",
+      "company_group": "inrisk labs",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:06670393fad4b63b9d1d5f18",
+      "company_group": "typewriter",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:06e9e5585c3ef0f66a8e7c8b",
+      "company_group": "keewano",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:07843b1d7b7ab303d5d09ac1",
+      "company_group": "avatar robotics",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:07f0ec3e49351ba8eabfd682",
+      "company_group": "mexicos primero",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:07f3b7e410e21644e3bd9774",
+      "company_group": "ryft",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:0bdd0e35942a6a10a9bf1408",
+      "company_group": "legio",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:13f44920bb9c56e3435bde53",
+      "company_group": null,
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:2142dff0a1cbb43fe55770cf",
+      "company_group": "medici brands",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:21f4993e6c2643109388617c",
+      "company_group": "exclusive clearjet",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:22c73b1ffce71b2ed8bcf878",
+      "company_group": "peripheral",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:23d185a77eb4b7d3be157b64",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:28af4b87c2dfedda98b8fc16",
+      "company_group": "inside the ad pipeline infinimmune",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:293b9f1ef8a0b41888a58ff7",
+      "company_group": "magnar",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:296e349b673efea87df8dcdd",
+      "company_group": "infini",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:2b16e7d92f72f56ff9554637",
+      "company_group": "flexell space",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:2bcb84b7178cecb8fd3e422f",
+      "company_group": "legaltech rundown aavalynx",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:2be9f2be1df7de0af49667b2",
+      "company_group": "faro",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:2cef51260f12d8a91e47a933",
+      "company_group": "veridion",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:30a15fbdc7bc40eb9a646a48",
+      "company_group": "buywander",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:33569c514ef4abe9023de149",
+      "company_group": "axle",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:339fbe7356512e8d1795d7b6",
+      "company_group": "aiuc",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:34558065528b0d14df2589c8",
+      "company_group": "inrisk labs",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:396e46adea3fe0bd15d6da2e",
+      "company_group": "sitevue ai",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:3c6910f0cc177e6bfde5bc38",
+      "company_group": "teal health",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:3cf894f0b3954630e835935b",
+      "company_group": "norbert health",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:3d01370d0eefb60969a99fc5",
+      "company_group": "multiplier",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:3dacf9554feff4cd43074d83",
+      "company_group": "five months old",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:4173f6498e4ca1cfa940435f",
+      "company_group": "space epoch",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:41f06a2f7d452f8552c0978b",
+      "company_group": "veridion",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:44810e94ca16d11ba1e4474d",
+      "company_group": "avatar robotics",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:4709c593dc0ea3078f156fa6",
+      "company_group": "emilia ai",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:4c67569b1425e8a4f7367002",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:4ea7aecf30a485b17e4927b5",
+      "company_group": "philcare",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:4f1a897b6a4960386d9a0757",
+      "company_group": "us ai infrastructure groq",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:4f667df04d23588f2ff477c8",
+      "company_group": "klaimee",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:50c158493dda044776869c7f",
+      "company_group": "cover genius",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:5120b5c703b3b6b821aeb196",
+      "company_group": "omilia",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:51c8228ce9bc837d20276448",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:5237e85fbf7dd0e29e612c4b",
+      "company_group": "sena health",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:54f1c6caad5ba1b8f44d44d4",
+      "company_group": "neuralkart",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:573000d57ceeb1115f5a9b6b",
+      "company_group": "exclusive evvy",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:57c84d55f067b3dfcc44f555",
+      "company_group": "soctera",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:580f6db4d11dd72f92037a3d",
+      "company_group": "quintessent",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:5928ec4b8d74edda94f5c3ed",
+      "company_group": "alfred",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:5a152d5e6ef8111266c21244",
+      "company_group": "sheffields siguru",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:5af40251ab467cdd4d8319af",
+      "company_group": "colibritd",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:5fa11eceadfc5fc84f68c633",
+      "company_group": "geng clinches lck repeat in south korea",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:5fe718ac1ea7e089b622b5f8",
+      "company_group": "euclyd",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:630263117b2d697ead39008b",
+      "company_group": "offa",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:63a1ea86c9ed4768745ad97e",
+      "company_group": "higgsfield",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:63a256f9a0d469ee4502f0b8",
+      "company_group": "stack health",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:67dd1918f32974f2fe409554",
+      "company_group": "goai",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:6bb6e0d0c6e6618c4ca7a620",
+      "company_group": "risk ledger",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:6d9fb2915fb0147478410e14",
+      "company_group": "infinimmune",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:707b0553c685f5dbf2827185",
+      "company_group": "finnish creoir",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:73293f74c036694ba576bfd0",
+      "company_group": "neuralkart",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:74402562fa06c2970e1f77d2",
+      "company_group": "clarendon magistrate shortage",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:76c27c18bc65b6b54b89ec4f",
+      "company_group": "sonic fire tech",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:781ca709fe8ee9857bebb0d0",
+      "company_group": "luzern risk",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:7b8b4fa22b85cc0144c5a6e7",
+      "company_group": "cancer mrd testing startup pairidex",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:7cb1baba74b38346a96934f7",
+      "company_group": "freehand",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:7dfcc08c668aa3268629e114",
+      "company_group": "agrifood signals eatable adventures launches accelerator",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:827087d206175d3315af36b7",
+      "company_group": "highstock",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:84e2d9db8179818a084ed418",
+      "company_group": "exclusive epsilon health",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:860b7dbd873974d446b4f10e",
+      "company_group": "scholar education",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:8792012416f0a4c461d4f4cb",
+      "company_group": "canadian retail tech thri5",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:890e67beeee5d93619b24a58",
+      "company_group": "american growth insurance",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:8a1f5515cde0c8aee5914b14",
+      "company_group": "upstream biotechnology",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:8abbe62c9cfa9ee4d86d7bc2",
+      "company_group": null,
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:8b8af3e9ddbf60521791cb93",
+      "company_group": "primero",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:8cdbd4ad7ceccea35c47fcf6",
+      "company_group": "crux analytics",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:8e87ee9aa16dcc9a910cafc3",
+      "company_group": "claryx",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:8f7c91d476499719648afac6",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:90717ebe028d0bf5c19d5bcf",
+      "company_group": "growth mode 3 biotechs that are staffing up after series b",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:90e6bfb65fbd1db7a547de0f",
+      "company_group": "rainmaker",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:9600a2554b2949b78cf97771",
+      "company_group": "aqua medical",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:982f8925046a249d40bf3881",
+      "company_group": "s-transistors",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:990b4a25b548f7379588253e",
+      "company_group": "nuclear startup bluecore energy",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:9b1b121f6f77927aa2d6959e",
+      "company_group": "rune launches solar-sited modular compute system",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:9b6595a00d16f1f7792afdfd",
+      "company_group": "graph ai",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:a0961ad61654b26c70f7f446",
+      "company_group": "bull",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:a132773bd40d44260e34cbbd",
+      "company_group": "yuno",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:a215c010931a20ca45838a3f",
+      "company_group": "bluecore energy",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:a62b5fa2ec8f4624d7c1d385",
+      "company_group": "velaura ai",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:a6c3f7964a1527c57152ffd1",
+      "company_group": "regent craft",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:a913fe7d9887489d30dcc5dc",
+      "company_group": "soundhealth",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:a9381d0e0495dc8e5634e5f7",
+      "company_group": "blazetech",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:ac93131515668310a2c43938",
+      "company_group": "indias inspecity",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:ad14e493c71b0a892846edd7",
+      "company_group": "mobile movement assessment startup pmotion",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:ad3235482440639503dc6e5a",
+      "company_group": "sitevue ai",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:ae078293234abf3781c4fb5a",
+      "company_group": "trebellar",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:b39c03f5f3039ffc1722edb5",
+      "company_group": "silicon data",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:b61252dcd746a26d741928b7",
+      "company_group": "rising tide",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:b6c19189119159cdc0634c83",
+      "company_group": "higgsfield",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:be1895f14031343c20a83097",
+      "company_group": "pine walk adds centralized oversight as soft market",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:bf26d976a8b8ae14acf8adfa",
+      "company_group": "thatch",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:c081d14cb7905a971c530d2f",
+      "company_group": "cloverleaf bio",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:c1b0bb56957dec97c2a782a6",
+      "company_group": "grounded",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:c2cf31d9fe121be332c50b41",
+      "company_group": "soor",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:c3bcbf02ef2fceac1a0facd0",
+      "company_group": "polaris electro-optics",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:c9691428d1fa6ac349cd3413",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:cbbd6521ee9003cad8b11f39",
+      "company_group": "arey",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:cbcb6b486529b8933aa78a75",
+      "company_group": "fortaegis technologies",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:cc696a4a53d49119c1b8487d",
+      "company_group": "jean-paul rudd us insurance ruling",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:cd15c42387f3bd29f5197ae3",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:cd448182ddfca98e6f8eb670",
+      "company_group": "instinct ai assistant",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:d37f8e55ca3867a969dd92af",
+      "company_group": "house of student",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:d422fc979ef7f267e6bf0cbb",
+      "company_group": "nunchux ai",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:d5a08923a79c3fdc07e84cee",
+      "company_group": "yardstik",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:d6df20ff3135ae62ab419247",
+      "company_group": "policystreet",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:d95deef42e5af32dc7a383d2",
+      "company_group": "european multi-day energy storage startup ore energy",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:e4081d85fb23bbd536212221",
+      "company_group": "cover genius",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:e44977b640c7d25236257242",
+      "company_group": "nix biosensors",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:e76a93b633488b0bb3ccd544",
+      "company_group": "dash dog food",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:e9085700bd50938b11c8f92f",
+      "company_group": "physical ai startup xirang kaiwu",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:e9e285d4ad54ffb4b66df910",
+      "company_group": null,
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:eaa50a301457f99e35442172",
+      "company_group": "sitevue ai",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:ef6df12b80ff869b95bb6b47",
+      "company_group": null,
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:f1d2a5fe5ae275a4e8306252",
+      "company_group": "topdog",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:f32310eddbd007fd74032245",
+      "company_group": "globe life q2 2026 earnings call globe life",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:f359df5f3aa200cd30201411",
+      "company_group": "standard metrics",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:f716e59a4b0e795a82de7aa2",
+      "company_group": "insuretech startup inrisk labs",
+      "partition": "pilot"
+    },
+    {
+      "id": "rss:f9c3057d362296dfb7f58543",
+      "company_group": "biochar industrial group",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:fbf9c5e924bd41c6be111577",
+      "company_group": "homebuilding ai startup digs",
+      "partition": "unassigned"
+    },
+    {
+      "id": "rss:ff4c16d39e6ffdd8b602bf8e",
+      "company_group": "bird&be",
+      "partition": "pilot"
+    }
+  ]
+}

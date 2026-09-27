@@ -1,0 +1,31 @@
+{
+  "name": "Early-stage life and health insurance",
+  "version": "life-health-0.3",
+  "scope_confirmed_by_user": "2026-09-27",
+  "rubric_status": "draft_pending_independent_calibration",
+  "description": "Companies that recently announced pre-seed, seed, Series A or Series B financing and provide technology or technology-enabled services for life or health insurance. Relevant capabilities include underwriting, claims, distribution, policy administration, fraud, insurer data infrastructure, benefits navigation and administration, disability and return-to-work. General healthcare or enterprise AI needs a supported insurer, health-plan, benefits or insurance-distribution use case.",
+  "recency_days": 90,
+  "recency_basis": "announcement_publication_date_not_verified_close_date",
+  "geography": "global",
+  "preferred_stages": ["pre-seed", "seed", "series a", "series b"],
+  "stage_fit_weight": 0,
+  "unknown_stage_policy": "review_not_eligible",
+  "positive_keywords": {
+    "life insurance": 5, "health insurance": 5, "health plan": 4,
+    "insurance carrier": 4, "insurer": 4, "payer": 3,
+    "insurance distribution": 4, "insurance broker": 4,
+    "benefits navigation": 4, "benefits administration": 4,
+    "disability insurance": 5, "return to work": 3,
+    "leave management": 3, "employee benefits": 3,
+    "underwriting": 3, "claims automation": 3, "policy administration": 3,
+    "insurance fraud": 3, "insurtech": 2
+  },
+  "negative_keywords": {
+    "consumer gaming": -5, "cryptocurrency exchange": -5,
+    "auto insurance": -3, "property insurance": -3, "home insurance": -3,
+    "drug discovery": -3
+  },
+  "high_threshold": 7,
+  "medium_threshold": 3,
+  "semantic_query": "Technology for life insurers and health insurers: risk assessment and underwriting, claims processing, fraud detection, policy administration, broker and agent distribution, health-plan and payer operations, benefits administration and navigation, disability insurance, absence management and return to work. Evidence of an insurance-related customer or workflow is essential; general healthcare, clinical care, generic AI and property/casualty-only insurance are not sufficient."
+}

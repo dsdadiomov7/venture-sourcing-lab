@@ -1,0 +1,17 @@
+{
+  "thesis_version": "life-health-0.3",
+  "thesis_sha256": "3cbcb0ae2ba4bd8235409c1cb5dcb9a68b7f5cf43abaa4f5cd4fc5604b9af2cd",
+  "dataset_sha256": "4adf7488c086d7422f977055026e0f1b4dbece65e8bc75651ef3a1f307d13f7b",
+  "manifest_sha256": "2c9209778dca47f8919a7fe49e7907cb58bc9469b87bf6bbaf0346439b1e0e67",
+  "labels_sha256": "e29521e867ecf3cfc45e02761d056628cdc28fce311cb268fa3cdaf028bf0c73",
+  "versions": {
+    "python": "3.12.14",
+    "scikit_learn": "1.8.0"
+  },
+  "status": "blocked",
+  "models": {},
+  "factual_accuracy": null,
+  "human_review_time": null,
+  "note": "Factual accuracy and review time require separate human audits; a relevance score is not an investment recommendation.",
+  "blocker": "Freeze the company-level split manifest before evaluation"
+}

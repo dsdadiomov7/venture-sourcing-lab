@@ -1,3 +1,17 @@
+# Current study: early-stage life and health insurance
+
+The active scope is pre-seed through Series B, announced in the last 90 days by
+default. See [the focused study guide](docs/life_health_study.md) for the dataset,
+review forms, training/evaluation commands and remaining human work.
+
+The September 27 discovery snapshot has 199 source candidates. A blinded 48-record
+pilot is ready in `outputs/life_health_2026-09-27/reviewer_R1.html` and `reviewer_R2.html`.
+TF-IDF/logistic regression code and embedding/LLM comparison adapters are implemented.
+They have **not** been evaluated on human-labeled real data. The current model report
+is intentionally blocked pending verified texts, adjudicated labels and a frozen split.
+
+## Historical implementation and generalized pilot
+
 # Automated Venture Deal Sourcing and Ranking System
 
 This repository is the working implementation for David Dadiomov's Northeastern University asynchronous Master of Data Science project course.

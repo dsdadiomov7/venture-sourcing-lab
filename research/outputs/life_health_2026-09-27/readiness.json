@@ -1,0 +1,13 @@
+{
+  "as_of": "2026-09-27",
+  "thesis_version": "life-health-0.3",
+  "records": 199,
+  "eligible_stage_date_candidates": 113,
+  "review_queue": 86,
+  "excluded": 0,
+  "title_keyword_hits": 70,
+  "review_sample_records": 48,
+  "human_labels": 0,
+  "model_metrics": null,
+  "note": "Headline-only discovery, not a verified shortlist or model evaluation. Review original sources; collect permitted original text before training."
+}
