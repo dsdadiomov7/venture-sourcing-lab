@@ -99,10 +99,13 @@ export function dailyFilingItems(body: string, expectedDate: string): FilingItem
   if (!/Form Type\s+Company Name\s+CIK\s+Date Filed\s+File Name/i.test(body)) throw new Error("SEC did not return a daily form index");
   const found = new Map<string, FilingItem>();
   for (const line of body.split(/\r?\n/)) {
-    const m = line.match(/^(D(?:\/A)?)\s+(.+?)\s+(\d+)\s+(\d{4}-\d{2}-\d{2})\s+edgar\/data\/(\d+)\/(\d{10}-\d{2}-\d{6})\.txt\s*$/);
-    if (!m || m[4] !== expectedDate || Number(m[3]) !== Number(m[5])) continue;
+    if (!/^\s*D(?:\/A)?\s/.test(line)) continue;
+    const m = line.match(/^\s*(D(?:\/A)?)\s+(.+?)\s+(\d+)\s+(\d{4}-?\d{2}-?\d{2})\s+edgar\/data\/(\d+)\/(\d{10}-\d{2}-\d{6})\.txt\s*$/);
+    if (!m) throw new Error("Invalid Form D index row format; collection is incomplete");
+    const filedDate = m[4].replace(/^(\d{4})(\d{2})(\d{2})$/, "$1-$2-$3");
+    if (filedDate !== expectedDate || Number(m[3]) !== Number(m[5])) continue;
     const cik = String(Number(m[3])), accession = m[6], compact = accession.replace(/-/g, "");
-    found.set(accession, { accession, cik, company: clean(m[2]), date: m[4], amendment: m[1] === "D/A", url: `https://www.sec.gov/Archives/edgar/data/${cik}/${compact}/${accession}-index.htm` });
+    found.set(accession, { accession, cik, company: clean(m[2]), date: filedDate, amendment: m[1] === "D/A", url: `https://www.sec.gov/Archives/edgar/data/${cik}/${compact}/${accession}-index.htm` });
   }
   return [...found.values()];
 }

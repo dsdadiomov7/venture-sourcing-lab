@@ -49,6 +49,8 @@ D/A  Example Health, Inc.    123    2026-09-25    edgar/data/123/0000000123-26-0
 10-K Public Co               456    2026-09-25    edgar/data/456/0000000456-26-000001.txt
 D    Mismatched CIK           999    2026-09-25    edgar/data/123/0000000123-26-000003.txt`;
 assert.equal(p.dailyFilingItems(index, "2026-09-25").length, 2);
+assert.equal(p.dailyFilingItems(index.replaceAll("2026-09-25", "20260925"), "2026-09-25").length, 2, "Live SEC daily indexes use compact dates");
+assert.throws(() => p.dailyFilingItems(index + "\nD Example malformed-row", "2026-09-25"), /Invalid Form D index row/);
 assert.equal(p.dailyFilingItems(index, "2026-09-25")[1].amendment, true);
 assert.equal(p.dailyFilingItems(index, "2026-09-24").length, 0);
 assert.throws(() => p.dailyFilingItems("<html>Access denied</html>", "2026-09-25"));
