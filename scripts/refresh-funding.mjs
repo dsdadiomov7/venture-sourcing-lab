@@ -10,7 +10,7 @@ input.once("line", async line => {
   try {
     const { token, action, batchOnly } = JSON.parse(line);
     if (typeof token !== "string" || !token) throw new Error("Missing credential");
-    for (let batch = 0; batch < (action === "status" || batchOnly ? 1 : 6); batch++) {
+    for (let batch = 0; batch < (action === "status" || batchOnly ? 1 : (action === "sec" ? 6 : 7)); batch++) {
       const response = await fetch(origin + "/api/funding" + (action === "status" ? "" : "/refresh" + (batch || action === "sec" ? "?source=sec" : "")), {
         method: action === "status" ? "GET" : "POST", redirect: "error",
         headers: { "OAI-Sites-Authorization": `Bearer ${token}`, "X-Funding-Refresh-Token": token }, signal: AbortSignal.timeout(300000),

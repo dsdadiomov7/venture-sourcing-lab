@@ -43,8 +43,9 @@ export function CompanySearch() {
   async function refresh() {
     setRefreshing(true); setRefreshError("");
     try {
-      for (let batch = 0; batch < 6; batch++) {
+      for (let batch = 0; batch < 7; batch++) {
         const response = await fetch("/api/funding/refresh" + (batch ? "?source=sec" : ""), { method: "POST" });
+        if (!response.headers.get("content-type")?.includes("application/json")) throw new Error("Collection was interrupted. Saved records are preserved; try refreshing again shortly.");
         const result = await response.json() as { error?: string; continueSec?: boolean };
         if (!response.ok) throw new Error(result.error ?? (response.status === 409 ? "A refresh is already running." : "Refresh failed."));
         await loadData();

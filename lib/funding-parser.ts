@@ -78,9 +78,11 @@ function dollars(value: unknown) { const s = clean(value).replace(/,/g, ""); ret
 export function parseFiling(body: string, item: FilingItem): SearchCompany | null {
   const doc = xml(body).edgarSubmission; const issuer = doc?.primaryIssuer; const offer = doc?.offeringData;
   if (!issuer || !offer || !clean(issuer.entityName)) throw new Error("Incomplete Form D document");
-  if (clean(issuer.cik).replace(/^0+/, "") !== item.cik) throw new Error("SEC issuer mismatch");
   const industry = clean(offer.industryGroup?.industryGroupType);
+  // A multi-issuer fund can be indexed under a co-issuer CIK. It is excluded
+  // regardless of which issuer's index row supplied the accession.
   if (/pooled investment fund/i.test(industry) || clean(offer.typesOfSecuritiesOffered?.isPooledInvestmentFundType) === "true") return null;
+  if (clean(issuer.cik).replace(/^0+/, "") !== item.cik) throw new Error("SEC issuer mismatch");
   // Exclude debt-only offers; do not equate sold securities with an equity round.
   if (clean(offer.typesOfSecuritiesOffered?.isDebtType) === "true" && clean(offer.typesOfSecuritiesOffered?.isEquityType) !== "true") return null;
   const sold = dollars(offer.offeringSalesAmounts?.totalAmountSold);

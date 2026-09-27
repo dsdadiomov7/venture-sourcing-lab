@@ -31,6 +31,7 @@ assert.equal(sec.firstSaleDate, "2025-12-01");
 assert.equal(sec.date, "2026-09-25");
 assert.equal(p.parseFiling(doc, { ...filing, amendment: true }).amendment, true);
 assert.equal(p.parseFiling(doc.replace("Healthcare", "Pooled Investment Fund"), filing), null);
+assert.equal(p.parseFiling(doc.replace("Healthcare", "Pooled Investment Fund"), { ...filing, cik: "456" }), null, "A pooled fund indexed under a co-issuer must be excluded without stalling collection");
 assert.throws(() => p.parseFiling(doc, { ...filing, cik: "456" }));
 assert.equal(search.searchCompanies({ ...search.EMPTY_FILTERS, minAmount: "0" }, [sec]).length, 0);
 assert.equal(search.searchCompanies({ ...search.EMPTY_FILTERS, query: "patient navigation" }, [news, sec]).length, 1);

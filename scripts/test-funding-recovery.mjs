@@ -12,7 +12,7 @@ const issues = new Map(), saved = new Set(), requests = [];
 let refuse = false;
 const dependencies = {
   "cloudflare:workers": { env: { SEC_USER_AGENT: "RecoveryTest (contact@fixture.test)" } },
-  "./company-search": { companies: [] },
+  "./company-search": { companies: [{ id: "pilot" }] },
   "./funding-sources": { NEWS_SOURCES: [], SOURCE_NAMES: {} },
   "./funding-parser": {
     settledDates: () => ["2026-09-25"], dailyFilingItems: () => entries,
@@ -25,10 +25,12 @@ const dependencies = {
     return "fixture";
   } },
   "./funding-store": {
+    hasSignal: async () => true,
+    fundingDb: () => ({ prepare: () => ({ bind() { return this; }, first: async () => ({ id: "refresh-lock" }), run: async () => ({}) }) }),
     knownSignals: async () => saved,
     heldFilings: async () => [...issues].map(([id, value]) => ({ id, retry_after: value.retryAt })),
     saveIngestionIssue: async (item, message, _at, retryAt) => issues.set(`sec:${item.accession}`, { message, retryAt }),
-    clearIngestionIssue: async id => issues.delete(id),
+    clearIngestionIssues: async ids => ids.forEach(id => issues.delete(id)),
     saveSignals: async (_source, records) => { records.forEach(record => saved.add(record.id)); return records.length; },
   },
 };
@@ -50,4 +52,8 @@ assert.equal(requests.length, 2, "An access refusal stops SEC after the first do
 assert.equal(issues.size, 0, "Access refusals are source-level failures, not data review items");
 assert.equal(result.canContinue, false);
 assert.equal(result.pending, 3);
+requests.length = 0;
+result = await module.exports.refreshFunding();
+assert.equal(requests.length, 0, "The initial news request must not also run SEC downloads");
+assert.equal(result.continueSec, true, "News completion asks the client for a separate SEC batch");
 console.log("Recovery checks passed: bad-record isolation, cooldown, no repeated filing loop, and stop on refusal.");

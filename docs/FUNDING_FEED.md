@@ -4,7 +4,9 @@
 filters that returned dataset by theme, sector, stage and date. It never substitutes
 the historical pilot when the database fails. Results stay hidden until Search.
 
-`POST /api/funding/refresh` is restricted to the Site owner. Set `FUNDING_OWNER_EMAIL`
+`POST /api/funding/refresh` collects news; `?source=sec` processes a SEC batch.
+The client runs news first, then up to six separate SEC requests to avoid one long
+combined request. Refresh is restricted to the Site owner. Set `FUNDING_OWNER_EMAIL`
 as a Sites runtime secret and `SEC_USER_AGENT` to an identifying application contact.
 Interactive authentication uses the platform's trusted user headers. Scheduled
 requests also pass the private Site token in `X-Funding-Refresh-Token`, validated

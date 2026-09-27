@@ -2,7 +2,7 @@ import { env } from "cloudflare:workers";
 import { companies, type SearchCompany } from "./company-search";
 import { dailyFilingItems, newsItems, parseAnnouncement, parseFiling, settledDates, type FilingItem } from "./funding-parser";
 import { downloadSource, SourceError } from "./funding-http";
-import { fundingDb, hasSignal, knownSignals, saveSignals, heldFilings, saveIngestionIssue, clearIngestionIssue } from "./funding-store";
+import { fundingDb, hasSignal, knownSignals, saveSignals, heldFilings, saveIngestionIssue, clearIngestionIssues } from "./funding-store";
 
 import { NEWS_SOURCES, SOURCE_NAMES } from "./funding-sources";
 
@@ -46,7 +46,13 @@ export async function collectSec(at: string): Promise<Collection> {
   const todo = unique.filter(item => !known.has(`sec:${item.accession}`) && !heldIds.has(`sec:${item.accession}`));
   let saved = 0, completed = 0, retryAt: string | null = null;
   const pending: SearchCompany[] = [], excluded: SearchCompany[] = [];
-  async function flush() { saved += await saveSignals("sec", pending, at); pending.length = 0; await saveSignals("sec-excluded", excluded, at); excluded.length = 0; }
+  async function flush() {
+    const ids = [...pending, ...excluded].map(record => record.id);
+    saved += await saveSignals("sec", pending, at);
+    await saveSignals("sec-excluded", excluded, at);
+    await clearIngestionIssues(ids);
+    pending.length = 0; excluded.length = 0;
+  }
   // Small resumable batches keep each hosted request bounded. Known accession IDs avoid repeats.
   for (const item of todo.slice(0, 40)) {
     let record: SearchCompany | null;
@@ -65,7 +71,6 @@ export async function collectSec(at: string): Promise<Collection> {
     }
     if (record) pending.push(record);
     else excluded.push({ id: `sec:${item.accession}`, company: item.company, companyKey: `excluded:${item.accession}`, date: item.date, stage: "Unspecified", sector: "Excluded", summary: "Excluded pooled fund or debt-only offering", amount_millions: null, currency: null, amount_basis: "undisclosed", source_url: item.url, kind: "sec_filing", amendment: true });
-    await clearIngestionIssue(`sec:${item.accession}`);
     completed++;
     if (pending.length + excluded.length >= 10) await flush();
   }
@@ -84,7 +89,7 @@ export async function refreshFunding(onlySec = false) {
   const results: Array<Collection & { source: string; status: string }> = [];
   try {
     if (!await hasSignal(companies[0].id)) await saveSignals("pilot", companies.map(company => ({ ...company, kind: "pilot", companyKey: `pilot:${company.company}` })), at);
-    const collectors = [...(onlySec ? [] : NEWS_SOURCES.map(source => ({ id: source.id, configuration: source.url, fallbackFor: source.fallbackFor, run: () => collectNews(source, at) }))), { id: "sec", configuration: "daily-index-v1:" + (env.SEC_USER_AGENT ?? ""), run: () => collectSec(at) }];
+    const collectors = [...(onlySec ? [] : NEWS_SOURCES.map(source => ({ id: source.id, configuration: source.url, fallbackFor: source.fallbackFor, run: () => collectNews(source, at) }))), ...(onlySec ? [{ id: "sec", configuration: "daily-index-v1:" + (env.SEC_USER_AGENT ?? ""), run: () => collectSec(at) }] : [])];
     for (const source of collectors) {
       if ("fallbackFor" in source && source.fallbackFor && results.find(result => result.source === source.fallbackFor)?.status === "complete") continue;
       const hash = await fingerprint(source.configuration);
@@ -106,6 +111,6 @@ export async function refreshFunding(onlySec = false) {
       }
     }
     const sec = results.find(r => r.source === "sec");
-    return { busy: false, checkedAt: at, sources: results, continueSec: !!sec && sec.status === "partial" && sec.pending > 0 && !sec.retryAt && sec.canContinue === true };
+    return { busy: false, checkedAt: at, sources: results, continueSec: !onlySec || !!sec && sec.status === "partial" && sec.pending > 0 && !sec.retryAt && sec.canContinue === true };
   } finally { await db.prepare("UPDATE funding_sources SET lease_until=NULL WHERE id='refresh-lock' AND lease_until=?").bind(until).run(); }
 }
