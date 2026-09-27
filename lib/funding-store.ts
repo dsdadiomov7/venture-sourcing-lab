@@ -17,6 +17,14 @@ export async function knownSignals(ids: string[]) {
   }
   return known;
 }
+export async function heldFilings(at: string, since: string) {
+  const rows = await fundingDb().prepare("SELECT id,retry_after FROM funding_ingestion_issues WHERE source='sec' AND event_date >= ? AND (retry_after IS NULL OR retry_after > ?)").bind(since, at).all<{ id: string; retry_after: string | null }>();
+  return rows.results;
+}
+export async function saveIngestionIssue(item: { accession: string; url: string; date: string }, message: string, at: string, retryAt: string | null) {
+  await fundingDb().prepare(`INSERT INTO funding_ingestion_issues (id,source,source_url,event_date,message,last_attempt,retry_after) VALUES (?,'sec',?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET message=excluded.message,last_attempt=excluded.last_attempt,retry_after=excluded.retry_after`).bind(`sec:${item.accession}`, item.url, item.date, message.slice(0,600), at, retryAt).run();
+}
+export async function clearIngestionIssue(id: string) { await fundingDb().prepare("DELETE FROM funding_ingestion_issues WHERE id=?").bind(id).run(); }
 export async function saveSignals(source: string, records: SearchCompany[], at: string) {
   if (!records.length) return 0;
   const db = fundingDb();

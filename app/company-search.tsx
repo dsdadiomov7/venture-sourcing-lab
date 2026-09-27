@@ -8,10 +8,10 @@ import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, Di
 import { SearchCompany, EMPTY_FILTERS, filterError, fundingBasis, fundingLabel, SEARCH_SECTORS, SEARCH_STAGES, searchCompanies, SearchFilters } from "@/lib/company-search";
 import { displayDate } from "@/lib/company-profiles";
 import { SourcingForm } from "./sourcing-form";
+import { SOURCE_NAMES } from "@/lib/funding-sources";
 
 type SourceHealth = { id: string; last_attempt: string | null; last_success: string | null; last_error: string | null; saved_count: number; seen_count: number; status: string; pending_count: number };
 type FundingData = { records: SearchCompany[]; sources: SourceHealth[]; truncated: boolean };
-const sourceNames: Record<string, string> = { sec: "SEC Form D", prnewswire: "PR Newswire", globenewswire: "GlobeNewswire", finsmes: "FinSMEs", techfundingnews: "Tech Funding News", techcrunch: "TechCrunch", "google-news": "Google News funding search" };
 function checkedAt(value: string | null) { return value ? new Date(value).toLocaleString() : "Not checked yet"; }
 
 function filterLabels(f: SearchFilters) {
@@ -34,6 +34,12 @@ export function CompanySearch() {
     finally { setLoading(false); }
   }
   useEffect(() => { void loadData(); }, []);
+  const collecting = refreshing || data.sources.some(source => source.status === "running");
+  useEffect(() => {
+    if (!collecting) return;
+    const timer = setInterval(() => { void loadData(); }, 10000);
+    return () => clearInterval(timer);
+  }, [collecting]);
   async function refresh() {
     setRefreshing(true); setRefreshError("");
     try {
@@ -116,7 +122,20 @@ export function CompanySearch() {
           <div className="flex flex-wrap items-center justify-between gap-3"><p className="text-sm font-medium">{loading ? "Loading funding data…" : `${data.records.filter(c => c.kind !== "pilot").length} stored funding signals`}</p><button type="button" disabled={refreshing || loading} onClick={refresh} className="quiet-button border border-border disabled:opacity-50">{refreshing ? "Collecting sources…" : "Refresh sources"}</button></div>
           <p className="mt-2 text-xs leading-5 text-muted-foreground">Public feed snapshots, with limited coverage. SEC notices describe securities offerings; they do not confirm an open raise. Detailed theme matching depends on the descriptions available.</p>
           {!loading && !data.sources.length && <p className="mt-2 text-xs text-muted-foreground">Initial collection has not completed.</p>}
-          <ul className="mt-3 space-y-2 text-xs">{data.sources.map(source => <li key={source.id}><span className="font-medium">{sourceNames[source.id] ?? source.id}</span><span className="text-muted-foreground"> · Checked {checkedAt(source.last_attempt)} · {source.seen_count} items checked · {source.saved_count} new records</span>{source.last_error ? <p className="mt-1 text-amber-800">Incomplete collection: {source.last_error} Last complete check: {checkedAt(source.last_success)}.</p> : <span className={source.status === "complete" ? "text-emerald-700" : "text-muted-foreground"}> · {source.status === "complete" ? "Collection complete" : source.status === "running" ? "Collecting…" : "Awaiting collection"}</span>}</li>)}</ul>
+          <ul className="mt-3 space-y-3 text-sm">{data.sources.filter(source => !source.id.endsWith("-indexed")).map(source => {
+            const backup = data.sources.find(candidate => candidate.id === `${source.id}-indexed`);
+            const usingBackup = source.status !== "complete" && source.status !== "running" && backup?.status === "complete";
+            const active = usingBackup ? backup : source;
+            return <li key={source.id}>
+              <span className="font-medium">{SOURCE_NAMES[source.id] ?? source.id}</span>
+              <span className="text-muted-foreground"> · Checked {checkedAt(active.last_attempt)} · {active.seen_count} items checked · {active.saved_count} new records</span>
+              {source.status === "running" ? <p className="mt-1 text-muted-foreground">Collecting… Saved records remain searchable.</p>
+                : usingBackup ? <><p className="mt-1 text-emerald-700">Google News coverage active</p><p className="mt-1 text-muted-foreground">Direct feed unavailable. Using indexed headlines and excerpts; coverage may be incomplete. {source.last_error}</p></>
+                : source.last_error ? <p className="mt-1 text-amber-800">{source.last_error} Last complete check: {checkedAt(source.last_success)}.</p>
+                : <span className={source.status === "complete" ? "text-emerald-700" : "text-muted-foreground"}> · {source.status === "complete" ? "Collection complete" : "Awaiting collection"}</span>}
+              {backup?.last_error && !usingBackup && <p className="mt-1 text-amber-800">Google News coverage also unavailable: {backup.last_error}</p>}
+            </li>;
+          })}</ul>
           {refreshError && <p role="alert" className="mt-3 text-sm text-destructive">{refreshError} Stored records remain searchable.</p>}
           {data.truncated && <p className="mt-2 text-xs text-amber-800">Search covers the newest 1,500 stored records. Older records remain in storage.</p>}
           {dataError && <p role="alert" className="mt-3 text-sm text-destructive">{dataError} <button type="button" onClick={loadData} className="underline">Retry loading</button></p>}

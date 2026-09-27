@@ -23,6 +23,11 @@ Sources:
   rolling window, not a comprehensive historical backfill.
 - PR Newswire main RSS and GlobeNewswire financing RSS.
 - FinSMEs, Tech Funding News and TechCrunch venture RSS.
+- When GlobeNewswire, FinSMEs or Tech Funding News cannot be collected directly,
+  a separate Google News query discovers that publisher's indexed funding headlines.
+  These results retain Google URLs and a provenance note. The UI labels this limited
+  indexed coverage and keeps the direct-feed error visible. A backup's success never
+  sets the direct source's last-success timestamp. Paused direct feeds are not retried.
 - A Google News RSS funding query spanning healthtech, insurtech, fintech, AI and
   workforce. Google results link to the aggregator; original publisher identity and
   extracted amounts still require verification.
@@ -53,6 +58,16 @@ verified, so the UI counts signals, not unique companies. Search retrieves at mo
 
 The existing 2025 pilot is seeded separately and is opt-in. Research evaluation,
 human labels, founder/investor enrichment and thesis ranking are separate work.
+
+## Filing-level recovery
+
+`funding_ingestion_issues` retains failed SEC accessions with their source URL,
+filing date, reason, last attempt and retry time. Parser/issuer validation failures
+are held for human review. Transport errors get a cooldown. Neither case blocks
+later filings, and successful retries clear their issue. HTTP 403/429 still stops
+SEC collection for the whole source. Counts of held, deferred and unprocessed
+filings remain visible; a review backlog is never labeled complete. To reprocess a
+reviewed filing, correct the parser or source problem and remove only its issue row.
 
 ## Running a refresh
 

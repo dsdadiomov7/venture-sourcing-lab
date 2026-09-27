@@ -4,7 +4,9 @@ export class SourceError extends Error {
 export async function downloadSource(url: string, options: { host: string; userAgent: string; maxBytes?: number }, redirects = 0): Promise<string> {
   const parsed = new URL(url);
   if (parsed.protocol !== "https:" || parsed.hostname !== options.host || parsed.username || parsed.password || (parsed.port && parsed.port !== "443")) throw new SourceError("Source URL is outside its allowed origin");
-  const response = await fetch(url, { redirect: "manual", headers: { "User-Agent": options.userAgent, Accept: "application/rss+xml,application/atom+xml,application/xml,text/xml,text/plain" }, signal: AbortSignal.timeout(20000) });
+  let response: Response;
+  try { response = await fetch(url, { redirect: "manual", headers: { "User-Agent": options.userAgent, Accept: "application/rss+xml,application/atom+xml,application/xml,text/xml,text/plain" }, signal: AbortSignal.timeout(20000) }); }
+  catch { throw new SourceError("Source request timed out or the network connection failed", 0, new Date(Date.now() + 15 * 60_000).toISOString()); }
   if ([301,302,303,307,308].includes(response.status)) {
     const location = response.headers.get("location");
     await response.body?.cancel();
