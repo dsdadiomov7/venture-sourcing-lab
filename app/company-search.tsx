@@ -1,8 +1,8 @@
 "use client";
 
-import { FormEvent, useMemo, useState } from "react";
+import { ChangeEvent, FormEvent, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, BookmarkPlus, CalendarDays, Search, X } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookmarkPlus, CalendarDays, FileText, Search, UploadCloud, X } from "lucide-react";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { companies, EMPTY_FILTERS, filterError, fundingBasis, fundingLabel, SEARCH_SECTORS, SEARCH_STAGES, searchCompanies, SearchFilters } from "@/lib/company-search";
@@ -14,6 +14,12 @@ function filterLabels(f: SearchFilters) {
 }
 
 export function CompanySearch() {
+  const [hasSearched, setHasSearched] = useState(false);
+  const [briefOpen, setBriefOpen] = useState(false);
+  const [thesisText, setThesisText] = useState("");
+  const [thesisFile, setThesisFile] = useState<File | null>(null);
+  const [uploadError, setUploadError] = useState("");
+  const thesisInput = useRef<HTMLInputElement>(null);
   const [draft, setDraft] = useState<SearchFilters>(EMPTY_FILTERS);
   const [applied, setApplied] = useState<SearchFilters>(EMPTY_FILTERS);
   const [error, setError] = useState<string | null>(null);
@@ -31,27 +37,45 @@ export function CompanySearch() {
   }
   function update<K extends keyof SearchFilters>(key: K, value: SearchFilters[K]) { setDraft(previous => ({ ...previous, [key]: value })); }
   function toggle(key: "sectors" | "stages", value: string) { update(key, draft[key].includes(value) ? draft[key].filter(item => item !== value) : [...draft[key], value]); }
-  function submit(event: FormEvent) { event.preventDefault(); const problem = filterError(draft); setError(problem); if (!problem) setApplied({ ...draft }); }
-  function reset() { setDraft(EMPTY_FILTERS); setApplied(EMPTY_FILTERS); setError(null); }
+  function submit(event: FormEvent) { event.preventDefault(); const problem = filterError(draft); setError(problem); if (!problem) { setApplied({ ...draft }); setHasSearched(true); } }
+  function selectThesis(event: ChangeEvent<HTMLInputElement>) {
+    const file = event.target.files?.[0] ?? null;
+    if (file && (file.size > 10 * 1024 * 1024 || !/\.(pdf|docx|txt|csv|md)$/i.test(file.name))) {
+      setUploadError("Choose a PDF, DOCX, TXT, CSV, or Markdown file up to 10 MB.");
+      setThesisFile(null); event.target.value = ""; return;
+    }
+    setThesisFile(file); setUploadError("");
+  }
+  function reset() { setDraft(EMPTY_FILTERS); setApplied(EMPTY_FILTERS); setHasSearched(false); setError(null); }
   const sectorMap: Record<string, string> = { Healthcare: "HealthTech", "Insurance technology": "InsurTech", "Workforce software": "Future of work", "Employee benefits": "Future of work", "Enterprise software": "Enterprise software" };
+  const briefFilters = hasSearched ? applied : draft;
   const brief = {
-    thesis: `Search brief\n${labels.length ? labels.join("\n") : "All companies in the announcement pilot"}\nRequested companies: ${limit}\nOrder: ${sort === "newest" ? "Newest announcement" : "Company name"}`,
-    sectors: applied.sectors.length ? [...new Set(applied.sectors.map(s => sectorMap[s] ?? "Other"))] : ["AI", "Enterprise software", "InsurTech", "HealthTech", "FinTech", "Future of work", "Data infrastructure", "Other"],
-    stages: applied.stages.length ? [...new Set(applied.stages.map(s => s === "Seed extension" ? "Seed" : s === "Series E" ? "Growth" : s))] : ["Pre-seed", "Seed", "Series A", "Series B", "Series C", "Growth"],
-    region: "Global / no restriction", mustHaveKeywords: applied.query, exclusions: applied.exclude,
-    minRoundSize: applied.minAmount ? `$${applied.minAmount}M` : "", maxRoundSize: applied.maxAmount ? `$${applied.maxAmount}M` : "", companyCount: limit,
+    thesis: `${thesisText.trim() ? thesisText.trim() + "\n\n" : ""}Search brief\n${filterLabels(briefFilters).length ? filterLabels(briefFilters).join("\n") : "No additional search filters"}\nRequested companies: ${limit}\nOrder: ${sort === "newest" ? "Newest announcement" : "Company name"}`,
+    sectors: briefFilters.sectors.length ? [...new Set(briefFilters.sectors.map(s => sectorMap[s] ?? "Other"))] : ["AI", "Enterprise software", "InsurTech", "HealthTech", "FinTech", "Future of work", "Data infrastructure", "Other"],
+    stages: briefFilters.stages.length ? [...new Set(briefFilters.stages.map(s => s === "Seed extension" ? "Seed" : s === "Series E" ? "Growth" : s))] : ["Pre-seed", "Seed", "Series A", "Series B", "Series C", "Growth"],
+    region: "Global / no restriction", mustHaveKeywords: briefFilters.query, exclusions: briefFilters.exclude,
+    minRoundSize: briefFilters.minAmount ? `$${briefFilters.minAmount}M` : "", maxRoundSize: briefFilters.maxAmount ? `$${briefFilters.maxAmount}M` : "", companyCount: limit,
   };
 
   return <main className="mx-auto max-w-7xl px-5 pb-12 pt-8 sm:px-8 sm:pt-10">
     <div className="mb-8 flex flex-wrap items-end justify-between gap-5">
       <div><p className="mb-3 text-xs font-semibold uppercase tracking-[.18em] text-primary">Funding discovery</p><h1 className="text-3xl font-semibold tracking-[-.04em] sm:text-[2.75rem]">Find recently funded companies.</h1><p className="mt-3 text-muted-foreground">Discover early-stage businesses and new funding announcements.</p></div>
-      <Dialog><DialogTrigger asChild><button className="quiet-button border border-border bg-white"><BookmarkPlus size={16} /> Save sourcing brief</button></DialogTrigger><DialogContent className="max-h-[90vh] overflow-y-auto p-0 sm:max-w-3xl"><DialogHeader className="border-b border-border px-6 pb-5 pt-7 sm:px-8"><DialogTitle className="text-xl">Save your sourcing brief</DialogTitle><DialogDescription>Your applied search is included below. Add your details, refine your thesis, or upload a document. This saves a research request.</DialogDescription></DialogHeader><SourcingForm initialCriteria={brief} /></DialogContent></Dialog>
+      <Dialog open={briefOpen} onOpenChange={setBriefOpen}><DialogTrigger asChild><button className="quiet-button border border-border bg-white"><BookmarkPlus size={16} /> Save sourcing brief</button></DialogTrigger><DialogContent className="max-h-[90vh] overflow-y-auto p-0 sm:max-w-3xl"><DialogHeader className="border-b border-border px-6 pb-5 pt-7 sm:px-8"><DialogTitle className="text-xl">Save your sourcing brief</DialogTitle><DialogDescription>Your thesis, document, and search criteria are included below. Add your details to save the research request. Automatic document-based matching is not connected yet.</DialogDescription></DialogHeader><SourcingForm initialCriteria={brief} initialFile={thesisFile} /></DialogContent></Dialog>
     </div>
 
     <section aria-label="Company search" className="rounded-2xl border border-border bg-white shadow-[0_8px_35px_rgba(16,27,53,0.035)]">
       <form onSubmit={submit} className="p-5 sm:p-7">
         <label htmlFor="company-query" className="sr-only">Company, sector, founder, or investor</label>
         <div className="flex flex-col gap-3 sm:flex-row"><div className="relative flex-1"><Search className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground" size={21} /><input id="company-query" type="search" value={draft.query} onChange={e => update("query", e.target.value)} placeholder="Company, sector, founder, or investor" className="h-14 w-full rounded-xl border border-border bg-[#f9fafc] pl-12 pr-4 text-base outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/15" /></div><button className="primary-button h-14 sm:min-w-32" type="submit">Search <ArrowRight size={17} /></button></div>
+        <section aria-labelledby="thesis-heading" className="mt-6 rounded-xl border border-border bg-[#f8faff] p-5">
+          <div className="mb-4"><h2 id="thesis-heading" className="text-base font-semibold">Start with your investment thesis</h2><p className="mt-1 text-sm text-muted-foreground">Upload your thesis or describe the companies you want to find.</p></div>
+          <div className="grid gap-4 md:grid-cols-2">
+            <div><button type="button" onClick={() => thesisInput.current?.click()} className="flex min-h-32 w-full items-center gap-4 rounded-xl border border-dashed border-[#9bb0cf] bg-white p-5 text-left transition hover:border-primary hover:bg-secondary/30"><UploadCloud size={26} className="shrink-0 text-primary" /><span className="min-w-0"><span className="block break-words text-sm font-semibold">{thesisFile ? thesisFile.name : "Upload a thesis document"}</span><span className="mt-2 block text-xs leading-5 text-muted-foreground">PDF, DOCX, TXT, CSV, or Markdown · Up to 10 MB</span></span></button><input aria-label="Thesis document" ref={thesisInput} type="file" className="sr-only" accept=".pdf,.docx,.txt,.csv,.md" onChange={selectThesis} />{thesisFile && <button type="button" className="quiet-button mt-1 !text-xs" onClick={() => { setThesisFile(null); if (thesisInput.current) thesisInput.current.value = ""; }}><X size={13} /> Remove document</button>}</div>
+            <label className="search-label">Investment thesis or search description<textarea value={thesisText} onChange={e => setThesisText(e.target.value)} className="search-control min-h-24 resize-y" placeholder="e.g. Early-stage companies improving employee benefits or access to healthcare…" /></label>
+          </div>
+          {uploadError && <p role="alert" className="mt-3 text-sm text-destructive">{uploadError}</p>}
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3"><p className="max-w-2xl text-xs leading-5 text-muted-foreground">Documents are saved with your sourcing request. Automatic thesis matching is not connected yet; use the keyword search and filters for immediate results.</p><button type="button" className="quiet-button border border-border bg-white" onClick={() => setBriefOpen(true)}><FileText size={16} /> Continue with thesis</button></div>
+        </section>
         <p className="mt-4 text-sm leading-6 text-muted-foreground">Historical pilot: {companies.length} companies. Latest announcement: <strong className="font-medium text-foreground">{displayDate(latestAnnouncement)}</strong>. A current funding feed is not connected yet.</p>
         <div className="mt-5 space-y-6 border-t border-border pt-5">
           <fieldset><legend className="mb-3 flex items-center gap-2 text-sm font-semibold"><CalendarDays size={16} className="text-primary" /> Announcement window</legend><div className="flex flex-wrap gap-2">{[7, 30, 90].map(days => <button key={days} type="button" onClick={() => setRecentWindow(days)} className="quiet-button border border-border !text-sm">Last {days} days</button>)}<button type="button" onClick={() => setRecentWindow(null)} className="quiet-button border border-border !text-sm">All available dates</button><button type="button" onClick={() => update("stages", ["Seed", "Seed extension", "Series A"])} className="quiet-button border border-border !text-sm">Seed & Series A</button></div><p className="mt-2 text-xs text-muted-foreground">Presets fill the filters below. Select Search to apply. Early funding stage does not establish when a company was founded.</p></fieldset>
@@ -65,14 +89,14 @@ export function CompanySearch() {
       </form>
     </section>
 
-    <section aria-labelledby="results-title" className="mt-9">
+    {hasSearched && <section aria-labelledby="results-title" className="mt-9">
       <div className="mb-5 flex flex-wrap items-center justify-between gap-4"><div aria-live="polite" aria-atomic="true"><h2 id="results-title" className="text-lg font-semibold">{matches.length} {matches.length === 1 ? "company" : "companies"}{labels.length ? " found" : " to explore"}</h2><p className="mt-1 text-xs text-muted-foreground">Showing {shown.length} · Keyword matching in the current dataset</p></div><div className="flex flex-wrap gap-3"><label className="flex items-center gap-2 text-xs text-muted-foreground">Show<select className="search-control !w-auto !min-h-9 !py-1.5 text-sm" value={limit} onChange={e => setLimit(Number(e.target.value))}>{[5, 10, 25, 50, 100].map(n => <option key={n} value={n}>{n}</option>)}</select></label><label className="flex items-center gap-2 text-xs text-muted-foreground">Sort<select className="search-control !w-auto !min-h-9 !py-1.5 text-sm" value={sort} onChange={e => setSort(e.target.value)}><option value="newest">Newest announcement</option><option value="name">Company name</option></select></label></div></div>
       {!!labels.length && <div className="mb-5 flex flex-wrap items-center gap-2">{labels.map((label, index) => <span key={`${label}-${index}`} className="max-w-full break-words rounded-md bg-secondary px-2.5 py-1.5 text-xs text-secondary-foreground">{label}</span>)}<button onClick={reset} className="quiet-button !min-h-8 !text-xs"><X size={13} /> Clear search</button></div>}
       <div className="overflow-hidden rounded-xl border border-border bg-white">{shown.length ? shown.map(company => <article key={company.id} className="grid gap-5 border-b border-border p-5 last:border-b-0 sm:p-6 lg:grid-cols-[1fr_180px] lg:gap-10">
         <div><div className="flex flex-wrap items-center gap-x-3 gap-y-2"><h3 className="text-lg font-semibold tracking-tight">{company.profile ? <Link className="hover:text-primary" href={`/companies/${company.profile.slug}`}>{company.company}</Link> : company.company}</h3><span className="rounded-md bg-muted px-2 py-1 text-[11px] font-medium text-muted-foreground">{company.stage}</span><span className="text-xs text-muted-foreground">{company.sector}</span></div><p className="mt-2 max-w-3xl text-sm leading-6 text-muted-foreground">{company.summary}</p><div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs">{company.profile ? <Link href={`/companies/${company.profile.slug}`} className="inline-flex items-center gap-1 font-semibold text-primary">{company.profile.founders.length} founders · {company.profile.investors.length} disclosed investors <ArrowRight size={13} /></Link> : <span className="text-muted-foreground">Founder/investor profile not yet researched</span>}<a href={company.source_url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-muted-foreground hover:text-primary">Source announcement <ArrowUpRight size={13} /><span className="sr-only"> for {company.company}</span></a></div></div>
         <div className="flex items-center justify-between gap-3 border-t border-border pt-4 lg:block lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0"><div><p className="text-xl font-semibold tracking-tight">{fundingLabel(company)}</p><p className="mt-1 text-xs text-muted-foreground">{fundingBasis(company)}</p></div><p className="text-sm font-medium text-foreground lg:mt-4"><span className="block text-xs font-normal text-muted-foreground">Announced</span>{displayDate(company.date)}</p></div>
-      </article>) : <div className="px-6 py-16 text-center"><Search size={26} className="mx-auto mb-4 text-muted-foreground" /><h3 className="font-semibold">No funding announcements match this search</h3><p className="mx-auto mt-2 max-w-md text-sm leading-6 text-muted-foreground">This pilot currently contains 2025 announcements only. Broaden your dates to explore the pilot; a recent date range may have no results. Founder and investor coverage is limited to three companies.</p><button onClick={reset} className="quiet-button mt-4 text-primary">Clear search and browse all</button></div>}</div>
+      </article>) : <div className="px-6 py-16 text-center"><Search size={26} className="mx-auto mb-4 text-muted-foreground" /><h3 className="font-semibold">No funding announcements match this search</h3><p className="mx-auto mt-2 max-w-md text-sm leading-6 text-muted-foreground">This pilot currently contains 2025 announcements only. Broaden your dates to explore the pilot; a recent date range may have no results. Founder and investor coverage is limited to three companies.</p><button onClick={reset} className="quiet-button mt-4 text-primary">Clear search</button></div>}</div>
       <p className="mt-5 text-xs leading-6 text-muted-foreground">Research pilot · Announcement summaries are AI-assisted and await independent verification. Historical funding does not establish that a company is raising today. Disclosed investors are a partial list, not a complete or current cap table.</p>
-    </section>
+    </section>}
   </main>;
 }

@@ -7,7 +7,8 @@ Venture Sourcing Lab is a thesis-led deal-sourcing and ranking platform develope
 The primary task is finding companies with recent funding announcements and emerging
 businesses. Keep keyword search and advanced filters together on one page, with all
 filters visible; do not use a dropdown, collapsible panel, or separate advanced-search
-page. Put funding dates and source coverage first. A recently announced round does not
+page. The opening page must not list companies before a search is submitted. Keep
+the investment-thesis text box and document upload directly on this main page. Put funding dates and source coverage first. A recently announced round does not
 establish an active raise, and an early funding stage does not establish founding date.
 The current dataset remains a 2025 historical pilot, not a current funding feed.
 
@@ -34,8 +35,9 @@ pilot, with current founder/investor enrichment available for only three compani
 Round updates are deduplicated, and amount filters exclude incomparable or missing
 amounts. This browser search is separate from the historical model evaluation.
 Personalized thesis ranking and results delivery remain future integrations.
-The secondary Save sourcing brief dialog includes applied filters in its description
-and retains contact details and document upload. See `research/data/enrichment/README.md`
+The main-page thesis upload and text are carried into the Save sourcing brief dialog
+alongside the search criteria. Files are uploaded only when that request is submitted.
+Automatic document parsing and thesis matching are not connected yet. See `research/data/enrichment/README.md`
 for coverage and the data audit. Run `node scripts/test-company-search.mjs` for search checks.
 
 ## Repository structure

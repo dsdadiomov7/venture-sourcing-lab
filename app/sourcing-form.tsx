@@ -45,9 +45,9 @@ const INITIAL_STATE: FormState = {
 
 type SubmitResult = { requestId: string; status: string; message: string };
 
-export function SourcingForm({ initialCriteria }: { initialCriteria?: Partial<FormState> }) {
+export function SourcingForm({ initialCriteria, initialFile = null }: { initialCriteria?: Partial<FormState>; initialFile?: File | null }) {
   const [form, setForm] = useState<FormState>(() => ({ ...INITIAL_STATE, ...initialCriteria }));
-  const [file, setFile] = useState<File | null>(null);
+  const [file, setFile] = useState<File | null>(initialFile);
   const [submitState, setSubmitState] = useState<"idle" | "submitting" | "success" | "error">("idle");
   const [message, setMessage] = useState("");
   const [result, setResult] = useState<SubmitResult | null>(null);
