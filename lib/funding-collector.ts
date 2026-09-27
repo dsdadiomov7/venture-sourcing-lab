@@ -7,12 +7,20 @@ export const NEWS_FEED = "https://www.prnewswire.com/rss/news-releases-list.rss"
 export const SEC_FEED = "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=D&count=100&output=atom";
 const pause = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
 
-async function download(url: string, sec = false): Promise<string> {
+async function download(url: string, sec = false, redirects = 0): Promise<string> {
   const host = new URL(url).hostname;
   if (!(sec ? ["www.sec.gov"] : ["www.prnewswire.com", "www.globenewswire.com"]).includes(host)) throw new Error("Source host is not allowed");
   const parsed = new URL(url);
   if (parsed.protocol !== "https:" || parsed.hostname !== host || parsed.username || parsed.password) throw new Error("Source host is not allowed");
   const response = await fetch(url, { redirect: "manual", headers: { "User-Agent": sec ? env.SEC_USER_AGENT ?? "VentureSourcingLab/1.0 https://github.com/dsdadiomov7/venture-sourcing-lab" : "VentureSourcingLab/1.0", Accept: "application/xml,text/xml,text/html" }, signal: AbortSignal.timeout(20000) });
+  if ([301, 302, 303, 307, 308].includes(response.status)) {
+    const location = response.headers.get("location");
+    if (!location || redirects >= 3) throw new Error("Source redirect limit reached");
+    const next = new URL(location, url);
+    if (next.protocol !== "https:" || next.hostname !== host || next.username || next.password) throw new Error("Source redirected outside its allowed origin");
+    await response.body?.cancel();
+    return download(next.href, sec, redirects + 1);
+  }
   if (!response.ok) throw new Error(`Source returned HTTP ${response.status}`);
   if (Number(response.headers.get("content-length") ?? 0) > 2_000_000) throw new Error("Source exceeded size limit");
   const reader = response.body?.getReader(); if (!reader) throw new Error("Empty source response");
@@ -82,6 +90,11 @@ export async function refreshFunding() {
     // Explicit runtime bootstrap, separate from schema migrations. Never mix pilot with current coverage.
     if (!await hasSignal(companies[0].id)) await saveSignals("pilot", companies.map(company => ({ ...company, kind: "pilot", companyKey: `pilot:${company.company}` })), at);
     for (const [source, collect] of [["prnewswire", collectNews], ["globenewswire", (at: string) => collectNews(at, "globenewswire")], ["sec", collectSec]] as const) {
+      const previous = await db.prepare("SELECT last_attempt,last_error FROM funding_sources WHERE id=?").bind(source).first<{ last_attempt: string | null; last_error: string | null }>();
+      if (previous?.last_error && /HTTP (403|429)/.test(previous.last_error) && previous.last_attempt && Date.now() - Date.parse(previous.last_attempt) < 20 * 60 * 60_000) {
+        results.push({ source, seen: 0, saved: 0, warning: previous.last_error + ". Collection paused until the next daily window." });
+        continue;
+      }
       await db.prepare("INSERT INTO funding_sources (id,last_attempt) VALUES (?,?) ON CONFLICT(id) DO UPDATE SET last_attempt=excluded.last_attempt").bind(source, at).run();
       try {
         const result = await collect(at);
