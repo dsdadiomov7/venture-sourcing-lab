@@ -1,0 +1,53 @@
+{
+  "schema": "combined-discovery-manifest-v1",
+  "dataset_id": "life-health-combined-2026-09-27",
+  "as_of": "2026-09-27",
+  "model_input_eligible": false,
+  "sources": [
+    {
+      "source_kind": "news",
+      "path": "expanded_2026-09-27.json",
+      "dataset_sha256": "74930f2e51ffc1d96892bdb25479d9a6bffb7deea88229a331938b6751241121",
+      "records": 2488
+    },
+    {
+      "source_kind": "sec",
+      "path": "sec_2026-09-27.json",
+      "dataset_sha256": "7013506571e0d147eb5f8f2a9d4d03e87ecf11450496b1d795a81048d2032b19",
+      "records": 609
+    }
+  ],
+  "audit": {
+    "news_records": 2488,
+    "sec_filings": 609,
+    "combined_source_records": 3097,
+    "retrieved_full_filings": 78,
+    "distinct_indexed_ciks": 538,
+    "new_notices": 352,
+    "amendments": 257,
+    "gate_reasons": {
+      "stage_and_insurance_use_case_unconfirmed": 23,
+      "amendment_not_new_round": 257,
+      "full_filing_not_retrieved": 274,
+      "no_confirmed_sales": 6,
+      "pooled_investment_fund": 9,
+      "first_sale_outside_recent_window": 28,
+      "debt_without_confirmed_equity": 9,
+      "business_combination": 3
+    },
+    "possible_sec_news_links": 2,
+    "filings_with_possible_news_match": 1,
+    "filings_without_news_match_in_snapshot": 608,
+    "verified_entity_matches": 0,
+    "verified_early_stage_insurance_companies": 0,
+    "human_labels": 0,
+    "search_queries_complete": 10,
+    "search_queries_planned": 10,
+    "search_access_blocked": false,
+    "filing_access_blocked": false,
+    "filing_fetch_limit": 80,
+    "name_flagged_fund_documents_deferred": true
+  },
+  "link_policy": "Exact normalized names within 90 days produce reviewable links only. No company or round is merged; stage and amount never copied from news to a filing.",
+  "limitation": "Source records are not unique companies or verified early-stage insurance deals. A filing date does not establish recent funding."
+}

@@ -1,0 +1,40 @@
+{
+  "dataset_id": "life-health-combined-2026-09-27",
+  "dataset_sha256": "e6defd2cce4ba9a8b4ff34cc183900d200338eee04c675a05aaf425af421de10",
+  "target": 50,
+  "selected": 21,
+  "shortfall": 29,
+  "without_news_match_in_loaded_snapshot": 20,
+  "with_possible_news_match": 1,
+  "human_labels": 0,
+  "batches": [
+    {
+      "batch": "batch_01",
+      "records": 21,
+      "record_ids": [
+        "sec:0002144484-26-000001",
+        "sec:0002008439-26-000005",
+        "sec:0001231919-26-000766",
+        "sec:0002143480-26-000002",
+        "sec:0002074564-26-000005",
+        "sec:0001104659-26-104233",
+        "sec:0002081754-26-000002",
+        "sec:0001630050-26-000002",
+        "sec:0000728240-26-000004",
+        "sec:0002144866-26-000001",
+        "sec:0002138436-26-000001",
+        "sec:0002146432-26-000001",
+        "sec:0001796745-26-000003",
+        "sec:0002142709-26-000001",
+        "sec:0002137785-26-000002",
+        "sec:0001213900-26-079611",
+        "sec:0001331342-26-000004",
+        "sec:0001789220-26-000001",
+        "sec:0002143233-26-000001",
+        "sec:0002146211-26-000001",
+        "sec:0001231919-26-000877"
+      ]
+    }
+  ],
+  "notice": "No linked news is required for selection. No news match means absent from this snapshot, not absent from all press coverage. One primary CIK per queue; issuer aliases and links require human review. Stage/use case remain unconfirmed."
+}

@@ -4,6 +4,7 @@ import json
 import math
 import time
 import platform
+import re
 import sklearn
 from datetime import datetime
 from pathlib import Path
@@ -40,6 +41,7 @@ def validate(dataset, labels, manifest, thesis, pilot_names=()):
         raise ValueError('Duplicate IDs in dataset, splits or labels')
     if set(rows) != set(assignments): raise ValueError('Split manifest must cover every record exactly once')
     groups, names, rounds, partitions = {}, {}, set(), {'train':[], 'validation':[], 'test':[]}
+    issuer_partitions = {}
     as_of = dataset['as_of']
     for rid, r in rows.items():
         a = assignments[rid]; part = a['partition']; group = a.get('company_group')
@@ -52,6 +54,11 @@ def validate(dataset, labels, manifest, thesis, pilot_names=()):
         if not name: raise ValueError('Verified company name is required')
         if name in names and names[name] != part: raise ValueError('Normalized company name leaks across partitions')
         names[name] = part
+        if r.get('cik'):
+            cik=str(r['cik']).zfill(10)
+            if not re.fullmatch(r'\d{10}',cik): raise ValueError('Invalid issuer CIK')
+            if cik in issuer_partitions and issuer_partitions[cik] != part: raise ValueError('SEC issuer CIK leakage across partitions')
+            issuer_partitions[cik]=part
         if part == 'test' and (name in pilot_names or rid in pilot_names or r.get('source_url') in pilot_names): raise ValueError('Historical pilot companies cannot enter the held-out test')
         if part not in partitions: continue
         round_id = r.get('round_id')

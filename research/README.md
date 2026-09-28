@@ -1,8 +1,20 @@
 # Current study: early-stage life and health insurance
 
+**Start with the [combined company review pilot](docs/company_review_pilot.md).**
+The combined pool has 3,097 source records (2,488 news and 609 SEC). A 50-entry
+review packet and a separate 15-entry independent subset are ready, with source
+links, missing-data flags and blank human labels. All company matches remain
+provisional until reviewed. The 60-test research suite passes.
+
 The active scope is pre-seed through Series B, announced in the last 90 days by
 default. See [the focused study guide](docs/life_health_study.md) for the dataset,
 review forms, training/evaluation commands and remaining human work.
+
+**Active discovery now combines SEC filings and news.** Use
+`data/life_health/combined_2026-09-27.json` and the
+[combined-source guide](docs/combined_sources.md). SEC-only discoveries are retained;
+possible news matches are linked for review, with no automatic stage/amount copying.
+Additional SEC review packets are in `outputs/life_health_sec_2026-09-27/`.
 
 The expanded September 27 snapshot contains **2,488 discovery URLs**, including
 898 headlines with a financing signal. These are unverified sources, not that many

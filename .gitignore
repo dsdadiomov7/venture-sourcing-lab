@@ -47,3 +47,4 @@ next-env.d.ts
 
 # SEC bulk caches contain unrelated issuers; retain selected business fields only.
 /research/data/sec/archives/
+/research/outputs/company_review_pilot_2026-09-28/company_groups.json

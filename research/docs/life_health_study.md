@@ -27,6 +27,14 @@ investment-return prediction model.
   and human review time remain separate measurements. No score predicts investment
   returns; cosine scores and ordinal gain are not calibrated probabilities.
 
+## Active source integration
+
+The active discovery pool now includes recent SEC Form D/D/A records alongside this
+news snapshot. See [the combined-source guide](combined_sources.md) and
+`data/life_health/combined_2026-09-27.json`. The counts below describe the preserved
+news component; they are not the complete active source pool. SEC candidates can
+enter review without a news match. No discovered SEC stage is assumed to be early-stage.
+
 ## Expanded snapshot — September 27, 2026
 
 `data/life_health/expanded_2026-09-27.json` contains **2,488 distinct discovery

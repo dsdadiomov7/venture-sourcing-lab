@@ -6,6 +6,7 @@ import random
 import re
 from datetime import date, timedelta
 from pathlib import Path
+from urllib.parse import urlparse
 from .baseline import score_record
 from .annotation import DIMENSIONS
 from .normalize import normalize_company_name
@@ -38,7 +39,24 @@ def eligibility(row, thesis, as_of):
     funding_stage = stage(row.get('stage') or row.get('title'))
     if funding_stage == 'unknown': return {'status': 'review', 'reason': 'unknown_stage'}
     if funding_stage not in thesis['preferred_stages']: return {'status': 'excluded', 'reason': 'stage_later_than_series_b'}
-    if row.get('kind') in ('sec_filing', 'pilot') or row.get('amendment'):
+    if row.get('kind') == 'sec_filing':
+        # Filing date, securities sold and an extracted stage are not proof of a new round.
+        evidence = row.get('funding_verification') or {}
+        try:
+            funding_date = date.fromisoformat(evidence.get('funding_date',''))
+            evidence_date = date.fromisoformat(evidence.get('source_published_date',''))
+        except (TypeError, ValueError): return {'status':'review','reason':'sec_new_round_evidence_required'}
+        source = urlparse(evidence.get('source_url',''))
+        if (row.get('amendment') or row.get('pooled_fund') is True or row.get('business_combination') is True
+            or row.get('debt') is True and row.get('equity') is not True
+            or row.get('funding_event_verified') is not True or evidence.get('verified') is not True
+            or evidence_date > end
+            or not evidence.get('reviewer_id') or not evidence.get('evidence')
+            or stage(evidence.get('stage')) != funding_stage or source.scheme!='https' or not source.hostname):
+            return {'status':'review','reason':'sec_new_round_evidence_required'}
+        if not start <= funding_date <= end: return {'status':'excluded','reason':'verified_funding_outside_window'}
+        return {'status':'eligible','reason':'human_verified_sec_linked_new_round'}
+    if row.get('kind') == 'pilot' or row.get('amendment'):
         return {'status': 'review', 'reason': 'not_a_confirmed_new_round_announcement'}
     return {'status': 'eligible', 'reason': 'date_and_disclosed_stage_pass_subject_to_source_review'}
 

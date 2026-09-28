@@ -1,0 +1,709 @@
+{
+  "schema": "company-review-v1",
+  "dataset_id": "life-health-combined-2026-09-27",
+  "dataset_sha256": "e6defd2cce4ba9a8b4ff34cc183900d200338eee04c675a05aaf425af421de10",
+  "as_of": "2026-09-27",
+  "recency_days": 90,
+  "reviewer_id": "R2",
+  "purpose": "Initial rubric calibration; not final model ground truth",
+  "records": [
+    {
+      "review_id": "company:5201a4fdca20f53e",
+      "company": "Integral",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified"
+      ],
+      "sources": [
+        {
+          "id": "rss:4be97a2750d5e89e464dbbf5",
+          "company_name": "Integral",
+          "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQTh1WGxCLXBmbTBCendZSV9Sa1ROVmJKUEpJMXVNN2FWY3JSd0VXRWxrb1p2dzl0Q1RaWlh3TzJTZnFXLXFGTkhqSF9XeGZUX0gzdjFULWN0SmxqVmdfazdOZmpBbVpzSXpkMXlsRmo5T0ZCUVkxZXhYUUFaWGpIYWdSR1BVZ0gtVkE0?oc=5",
+          "published_date": "2026-09-16",
+          "title": "Integral Secures \u20ac18M Series A for AI Accounting - n24.com.tr",
+          "publisher": "n24.com.tr",
+          "stage": "series a",
+          "source_kind": "news",
+          "date_basis": "Indexed publication date, verify original source"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    },
+    {
+      "review_id": "company:d8ef32eeca869738",
+      "company": "TrucksUp",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified",
+        "Stage missing in one or more sources"
+      ],
+      "sources": [
+        {
+          "id": "rss:7c5887b3b29b1be906818860",
+          "company_name": "TrucksUp",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWFR0eGFfdS0zNnItbmFlbGFta3R4d1BNQklGTmh6MzZVZXllcG5fcGVnRmhuVjhSY3ZsV2pEbm1qb19BSWFOMWNmSDI1dFdjQS1ab3BGd0ZDMC02Qk5jOS1XWnJUOU90eWtCb24yUmowX2N1MTcxaXlkQ2hDX0g3LU1UcVZQU2ZRRXUwZk1zYTZKM1E0ZDNndTQ1RXlrR0FmQ3lydnoyLU5ZLTQ?oc=5",
+          "published_date": "2026-08-27",
+          "title": "TrucksUp Raises $8.2 Million As Co-Founders Increase Stake In Growth Round - ascendants.in",
+          "publisher": "ascendants.in",
+          "stage": "unknown",
+          "source_kind": "news",
+          "date_basis": "Indexed publication date, verify original source"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    },
+    {
+      "review_id": "company:2df1a8fbcfddb0b3",
+      "company": "Temasek-backed agritech startup Rize",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified",
+        "Stage missing in one or more sources"
+      ],
+      "sources": [
+        {
+          "id": "rss:217b0988913128522aa94d83",
+          "company_name": "Temasek-backed agritech startup Rize",
+          "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQWZ6VDg1T1BvdlBOQWtqX05kZmNDNlRqRTdNLXUwdjYwYVk1UU9pdmZ3VG8zbzZnU2ZHZlpfX3VhSWN2VzN4SW1JR0tzTzJva0tyeFdSUDJvbE4zX2pLQnhrVUZoY2k1SGx3R1M1TTZZOVhTUldQbG5fcjBfSWFfUTdQNzBXUDk2cExXUk1kNUFYYk5xdFlLd09GX2tTdGk0VVBhMk5TNWM4TEJOT1NpbktINF9oOF9BWnlKTnFob3JTRVB0ODNHUzZicUY3THVsdTdmcXR30gHbAUFVX3lxTE1ndlBWMHlQUy1meTlsQ0lWNXVpMEVxZGFYNFhRR0hvWkRWWS1pNzFKejBBMjZWMllUWnp0UF9lcW1QZEc0RDdHTGV0MVZKWW5rbFJDZXVEUTVJYVJ1RGR6a3h6OEJ3MzZqVW1zQ2ExZmR5dWVkdjUyR21OOGJSQ05aQTlmTFkxZExfbW05ZGJjbnpyNWZ5Y0I3Q2NZUVZHd1V3OWVTYUF6d0xQbXJZM3FrLWlhdm1aZzhBd3BBdVAxTUVfc0MzdGp2NF9qNUo4RGNpTWdma2dNY0dpTQ?oc=5",
+          "published_date": "2026-07-16",
+          "title": "Temasek-backed agritech startup Rize raises $31 million to fund expansion - The Economic Times",
+          "publisher": "The Economic Times",
+          "stage": "unknown",
+          "source_kind": "news",
+          "date_basis": "Indexed publication date, verify original source"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    },
+    {
+      "review_id": "company:92c84866da296e91",
+      "company": "Cancer MRD Testing Startup Pairidex",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified"
+      ],
+      "sources": [
+        {
+          "id": "rss:7b8b4fa22b85cc0144c5a6e7",
+          "company_name": "Cancer MRD Testing Startup Pairidex",
+          "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHlfQjZTOWNQSDR5eTFzQTBnZFhpRmt2bVdxMzdIeTQ5YUZBTGhJeEgxZnoxLXZlYlZKMVhhYks1dV9ueUhrWFFFX09zMzFVU0FrLXNUdWJ6ODVINHJXc1ptRk5mY3ExaW9ROThlRTdDcUtib3hYajhBTC13TzhzZ0hXNjdZZ1pXS0w2SGRrTW5mTjh4cnhKLTN4dw?oc=5",
+          "published_date": "2026-07-27",
+          "title": "Cancer MRD Testing Startup Pairidex Raises $4.9M in Seed Financing - GenomeWeb",
+          "publisher": "GenomeWeb",
+          "stage": "seed",
+          "source_kind": "news",
+          "date_basis": "Indexed publication date, verify original source"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    },
+    {
+      "review_id": "company:62562973904cfaa1",
+      "company": "METROPOLITAN TOWER LIFE INSURANCE CO",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified",
+        "Stage missing in one or more sources"
+      ],
+      "sources": [
+        {
+          "id": "sec:0000728240-26-000004",
+          "company_name": "METROPOLITAN TOWER LIFE INSURANCE CO",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/728240/000072824026000004/0000728240-26-000004-index.html",
+          "published_date": "2026-07-22",
+          "title": "METROPOLITAN TOWER LIFE INSURANCE CO \u2014 SEC Form D filed 2026-07-22",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "stage": "unknown",
+          "source_kind": "sec",
+          "document_url": "https://www.sec.gov/Archives/edgar/data/728240/000072824026000004/primary_doc.xml",
+          "cik": "0000728240",
+          "form_type": "D",
+          "filing_date": "2026-07-22",
+          "first_sale_date": "2026-07-16",
+          "industry_as_filed": "Insurance",
+          "offering_amount": {
+            "raw": "Indefinite",
+            "usd": null,
+            "status": "indefinite"
+          },
+          "amount_sold": {
+            "raw": "1239187",
+            "usd": "1239187",
+            "status": "reported"
+          },
+          "remaining_amount": {
+            "raw": "Indefinite",
+            "usd": null,
+            "status": "indefinite"
+          },
+          "filing_retrieval_status": "retrieved",
+          "amendment": false,
+          "date_basis": "SEC filing date, not a funding close date"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    },
+    {
+      "review_id": "company:ed12703cbb5c117e",
+      "company": "Elevationshot Inc",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified",
+        "Stage missing in one or more sources",
+        "Includes amendments; do not count as new rounds",
+        "One or more original SEC documents not retrieved"
+      ],
+      "sources": [
+        {
+          "id": "sec:0002143480-26-000005",
+          "company_name": "Elevationshot Inc",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000005/0002143480-26-000005-index.html",
+          "published_date": "2026-09-17",
+          "title": "Elevationshot Inc \u2014 SEC Form D filed 2026-09-17",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "stage": "unknown",
+          "source_kind": "sec",
+          "document_url": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000005/primary_doc.xml",
+          "cik": "0002143480",
+          "form_type": "D",
+          "filing_date": "2026-09-17",
+          "first_sale_date": null,
+          "industry_as_filed": null,
+          "offering_amount": null,
+          "amount_sold": null,
+          "remaining_amount": null,
+          "filing_retrieval_status": "not_fetched",
+          "amendment": false,
+          "date_basis": "SEC filing date, not a funding close date"
+        },
+        {
+          "id": "sec:0002143480-26-000004",
+          "company_name": "Elevationshot Inc",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000004/0002143480-26-000004-index.html",
+          "published_date": "2026-08-14",
+          "title": "Elevationshot Inc \u2014 SEC Form D filed 2026-08-14",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "stage": "unknown",
+          "source_kind": "sec",
+          "document_url": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000004/primary_doc.xml",
+          "cik": "0002143480",
+          "form_type": "D",
+          "filing_date": "2026-08-14",
+          "first_sale_date": null,
+          "industry_as_filed": null,
+          "offering_amount": null,
+          "amount_sold": null,
+          "remaining_amount": null,
+          "filing_retrieval_status": "not_fetched",
+          "amendment": false,
+          "date_basis": "SEC filing date, not a funding close date"
+        },
+        {
+          "id": "sec:0002143480-26-000003",
+          "company_name": "Elevationshot Inc",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000003/0002143480-26-000003-index.html",
+          "published_date": "2026-07-16",
+          "title": "Elevationshot Inc \u2014 SEC Form D/A filed 2026-07-16",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "stage": "unknown",
+          "source_kind": "sec",
+          "document_url": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000003/primary_doc.xml",
+          "cik": "0002143480",
+          "form_type": "D/A",
+          "filing_date": "2026-07-16",
+          "first_sale_date": null,
+          "industry_as_filed": null,
+          "offering_amount": null,
+          "amount_sold": null,
+          "remaining_amount": null,
+          "filing_retrieval_status": "not_fetched",
+          "amendment": true,
+          "date_basis": "SEC filing date, not a funding close date"
+        },
+        {
+          "id": "sec:0002143480-26-000002",
+          "company_name": "Elevationshot Inc",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000002/0002143480-26-000002-index.html",
+          "published_date": "2026-07-16",
+          "title": "Elevationshot Inc \u2014 SEC Form D filed 2026-07-16",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "stage": "unknown",
+          "source_kind": "sec",
+          "document_url": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000002/primary_doc.xml",
+          "cik": "0002143480",
+          "form_type": "D",
+          "filing_date": "2026-07-16",
+          "first_sale_date": "2026-07-10",
+          "industry_as_filed": "Other Health Care",
+          "offering_amount": {
+            "raw": "450000",
+            "usd": "450000",
+            "status": "reported"
+          },
+          "amount_sold": {
+            "raw": "20000",
+            "usd": "20000",
+            "status": "reported"
+          },
+          "remaining_amount": {
+            "raw": "430000",
+            "usd": "430000",
+            "status": "reported"
+          },
+          "filing_retrieval_status": "retrieved",
+          "amendment": false,
+          "date_basis": "SEC filing date, not a funding close date"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    },
+    {
+      "review_id": "company:f0ec117e0e50f9e8",
+      "company": "Morgan Stanley",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified",
+        "Stage missing in one or more sources"
+      ],
+      "sources": [
+        {
+          "id": "rss:86e2d1c4c24166674234742e",
+          "company_name": "Morgan Stanley",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUhYclhISjVrc0lOR2hPakdVWnlQZWFOd0hHMkZsYjUtbVR6S2NTRnBJUFoxOGNkUnFfX3YwclJ1Vy1ZVG5pQ2M3UzFQckVpZm1BRDJkWmVaQ2xUdGFIRXVTOVJVUTFCbThNclM4QUk2SnJpMTB2Mk8xb3lGQVl3YnJBTm9kZG9mbWo2YldWY3hYODRwZGZLNTdmdTJKSkRFSUUzdF9PQlpYczg?oc=5",
+          "published_date": "2026-07-28",
+          "title": "Morgan Stanley Raises Hartford Insurance Price Target to $145 From $142, Maintains Equal Weight Rating - Moomoo",
+          "publisher": "Moomoo",
+          "stage": "unknown",
+          "source_kind": "news",
+          "date_basis": "Indexed publication date, verify original source"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    },
+    {
+      "review_id": "company:f2cebbde27735cf0",
+      "company": "Encore AI",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified",
+        "Stage missing in one or more sources"
+      ],
+      "sources": [
+        {
+          "id": "rss:ce4536ed25dc32a9c9b507e6",
+          "company_name": "Encore AI",
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTmJkUWQxYnBzY0tCN0tLakxNZUdQMUhFV1dCNHRjT1ZXUDQwZlZTLVlSQ1VYaFRKclRaRnZyTmc3Wm8tem1jY3YxUUlEVlVSQXhTZ2RJN0Rqdm9HMlJUY3lwaTRnVTZUQTBpd3U3c3pFVzFJX2YzbUc3Q0FHMmlPWE8wU2FscWdyckphX25TNTRMNEtNc0k5X2FzNFJ2aDRKLUV4a3F4TXNGOHYyN19PcGVfQQ?oc=5",
+          "published_date": "2026-07-30",
+          "title": "Encore AI raises $30M after its bank and insurer customers decided to become investors - Startup Fortune",
+          "publisher": "Startup Fortune",
+          "stage": "unknown",
+          "source_kind": "news",
+          "date_basis": "Indexed publication date, verify original source"
+        },
+        {
+          "id": "rss:f3d1a9825752d63fa6ea120d",
+          "company_name": "Encore AI",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NXh1V3JBUG1sdnYtQ0RKZC13Z2NJcnBXa2hPSk5SeWtjQUZreE00YkZLTFpmYnF0SHN6ckxYZS1vdkx5Z0xhTGtXd2RmODY0ZlhOd00wcXBPX09pQlY0MmxZSk1Pd0VnbU5jWDl4WGtiaGpibmdj0gF3QVVfeXFMUDU1eHVXckFQbWx2di1DREpkLXdnY0lycFdraE9KTlJ5a2NBRmt4TTRiRktMWmZicXRIc3pyTFhlLW92THlnTGFMa1d3ZGY4NjRmWE53TTBxcE9fT2lCVjQybFlKTU93RWdtTmNYOXhYa2JoamJuZ2M?oc=5",
+          "published_date": "2026-07-29",
+          "title": "Encore AI Raises $30M to Expand Revenue-Focused Enterprise AI Platform - Ventureburn",
+          "publisher": "Ventureburn",
+          "stage": "unknown",
+          "source_kind": "news",
+          "date_basis": "Indexed publication date, verify original source"
+        },
+        {
+          "id": "rss:79bf92eb61dd76ffba5c385d",
+          "company_name": "Encore AI",
+          "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16NUNYbFRhT2lSaVU1OVFqbGJiRlRHWEVOM1JnNklfT0V6ZzlXSm9ldm1DMGFSTkRTeUtoRTZuakhQRGtubk1SajhyVkZXR21RZ2J3S2hfZjdncUFtN0dHMDhvYWdDUFBr?oc=5",
+          "published_date": "2026-07-29",
+          "title": "Encore AI raises $30 million Series A to teach AI agents how top employees work - calcalistech.com",
+          "publisher": "calcalistech.com",
+          "stage": "series a",
+          "source_kind": "news",
+          "date_basis": "Indexed publication date, verify original source"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    },
+    {
+      "review_id": "company:60686e4988577923",
+      "company": "Huskeys",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified"
+      ],
+      "sources": [
+        {
+          "id": "rss:23edf1a9bb2f9275be917e71",
+          "company_name": "Huskeys",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWFZpMi1MNlh4Y2RyOHVobk5La042LVFCZXRLZ3FRdFlwMWpQWElEeXFsdWhadXRzYUdxcVMwOE1WMk5tTXdmVDBXR3A0WjktbjJKVFVyTUhENE95SFMxazdHZE5iRTRPRUpKR1NzQVBfellSdmVGa3NJenR0alV5bUhZbWlxVEtyNlJ2NE9Rd3gzN3JHbGtHMXVqQXLSAaIBQVVfeXFMTXBhd3VxN2poTXZuSUg0UFVPUng4aTJrY3pyYlQ1MFBZQ3I0eFZUWDZYUmlhWWNTSUlQTi1RVWNza210NkNSaGFxTlZDSW9mQ1pKcGwwcnVWM1BEUVY3YWtxUE5WeXZRUWxpaV82RWt2TVh2SzVRcUQwOWp6d2tiZ0hVbEsxLURQN3Vzcng4ZmYxbWMtbHRpZndrMS1jdzJLRHFn?oc=5",
+          "published_date": "2026-09-02",
+          "title": "Huskeys Raises $27 Million Series A Led By Blackstone Innovations Investments - pulse2.com",
+          "publisher": "pulse2.com",
+          "stage": "series a",
+          "source_kind": "news",
+          "date_basis": "Indexed publication date, verify original source"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    },
+    {
+      "review_id": "company:ad6b10c3ce3b40fd",
+      "company": "Endoscopy Center of West Central Ohio, LLC",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified",
+        "Stage missing in one or more sources"
+      ],
+      "sources": [
+        {
+          "id": "sec:0001796745-26-000003",
+          "company_name": "Endoscopy Center of West Central Ohio, LLC",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1796745/000179674526000003/0001796745-26-000003-index.html",
+          "published_date": "2026-07-14",
+          "title": "Endoscopy Center of West Central Ohio, LLC \u2014 SEC Form D filed 2026-07-14",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "stage": "unknown",
+          "source_kind": "sec",
+          "document_url": "https://www.sec.gov/Archives/edgar/data/1796745/000179674526000003/primary_doc.xml",
+          "cik": "0001796745",
+          "form_type": "D",
+          "filing_date": "2026-07-14",
+          "first_sale_date": "2026-06-30",
+          "industry_as_filed": "Other Health Care",
+          "offering_amount": {
+            "raw": "952000",
+            "usd": "952000",
+            "status": "reported"
+          },
+          "amount_sold": {
+            "raw": "952000",
+            "usd": "952000",
+            "status": "reported"
+          },
+          "remaining_amount": {
+            "raw": "0",
+            "usd": "0",
+            "status": "reported"
+          },
+          "filing_retrieval_status": "retrieved",
+          "amendment": false,
+          "date_basis": "SEC filing date, not a funding close date"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    },
+    {
+      "review_id": "company:b242b736f634b71e",
+      "company": "5th Medical, Inc.",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified",
+        "Stage missing in one or more sources"
+      ],
+      "sources": [
+        {
+          "id": "sec:0002146432-26-000001",
+          "company_name": "5th Medical, Inc.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2146432/000214643226000001/0002146432-26-000001-index.html",
+          "published_date": "2026-07-20",
+          "title": "5th Medical, Inc. \u2014 SEC Form D filed 2026-07-20",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "stage": "unknown",
+          "source_kind": "sec",
+          "document_url": "https://www.sec.gov/Archives/edgar/data/2146432/000214643226000001/primary_doc.xml",
+          "cik": "0002146432",
+          "form_type": "D",
+          "filing_date": "2026-07-20",
+          "first_sale_date": "2026-07-06",
+          "industry_as_filed": "Other Health Care",
+          "offering_amount": {
+            "raw": "8000000",
+            "usd": "8000000",
+            "status": "reported"
+          },
+          "amount_sold": {
+            "raw": "6010000",
+            "usd": "6010000",
+            "status": "reported"
+          },
+          "remaining_amount": {
+            "raw": "1990000",
+            "usd": "1990000",
+            "status": "reported"
+          },
+          "filing_retrieval_status": "retrieved",
+          "amendment": false,
+          "date_basis": "SEC filing date, not a funding close date"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    },
+    {
+      "review_id": "company:cdd1939beac47903",
+      "company": "Strucvue Medical, Inc.",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified",
+        "Stage missing in one or more sources"
+      ],
+      "sources": [
+        {
+          "id": "sec:0002137785-26-000002",
+          "company_name": "Strucvue Medical, Inc.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2137785/000213778526000002/0002137785-26-000002-index.html",
+          "published_date": "2026-07-15",
+          "title": "Strucvue Medical, Inc. \u2014 SEC Form D filed 2026-07-15",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "stage": "unknown",
+          "source_kind": "sec",
+          "document_url": "https://www.sec.gov/Archives/edgar/data/2137785/000213778526000002/primary_doc.xml",
+          "cik": "0002137785",
+          "form_type": "D",
+          "filing_date": "2026-07-15",
+          "first_sale_date": "2026-07-09",
+          "industry_as_filed": "Other Health Care",
+          "offering_amount": {
+            "raw": "300000",
+            "usd": "300000",
+            "status": "reported"
+          },
+          "amount_sold": {
+            "raw": "80000",
+            "usd": "80000",
+            "status": "reported"
+          },
+          "remaining_amount": {
+            "raw": "220000",
+            "usd": "220000",
+            "status": "reported"
+          },
+          "filing_retrieval_status": "retrieved",
+          "amendment": false,
+          "date_basis": "SEC filing date, not a funding close date"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    },
+    {
+      "review_id": "company:2ac0379e5d8134a9",
+      "company": "Fisent Technologies",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified",
+        "Stage missing in one or more sources"
+      ],
+      "sources": [
+        {
+          "id": "rss:271aa85b78edbf30018dca6f",
+          "company_name": "Fisent Technologies",
+          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa0U4REthN3I1eWd6aktUc0hObmdVc1dybWo1aTVvY1B6Q1FMQXFobkJCOEtQWE1hbHRESnN5ZTBLM0JTNXlqLTF5MDd2dXgzMFZxVUpneXYwQjRDdFJISFhPRU9qd2d4UWxIZDVWUzJyREpZb09RaDVWSHVwOWlSSlExallhaVg1Wm9wUldzSTFaV1pNQVpTLVVMOU43dGZ3?oc=5",
+          "published_date": "2026-08-11",
+          "title": "Fisent Technologies raises $4.3 million USD to help enterprises automate AI use - betakit.com",
+          "publisher": "betakit.com",
+          "stage": "unknown",
+          "source_kind": "news",
+          "date_basis": "Indexed publication date, verify original source"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    },
+    {
+      "review_id": "company:b85078fd308621bd",
+      "company": "Cherub",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified"
+      ],
+      "sources": [
+        {
+          "id": "rss:81102fca0f8a9b7945778206",
+          "company_name": "Cherub",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN2o4ZkYyektLY3pmSVUzXzNUQy03VFF6XzRwVWpXaTdyclFIVWpUWWc3S3pJM3U4VUV4cjdiNTZKM3lqTjZIREJ4SGFTb0R3VGtFVzFZUlBEQm5BOG85b2p4UUhhVElFeGFMa0M1ZzczRnFFNEJSbzFVX1d6d1pJOC1Qdlc5LTgwT3pjcEd2ZzRtOXVTN2JHczl4OGdKbVRjZ19zQWdMaw?oc=5",
+          "published_date": "2026-09-11",
+          "title": "Cherub raises $4.5M pre-seed to connect founders, investors, and creators - Dealroom",
+          "publisher": "Dealroom",
+          "stage": "pre-seed",
+          "source_kind": "news",
+          "date_basis": "Indexed publication date, verify original source"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    },
+    {
+      "review_id": "company:63b84be5ba04dfa3",
+      "company": "Teal Health",
+      "flags": [
+        "Company identity and funding event require human verification",
+        "Company website not verified",
+        "Business description not independently verified",
+        "Multiple company-name variants",
+        "SEC/news name match is provisional; same round not verified",
+        "Stage missing in one or more sources"
+      ],
+      "sources": [
+        {
+          "id": "rss:fc57f3cba0d187531973e9f4",
+          "company_name": "Teal Health",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXJNWnAxdnJueXNWb2xkY0xMYjU2WDd1Wnh6d1lBc1Q4bnVYUXpsNFpyeDk3SnRDZUhHa0JLZEtkZ0xXLXZrVWtuaUcxZmgtcjNRcE5HMlhRX0NMUEhMOUVCa3lHN2VQQXRUZndZN08yUV95NkxGeTRGbmJLUzU5UTJWd18yWTBmRzdiX2w3NjE5aGt0TW9JTEpTakdIczZaRHprWjRVNzlGWWEyUnJ3bjJhUlF6Q2JL0gG-AUFVX3lxTFBVMjFaS0RIbTNCZkVIS1YxcGZSQnk1ZEpxc3hEUnJTR1JQTnpraWwzWjY3dnhHUHNyY2JTamdBTldZTlMxd1h2aDY5SjgtUVZJMDRicll5c2JlZDNlc0VaSXB0TVlzUm1WLW5IWGI3eV9nOHdpN0pDRXVqR0RWdTZSVWUxYUVLTWVCWGhnb0ZUNXU2MFZjWllTSkVxMFlIQzU5T2x2LUwzLTdUVnpwbjg1SFBCcUFQRUtBVGVTNkE?oc=5",
+          "published_date": "2026-09-22",
+          "title": "Teal Health Raises $22 Million Series A To Expand FDA-Authorized At-Home Cervical Cancer Screening - Pulse 2.0",
+          "publisher": "Pulse 2.0",
+          "stage": "series a",
+          "source_kind": "news",
+          "date_basis": "Indexed publication date, verify original source"
+        },
+        {
+          "id": "rss:3c6910f0cc177e6bfde5bc38",
+          "company_name": "Teal Health",
+          "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRV81dFcxZnJKdGhkeXYxVko2bXlvQlZuT0h4Sk92WTNKeHFBcXBkOVZ6ZVpScWdEb3dEVFBZWHlmMjk5VlJyaVdYZWZKSUVXZU5MODdIYnFFMDdJelFRblU3anV6dzJaajJvQ0p6blBBRDhGMm9SNndGRVVmNXAwbHVjdnJ0NGR0MzlLSGhyMGJkYkVxaGwzNkcyUlF1S2VieEtPWTJ5eDhocmhKSDZySFNoanp3ampFTVl0Uk9sX3VmS0todnVNeEtTc0YwU1lBTTJkZWI1bGlDNmhKckxPVEgyUFlUSDVjRHBhVTZxd3VOblJIbVZGdmZOLUNzams3LTF6Wk1wckk5cXk3NkZEcHhNUQ?oc=5",
+          "published_date": "2026-09-22",
+          "title": "Teal Health Raises $22 Million Series A to Expand Access to the Most Accurate FDA-Authorized At-Home HPV Cervical Cancer Screening - PR Newswire",
+          "publisher": "PR Newswire",
+          "stage": "series a",
+          "source_kind": "news",
+          "date_basis": "Indexed publication date, verify original source"
+        },
+        {
+          "id": "sec:0001231919-26-000877",
+          "company_name": "Teal Health, Inc.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2046595/000123191926000877/0001231919-26-000877-index.html",
+          "published_date": "2026-08-13",
+          "title": "Teal Health, Inc. \u2014 SEC Form D filed 2026-08-13",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "stage": "unknown",
+          "source_kind": "sec",
+          "document_url": "https://www.sec.gov/Archives/edgar/data/2046595/000123191926000877/primary_doc.xml",
+          "cik": "0002046595",
+          "form_type": "D",
+          "filing_date": "2026-08-13",
+          "first_sale_date": "2026-08-05",
+          "industry_as_filed": "Other",
+          "offering_amount": {
+            "raw": "22999984",
+            "usd": "22999984",
+            "status": "reported"
+          },
+          "amount_sold": {
+            "raw": "21264213",
+            "usd": "21264213",
+            "status": "reported"
+          },
+          "remaining_amount": {
+            "raw": "1735771",
+            "usd": "1735771",
+            "status": "reported"
+          },
+          "filing_retrieval_status": "retrieved",
+          "amendment": false,
+          "date_basis": "SEC filing date, not a funding close date"
+        }
+      ],
+      "relevance": null,
+      "stage_eligibility": null,
+      "recent_funding": null,
+      "reason": "",
+      "evidence_url": "",
+      "reviewer_name": "",
+      "reviewed_date": null
+    }
+  ]
+}

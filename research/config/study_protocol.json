@@ -1,5 +1,5 @@
 {
-  "version": "0.3-draft",
+  "version": "0.4-draft",
   "status": "scope_confirmed_rubric_pending",
   "research_question": "Can NLP and machine-learning methods identify and rank strategically relevant venture opportunities more accurately than keyword monitoring?",
   "thesis_file": "config/life_health_thesis.json",
@@ -68,5 +68,18 @@
     "unknown_stage": "separate review queue",
     "geography": "global"
   },
-  "sampling_notes": "Include unrelated and adjacent early-stage announcements as relevance controls. Discovery feeds are convenience samples, not a population sampling frame."
+  "sampling_notes": "Include unrelated and adjacent early-stage announcements as relevance controls. Discovery feeds are convenience samples, not a population sampling frame.",
+  "discovery_manifest": "data/life_health/combined_2026-09-27.json",
+  "source_policy": {
+    "sources": [
+      "public_funding_announcements",
+      "SEC_Form_D_and_D_A"
+    ],
+    "sec_candidates_require_news_match": false,
+    "entity_and_round_links_require_human_verification": true,
+    "sec_stage_policy": "unknown_until_dated_primary_evidence_and_human_verification",
+    "filing_date_is_funding_date": false,
+    "sec_retrieval_priority": "Name-flagged funds deferred; new notices, possible news-name matches, insurance/benefits names, then filing date and accession. Bounded retrieval is not representative sampling.",
+    "sec_filings_not_counted_as_new_capital": true
+  }
 }
