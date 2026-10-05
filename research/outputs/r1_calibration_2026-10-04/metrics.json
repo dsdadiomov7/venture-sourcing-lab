@@ -1,0 +1,997 @@
+{
+  "total": 50,
+  "evaluated": 47,
+  "unknown_excluded": 3,
+  "accuracy": 0.44680851063829785,
+  "macro_f1": 0.2467948717948718,
+  "macro_precision": 0.2626262626262626,
+  "macro_recall": 0.34310134310134305,
+  "per_class": {
+    "low": {
+      "precision": 0.45454545454545453,
+      "recall": 0.9523809523809523,
+      "f1": 0.6153846153846154,
+      "support": 21
+    },
+    "medium": {
+      "precision": 0.3333333333333333,
+      "recall": 0.07692307692307693,
+      "f1": 0.125,
+      "support": 13
+    },
+    "high": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 13
+    }
+  },
+  "confusion_matrix_labels": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "confusion_matrix_rows_true_columns_predicted": [
+    [
+      20,
+      1,
+      0
+    ],
+    [
+      12,
+      1,
+      0
+    ],
+    [
+      12,
+      1,
+      0
+    ]
+  ],
+  "broad_relevance": {
+    "precision": 0.6666666666666666,
+    "recall": 0.07692307692307693,
+    "f1": 0.13793103448275862,
+    "confusion_matrix_tn_fp_fn_tp": [
+      20,
+      1,
+      24,
+      2
+    ]
+  },
+  "high_relevance": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "confusion_matrix_tn_fp_fn_tp": [
+      34,
+      0,
+      13,
+      0
+    ]
+  },
+  "majority_accuracy": 0.44680851063829785,
+  "predicted_counts": {
+    "medium": 3,
+    "low": 44
+  },
+  "score_ties": {
+    "6.0": 1,
+    "5.0": 1,
+    "4.0": 1,
+    "2.0": 1,
+    "0": 43
+  },
+  "ranking": [
+    {
+      "k": 5,
+      "high_precision": 0.4,
+      "high_recall": 0.15384615384615385,
+      "broad_precision": 0.6,
+      "broad_recall": 0.11538461538461539,
+      "ndcg_exponential_gain": 0.4165813154561701,
+      "tie_averaged_high_precision": 0.4511627906976744,
+      "tie_averaged_high_recall": 0.1735241502683363,
+      "tie_averaged_broad_precision": 0.7069767441860465,
+      "tie_averaged_broad_recall": 0.13595706618962433,
+      "tie_averaged_ndcg_exponential_gain": 0.46235052854187075
+    },
+    {
+      "k": 10,
+      "high_precision": 0.5,
+      "high_recall": 0.38461538461538464,
+      "broad_precision": 0.7,
+      "broad_recall": 0.2692307692307692,
+      "ndcg_exponential_gain": 0.4997044593717113,
+      "tie_averaged_high_precision": 0.35348837209302325,
+      "tie_averaged_high_recall": 0.27191413237924866,
+      "tie_averaged_broad_precision": 0.6209302325581396,
+      "tie_averaged_broad_recall": 0.23881932021466906,
+      "tie_averaged_ndcg_exponential_gain": 0.42249958637759033
+    },
+    {
+      "k": 20,
+      "high_precision": 0.3,
+      "high_recall": 0.46153846153846156,
+      "broad_precision": 0.5,
+      "broad_recall": 0.38461538461538464,
+      "ndcg_exponential_gain": 0.454270217760793,
+      "tie_averaged_high_precision": 0.30465116279069787,
+      "tie_averaged_high_recall": 0.46869409660107364,
+      "tie_averaged_broad_precision": 0.5779069767441858,
+      "tie_averaged_broad_recall": 0.44454382826475836,
+      "tie_averaged_ndcg_exponential_gain": 0.4716223354304851
+    }
+  ],
+  "ranked_evaluated_records": [
+    {
+      "review_id": "company:1d554ad3bda8e2f4",
+      "company": "French insurtech Panora",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "medium",
+      "score": 6.0,
+      "keyword_evidence": "insurance broker (+4); insurtech (+2)",
+      "features": {
+        "title": "French insurtech Panora raises $5 mn for AI insurance broker automation - Beinsure",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:62562973904cfaa1",
+      "company": "METROPOLITAN TOWER LIFE INSURANCE CO",
+      "human_grade": 2,
+      "human_label": "Highly relevant",
+      "predicted_label": "medium",
+      "score": 5.0,
+      "keyword_evidence": "life insurance (+5)",
+      "features": {
+        "title": "METROPOLITAN TOWER LIFE INSURANCE CO — SEC Form D filed 2026-07-22",
+        "industry": "Insurance",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:f2cebbde27735cf0",
+      "company": "Encore AI",
+      "human_grade": 1,
+      "human_label": "Somewhat relevant",
+      "predicted_label": "medium",
+      "score": 4.0,
+      "keyword_evidence": "insurer (+4)",
+      "features": {
+        "title": "Encore AI Raises $30M to Expand Revenue-Focused Enterprise AI Platform - Ventureburn\nEncore AI raises $30 million Series A to teach AI agents how top employees work - calcalistech.com\nEncore AI raises $30M after its bank and insurer customers decided to become investors - Startup Fortune",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:a265af842b594451",
+      "company": "AI-Insurtech NeuralKart",
+      "human_grade": 2,
+      "human_label": "Highly relevant",
+      "predicted_label": "low",
+      "score": 2.0,
+      "keyword_evidence": "insurtech (+2)",
+      "features": {
+        "title": "AI-Insurtech NeuralKart Raises Rs. 2.35 Cr in Seed Round Led by Inflection Point Ventures - Local Samosa\nAI-Insurtech NeuralKart raises INR 2.35 Cr in Seed round led by Inflection Point Ventures - SMEStreet",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:11ba932a0f041897",
+      "company": "410 Medical, Inc.",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "410 Medical, Inc. — SEC Form D filed 2026-07-15",
+        "industry": "Other Health Care",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:171757c9d9566f8f",
+      "company": "Health Professionals Alliance Inc.",
+      "human_grade": 1,
+      "human_label": "Somewhat relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Health Professionals Alliance Inc. — SEC Form D filed 2026-07-13",
+        "industry": "Other",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:1e553db2a5315f1e",
+      "company": "Healia",
+      "human_grade": 2,
+      "human_label": "Highly relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Healia Raises $18 Million to Help Employers Reduce Healthcare Costs for Dual-Income Families - citybiz",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:25f6f3cb79bf892b",
+      "company": "Startup Energetics Manufacturer CMG",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Startup Energetics Manufacturer CMG Raises $10 Million In Seed Round - Defense Daily",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:2ac0379e5d8134a9",
+      "company": "Fisent Technologies",
+      "human_grade": 2,
+      "human_label": "Highly relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Fisent Technologies raises $4.3 million USD to help enterprises automate AI use - betakit.com",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:2dd18d9c9a3e6587",
+      "company": "Athene",
+      "human_grade": 2,
+      "human_label": "Highly relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Athene raises $1bn for insurance growth - Royal Gazette | Bermuda",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:2df1a8fbcfddb0b3",
+      "company": "Temasek-backed agritech startup Rize",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Temasek-backed agritech startup Rize raises $31 million to fund expansion - The Economic Times",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:378603818263c43f",
+      "company": "Fresenius Medical Care North Dallas, LLC",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Fresenius Medical Care North Dallas, LLC — SEC Form D filed 2026-07-06",
+        "industry": "Other Health Care",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:42035b1daf372833",
+      "company": "Glycotest Inc.",
+      "human_grade": 1,
+      "human_label": "Somewhat relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Glycotest Inc. — SEC Form D filed 2026-07-16",
+        "industry": "Other Health Care",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:4e88083a7395c120",
+      "company": "DeFi protection layer Firelight",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "DeFi protection layer Firelight raises $8M seed to expand beyond XRP collateral - CryptoRank",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:52013b05c0cff81a",
+      "company": "CORGI INSURANCE SERVICES, INC.",
+      "human_grade": 2,
+      "human_label": "Highly relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "CORGI INSURANCE SERVICES, INC. — SEC Form D filed 2026-08-24\nCORGI INSURANCE SERVICES, INC. — SEC Form D filed 2026-09-04",
+        "industry": "Insurance",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:5201a4fdca20f53e",
+      "company": "Integral",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Integral Secures €18M Series A for AI Accounting - n24.com.tr",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:5b6224b33ded775a",
+      "company": "Cloverleaf Bio",
+      "human_grade": 1,
+      "human_label": "Somewhat relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Cloverleaf Bio Raises $33 Million Seed Financing to Advance Novel RNA-Based Cancer Therapeutics - GlobeNewswire",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:5cc8c81dc9dcca2f",
+      "company": "EnTrust Global’s Blue Ocean",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "EnTrust Global’s Blue Ocean Raises $1.3 Billion For Fourth Maritime Finance Fund For U.S. Insurance Investors - Pulse 2.0",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:60686e4988577923",
+      "company": "Huskeys",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Huskeys Raises $27 Million Series A Led By Blackstone Innovations Investments - pulse2.com",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:626cd24d731355b7",
+      "company": "KALEIDOSCOPE VENTURES, INC.",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "KALEIDOSCOPE VENTURES, INC. — SEC Form D filed 2026-07-16",
+        "industry": "Other",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:63b84be5ba04dfa3",
+      "company": "Teal Health",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Teal Health Raises $22 Million Series A To Expand FDA-Authorized At-Home Cervical Cancer Screening - Pulse 2.0\nTeal Health Raises $22 Million Series A to Expand Access to the Most Accurate FDA-Authorized At-Home HPV Cervical Cancer Screening - PR Newswire\nTeal Health, Inc. — SEC Form D filed 2026-08-13",
+        "industry": "Other",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery",
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:65439caf115a301c",
+      "company": "Mycelia Movement, LLC",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Mycelia Movement, LLC — SEC Form D filed 2026-07-16",
+        "industry": "Other Health Care",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:66f40998f3bb489b",
+      "company": "Baylor Genetics Holdings, Inc.",
+      "human_grade": 1,
+      "human_label": "Somewhat relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Baylor Genetics Holdings, Inc. — SEC Form D filed 2026-07-16",
+        "industry": "Other Health Care",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:68668bd77d7692dd",
+      "company": "Sherpa",
+      "human_grade": 2,
+      "human_label": "Highly relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Sherpa Raises $2.2M in Pre-Seed Funding - FinSMEs\nSherpa, AI Platform For External Workforce Management, Raises $2.2m Pre-seed - HRTech Series",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:6bc95cd1f9801179",
+      "company": "Kontext",
+      "human_grade": 1,
+      "human_label": "Somewhat relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Kontext Secures $4M to Control AI Agents in Finance - n24.com.tr\nKontext raises $4 mn for AI agent runtime security - Beinsure",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:6c8e6f30ca8fe0c0",
+      "company": "Primero",
+      "human_grade": 1,
+      "human_label": "Somewhat relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Primero raises $12M seed round led by Kaszek and General Catalyst - LatamList",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:709cd9b1de72700b",
+      "company": "LYNCH REGENERATIVE MEDICINE, LLC",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "LYNCH REGENERATIVE MEDICINE, LLC — SEC Form D filed 2026-07-15",
+        "industry": "Other Health Care",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:74c1e02ed1ff2c34",
+      "company": "AI insurance startup Axle",
+      "human_grade": 2,
+      "human_label": "Highly relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "AI insurance startup Axle raises $17.5M from Base10 Partners to automate policy workflows - Tech Funding News",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:7c17e174e9f97779",
+      "company": "Piedmont Stone Center PLLC",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Piedmont Stone Center PLLC — SEC Form D filed 2026-07-10",
+        "industry": "Other Health Care",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:84106f64d95f9ed1",
+      "company": "Precision Digital Health, Inc.",
+      "human_grade": 1,
+      "human_label": "Somewhat relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Precision Digital Health, Inc. — SEC Form D filed 2026-07-20",
+        "industry": "Other Technology",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:92c84866da296e91",
+      "company": "Cancer MRD Testing Startup Pairidex",
+      "human_grade": 1,
+      "human_label": "Somewhat relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Cancer MRD Testing Startup Pairidex Raises $4.9M in Seed Financing - GenomeWeb",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:9afbd023b4a146cd",
+      "company": "Flourish Health",
+      "human_grade": 2,
+      "human_label": "Highly relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Flourish Health Raises $26M Series A to Expand High-Acuity Youth Mental Healthcare - hlth.com\nFlourish Health Raises $26M Series A to Scale High-Acuity Youth Psychiatric Care - Behavioral Health Business\nFlourish Health raises $46M to bring psychiatrist-led teams into homes as an alternative to psychiatric wards - Startup Fortune",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:9c5b9a879cc481e5",
+      "company": "SoundHealth",
+      "human_grade": 2,
+      "human_label": "Highly relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "SoundHealth Raises $12.25M | Assured Raises $19M Series A - Healthcare IT Today",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:a8a782e74d449cf5",
+      "company": "TSMC",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "TSMC secures approval for USD 20 billion Arizona expansion - Awaz The Voice",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:ace7a257f84bb539",
+      "company": "Venus Aerospace",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Venus Aerospace Raises $91M Series B to Scale RDRE Production - Payload Space",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:ad6b10c3ce3b40fd",
+      "company": "Endoscopy Center of West Central Ohio, LLC",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Endoscopy Center of West Central Ohio, LLC — SEC Form D filed 2026-07-14",
+        "industry": "Other Health Care",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:b242b736f634b71e",
+      "company": "5th Medical, Inc.",
+      "human_grade": 2,
+      "human_label": "Highly relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "5th Medical, Inc. — SEC Form D filed 2026-07-20",
+        "industry": "Other Health Care",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:b85078fd308621bd",
+      "company": "Cherub",
+      "human_grade": 1,
+      "human_label": "Somewhat relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Cherub raises $4.5M pre-seed to connect founders, investors, and creators - Dealroom",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:c02fad1a0fc76c5e",
+      "company": "Swift Ride",
+      "human_grade": 1,
+      "human_label": "Somewhat relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Swift Ride Raises Series A to Expand Vehicle Access for Gig Workers - citybiz",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:cdd1939beac47903",
+      "company": "Strucvue Medical, Inc.",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Strucvue Medical, Inc. — SEC Form D filed 2026-07-15",
+        "industry": "Other Health Care",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:d43d3f857316dc68",
+      "company": "Consint.AI",
+      "human_grade": 2,
+      "human_label": "Highly relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Consint.AI Raises Rs 22 Crore to Expand AI Healthcare Platform - Siliconindia\nConsint.AI Raises ₹22 Crore in Series A Funding to Advance AI-Driven Healthcare and Insurance Risk Management - Indian Startup Times\nConsint.AI Secures INR 22 Cr Series A to Scale AI-Led Healthcare Fraud Detection Worldwide - Digital Health News\nConsint.AI raises $2.3M Series A to build fraud-detection AI model - Dealroom",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:d8ef32eeca869738",
+      "company": "TrucksUp",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "TrucksUp Raises $8.2 Million As Co-Founders Increase Stake In Growth Round - ascendants.in",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:e94954ddee613aa8",
+      "company": "Handspring",
+      "human_grade": 2,
+      "human_label": "Highly relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Handspring Raises $19M Series B to Bring High-Quality Mental Health Care to Children and Families Nationwide - PR Newswire",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:eaa448c3887ccca9",
+      "company": "Convex",
+      "human_grade": 1,
+      "human_label": "Somewhat relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Convex Raises $57 Million Series B, Bringing Total Funding To $110.5 Million - pulse2.com\nConvex Raises $57M Series B to Expand AI Software Infrastructure - citybiz\nConvex Raises $57M in Series B Funding - FinSMEs",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:ec726e34ec449920",
+      "company": "AAI Management Aggregator LLC",
+      "human_grade": 1,
+      "human_label": "Somewhat relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "AAI Management Aggregator LLC — SEC Form D filed 2026-07-20",
+        "industry": "Insurance",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:f0ec117e0e50f9e8",
+      "company": "Morgan Stanley",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Morgan Stanley Raises Hartford Insurance Price Target to $145 From $142, Maintains Equal Weight Rating - Moomoo",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    },
+    {
+      "review_id": "company:f61cbc325cbcfc48",
+      "company": "REGENT Craft",
+      "human_grade": 0,
+      "human_label": "Not relevant",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "REGENT Craft Raises $240M Series B - Tectonic Defense",
+        "industry": "",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "News discovery"
+      ]
+    }
+  ],
+  "unknown_records": [
+    {
+      "review_id": "company:ed12703cbb5c117e",
+      "company": "Elevationshot Inc",
+      "human_grade": null,
+      "human_label": "Insufficient information",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "Elevationshot Inc — SEC Form D filed 2026-07-16\nElevationshot Inc — SEC Form D filed 2026-08-14\nElevationshot Inc — SEC Form D filed 2026-09-17\nElevationshot Inc — SEC Form D/A filed 2026-07-16",
+        "industry": "Other Health Care",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D",
+        "SEC Form D/A"
+      ]
+    },
+    {
+      "review_id": "company:4c4f2a5830d4577f",
+      "company": "CollPlant Biotechnologies Ltd",
+      "human_grade": null,
+      "human_label": "Insufficient information",
+      "predicted_label": "low",
+      "score": 0,
+      "keyword_evidence": "",
+      "features": {
+        "title": "CollPlant Biotechnologies Ltd  (CLGN) — SEC Form D filed 2026-07-20",
+        "industry": "Other Health Care",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    },
+    {
+      "review_id": "company:251ea77935660473",
+      "company": "PACIFIC LIFE INSURANCE CO",
+      "human_grade": null,
+      "human_label": "Insufficient information",
+      "predicted_label": "medium",
+      "score": 5.0,
+      "keyword_evidence": "life insurance (+5)",
+      "features": {
+        "title": "PACIFIC LIFE INSURANCE CO — SEC Form D filed 2026-09-01",
+        "industry": "Insurance",
+        "stage_normalized": "unknown"
+      },
+      "source_types": [
+        "SEC Form D"
+      ]
+    }
+  ],
+  "provenance": {
+    "status": "exploratory_calibration_not_held_out_evaluation",
+    "reviewer_count": 1,
+    "baseline_commit": "c28c2532c2c753e129de17c1b2ae5e3863e7a61c",
+    "thesis_version": "life-health-0.3",
+    "labels_sha256": "d0b9f1ccc6e1e68be3568e7487ff27d3809a20b4f08605f6d18090be1d3b0f53",
+    "thesis_sha256": "441ceb722d98b7ae55709df6cea2dc589a90beab889ccd8b4ff1bf83c16f9c9c",
+    "baseline_sha256": "84530dafd03ba4c5c7637cd1b6c2e0257236feda51ca51c278c3626440cdbe70",
+    "sklearn_version": "1.8.0",
+    "trained_on_labels": false,
+    "parameters_tuned": false,
+    "ranking_tie_break": "score descending, review_id ascending; tie-averaged metrics also reported",
+    "sampling": "20 SEC, 20 insurance-query news, 10 broader news controls; enriched nonrepresentative calibration sample",
+    "caveat": "Sparse unverified source titles and SEC industry fields; no inter-rater agreement; all 50 identities excluded from future held-out test."
+  }
+}
