@@ -54,19 +54,21 @@ def ranking_metrics(rows, k):
             'tie_averaged_ndcg_exponential_gain': expected_dcg / ideal if ideal else 0}
 
 
-def evaluate(dataset, thesis):
+def evaluate(dataset, thesis, descriptions=None):
     records = dataset['records']
     ids = [r['review_id'] for r in records]
     if len(ids) != len(set(ids)):
         raise ValueError('Duplicate company review IDs')
     scored = []
     for row in records:
-        # Only supplied evidence headlines and SEC industries enter the model.
-        # No reviewer labels, notes, quality flags, or newly researched facts are features.
+        # Optional descriptions are a separately frozen, source-attributed input.
+        # Human labels, notes, identity notes and quality flags are never features.
         evidence = [e['values_as_supplied'] for e in row['evidence']]
         titles = sorted({e.get('Headline / SEC notice', '') for e in evidence} - {''})
         industries = sorted({e.get('SEC industry', '') for e in evidence} - {''})
         features = {'title': '\n'.join(titles), 'industry': '\n'.join(industries), 'stage_normalized': 'unknown'}
+        if descriptions is not None:
+            features['product_description'] = descriptions.get(row['review_id'], '')
         result = score_record(features, thesis)
         scored.append({'review_id': row['review_id'], 'company': row['company_as_supplied'],
                        'human_grade': row['relevance_grade'], 'human_label': row['labels_original']['strategic_relevance'],
