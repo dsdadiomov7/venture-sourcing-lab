@@ -1,0 +1,23 @@
+{
+  "version": "r1-ml-2026-10-05-v1",
+  "status": "exploratory_calibration_not_final_holdout",
+  "seed": 20261005,
+  "outer_folds": 3,
+  "inner_folds": 3,
+  "primary_metric": "three_class_macro_f1",
+  "broad_relevant_grades": [1, 2],
+  "feature_allowlist": ["source_headlines", "sec_industry", "frozen_company_description"],
+  "unknown_labels": "exclude_from_training_and_metrics_preserve_for_future_review",
+  "grouping": "Connected components of review ID, normalized company name, shared source URL, shared exact headline, or identical sourced description. No group may cross a split.",
+  "pipeline": "TF-IDF followed by multiclass logistic regression; refit vocabulary and IDF inside every training fold",
+  "tfidf": {"lowercase": true, "strip_accents": "unicode", "stop_words": "english", "sublinear_tf": true, "min_df": 1},
+  "grid": {"tfidf__ngram_range": [[1, 1], [1, 2]], "classifier__C": [0.1, 1.0, 10.0]},
+  "classifier": {"solver": "lbfgs", "class_weight": "balanced", "max_iter": 2000},
+  "decisions": "Argmax of three class probabilities; broad positive means predicted medium or high. No post-hoc threshold tuning.",
+  "ranking_score": "Expected exponential gain: P(medium) + 3 * P(high). Keyword ranking uses frozen raw score.",
+  "ranking_reporting": "Tie-averaged K=10 within each outer fold. K=20 unavailable if the fold contains fewer than 20. Pooled out-of-fold K=10/20 are secondary diagnostics across separately fitted models.",
+  "comparators": ["frozen_life_health_0.3_keywords", "training_fold_majority"],
+  "final_fit": "Select parameters with grouped CV on all 47 calibration records, then fit a research-only model; never report its training predictions as test performance.",
+  "future_test": "Exclude all 50 reviewed company identities and their aliases; obtain fresh single-reviewer labels with model predictions hidden.",
+  "limitations": ["One reviewer; no inter-rater agreement.", "Quota sample is not representative of the venture market.", "Descriptions were manually selected after labels existed and can postdate the funding window.", "Eight descriptions missing; seven belong to labeled companies.", "Shared-source grouping is conservative and does not prove complete entity resolution.", "Measures strategic relevance only; stage, recency and open-raise eligibility are separate."]
+}
