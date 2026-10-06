@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "test_command": "python -m unittest discover -s research/tests -p test_development.py",
+  "tests_passed": 6,
+  "source_sha256": {
+    "scripts/compare_development.py": "1b459667ad47c8b89d9116d9c089f362c9a5e65735e2b158741c7d59f7ea1863",
+    "scripts/evaluate_r1_calibration.py": "73e59d671100437e21e1cf1e5a7ee34e372bf0924dde9ec23dbc611945c4443d",
+    "scripts/evaluate_r2_holdout.py": "552bfef948e7497c2f6cb9a894c0f7ca8ed9d2283edb63de1a7d2941dbe4119c",
+    "scripts/build_test_boundary.py": "527105474895cd4b7c62e228de622997df41b92283c7fa6efbc1577bbec107c3",
+    "src/venture_sourcing/baseline.py": "84530dafd03ba4c5c7637cd1b6c2e0257236feda51ca51c278c3626440cdbe70",
+    "tests/test_development.py": "229a6f28709d210bc812ef05d9fcb35d20cc49b1a781fe6c80dbf96a38589574"
+  },
+  "checks": [
+    "Input hashes match frozen files",
+    "Stored classification metrics recompute exactly from outer-fold predictions",
+    "Outer/inner split boundaries verified",
+    "Numerant label is Medium",
+    "Portable word and hybrid models match sklearn inference",
+    "LLM handoff label blindness and provenance/evidence rejection",
+    "Prior review and historical-pilot exclusions"
+  ]
+}
