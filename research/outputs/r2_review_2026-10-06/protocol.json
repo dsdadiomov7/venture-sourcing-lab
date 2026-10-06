@@ -1,0 +1,88 @@
+{
+  "version": "r2-recovered-v2-2026-10-06",
+  "status": "frozen_before_labels_and_predictions",
+  "reviewer_count": 1,
+  "calibration_commit": "92a643fdd1855aa9743c625196fe61722457f5cd",
+  "git_blob_shas": {
+    "research/outputs/r1_ml_2026-10-05/model.json": "b63ef9fc65939ebe437ab8ab157d540d369ab01c",
+    "research/config/life_health_thesis.json": "8d00eaf007e91c9dffe2a6611334e05a6958fadf",
+    "research/data/labels/r1_2026-10-04.json": "4aa290f5a6b181053f124fed52caf10ffe10e089",
+    "research/scripts/train_r1_classifier.py": "5c81a38ba0f5406a5cbbe945028036235cee0971",
+    "research/src/venture_sourcing/baseline.py": "e0ec0e395f56fdfe3999ea5351c07be198675813"
+  },
+  "task": "Strategic relevance to life and health insurance. Stage, financing evidence and recency are separate labels.",
+  "relevance_rubric_source": "review-packet.json guide High / Medium / Low / Insufficient information; recovered verbatim from saved workbook",
+  "stage_categories": [
+    "Pre-seed",
+    "Seed",
+    "Series A",
+    "Series B",
+    "Later stage",
+    "Public / established",
+    "Unknown"
+  ],
+  "financing_categories": [
+    "Venture round",
+    "Other financing",
+    "SEC notice only",
+    "Not financing",
+    "Unclear"
+  ],
+  "recent_financing": {
+    "start": "2026-07-08",
+    "end": "2026-10-05",
+    "days_inclusive": 90,
+    "date_basis": "Supported financing event or announcement date. A filing date or article discovery date alone is insufficient."
+  },
+  "features": {
+    "allowlist": [
+      "source_headlines",
+      "sec_industry",
+      "frozen_company_description"
+    ],
+    "preparation": "recover_packet.py constructs sorted unique headlines and industries; SEC title uses workbook display name. model_text joins title, industry and description with newline.",
+    "excluded": [
+      "reviewer labels",
+      "reviewer rationale",
+      "identity notes",
+      "stage decisions",
+      "selection strata",
+      "model predictions"
+    ],
+    "stage_normalized": "unknown"
+  },
+  "evaluation": {
+    "primary": "Three-class macro F1 with fixed class labels low=0, medium=1, high=2.",
+    "secondary": [
+      "Per-class precision, recall, F1, support",
+      "Confusion matrix",
+      "Medium-or-high binary precision/recall/F1",
+      "Accuracy",
+      "Tie-averaged precision@10 and @20, recall@10 and @20, NDCG@10 and @20"
+    ],
+    "comparators": [
+      "Frozen trained TF-IDF/logistic classifier",
+      "Frozen life-health-0.3 keyword baseline",
+      "Always-low (calibration majority)",
+      "Always-relevant binary reference"
+    ],
+    "decisions": "Argmax class, no threshold tuning; medium and high count as broad positives.",
+    "ranking": "Trained score=P(medium)+3*P(high). Keyword score=frozen raw keyword score. Average across score ties.",
+    "unknowns": "Exclude unknown relevance from primary classification denominator; never map to low. Report counts and label coverage by source and description availability. Report known-pool ranking plus all-50 fixed top-K precision bounds with unknown graded 0 versus relevant. Market recall cannot be inferred.",
+    "undefined_metrics": "K metrics unavailable if known pool smaller than K. Recall unavailable if no relevant truth; precision unavailable if no predicted positives. Undefined ratios must be identified, even if a scoring library uses zero internally.",
+    "uncertainty": "Report precision/recall numerators and denominators and Wilson 95% intervals; sample-level descriptive estimates, not population generalization.",
+    "validation": "Require unique complete IDs and valid choices for relevance, stage, event, recency, plus reason. Capture human corrections separately; keep primary feature snapshot unchanged and use corrections only for a labeled sensitivity analysis.",
+    "one_shot": "Evaluate once after all human labels are returned and validated. Do not train, tune or choose thresholds on R2 before its initial held-out report. Further tuning requires another untouched test set.",
+    "screening": "Current model predicts relevance only, not funding stage or funding-event eligibility."
+  },
+  "limitations": [
+    "One reviewer; no inter-rater agreement.",
+    "Small enriched quota sample; no venture-market prevalence or market-wide recall estimates.",
+    "Rubric clarified after R1 error review; R1-to-R2 changes cannot be attributed solely to model improvement.",
+    "Descriptions retrieved October 6 UTC can postdate financing; not a historical backtest.",
+    "SEC amounts sold are neither confirmed round sizes nor proof of an open raise.",
+    "Manual entity resolution can miss aliases.",
+    "Original full collector snapshot and byte-identical feature manifest were lost after an interrupted save. Workbook evidence was recovered; SEC title spelling in v2 can differ from the lost feature manifest. Sampling-frame replay is unavailable."
+  ],
+  "review_packet_sha256": "7eadde4891600f328e549e1fcd6034ebf1a82d0bbf72f634df312166fe0eb018"
+}
