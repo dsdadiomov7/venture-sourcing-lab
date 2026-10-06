@@ -1,5 +1,30 @@
 # Current study: early-stage life and health insurance
 
+## October 6, 2026: combined development comparison
+
+Start with the [latest model comparison](outputs/development_2026-10-06/report.md) and [next-experiment handoff](docs/development_handoff_2026-10-06.md).
+
+- One reviewer has reviewed 100 company rows across R1 and R2. There are 95 known relevance labels and five unknowns; Numerant is Medium.
+- R1 and R2 are now development data. The original [R2 evaluation](outputs/r2_holdout_2026-10-06/report.md) and [Numerant correction](outputs/r2_numerant_correction_2026-10-06/report.md) remain preserved.
+- The nested model-selection procedure reached 72.2% broad precision, 61.9% broad recall and 46.5% three-class macro F1 on outer development folds. On the same sample, frozen keywords reached 85.7%, 14.3% and 29.2%, respectively. These are exploratory development results, not a new final test.
+- Word-only and word-plus-character TF-IDF classifiers ran. Semantic embeddings and LLM classification have not run; local-model and provenance-checked prediction adapters plus label-blind requests are ready. Model execution access is still needed.
+- The [final-test exclusion registry](outputs/final_test_boundary_2026-10-06/registry.json) includes both reviewed batches and historical pilots. No fresh final-test sample has been selected. Check aliases and SEC issuers before freezing one.
+- Six focused checks pass, including exact metric recomputation and fold/label-leakage safeguards. The trained model is a research candidate; live search has not changed.
+
+Reproduce from the repository root with Python 3.12.14:
+
+```bash
+python -m pip install -r research/requirements-development.txt
+python research/scripts/compare_development.py --output research/outputs/development-rerun
+python -m unittest discover -s research/tests -p test_development.py
+```
+
+The user chose a single-reviewer study. Earlier two-reviewer and full-original-text guidance below describes the historical protocol, not the current headline/industry/company-description experiment. Financing eligibility remains separate from relevance; SEC amounts sold do not prove round size or an open raise.
+
+## Archived September 27 status
+
+The following is retained for provenance. Statements about pending labels/model evaluation and reviewer requirements reflect that earlier stage.
+
 **Start with the [combined company review pilot](docs/company_review_pilot.md).**
 The combined pool has 3,097 source records (2,488 news and 609 SEC). A 50-entry
 review packet and a separate 15-entry independent subset are ready, with source
