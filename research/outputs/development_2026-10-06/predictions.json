@@ -1,0 +1,4372 @@
+[
+  {
+    "review_id": "R2-001",
+    "company": "Miter",
+    "group": "R2-001",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.4483073226350038,
+        "probabilities": [
+          0.33032863715461624,
+          0.28035338295057366,
+          0.3893179798948101
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3621936869828704,
+        "probabilities": [
+          0.33177935444734674,
+          0.32123412483754477,
+          0.34698652071510855
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.3621936869828704,
+        "probabilities": [
+          0.33177935444734674,
+          0.32123412483754477,
+          0.34698652071510855
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-002",
+    "company": "McAllen Digestive Surgery Center, LLC",
+    "group": "R2-002",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.037380047385764,
+        "probabilities": [
+          0.4303602109936525,
+          0.33576965981663925,
+          0.2338701291897082
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2656989484867434,
+        "probabilities": [
+          0.35343294941932174,
+          0.3370011016276458,
+          0.3095659489530325
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.037380047385764,
+        "probabilities": [
+          0.4303602109936525,
+          0.33576965981663925,
+          0.2338701291897082
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-003",
+    "company": "STARTRADER",
+    "group": "R2-003",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.4146309049703367,
+        "probabilities": [
+          0.30231545742665583,
+          0.33921136137484775,
+          0.35847318119849636
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.348072202630956,
+        "probabilities": [
+          0.3270368366773961,
+          0.3354086436684279,
+          0.33755451965417604
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.348072202630956,
+        "probabilities": [
+          0.3270368366773961,
+          0.3354086436684279,
+          0.33755451965417604
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-004",
+    "company": "Sunflower Labs",
+    "group": "R2-004",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.050930681973252,
+        "probabilities": [
+          0.48548704917102586,
+          0.24630408525683534,
+          0.2682088655721389
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.255153233770851,
+        "probabilities": [
+          0.3735333610374764,
+          0.3121233415583598,
+          0.3143432974041637
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.050930681973252,
+        "probabilities": [
+          0.48548704917102586,
+          0.24630408525683534,
+          0.2682088655721389
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-005",
+    "company": "Endovia Health Sciences",
+    "group": "R2-005",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0942466089261307,
+        "probabilities": [
+          0.45753301708774463,
+          0.26657716990531743,
+          0.27588981300693777
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2819020158206484,
+        "probabilities": [
+          0.35882210808632364,
+          0.3208158299601904,
+          0.320362061953486
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2819020158206484,
+        "probabilities": [
+          0.35882210808632364,
+          0.3208158299601904,
+          0.320362061953486
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-006",
+    "company": "ARTBnk / ARTDAI",
+    "group": "R2-006",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.9218820006310626,
+        "probabilities": [
+          0.4738952606031689,
+          0.3282161087797154,
+          0.19788863061711573
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.34243747390465135,
+        "probabilities": [
+          0.7772016412635449,
+          0.162978801152357,
+          0.05981955758409812
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 0.9218820006310626,
+        "probabilities": [
+          0.4738952606031689,
+          0.3282161087797154,
+          0.19788863061711573
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-007",
+    "company": "Upstream Metabolics, Inc.",
+    "group": "R2-007",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0175111331965334,
+        "probabilities": [
+          0.4764610396649929,
+          0.276552873904244,
+          0.24698608643076314
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2582095599385075,
+        "probabilities": [
+          0.3655180431402914,
+          0.3226181553203092,
+          0.3118638015393994
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.0175111331965334,
+        "probabilities": [
+          0.4764610396649929,
+          0.276552873904244,
+          0.24698608643076314
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-008",
+    "company": "Frequency Exchange",
+    "group": "R2-008",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0828955747076972,
+        "probabilities": [
+          0.469515672318034,
+          0.2542787041691004,
+          0.27620562351286554
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.43152912553508116,
+        "probabilities": [
+          0.7942385863096587,
+          0.09287755776797116,
+          0.11288385592237
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.0828955747076972,
+        "probabilities": [
+          0.469515672318034,
+          0.2542787041691004,
+          0.27620562351286554
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-009",
+    "company": "Celaid Therapeutics",
+    "group": "R2-009",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0329443962329805,
+        "probabilities": [
+          0.4571936834748631,
+          0.2977372766712151,
+          0.24506903985392178
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2624699030512845,
+        "probabilities": [
+          0.36070441446964746,
+          0.3277084267698867,
+          0.31158715876046594
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.0329443962329805,
+        "probabilities": [
+          0.4571936834748631,
+          0.2977372766712151,
+          0.24506903985392178
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-010",
+    "company": "Advantage Insurance",
+    "group": "R2-010",
+    "grade": 1,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3607674185807834,
+        "probabilities": [
+          0.3505718066862942,
+          0.293758580680167,
+          0.3556696126335388
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.3323697103319287,
+        "probabilities": [
+          0.3377778337524515,
+          0.32714839420535824,
+          0.33507377204219013
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.3607674185807834,
+        "probabilities": [
+          0.3505718066862942,
+          0.293758580680167,
+          0.3556696126335388
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 1,
+        "score": 5.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-011",
+    "company": "Longtail Insurance Holdings Ltd.",
+    "group": "R2-011",
+    "grade": 1,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2056876439467148,
+        "probabilities": [
+          0.4021718454464197,
+          0.2938984098570129,
+          0.3039297446965673
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0440770423784298,
+        "probabilities": [
+          0.49534559682018553,
+          0.23494308358050656,
+          0.2697113195993078
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2056876439467148,
+        "probabilities": [
+          0.4021718454464197,
+          0.2938984098570129,
+          0.3039297446965673
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-012",
+    "company": "Numerant, Inc.",
+    "group": "R2-012",
+    "grade": 1,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.8704214014584208,
+        "probabilities": [
+          0.519683097635911,
+          0.28526465281692315,
+          0.19505224954716588
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2126590899231282,
+        "probabilities": [
+          0.3811156968167159,
+          0.3219969098133621,
+          0.29688739336992204
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 0.8704214014584208,
+        "probabilities": [
+          0.519683097635911,
+          0.28526465281692315,
+          0.19505224954716588
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-013",
+    "company": "Westport Fuel Systems",
+    "group": "R2-013",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.9143026524076555,
+        "probabilities": [
+          0.5244841041044395,
+          0.2561225176395131,
+          0.21939337825604746
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.2232485195427341,
+        "probabilities": [
+          0.8865179547819596,
+          0.05859880805569363,
+          0.05488323716234682
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 0.9143026524076555,
+        "probabilities": [
+          0.5244841041044395,
+          0.2561225176395131,
+          0.21939337825604746
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-014",
+    "company": "Serán Bioscience",
+    "group": "R2-014",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.1052315840593019,
+        "probabilities": [
+          0.4391370487458908,
+          0.28867863485151285,
+          0.2721843164025963
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.43499164407689894,
+        "probabilities": [
+          0.7801546823680798,
+          0.11227215440943085,
+          0.10757316322248936
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.1052315840593019,
+        "probabilities": [
+          0.4391370487458908,
+          0.28867863485151285,
+          0.2721843164025963
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-015",
+    "company": "Tiny Health",
+    "group": "R2-015",
+    "grade": 2,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.3399841214262396,
+        "probabilities": [
+          0.3024803364413471,
+          0.3762874346248595,
+          0.3212322289337934
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.348430725344155,
+        "probabilities": [
+          0.3217857854807816,
+          0.3431059591067501,
+          0.3351082554124683
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 1,
+        "score": 1.348430725344155,
+        "probabilities": [
+          0.3217857854807816,
+          0.3431059591067501,
+          0.3351082554124683
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-016",
+    "company": "Sironin",
+    "group": "R2-016",
+    "grade": 1,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.5221723187588274,
+        "probabilities": [
+          0.27745127908859757,
+          0.32273692198769005,
+          0.39981179892371244
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.6713522972379637,
+        "probabilities": [
+          0.25882288374854784,
+          0.27608952575819634,
+          0.4650875904932558
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.5221723187588274,
+        "probabilities": [
+          0.27745127908859757,
+          0.32273692198769005,
+          0.39981179892371244
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-017",
+    "company": "Precision Neuroscience",
+    "group": "R2-017",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.9454494021649289,
+        "probabilities": [
+          0.48447196930026903,
+          0.30056734496713194,
+          0.214960685732599
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2425259113163447,
+        "probabilities": [
+          0.36989692524181683,
+          0.32389165647910245,
+          0.30621141827908077
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2425259113163447,
+        "probabilities": [
+          0.36989692524181683,
+          0.32389165647910245,
+          0.30621141827908077
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-018",
+    "company": "mutex",
+    "group": "R2-018",
+    "grade": 2,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.5652338315138947,
+        "probabilities": [
+          0.2974544987952341,
+          0.27120133605020125,
+          0.43134416515456453
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.366641214134118,
+        "probabilities": [
+          0.33026558995553085,
+          0.3212810079996449,
+          0.34845340204482433
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.366641214134118,
+        "probabilities": [
+          0.33026558995553085,
+          0.3212810079996449,
+          0.34845340204482433
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-019",
+    "company": "Artificial Labs",
+    "group": "R2-019",
+    "grade": 2,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3747347307870657,
+        "probabilities": [
+          0.3415195262796512,
+          0.3003533451869904,
+          0.35812712853335843
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.3298515235582054,
+        "probabilities": [
+          0.3329284547970854,
+          0.3356815560252692,
+          0.33138998917764534
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.3747347307870657,
+        "probabilities": [
+          0.3415195262796512,
+          0.3003533451869904,
+          0.35812712853335843
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 1,
+        "score": 5.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-020",
+    "company": "Zenflow",
+    "group": "R2-020",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0196431115705646,
+        "probabilities": [
+          0.48096629868907953,
+          0.2687289961810984,
+          0.25030470512982206
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2716119975802131,
+        "probabilities": [
+          0.35939662134383843,
+          0.3250990691941357,
+          0.31550430946202584
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2716119975802131,
+        "probabilities": [
+          0.35939662134383843,
+          0.3250990691941357,
+          0.31550430946202584
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-022",
+    "company": "First Atlantic Nickel & Cobalt",
+    "group": "R2-022",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.16834905606576,
+        "probabilities": [
+          0.369537356190865,
+          0.3615194376808226,
+          0.2689432061283124
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2904880612235705,
+        "probabilities": [
+          0.3459374762448207,
+          0.3358497550209835,
+          0.3182127687341957
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2904880612235705,
+        "probabilities": [
+          0.3459374762448207,
+          0.3358497550209835,
+          0.3182127687341957
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-023",
+    "company": "EliseAI",
+    "group": "R2-023",
+    "grade": 1,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.503009859006855,
+        "probabilities": [
+          0.25953674640400676,
+          0.3591899508905623,
+          0.3812733027054309
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.358281178647126,
+        "probabilities": [
+          0.3237534258676236,
+          0.3352292718750015,
+          0.34101730225737487
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.358281178647126,
+        "probabilities": [
+          0.3237534258676236,
+          0.3352292718750015,
+          0.34101730225737487
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-024",
+    "company": "Aptadir Therapeutics",
+    "group": "R2-024",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.0997321847476107,
+        "probabilities": [
+          0.37534465462079075,
+          0.38711692569500833,
+          0.2375384196842008
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2661566431209204,
+        "probabilities": [
+          0.3475081624318622,
+          0.34565943479174654,
+          0.3068324027763913
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2661566431209204,
+        "probabilities": [
+          0.3475081624318622,
+          0.34565943479174654,
+          0.3068324027763913
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-026",
+    "company": "Parakeet Health",
+    "group": "R2-026",
+    "grade": 1,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.4500290340731874,
+        "probabilities": [
+          0.2906289313212025,
+          0.3390420859816027,
+          0.3703289826971949
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.640514888068812,
+        "probabilities": [
+          0.26459017505386956,
+          0.28285729338478965,
+          0.4525525315613408
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.4500290340731874,
+        "probabilities": [
+          0.2906289313212025,
+          0.3390420859816027,
+          0.3703289826971949
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-027",
+    "company": "Usawa Care",
+    "group": "R2-027",
+    "grade": 1,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.527591534118743,
+        "probabilities": [
+          0.26606624452870387,
+          0.3371048661475726,
+          0.39682888932372345
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3757956591330105,
+        "probabilities": [
+          0.3196506088391672,
+          0.3326262571747439,
+          0.34772313398608884
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.527591534118743,
+        "probabilities": [
+          0.26606624452870387,
+          0.3371048661475726,
+          0.39682888932372345
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-028",
+    "company": "OptoVista Holdings, LLC",
+    "group": "R2-028",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.9525854550056709,
+        "probabilities": [
+          0.41213902689078735,
+          0.4054987321609834,
+          0.18236224094822917
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2088575113666957,
+        "probabilities": [
+          0.3674346599212831,
+          0.3444192544347276,
+          0.2881460856439894
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 0.9525854550056709,
+        "probabilities": [
+          0.41213902689078735,
+          0.4054987321609834,
+          0.18236224094822917
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-029",
+    "company": "Cargo Produce",
+    "group": "R2-029",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.9180985014116549,
+        "probabilities": [
+          0.5071847840047751,
+          0.28017357328701,
+          0.21264164270821498
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.21945344205951894,
+        "probabilities": [
+          0.8725326720478698,
+          0.08147427089843606,
+          0.045993057053694296
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 0.9180985014116549,
+        "probabilities": [
+          0.5071847840047751,
+          0.28017357328701,
+          0.21264164270821498
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-030",
+    "company": "Tandem Health",
+    "group": "R2-030",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2773397605948993,
+        "probabilities": [
+          0.34902245527481984,
+          0.3377964367903207,
+          0.31318110793485954
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.3184554167549005,
+        "probabilities": [
+          0.3379454353685913,
+          0.33385413856966295,
+          0.3282004260617458
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.3184554167549005,
+        "probabilities": [
+          0.3379454353685913,
+          0.33385413856966295,
+          0.3282004260617458
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-031",
+    "company": "Pocket Bard",
+    "group": "R2-031",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.8097370265116235,
+        "probabilities": [
+          0.5524448171190921,
+          0.2664642610655502,
+          0.18109092181535774
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2208227745926774,
+        "probabilities": [
+          0.37809068214645475,
+          0.32245258948397915,
+          0.2994567283695661
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 0.8097370265116235,
+        "probabilities": [
+          0.5524448171190921,
+          0.2664642610655502,
+          0.18109092181535774
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-032",
+    "company": "Kasvu Therapeutics",
+    "group": "R2-032",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0790218107402372,
+        "probabilities": [
+          0.41201394050362833,
+          0.3424681838744389,
+          0.24551787562193278
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2690600475397322,
+        "probabilities": [
+          0.35243258983678366,
+          0.3368210914749584,
+          0.3107463186882579
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2690600475397322,
+        "probabilities": [
+          0.35243258983678366,
+          0.3368210914749584,
+          0.3107463186882579
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-033",
+    "company": "Yerk, Inc.",
+    "group": "R2-033",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.7630194023964916,
+        "probabilities": [
+          0.5904985472640056,
+          0.23274247790574565,
+          0.17675897483024863
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.1636437885399196,
+        "probabilities": [
+          0.40618100110106636,
+          0.3089066040784407,
+          0.28491239482049296
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.1636437885399196,
+        "probabilities": [
+          0.40618100110106636,
+          0.3089066040784407,
+          0.28491239482049296
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-034",
+    "company": "ALTHEA TECHNOLOGIES PBC",
+    "group": "R2-034",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0288227736128452,
+        "probabilities": [
+          0.4855428159460906,
+          0.2572743892744415,
+          0.2571827947794679
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.3366773789905183,
+        "probabilities": [
+          0.8333559609013987,
+          0.08162736915264267,
+          0.08501666994595855
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.0288227736128452,
+        "probabilities": [
+          0.4855428159460906,
+          0.2572743892744415,
+          0.2571827947794679
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-035",
+    "company": "Xisiid Intelligence",
+    "group": "R2-035",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.1283935565927399,
+        "probabilities": [
+          0.4423556940131281,
+          0.2722696806839379,
+          0.28537462530293395
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.5162861389783017,
+        "probabilities": [
+          0.7596115492011039,
+          0.10243960670919343,
+          0.13794884408970273
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.1283935565927399,
+        "probabilities": [
+          0.4423556940131281,
+          0.2722696806839379,
+          0.28537462530293395
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-036",
+    "company": "Chamelio",
+    "group": "R2-036",
+    "grade": 1,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.4300193103173464,
+        "probabilities": [
+          0.29075861379744916,
+          0.34885242414515294,
+          0.36038896205739784
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.3385832690236232,
+        "probabilities": [
+          0.32941088686063685,
+          0.336592035197233,
+          0.33399707794213007
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.4300193103173464,
+        "probabilities": [
+          0.29075861379744916,
+          0.34885242414515294,
+          0.36038896205739784
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-037",
+    "company": "p°Motion",
+    "group": "R2-037",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.5076345838385334,
+        "probabilities": [
+          0.29511690448152667,
+          0.30350735135844326,
+          0.40137574416003
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.4610683867403873,
+        "probabilities": [
+          0.32464714308611853,
+          0.2824950920006287,
+          0.39285776491325286
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.5076345838385334,
+        "probabilities": [
+          0.29511690448152667,
+          0.30350735135844326,
+          0.40137574416003
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-038",
+    "company": "Outmarket AI",
+    "group": "R2-038",
+    "grade": 2,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.8783747316525874,
+        "probabilities": [
+          0.20190515450333973,
+          0.2579549024186967,
+          0.5401399430779635
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.4586261059950758,
+        "probabilities": [
+          0.29941912562601686,
+          0.3215582585634367,
+          0.37902261581054636
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.4586261059950758,
+        "probabilities": [
+          0.29941912562601686,
+          0.3215582585634367,
+          0.37902261581054636
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 1,
+        "score": 6.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-039",
+    "company": "Iovance Biotherapeutics",
+    "group": "R2-039",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0423592233724222,
+        "probabilities": [
+          0.4582702632822848,
+          0.2914149933903619,
+          0.2503147433273534
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.3874062156882747,
+        "probabilities": [
+          0.7834342545502649,
+          0.1311455103304654,
+          0.08542023511926977
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.0423592233724222,
+        "probabilities": [
+          0.4582702632822848,
+          0.2914149933903619,
+          0.2503147433273534
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-040",
+    "company": "Audivi AI",
+    "group": "R2-040",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.9401621306198791,
+        "probabilities": [
+          0.525319061124302,
+          0.24194034300360745,
+          0.23274059587209053
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.224471453619271,
+        "probabilities": [
+          0.3823861565371774,
+          0.31418503838459844,
+          0.3034288050782242
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 0.9401621306198791,
+        "probabilities": [
+          0.525319061124302,
+          0.24194034300360745,
+          0.23274059587209053
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-041",
+    "company": "Destro AI",
+    "group": "R2-041",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.4661679937034215,
+        "probabilities": [
+          0.290174697752253,
+          0.3316539565199097,
+          0.3781713457278373
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3695322669218446,
+        "probabilities": [
+          0.32366267930129733,
+          0.32973984758713176,
+          0.3465974731115709
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.3695322669218446,
+        "probabilities": [
+          0.32366267930129733,
+          0.32973984758713176,
+          0.3465974731115709
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-042",
+    "company": "Spott",
+    "group": "R2-042",
+    "grade": 1,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.3453638595818678,
+        "probabilities": [
+          0.322984964515811,
+          0.3428406234353495,
+          0.33417441204883946
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3415400141065972,
+        "probabilities": [
+          0.33238158478611773,
+          0.33065761576752484,
+          0.33696079944635743
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 1,
+        "score": 1.3453638595818678,
+        "probabilities": [
+          0.322984964515811,
+          0.3428406234353495,
+          0.33417441204883946
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-043",
+    "company": "Aligator",
+    "group": "R2-043",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.3301034653526913,
+        "probabilities": [
+          0.3000939371594941,
+          0.384807361584413,
+          0.3150987012560928
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.3209766435845574,
+        "probabilities": [
+          0.3352487990266552,
+          0.3366384796677386,
+          0.32811272130560626
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 1,
+        "score": 1.3301034653526913,
+        "probabilities": [
+          0.3000939371594941,
+          0.384807361584413,
+          0.3150987012560928
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-044",
+    "company": "YYForce",
+    "group": "R2-044",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.1166367384613383,
+        "probabilities": [
+          0.4140685933702905,
+          0.3205787407138951,
+          0.2653526659158144
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.8301524532014724,
+        "probabilities": [
+          0.5359566114481533,
+          0.28098885622703385,
+          0.18305453232481284
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.1166367384613383,
+        "probabilities": [
+          0.4140685933702905,
+          0.3205787407138951,
+          0.2653526659158144
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-045",
+    "company": "Niobium Microsystems",
+    "group": "R2-045",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0577614988875963,
+        "probabilities": [
+          0.4284907608400403,
+          0.3283831092961415,
+          0.24312612986381826
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.5584111450423851,
+        "probabilities": [
+          0.6484389266947594,
+          0.24813603743666823,
+          0.1034250358685723
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.0577614988875963,
+        "probabilities": [
+          0.4284907608400403,
+          0.3283831092961415,
+          0.24312612986381826
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-046",
+    "company": "Corridor",
+    "group": "R2-046",
+    "grade": 2,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.4148505318277662,
+        "probabilities": [
+          0.3382414985691196,
+          0.2852124862324375,
+          0.37654601519844294
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.5775074837329606,
+        "probabilities": [
+          0.33218783887934217,
+          0.21296449981450644,
+          0.4548476613061514
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.4148505318277662,
+        "probabilities": [
+          0.3382414985691196,
+          0.2852124862324375,
+          0.37654601519844294
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-047",
+    "company": "Penelope Health",
+    "group": "R2-047",
+    "grade": 2,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2153376853330253,
+        "probabilities": [
+          0.40758138036097885,
+          0.28095908679201875,
+          0.31145953284700223
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.859054610024234,
+        "probabilities": [
+          0.5926507804086498,
+          0.18149652437490826,
+          0.2258526952164419
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2153376853330253,
+        "probabilities": [
+          0.40758138036097885,
+          0.28095908679201875,
+          0.31145953284700223
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 1,
+        "score": 3.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-048",
+    "company": "Kanu AI",
+    "group": "R2-048",
+    "grade": 2,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.1763602431672697,
+        "probabilities": [
+          0.37730264858339546,
+          0.3458659055412719,
+          0.27683144587533265
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.883409097384479,
+        "probabilities": [
+          0.42844833988840764,
+          0.41562294147514905,
+          0.1559287186364433
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.1763602431672697,
+        "probabilities": [
+          0.37730264858339546,
+          0.3458659055412719,
+          0.27683144587533265
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-049",
+    "company": "Acuitive Technologies",
+    "group": "R2-049",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.1643216487056256,
+        "probabilities": [
+          0.4554920049481964,
+          0.23460116822489266,
+          0.309906826826911
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2762949910981836,
+        "probabilities": [
+          0.36627864193288584,
+          0.31243454155157946,
+          0.3212868165155347
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.1643216487056256,
+        "probabilities": [
+          0.4554920049481964,
+          0.23460116822489266,
+          0.309906826826911
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "R2-050",
+    "company": "BigHat Biosciences",
+    "group": "R2-050",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.190597223538592,
+        "probabilities": [
+          0.39323637858630567,
+          0.3148468203512453,
+          0.29191680106244894
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.6271698047793572,
+        "probabilities": [
+          0.6371622803716719,
+          0.23067167705281358,
+          0.13216604257551456
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.190597223538592,
+        "probabilities": [
+          0.39323637858630567,
+          0.3148468203512453,
+          0.29191680106244894
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:11ba932a0f041897",
+    "company": "410 Medical, Inc.",
+    "group": "company:11ba932a0f041897",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.1163622662314059,
+        "probabilities": [
+          0.443179500807343,
+          0.2770496156732827,
+          0.2797708835193744
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.4981150838767303,
+        "probabilities": [
+          0.7661275854181927,
+          0.10175107993434597,
+          0.13212133464746145
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.1163622662314059,
+        "probabilities": [
+          0.443179500807343,
+          0.2770496156732827,
+          0.2797708835193744
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:171757c9d9566f8f",
+    "company": "Health Professionals Alliance Inc.",
+    "group": "company:171757c9d9566f8f",
+    "grade": 1,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.1864707957988787,
+        "probabilities": [
+          0.3842553085506511,
+          0.3303816392745839,
+          0.28536305217476493
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.280345776806548,
+        "probabilities": [
+          0.35203852095332905,
+          0.33176933016673227,
+          0.31619214887993863
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.280345776806548,
+        "probabilities": [
+          0.35203852095332905,
+          0.33176933016673227,
+          0.31619214887993863
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:1d554ad3bda8e2f4",
+    "company": "French insurtech Panora",
+    "group": "company:1d554ad3bda8e2f4",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.6774132585913537,
+        "probabilities": [
+          0.20914374999377988,
+          0.3475777457136533,
+          0.4432785042925668
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 2.043669974751152,
+        "probabilities": [
+          0.09661842390243339,
+          0.33323737677077375,
+          0.5701441993267928
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.6774132585913537,
+        "probabilities": [
+          0.20914374999377988,
+          0.3475777457136533,
+          0.4432785042925668
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 1,
+        "score": 6.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:1e553db2a5315f1e",
+    "company": "Healia",
+    "group": "company:1e553db2a5315f1e",
+    "grade": 2,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.2836783242826217,
+        "probabilities": [
+          0.3430975420571068,
+          0.34351452477302896,
+          0.31338793316986424
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3422266808800458,
+        "probabilities": [
+          0.3298270589894508,
+          0.3341460710758008,
+          0.33602686993474834
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 1,
+        "score": 1.2836783242826217,
+        "probabilities": [
+          0.3430975420571068,
+          0.34351452477302896,
+          0.31338793316986424
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:25f6f3cb79bf892b",
+    "company": "Startup Energetics Manufacturer CMG",
+    "group": "company:25f6f3cb79bf892b",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.1275171753395734,
+        "probabilities": [
+          0.4016877265552954,
+          0.3337098224972703,
+          0.26460245094743434
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2825537958428153,
+        "probabilities": [
+          0.35021650384576053,
+          0.3333983463099515,
+          0.31638514984428795
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.1275171753395734,
+        "probabilities": [
+          0.4016877265552954,
+          0.3337098224972703,
+          0.26460245094743434
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:2ac0379e5d8134a9",
+    "company": "Fisent Technologies",
+    "group": "company:2ac0379e5d8134a9",
+    "grade": 2,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.155843746646845,
+        "probabilities": [
+          0.38492657986384,
+          0.3446882568808175,
+          0.2703851632553425
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2943325676882995,
+        "probabilities": [
+          0.349946324889409,
+          0.32791422882173654,
+          0.3221394462888543
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.155843746646845,
+        "probabilities": [
+          0.38492657986384,
+          0.3446882568808175,
+          0.2703851632553425
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:2dd18d9c9a3e6587",
+    "company": "Athene",
+    "group": "company:2dd18d9c9a3e6587",
+    "grade": 2,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3746410659754256,
+        "probabilities": [
+          0.3274433755658647,
+          0.3215144036634902,
+          0.3510422207706451
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3484644861758455,
+        "probabilities": [
+          0.329720833928405,
+          0.3311865060194696,
+          0.3390926600521253
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.3484644861758455,
+        "probabilities": [
+          0.329720833928405,
+          0.3311865060194696,
+          0.3390926600521253
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:2df1a8fbcfddb0b3",
+    "company": "Temasek-backed agritech startup Rize",
+    "group": "company:2df1a8fbcfddb0b3",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3933959445634252,
+        "probabilities": [
+          0.3425297985664741,
+          0.2895073298685763,
+          0.36796287156494967
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3441516890551901,
+        "probabilities": [
+          0.33687973508012553,
+          0.3226045528522166,
+          0.34051571206765785
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.3441516890551901,
+        "probabilities": [
+          0.33687973508012553,
+          0.3226045528522166,
+          0.34051571206765785
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:378603818263c43f",
+    "company": "Fresenius Medical Care North Dallas, LLC",
+    "group": "company:378603818263c43f",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2920643185038363,
+        "probabilities": [
+          0.3746248690719009,
+          0.2920305371402305,
+          0.3333445937878686
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.3022123255159324,
+        "probabilities": [
+          0.3475029402263877,
+          0.3276394269024522,
+          0.3248576328711601
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2920643185038363,
+        "probabilities": [
+          0.3746248690719009,
+          0.2920305371402305,
+          0.3333445937878686
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:42035b1daf372833",
+    "company": "Glycotest Inc.",
+    "group": "company:42035b1daf372833",
+    "grade": 1,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0720865851452854,
+        "probabilities": [
+          0.43800087494688417,
+          0.3069553950070308,
+          0.2550437300460849
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2561188908796321,
+        "probabilities": [
+          0.357343971534842,
+          0.33592459725792106,
+          0.306731431207237
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.0720865851452854,
+        "probabilities": [
+          0.43800087494688417,
+          0.3069553950070308,
+          0.2550437300460849
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:4e88083a7395c120",
+    "company": "DeFi protection layer Firelight",
+    "group": "company:4e88083a7395c120",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3604919895612162,
+        "probabilities": [
+          0.35031602395827893,
+          0.29427996928197336,
+          0.3554040067597476
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.3327121417317604,
+        "probabilities": [
+          0.3394703187703493,
+          0.3244384509785958,
+          0.3360912302510549
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.3327121417317604,
+        "probabilities": [
+          0.3394703187703493,
+          0.3244384509785958,
+          0.3360912302510549
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:52013b05c0cff81a",
+    "company": "CORGI INSURANCE SERVICES, INC.",
+    "group": "company:52013b05c0cff81a",
+    "grade": 2,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0435983347032192,
+        "probabilities": [
+          0.45181543058404716,
+          0.3004776867723196,
+          0.24770688264363316
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2695356089868584,
+        "probabilities": [
+          0.36219489227383805,
+          0.32193985709581385,
+          0.31586525063034815
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.0435983347032192,
+        "probabilities": [
+          0.45181543058404716,
+          0.3004776867723196,
+          0.24770688264363316
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:5201a4fdca20f53e",
+    "company": "Integral",
+    "group": "company:5201a4fdca20f53e",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.1651621017015068,
+        "probabilities": [
+          0.4244004133538456,
+          0.2808183291184782,
+          0.2947812575276762
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.3145524258725787,
+        "probabilities": [
+          0.34794131361885644,
+          0.320811816635426,
+          0.33124686974571754
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.1651621017015068,
+        "probabilities": [
+          0.4244004133538456,
+          0.2808183291184782,
+          0.2947812575276762
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:5b6224b33ded775a",
+    "company": "Cloverleaf Bio",
+    "group": "company:5b6224b33ded775a",
+    "grade": 1,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.9622499556432043,
+        "probabilities": [
+          0.49792235174266375,
+          0.2719914945644023,
+          0.23008615369293398
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.2968009336364096,
+        "probabilities": [
+          0.8379034635415207,
+          0.09474433786951418,
+          0.06735219858896513
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 0.9622499556432043,
+        "probabilities": [
+          0.49792235174266375,
+          0.2719914945644023,
+          0.23008615369293398
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:5cc8c81dc9dcca2f",
+    "company": "EnTrust Global’s Blue Ocean",
+    "group": "company:5cc8c81dc9dcca2f",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3789675886656523,
+        "probabilities": [
+          0.3291228266793203,
+          0.31683196564819344,
+          0.35404520767248626
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.3308493909924497,
+        "probabilities": [
+          0.33405344565893147,
+          0.333495136015378,
+          0.33245141832569053
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.3308493909924497,
+        "probabilities": [
+          0.33405344565893147,
+          0.333495136015378,
+          0.33245141832569053
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:60686e4988577923",
+    "company": "Huskeys",
+    "group": "company:60686e4988577923",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2832892445809283,
+        "probabilities": [
+          0.3627021620806484,
+          0.3143021345885631,
+          0.3229957033307884
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.3147996937154285,
+        "probabilities": [
+          0.34146517926705455,
+          0.33040238424170404,
+          0.3281324364912415
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2832892445809283,
+        "probabilities": [
+          0.3627021620806484,
+          0.3143021345885631,
+          0.3229957033307884
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:62562973904cfaa1",
+    "company": "METROPOLITAN TOWER LIFE INSURANCE CO",
+    "group": "company:62562973904cfaa1",
+    "grade": 2,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3599138103898214,
+        "probabilities": [
+          0.33103845546458316,
+          0.3234854116082145,
+          0.3454761329272023
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.3323145272756494,
+        "probabilities": [
+          0.3352954203165238,
+          0.33089960588738976,
+          0.33380497379608653
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.3599138103898214,
+        "probabilities": [
+          0.33103845546458316,
+          0.3234854116082145,
+          0.3454761329272023
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 1,
+        "score": 5.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:626cd24d731355b7",
+    "company": "KALEIDOSCOPE VENTURES, INC.",
+    "group": "company:626cd24d731355b7",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.1812325909941364,
+        "probabilities": [
+          0.3503477269507362,
+          0.3838621140768276,
+          0.2657901589724363
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 1,
+        "score": 0.8579164291846602,
+        "probabilities": [
+          0.41724194176037377,
+          0.44517887276710916,
+          0.13757918547251702
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 1,
+        "score": 1.1812325909941364,
+        "probabilities": [
+          0.3503477269507362,
+          0.3838621140768276,
+          0.2657901589724363
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:63b84be5ba04dfa3",
+    "company": "Teal Health",
+    "group": "company:63b84be5ba04dfa3",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.566637981892794,
+        "probabilities": [
+          0.3081089210038257,
+          0.2545176275478645,
+          0.43737345144830986
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.690516822667706,
+        "probabilities": [
+          0.3260914245638555,
+          0.16560445182036365,
+          0.5083041236157808
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.566637981892794,
+        "probabilities": [
+          0.3081089210038257,
+          0.2545176275478645,
+          0.43737345144830986
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:65439caf115a301c",
+    "company": "Mycelia Movement, LLC",
+    "group": "company:65439caf115a301c",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0560028758871087,
+        "probabilities": [
+          0.40773938261457265,
+          0.3603894881345866,
+          0.2318711292508407
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.71979393411933,
+        "probabilities": [
+          0.5072845861021463,
+          0.3791761537871154,
+          0.1135392601107382
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.0560028758871087,
+        "probabilities": [
+          0.40773938261457265,
+          0.3603894881345866,
+          0.2318711292508407
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:66f40998f3bb489b",
+    "company": "Baylor Genetics Holdings, Inc.",
+    "group": "company:66f40998f3bb489b",
+    "grade": 1,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.8788922659082353,
+        "probabilities": [
+          0.48332884002360077,
+          0.3355606070104813,
+          0.18111055296591802
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2204019347614132,
+        "probabilities": [
+          0.3666823975338776,
+          0.33977543631847706,
+          0.2935421661476454
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2204019347614132,
+        "probabilities": [
+          0.3666823975338776,
+          0.33977543631847706,
+          0.2935421661476454
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:68668bd77d7692dd",
+    "company": "Sherpa",
+    "group": "company:68668bd77d7692dd",
+    "grade": 2,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.1892312202121667,
+        "probabilities": [
+          0.3257481675894141,
+          0.41676213850979565,
+          0.25748969390079035
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.3031125265575378,
+        "probabilities": [
+          0.3356114547716412,
+          0.34502655456376913,
+          0.3193619906645896
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 1,
+        "score": 1.1892312202121667,
+        "probabilities": [
+          0.3257481675894141,
+          0.41676213850979565,
+          0.25748969390079035
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:6bc95cd1f9801179",
+    "company": "Kontext",
+    "group": "company:6bc95cd1f9801179",
+    "grade": 1,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2784401468958189,
+        "probabilities": [
+          0.34825621533261725,
+          0.33839560355316467,
+          0.313348181114218
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.3211718492039437,
+        "probabilities": [
+          0.3377953188084575,
+          0.3327210971853419,
+          0.32948358400620065
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2784401468958189,
+        "probabilities": [
+          0.34825621533261725,
+          0.33839560355316467,
+          0.313348181114218
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:6c8e6f30ca8fe0c0",
+    "company": "Primero",
+    "group": "company:6c8e6f30ca8fe0c0",
+    "grade": 1,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.4113452798101969,
+        "probabilities": [
+          0.3104823940499417,
+          0.328603769019989,
+          0.3609138369300693
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3511254854412393,
+        "probabilities": [
+          0.3328752277732894,
+          0.3251244156194464,
+          0.3420003566072643
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.3511254854412393,
+        "probabilities": [
+          0.3328752277732894,
+          0.3251244156194464,
+          0.3420003566072643
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:709cd9b1de72700b",
+    "company": "LYNCH REGENERATIVE MEDICINE, LLC",
+    "group": "company:709cd9b1de72700b",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.1242258131852976,
+        "probabilities": [
+          0.4113974990897993,
+          0.3207908447726523,
+          0.2678116561375484
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2666339471706896,
+        "probabilities": [
+          0.35604762908513676,
+          0.3326115827869502,
+          0.3113407881279131
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.1242258131852976,
+        "probabilities": [
+          0.4113974990897993,
+          0.3207908447726523,
+          0.2678116561375484
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:74c1e02ed1ff2c34",
+    "company": "AI insurance startup Axle",
+    "group": "company:74c1e02ed1ff2c34",
+    "grade": 2,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.531887780706153,
+        "probabilities": [
+          0.2739169265315067,
+          0.32318071984966346,
+          0.40290235361882987
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.812846404355795,
+        "probabilities": [
+          0.20192866351437808,
+          0.2906838025505353,
+          0.5073875339350866
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.531887780706153,
+        "probabilities": [
+          0.2739169265315067,
+          0.32318071984966346,
+          0.40290235361882987
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:7c17e174e9f97779",
+    "company": "Piedmont Stone Center PLLC",
+    "group": "company:7c17e174e9f97779",
+    "grade": 0,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0097251581230213,
+        "probabilities": [
+          0.44820241122365767,
+          0.3228338041030028,
+          0.22896378467333955
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.5344669982855341,
+        "probabilities": [
+          0.6790575873442288,
+          0.2141801198408897,
+          0.10676229281488146
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.0097251581230213,
+        "probabilities": [
+          0.44820241122365767,
+          0.3228338041030028,
+          0.22896378467333955
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:84106f64d95f9ed1",
+    "company": "Precision Digital Health, Inc.",
+    "group": "company:84106f64d95f9ed1",
+    "grade": 1,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.1575217541038765,
+        "probabilities": [
+          0.37515663899374885,
+          0.35850416445743855,
+          0.26633919654881266
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.9297014994694801,
+        "probabilities": [
+          0.44586778765951857,
+          0.36634756877598196,
+          0.1877846435644994
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.1575217541038765,
+        "probabilities": [
+          0.37515663899374885,
+          0.35850416445743855,
+          0.26633919654881266
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:92c84866da296e91",
+    "company": "Cancer MRD Testing Startup Pairidex",
+    "group": "company:92c84866da296e91",
+    "grade": 1,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2166047275354015,
+        "probabilities": [
+          0.4036392539392118,
+          0.2862387553234814,
+          0.31012199073730673
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.7553785431796666,
+        "probabilities": [
+          0.624265869120494,
+          0.1859119247294259,
+          0.18982220615008022
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2166047275354015,
+        "probabilities": [
+          0.4036392539392118,
+          0.2862387553234814,
+          0.31012199073730673
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:9afbd023b4a146cd",
+    "company": "Flourish Health",
+    "group": "company:9afbd023b4a146cd",
+    "grade": 2,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.4998682273037285,
+        "probabilities": [
+          0.3055815466189706,
+          0.29169356641968,
+          0.4027248869613495
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.366172804316281,
+        "probabilities": [
+          0.3255293631643362,
+          0.328619553095355,
+          0.3458510837403087
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.4998682273037285,
+        "probabilities": [
+          0.3055815466189706,
+          0.29169356641968,
+          0.4027248869613495
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:9c5b9a879cc481e5",
+    "company": "SoundHealth",
+    "group": "company:9c5b9a879cc481e5",
+    "grade": 2,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.4572489877381267,
+        "probabilities": [
+          0.3400750465209713,
+          0.26126293634947956,
+          0.3986620171295491
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.626812560558658,
+        "probabilities": [
+          0.37519641623540967,
+          0.12379909536755654,
+          0.5010044883970338
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.4572489877381267,
+        "probabilities": [
+          0.3400750465209713,
+          0.26126293634947956,
+          0.3986620171295491
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:a265af842b594451",
+    "company": "AI-Insurtech NeuralKart",
+    "group": "company:a265af842b594451",
+    "grade": 2,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.494105140282815,
+        "probabilities": [
+          0.2927131975227617,
+          0.31387763357444987,
+          0.3934091689027884
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3566659129660146,
+        "probabilities": [
+          0.3279891784393085,
+          0.32968327585803,
+          0.34232754570266155
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.494105140282815,
+        "probabilities": [
+          0.2927131975227617,
+          0.31387763357444987,
+          0.3934091689027884
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 2.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:a8a782e74d449cf5",
+    "company": "TSMC",
+    "group": "company:a8a782e74d449cf5",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.283799083472203,
+        "probabilities": [
+          0.38089915975480354,
+          0.2867517186316933,
+          0.3323491216135033
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.313302238557141,
+        "probabilities": [
+          0.3476520919300101,
+          0.3218707428264143,
+          0.33047716524357557
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.313302238557141,
+        "probabilities": [
+          0.3476520919300101,
+          0.3218707428264143,
+          0.33047716524357557
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:ace7a257f84bb539",
+    "company": "Venus Aerospace",
+    "group": "company:ace7a257f84bb539",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.3212799598611158,
+        "probabilities": [
+          0.34450190768335476,
+          0.32260715854441,
+          0.3328909337722353
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.3173536408828224,
+        "probabilities": [
+          0.340713726668923,
+          0.3302525895552042,
+          0.3290336837758727
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.3173536408828224,
+        "probabilities": [
+          0.340713726668923,
+          0.3302525895552042,
+          0.3290336837758727
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:ad6b10c3ce3b40fd",
+    "company": "Endoscopy Center of West Central Ohio, LLC",
+    "group": "company:ad6b10c3ce3b40fd",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0865154217969766,
+        "probabilities": [
+          0.40860409696526795,
+          0.34383614365360987,
+          0.2475597593811222
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.255514626526804,
+        "probabilities": [
+          0.3561835356875326,
+          0.337967383205299,
+          0.30584908110716835
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.0865154217969766,
+        "probabilities": [
+          0.40860409696526795,
+          0.34383614365360987,
+          0.2475597593811222
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:b242b736f634b71e",
+    "company": "5th Medical, Inc.",
+    "group": "company:b242b736f634b71e",
+    "grade": 2,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 0.8349120889940927,
+        "probabilities": [
+          0.5535158645336546,
+          0.2522701587024715,
+          0.19421397676387375
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.1802976453053133,
+        "probabilities": [
+          0.3960620051854075,
+          0.3157581695692321,
+          0.2881798252453604
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.1802976453053133,
+        "probabilities": [
+          0.3960620051854075,
+          0.3157581695692321,
+          0.2881798252453604
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:b85078fd308621bd",
+    "company": "Cherub",
+    "group": "company:b85078fd308621bd",
+    "grade": 1,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.4787278350438102,
+        "probabilities": [
+          0.30200971570315666,
+          0.30762150892336,
+          0.3903687753734834
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3714347752788298,
+        "probabilities": [
+          0.3242899612234227,
+          0.3278476705254509,
+          0.3478623682511263
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.3714347752788298,
+        "probabilities": [
+          0.3242899612234227,
+          0.3278476705254509,
+          0.3478623682511263
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:c02fad1a0fc76c5e",
+    "company": "Swift Ride",
+    "group": "company:c02fad1a0fc76c5e",
+    "grade": 1,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.3570526932989035,
+        "probabilities": [
+          0.307937213828225,
+          0.3595678326082108,
+          0.3324949535635643
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.3356735322951727,
+        "probabilities": [
+          0.3306000462006979,
+          0.33626316455136696,
+          0.33313678924793527
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 1,
+        "score": 1.3356735322951727,
+        "probabilities": [
+          0.3306000462006979,
+          0.33626316455136696,
+          0.33313678924793527
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:cdd1939beac47903",
+    "company": "Strucvue Medical, Inc.",
+    "group": "company:cdd1939beac47903",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2838941718196752,
+        "probabilities": [
+          0.39175534802766093,
+          0.2704198920486709,
+          0.3378247599236681
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.3209476165554597,
+        "probabilities": [
+          0.34732889667552597,
+          0.31853284670898124,
+          0.3341382566154928
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2838941718196752,
+        "probabilities": [
+          0.39175534802766093,
+          0.2704198920486709,
+          0.3378247599236681
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:d43d3f857316dc68",
+    "company": "Consint.AI",
+    "group": "company:d43d3f857316dc68",
+    "grade": 2,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.6958216456225839,
+        "probabilities": [
+          0.21107726117067305,
+          0.33547328543269844,
+          0.4534494533966285
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.396158459017824,
+        "probabilities": [
+          0.3105111965534949,
+          0.3361539756608457,
+          0.3533348277856594
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.396158459017824,
+        "probabilities": [
+          0.3105111965534949,
+          0.3361539756608457,
+          0.3533348277856594
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:d8ef32eeca869738",
+    "company": "TrucksUp",
+    "group": "company:d8ef32eeca869738",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2988148287190548,
+        "probabilities": [
+          0.3412820454965656,
+          0.3386695173956241,
+          0.3200484371078102
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.325916874418514,
+        "probabilities": [
+          0.3361322589632885,
+          0.33284317434581023,
+          0.33102456669090125
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2988148287190548,
+        "probabilities": [
+          0.3412820454965656,
+          0.3386695173956241,
+          0.3200484371078102
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:e94954ddee613aa8",
+    "company": "Handspring",
+    "group": "company:e94954ddee613aa8",
+    "grade": 2,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 1,
+        "score": 1.3688048830833976,
+        "probabilities": [
+          0.3150090990996156,
+          0.34308390980887776,
+          0.34190699109150663
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3543452956751656,
+        "probabilities": [
+          0.32778376578581303,
+          0.33115170348369766,
+          0.3410645307304893
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.3543452956751656,
+        "probabilities": [
+          0.32778376578581303,
+          0.33115170348369766,
+          0.3410645307304893
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:eaa448c3887ccca9",
+    "company": "Convex",
+    "group": "company:eaa448c3887ccca9",
+    "grade": 1,
+    "outer_fold": 3,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.3259875928420173,
+        "probabilities": [
+          0.3786678453821484,
+          0.26900443550576886,
+          0.35232771911208277
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.006594196202676,
+        "probabilities": [
+          0.5749688880320915,
+          0.13424956985052466,
+          0.2907815421173838
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.3259875928420173,
+        "probabilities": [
+          0.3786678453821484,
+          0.26900443550576886,
+          0.35232771911208277
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:ec726e34ec449920",
+    "company": "AAI Management Aggregator LLC",
+    "group": "company:ec726e34ec449920",
+    "grade": 1,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.0322515745207552,
+        "probabilities": [
+          0.4419106548088969,
+          0.3210082305262769,
+          0.23708111466482612
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2577899834363362,
+        "probabilities": [
+          0.36137029870166587,
+          0.32904956022933324,
+          0.309580141069001
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.2577899834363362,
+        "probabilities": [
+          0.36137029870166587,
+          0.32904956022933324,
+          0.309580141069001
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:f0ec117e0e50f9e8",
+    "company": "Morgan Stanley",
+    "group": "company:f0ec117e0e50f9e8",
+    "grade": 0,
+    "outer_fold": 1,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3471493023271717,
+        "probabilities": [
+          0.3297251190988056,
+          0.33183767018820576,
+          0.33843721071298866
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3433603721250056,
+        "probabilities": [
+          0.3311097680605815,
+          0.33165516184662497,
+          0.3372350700927935
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.3471493023271717,
+        "probabilities": [
+          0.3297251190988056,
+          0.33183767018820576,
+          0.33843721071298866
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:f2cebbde27735cf0",
+    "company": "Encore AI",
+    "group": "company:f2cebbde27735cf0",
+    "grade": 1,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.4687110070108877,
+        "probabilities": [
+          0.2747866556931119,
+          0.3534645129548883,
+          0.3717488313519998
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 2,
+        "score": 1.3935623522414025,
+        "probabilities": [
+          0.3164982899717217,
+          0.3284713889217161,
+          0.35503032110656213
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 2,
+        "score": 1.3935623522414025,
+        "probabilities": [
+          0.3164982899717217,
+          0.3284713889217161,
+          0.35503032110656213
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 1,
+        "score": 4.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  },
+  {
+    "review_id": "company:f61cbc325cbcfc48",
+    "company": "REGENT Craft",
+    "group": "company:f61cbc325cbcfc48",
+    "grade": 0,
+    "outer_fold": 2,
+    "models": {
+      "word_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.2421489552059823,
+        "probabilities": [
+          0.38942691068463736,
+          0.29478515637005276,
+          0.3157879329453099
+        ]
+      },
+      "word_character_tfidf": {
+        "predicted_grade": 0,
+        "score": 1.3044352198602098,
+        "probabilities": [
+          0.34864535735998753,
+          0.3248143540299139,
+          0.32654028861009865
+        ]
+      },
+      "inner_selected": {
+        "predicted_grade": 0,
+        "score": 1.3044352198602098,
+        "probabilities": [
+          0.34864535735998753,
+          0.3248143540299139,
+          0.32654028861009865
+        ]
+      },
+      "frozen_keywords": {
+        "predicted_grade": 0,
+        "score": 0.0,
+        "probabilities": null
+      },
+      "majority": {
+        "predicted_grade": 0,
+        "score": null,
+        "probabilities": null
+      }
+    }
+  }
+]
