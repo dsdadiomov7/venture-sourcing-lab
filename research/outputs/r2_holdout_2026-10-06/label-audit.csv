@@ -1,0 +1,51 @@
+review_id,company,flags,submitted_reason
+R2-001,Miter,Source text starts mid-URL (ticles/...) and is not a usable complete link.,ticles/miter-ai-platform-construction-raises-130000536.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAABorYJcTACNQovqxj3BbL3zIUaTinTZ99K1LpDD7QYK9iRuqL8nZ4WR5LFcPymJFRg15CpzSeb3Yvse0o779EGahlMwd4PJ6Oo0j9flh01RjsE5I4KAQNXO9i6jKYhNplMvLNTsxBA9a1drOb3IvJs_bsqmzG_TGc9W2fGyAxMiZ
+R2-002,"McAllen Digestive Surgery Center, LLC",,Surgery practice is not relevant
+R2-003,STARTRADER,,"This is a trading platform, not relevant"
+R2-004,Sunflower Labs,Reason cell supplies a URL only; no written product/buyer rationale.,https://app.fundz.net/fundings/sunflower-labs-funding-round-fbd4e4
+R2-005,Endovia Health Sciences,,not relevant
+R2-006,ARTBnk / ARTDAI,Reason cell supplies a URL only; no written product/buyer rationale.,https://tracxn.com/d/companies/artdai/__JWLp52feyw41gpDeexyAu4Y6_IvVIKy0trD1bY0y9wQ
+R2-007,"Upstream Metabolics, Inc.",Reason cell supplies a URL only; no written product/buyer rationale.,https://pitchbook.com/profiles/company/1510549-84
+R2-008,Frequency Exchange,Reason cell supplies a URL only; no written product/buyer rationale.,https://markets.businessinsider.com/news/stocks/frequency-holdings-activates-new-5-million-zero-dilution-growth-facility-with-new-153-000-reachout-customer-agreement-1036585295
+R2-009,Celaid Therapeutics,Reason cell supplies a URL only; no written product/buyer rationale.,https://www.finsmes.com/2026/10/celaid-therapeutics-raises-approx-usd-2-6m-in-second-close-series-b-funding.html
+R2-010,Advantage Insurance,Reason cell supplies a URL only; no written product/buyer rationale.,https://app.fundz.net/fundings/advantage-insurance-funding-round-a4c3ee
+R2-011,Longtail Insurance Holdings Ltd.,Reason cell supplies a URL only; no written product/buyer rationale.,https://app.edgar.tools/news/f84bfe48fb289a8e
+R2-012,"Numerant, Inc.","Packet identifies Numerant, Inc.; submitted link names Numeral. Entity match needs confirmation. | Reason cell supplies a URL only; no written product/buyer rationale.",https://finance.yahoo.com/technology/ai/articles/numeral-raises-100m-series-c-172728597.html
+R2-013,Westport Fuel Systems,Reason cell supplies a URL only; no written product/buyer rationale.,https://investors.westport.com/news/news-details/2026/Westport-Enters-Into-Committed-Equity-Facility-of-up-to-US25-Million/default.aspx
+R2-014,Serán Bioscience,Reason cell supplies a URL only; no written product/buyer rationale.,https://www.seranbio.com/news/seran-bioscience-announces-200-million-strategic-growth-transaction-and-plans-for-new-commercial-facility
+R2-015,Tiny Health,Reason cell supplies a URL only; no written product/buyer rationale.,https://www.finsmes.com/2026/09/tiny-health-raises-33m-in-series-b-funding.html
+R2-016,Sironin,Reason cell supplies a URL only; no written product/buyer rationale.,https://app.dealroom.co/news/note/sironin-raises-150-000-seed-for-ai-mental-health-pill-box
+R2-017,Precision Neuroscience,Reason cell supplies a URL only; no written product/buyer rationale.,https://www.fiercebiotech.com/medtech/precision-neuroscience-taps-250m-series-d-funding-brain-computer-interface
+R2-018,mutex,mutex row repeats the Precision Neuroscience link from R2-017; likely copied source.,this is really relevanthttps://www.fiercebiotech.com/medtech/precision-neuroscience-taps-250m-series-d-funding-brain-computer-interface
+R2-019,Artificial Labs,Reason cell supplies a URL only; no written product/buyer rationale.,https://dealroom.co/news/157389-insurtech-artificial-labs-raises-45m-series-b-rebrands-after-us-and-germ/
+R2-020,Zenflow,Reason cell supplies a URL only; no written product/buyer rationale.,https://www.cookmedical.com/newsroom/zenflow-distributor/
+R2-021,"Circlz Labs, Inc.",Reason cell supplies a URL only; no written product/buyer rationale.,https://pitchbook.com/profiles/company/1510484-95
+R2-022,First Atlantic Nickel & Cobalt,,zero relevance
+R2-023,EliseAI,Reason cell supplies a URL only; no written product/buyer rationale.,https://techfundingnews.com/eliseai-raises-350m-at-4b-valuation-from-a16z-and-bessemer-to-automate-housing-and-healthcare/
+R2-024,Aptadir Therapeutics,Reason cell supplies a URL only; no written product/buyer rationale.,https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXhacWNGT1AzMG5NUjZWY2pOSjhmWkpWN2pqYXM5MXlHS3U0U1NJcjBhTTJwYTZPUEtsVmNOQlFTbWxpcWZ1eE91ME5ZSXhLWmVfTllnXzJCR29GQUFIazllTS16ZFFGMWtMd0M2ZXFQc3BWNnhjWnBZM2d6clR0SVVlM29WY1dNeGYtZ25n
+R2-025,"PFARADIGM Health, Inc.",Reason cell supplies a URL only; no written product/buyer rationale.,https://pitchbook.com/profiles/company/1508997-88#overview
+R2-026,Parakeet Health,Reason cell supplies a URL only; no written product/buyer rationale.,https://hlth.com/insights/news/parakeet-health-raises-10m-to-expand-ai-powered-patient-engagement
+R2-027,Usawa Care,Submitted funding stage is Series A; submitted URL names a seed round. Stage needs confirmation. | Reason cell supplies a URL only; no written product/buyer rationale.,https://www.thesaasnews.com/news/usawa-raises-3m-seed/
+R2-028,"OptoVista Holdings, LLC",Reason cell supplies a URL only; no written product/buyer rationale.,https://nomas.fyi/filings/0002036372-26-000003
+R2-029,Cargo Produce,Reason cell supplies a URL only; no written product/buyer rationale.,https://recentfunding.com/companies/cargo-produce/
+R2-030,Tandem Health,Reason cell supplies a URL only; no written product/buyer rationale.,https://www.mobihealthnews.com/news/tandem-health-raises-100m-expand-clinical-ai-across-europe
+R2-031,Pocket Bard,,not even remotely relevant
+R2-032,Kasvu Therapeutics,Reason cell supplies a URL only; no written product/buyer rationale.,https://www.globenewswire.com/news-release/2026/09/24/3367998/0/en/kasvu-therapeutics-raises-30-million-series-a-financing-round-led-by-hadean-ventures-to-advance-its-novel-trkb-potentiator-into-clinical-development-targeting-neuropsychiatric-diso.html
+R2-033,"Yerk, Inc.",Recent financing is Yes while financing evidence is Unclear; event/date needs confirmation.,not even close to what we are looking for     https://pitchbook.com/profiles/company/1510590-52
+R2-034,ALTHEA TECHNOLOGIES PBC,Reason cell supplies a URL only; no written product/buyer rationale.,https://fundup.ai/recently-funded-startups/company/074dfd8b11b7d2265a20ca475bf37315e66d9b60e6b5fac82bd1ce807d31e14f/althea-technologies
+R2-035,Xisiid Intelligence,Reason cell supplies a URL only; no written product/buyer rationale.,https://dealroom.co/news/157696-xisiid-intelligence-raises-3-7m-seed-for-brain-inspired-ai/
+R2-036,Chamelio,Reason cell supplies a URL only; no written product/buyer rationale.,https://dealroom.co/news/15536
+R2-037,p°Motion,Reason cell supplies a URL only; no written product/buyer rationale.,https://dealroom.co/news/155784-pmotion-raises-series-a-to-scale-injury-spotting-app-beyond-pro-athletes/
+R2-038,Outmarket AI,Reason cell supplies a URL only; no written product/buyer rationale.,https://finance.yahoo.com/technology/ai/articles/outmarket-ai-raises-34-5m-141400060.html
+R2-039,Iovance Biotherapeutics,Reason cell supplies a URL only; no written product/buyer rationale.,https://www.stocktitan.net/sec-filings/IOVA/8-k-iovance-biotherapeutics-inc-reports-material-event-9c719119c5f2.html
+R2-040,Audivi AI,Reason cell supplies a URL only; no written product/buyer rationale.,https://pitchbook.com/profiles/company/731181-25
+R2-041,Destro AI,Reason cell supplies a URL only; no written product/buyer rationale.,https://www.destroai.com/newsroom/destro-raises-8m
+R2-042,Spott,Reason cell supplies a URL only; no written product/buyer rationale.,https://dealroom.co/news/155265-recruitment-startup-spott-raises-21m-series-a-led-by-balderton/
+R2-043,Aligator,Reason cell supplies a URL only; no written product/buyer rationale.,https://dealroom.co/news/158038-qatars-aligator-raises-1-2m-seed-to-put-ai-agents-to-work-in-pr/
+R2-044,YYForce,Reason cell supplies a URL only; no written product/buyer rationale.,https://scanx.trade/stock-market-news/ipo/yyforce-announces-20-million-offering-class-shares/52777805
+R2-045,Niobium Microsystems,Reason cell supplies a URL only; no written product/buyer rationale.,https://finance.yahoo.com/news/niobium-secures-23m-oversubscribed-financing-134000171.html
+R2-046,Corridor,Reason cell supplies a URL only; no written product/buyer rationale.,https://corridoradvisors.com/newsroom/corridor-launches-with-25m-seed-round-led-by-bain-capital-ventures
+R2-047,Penelope Health,Reason cell supplies a URL only; no written product/buyer rationale.,https://fundraiseinsider.com/blog/thoreau-backs-penelope-health-with-100m-for-payer-policy-data/
+R2-048,Kanu AI,Reason cell supplies a URL only; no written product/buyer rationale.,https://www.thesaasnews.com/news/kanu-ai-raises-11-7m-seed/
+R2-049,Acuitive Technologies,Acuitive Technologies row links to an automotive article naming Active Technology. Entity match needs confirmation. | Reason cell supplies a URL only; no written product/buyer rationale.,https://autonews.gasgoo.com/articles/news/seeds-active-technology-completes-330-million-yuan-financing-2084632684872568833
+R2-050,BigHat Biosciences,Reason cell supplies a URL only; no written product/buyer rationale.,https://finance.yahoo.com/healthcare/articles/bighat-biosciences-announces-75-million-110000123.html
