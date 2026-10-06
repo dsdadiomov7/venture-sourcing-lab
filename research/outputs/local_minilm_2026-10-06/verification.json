@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "scope": "Artifact provenance, split separation, probability consistency and metric arithmetic; embeddings were not independently rerun.",
+  "reviewed_rows": 100,
+  "known_labels": 95,
+  "unknown_labels": 5,
+  "numerant_grade": "Medium",
+  "classification_models_verified": [
+    "word_tfidf",
+    "word_character_tfidf",
+    "inner_selected",
+    "semantic_embeddings",
+    "frozen_keywords",
+    "majority"
+  ],
+  "folds_verified": 3,
+  "ranking_k_verified": [
+    10,
+    20
+  ],
+  "checks": [
+    "Frozen dataset and input/script/protocol hashes match",
+    "Labels and unknown exclusions preserved",
+    "Every known row evaluated once outside its training group",
+    "Inner splits stay inside outer training folds",
+    "Probabilities normalize and reproduce decisions/ranking scores",
+    "Aggregate, fold and subgroup classification metrics recompute",
+    "Within-fold ranking metrics recompute",
+    "Blind LLM requests and reviewed-company exclusions unchanged",
+    "Exported model remains TF-IDF, not an embeddings deployment artifact"
+  ],
+  "uploaded_files_sha256": {
+    "development-dataset.json": "72fbffea876de42c539fbc566e18af4ee490fe61c0623eb060e523005afd2d63",
+    "final-test-exclusions.json": "9f0673178d047283445004ca000cd0e0a6e839f18307857b2c21a1afb51cb759",
+    "llm-requests.jsonl": "a1d0021b658a5ade9c228c68e59554ca8d878b6c6fe63489dc53601a4c5f08a4",
+    "metrics.json": "ecad4f30194339a165279ca9a5eb79cba100f3df13d338e0b63fc37643724c4c",
+    "model.json": "3856e609483945a28881542d5f26156f7431c28ea87990c0f135f4a31f9bfc22",
+    "predictions.json": "af3ea6d243d052d7fa1ad4c377dff2feb8d012194aed07c730809f0c8d2aa840",
+    "protocol.json": "5da19d3300414455650e83004bd68d8b47db9f97a3b1088b08e38d9adcf6c851",
+    "report.md": "8ee046ff00c65d9dfac4400624c57c7e4d1b8624aed9d8dd3465549c2b6d875d"
+  },
+  "reproduction_gaps": [
+    "Sentence-transformers, torch and other runtime versions were not included in the upload.",
+    "Checkpoint file hashes are recorded, but the download revision text and model weights were not uploaded.",
+    "Elapsed runtime, peak memory and inference device were not recorded."
+  ],
+  "live_ranking_changed": false,
+  "fresh_test_completed": false,
+  "llm_evaluated": false
+}
