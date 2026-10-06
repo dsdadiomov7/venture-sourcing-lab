@@ -2,12 +2,14 @@
 
 ## October 6, 2026: combined development comparison
 
-Start with the [latest model comparison](outputs/development_2026-10-06/report.md) and [next-experiment handoff](docs/development_handoff_2026-10-06.md).
+Start with the [verified local MiniLM comparison](outputs/local_minilm_2026-10-06/README.md). The [original development comparison](outputs/development_2026-10-06/report.md) and [experiment handoff](docs/development_handoff_2026-10-06.md) remain available.
+
+The local embeddings run completed on the user's Mac. MiniLM + logistic regression reached 61.4% broad precision, 64.3% recall and 41.7% three-class macro F1, versus 72.2%, 61.9% and 46.5% for the existing TF-IDF model-selection procedure. Both averaged 73.3% Precision@10 across the three separate folds; MiniLM had higher mean graded NDCG@10 (0.633 versus 0.586). These are development tradeoffs, not a final-test winner or a significance result. Uploaded files, full checks and reproduction gaps are documented in the linked local-run summary.
 
 - One reviewer has reviewed 100 company rows across R1 and R2. There are 95 known relevance labels and five unknowns; Numerant is Medium.
 - R1 and R2 are now development data. The original [R2 evaluation](outputs/r2_holdout_2026-10-06/report.md) and [Numerant correction](outputs/r2_numerant_correction_2026-10-06/report.md) remain preserved.
 - The nested model-selection procedure reached 72.2% broad precision, 61.9% broad recall and 46.5% three-class macro F1 on outer development folds. On the same sample, frozen keywords reached 85.7%, 14.3% and 29.2%, respectively. These are exploratory development results, not a new final test.
-- Word-only and word-plus-character TF-IDF classifiers ran. Semantic embeddings and LLM classification have not run; local-model and provenance-checked prediction adapters plus label-blind requests are ready. Model execution access is still needed.
+- Word-only, word-plus-character and frozen MiniLM embedding classifiers have run. LLM classification remains pending; label-blind requests are ready for a local LLM experiment. No paid inference API was used in the supplied MiniLM workflow.
 - The [final-test exclusion registry](outputs/final_test_boundary_2026-10-06/registry.json) includes both reviewed batches and historical pilots. No fresh final-test sample has been selected. Check aliases and SEC issuers before freezing one.
 - Six focused checks pass, including exact metric recomputation and fold/label-leakage safeguards. The trained model is a research candidate; live search has not changed.
 
