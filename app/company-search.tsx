@@ -9,6 +9,7 @@ import { SearchCompany, EMPTY_FILTERS, filterError, fundingBasis, fundingLabel, 
 import { displayDate } from "@/lib/company-profiles";
 import { SourcingForm } from "./sourcing-form";
 import { SOURCE_NAMES } from "@/lib/funding-sources";
+import { RankingGuide } from "./ranking-guide";
 
 type SourceHealth = { id: string; last_attempt: string | null; last_success: string | null; last_error: string | null; saved_count: number; seen_count: number; status: string; pending_count: number };
 type FundingData = { records: SearchCompany[]; sources: SourceHealth[]; truncated: boolean };
@@ -106,6 +107,7 @@ export function CompanySearch() {
       <Dialog open={briefOpen} onOpenChange={setBriefOpen}><DialogTrigger asChild><button className="quiet-button border border-border bg-white"><BookmarkPlus size={16} /> Save sourcing brief</button></DialogTrigger><DialogContent className="max-h-[90vh] overflow-y-auto p-0 sm:max-w-3xl"><DialogHeader className="border-b border-border px-6 pb-5 pt-7 sm:px-8"><DialogTitle className="text-xl">Save your sourcing brief</DialogTitle><DialogDescription>Your thesis, document, and search criteria are included below. Add your details to save the research request. Automatic document-based matching is not connected yet.</DialogDescription></DialogHeader><SourcingForm initialCriteria={brief} initialFile={thesisFile} /></DialogContent></Dialog>
     </div>
 
+    <div className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-border bg-secondary/50 px-4 py-3 text-sm"><p><strong>How results are ordered:</strong> theme and criteria filters, then date or company name.</p><a href="#ranking-guide" className="font-semibold text-primary underline underline-offset-4">Explore ranking & evaluation</a></div>
     <section aria-label="Company search" className="rounded-2xl border border-border bg-white shadow-[0_8px_35px_rgba(16,27,53,0.035)]">
       <form onSubmit={submit} className="p-5 sm:p-7">
         <label htmlFor="company-query" className="mb-2 block text-sm font-semibold">Theme or capability</label>
@@ -164,5 +166,6 @@ export function CompanySearch() {
       </article>) : <div className="px-6 py-16 text-center"><Search size={26} className="mx-auto mb-4 text-muted-foreground" /><h3 className="font-semibold">No stored funding signals match this search</h3><p className="mx-auto mt-2 max-w-md text-sm leading-6 text-muted-foreground">Try a broader theme or date range. Public feeds have limited coverage, and SEC filings often lack detailed business descriptions. No matches does not establish that no relevant companies exist.</p><button onClick={reset} className="quiet-button mt-4 text-primary">Clear search</button></div>}</div>
       <p className="mt-5 text-xs leading-6 text-muted-foreground">Automated funding candidates require review. The same business may appear under separate news and SEC identities. Historical funding does not establish that a company is raising today. Disclosed investors are a partial list, not a complete or current cap table.</p>
     </section>}
+    <RankingGuide sort={sort} hasSearched={hasSearched} query={applied.query} matchCount={matches.length} shownCount={shown.length} />
   </main>;
 }
