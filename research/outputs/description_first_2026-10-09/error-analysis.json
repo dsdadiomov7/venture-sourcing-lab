@@ -1,0 +1,1699 @@
+{
+  "status": "descriptive_error_analysis_not_relabeling_or_factual_audit",
+  "original_exact_errors": 38,
+  "revision_exact_errors": 38,
+  "fixed_original_errors": 10,
+  "introduced_errors": 10,
+  "all_disagreements": [
+    {
+      "review_id": "R2-001",
+      "company": "Miter",
+      "group": "R2-001",
+      "grade": 0,
+      "outer_fold": 2,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.33177935444734674,
+          0.32123412483754477,
+          0.34698652071510855
+        ],
+        "score": 1.3621936869828704
+      },
+      "description_first": {
+        "grade": 2,
+        "probabilities": [
+          0.336028268898613,
+          0.3215323135646806,
+          0.34243941753670654
+        ],
+        "score": 1.3488505661748003
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Exclusive: Construction tech startup Miter raises $40M - axios.com\n\nSoftware for construction contractors that combines payroll, human resources, expenses and field operations, including construction-specific payroll compliance.",
+      "revision_text": "Software for construction contractors that combines payroll, human resources, expenses and field operations, including construction-specific payroll compliance.",
+      "description_url": "https://www.miter.com/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPelpERElacmhvYk5hMl9pRUFQaE5WN0tJb0RZQjcxcDhHYzB5eXF6a1NXMnVLeHRuUFIxa3ZaNi1uTGhrc0x3anhvMU5oWTBKRGJXOEdaRk1YZlhLRW53MU83S2k5X1RhcVVWdVhvT0xrVEZoTmozbmlvenB1UTBvNGxieVJYZmRteVZEZHFWN0xGMkVYbGJvWmNTLVJ5czE4eXdWZ2Z3"
+      ]
+    },
+    {
+      "review_id": "R2-003",
+      "company": "STARTRADER",
+      "group": "R2-003",
+      "grade": 0,
+      "outer_fold": 2,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.3270368366773961,
+          0.3354086436684279,
+          0.33755451965417604
+        ],
+        "score": 1.348072202630956
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.34588599754674254,
+          0.32764108718794654,
+          0.3264729152653109
+        ],
+        "score": 1.3070598329838794
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "STARTRADER Raises Lloyd's of London Client Fund Insurance to USD 30 Million in Aggregate\n\nTrading brokerage offering access to forex, shares, commodities and other financial instruments through online trading platforms.",
+      "revision_text": "Trading brokerage offering access to forex, shares, commodities and other financial instruments through online trading platforms.",
+      "description_url": "https://www.startrader.com/global/company/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWhpeGYxdm5icDZDb2dqeDZhVzBKd05Qa0hZTWpsdW51UVVUVWRZYU02dmxzM2xNVXVVNHQtX2Npd1J0WWMxZWY5TWo1VFdIWDdENV8xXzFBT0wycjB4UUJjaUtOdzlPcGRmRmlNcEV4MmY1Y0tNMzhCU1RLQzFkZTlhRnZaMGZTTW1lbGNmNjF2ck15MEVNQ0w1MzduYW9mbl9fZS1xRG82bXlDLWEtTjU5dHVVbkloWWkyeXR0N1JVZw"
+      ]
+    },
+    {
+      "review_id": "R2-010",
+      "company": "Advantage Insurance",
+      "group": "R2-010",
+      "grade": 1,
+      "outer_fold": 1,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.3505718066862942,
+          0.293758580680167,
+          0.3556696126335388
+        ],
+        "score": 1.3607674185807834
+      },
+      "description_first": {
+        "grade": 2,
+        "probabilities": [
+          0.3314747820558099,
+          0.3264867464257413,
+          0.3420384715184488
+        ],
+        "score": 1.3526021609810877
+      },
+      "description_sourced": true,
+      "source_group": "SEC-containing",
+      "original_text": "Advantage Insurance — SEC Form D filed 2026-10-01\nInsurance\nOffers private placement life insurance and annuities, alongside captive insurance management services for business owners and high-net-worth clients.",
+      "revision_text": "Insurance\nOffers private placement life insurance and annuities, alongside captive insurance management services for business owners and high-net-worth clients.",
+      "description_url": "https://advantagelife.com/about/",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1714763/000171476326000003/0001714763-26-000003-index.htm"
+      ]
+    },
+    {
+      "review_id": "R2-011",
+      "company": "Longtail Insurance Holdings Ltd.",
+      "group": "R2-011",
+      "grade": 1,
+      "outer_fold": 3,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.4021718454464197,
+          0.2938984098570129,
+          0.3039297446965673
+        ],
+        "score": 1.2056876439467148
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.3447878492006082,
+          0.3239667538920621,
+          0.3312453969073297
+        ],
+        "score": 1.3177029446140511
+      },
+      "description_sourced": false,
+      "source_group": "SEC-containing",
+      "original_text": "Longtail Insurance Holdings Ltd. — SEC Form D filed 2026-09-30\nInsurance\n",
+      "revision_text": "Longtail Insurance Holdings Ltd. — SEC Form D filed 2026-09-30\nInsurance\n",
+      "description_url": "",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2005033/000200503326000003/0002005033-26-000003-index.htm"
+      ]
+    },
+    {
+      "review_id": "R2-012",
+      "company": "Numerant, Inc.",
+      "group": "R2-012",
+      "grade": 1,
+      "outer_fold": 1,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.519683097635911,
+          0.28526465281692315,
+          0.19505224954716588
+        ],
+        "score": 0.8704214014584208
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.350979854224647,
+          0.3336894537016247,
+          0.3153306920737283
+        ],
+        "score": 1.2796815299228097
+      },
+      "description_sourced": false,
+      "source_group": "SEC-containing",
+      "original_text": "Numerant, Inc. — SEC Form D filed 2026-10-01\nOther Technology\n",
+      "revision_text": "Numerant, Inc. — SEC Form D filed 2026-10-01\nOther Technology\n",
+      "description_url": "",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2158005/000215800526000001/0002158005-26-000001-index.htm"
+      ]
+    },
+    {
+      "review_id": "R2-015",
+      "company": "Tiny Health",
+      "group": "R2-015",
+      "grade": 2,
+      "outer_fold": 2,
+      "original": {
+        "grade": 1,
+        "probabilities": [
+          0.3217857854807816,
+          0.3431059591067501,
+          0.3351082554124683
+        ],
+        "score": 1.348430725344155
+      },
+      "description_first": {
+        "grade": 2,
+        "probabilities": [
+          0.32539344873506454,
+          0.33451818372347975,
+          0.34008836754145577
+        ],
+        "score": 1.354783286347847
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Tiny Health Raises $33M in Series B Funding\n\nOffers at-home gut and vaginal microbiome testing and related health guidance for consumers across different life stages.",
+      "revision_text": "Offers at-home gut and vaginal microbiome testing and related health guidance for consumers across different life stages.",
+      "description_url": "https://www.tinyhealth.com/about",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXk0cUxPUnM0c21ZdkJjR1pVUnpBZENXNnBvNExEZkxUQ1ZPa2JkM2lQeWJBMVpsRzRXT0RjSDlkOUVTUE9FY2lMaDl5RVJfNzhvNHRYYnliWVNMVmt2ZFkwQ3cxbVdVSnNGRC1Ic2thUnhmZG9RU29sdjdsQ2lQRzJEM3I3UQ"
+      ]
+    },
+    {
+      "review_id": "R2-016",
+      "company": "Sironin",
+      "group": "R2-016",
+      "grade": 1,
+      "outer_fold": 3,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.27745127908859757,
+          0.32273692198769005,
+          0.39981179892371244
+        ],
+        "score": 1.5221723187588274
+      },
+      "description_first": {
+        "grade": 2,
+        "probabilities": [
+          0.3309554142707265,
+          0.32485047021610663,
+          0.3441941155131669
+        ],
+        "score": 1.3574328167556073
+      },
+      "description_sourced": false,
+      "source_group": "news-only",
+      "original_text": "Sironin raises ~$150,000 seed for AI mental-health pill box - Dealroom\n\n",
+      "revision_text": "Sironin raises ~$150,000 seed for AI mental-health pill box - Dealroom\n\n",
+      "description_url": "",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1VfY2tjX1VRQTVkdDVxQjFhMHVhajF6WmFnQ21MU1dBeU1CSk9zWTNkcm9PYlpNaTNnZXN4YVhaQU5nWlFkQWJQbFNVUnJBQm16bjRvTWQtb3dGT0FybTQyQUJBR1U2SHFqOW95MktmcG4yem9Ma2o3R19vVS14TlZrM3JFWmstMHd4eUF3OFBraVA5X3c"
+      ]
+    },
+    {
+      "review_id": "R2-023",
+      "company": "EliseAI",
+      "group": "R2-023",
+      "grade": 1,
+      "outer_fold": 2,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.3237534258676236,
+          0.3352292718750015,
+          0.34101730225737487
+        ],
+        "score": 1.358281178647126
+      },
+      "description_first": {
+        "grade": 1,
+        "probabilities": [
+          0.32856295936541274,
+          0.3471510445744504,
+          0.3242859960601369
+        ],
+        "score": 1.3200090327548613
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "EliseAI raises $350M at $4B valuation from a16z and Bessemer to automate housing and healthcare\n\nProvides conversational AI for housing and healthcare operations; healthcare products automate patient scheduling, reminders, follow-up calls and billing questions.",
+      "revision_text": "Provides conversational AI for housing and healthcare operations; healthcare products automate patient scheduling, reminders, follow-up calls and billing questions.",
+      "description_url": "https://health.eliseai.com/voiceai",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbUtUWi02YXJsYjJSTE5DbDBwbkpyMVlleHI4ejhtTTVLRWRON0ZaVFphZllTbE5hZ0NqWlFqLVdVUFEwZ2d1TTFGaC1CMWZ3cER3R0p3aGUzTGh0ZUdmY3Zmams5THBQZTdadHdoeXFMS0V5T0s3WWY0QzczZDZicHlRZEQ5UWw5NmR1UjZmVzFTNDQxZ1g2NmRyN1ZvUnVNbXJXNWpOeUlaYnZjVFBtZk1LTTc0Qy1BOEFBV0VPVQ"
+      ]
+    },
+    {
+      "review_id": "R2-024",
+      "company": "Aptadir Therapeutics",
+      "group": "R2-024",
+      "grade": 0,
+      "outer_fold": 2,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.3475081624318622,
+          0.34565943479174654,
+          0.3068324027763913
+        ],
+        "score": 1.2661566431209204
+      },
+      "description_first": {
+        "grade": 1,
+        "probabilities": [
+          0.34339462545060495,
+          0.35113624378220765,
+          0.30546913076718746
+        ],
+        "score": 1.26754363608377
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Aptadir Therapeutics Closes €40M in Seed Funding\n\nDevelops RNA therapeutics designed to reprogram DNA methylation in disease, using modified RNA oligonucleotides.",
+      "revision_text": "Develops RNA therapeutics designed to reprogram DNA methylation in disease, using modified RNA oligonucleotides.",
+      "description_url": "https://aptadir.com/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXhacWNGT1AzMG5NUjZWY2pOSjhmWkpWN2pqYXM5MXlHS3U0U1NJcjBhTTJwYTZPUEtsVmNOQlFTbWxpcWZ1eE91ME5ZSXhLWmVfTllnXzJCR29GQUFIazllTS16ZFFGMWtMd0M2ZXFQc3BWNnhjWnBZM2d6clR0SVVlM29WY1dNeGYtZ25n"
+      ]
+    },
+    {
+      "review_id": "R2-026",
+      "company": "Parakeet Health",
+      "group": "R2-026",
+      "grade": 1,
+      "outer_fold": 3,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.2906289313212025,
+          0.3390420859816027,
+          0.3703289826971949
+        ],
+        "score": 1.4500290340731874
+      },
+      "description_first": {
+        "grade": 1,
+        "probabilities": [
+          0.32105251493709225,
+          0.34507100324692563,
+          0.3338764818159821
+        ],
+        "score": 1.346700448694872
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Parakeet Health Raises $10M in Series A Funding\n\nProvides AI software that automates inbound and outbound patient access workflows for healthcare providers.",
+      "revision_text": "Provides AI software that automates inbound and outbound patient access workflows for healthcare providers.",
+      "description_url": "https://parakeethealth.com/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcUJaWjA2TW5fRjBkWjB0VEV2cGRCNzRVNlpvRm5BejJtT1NoZ2QtRTEwLTBLc3lnX1FydHFSb0hSUDFtOHU1d2xtSF9MN0hsejdVdGRTN203X2ItUUtHaUdmSW5xdFZtdVk1UW02eWw1ODM2NXpsY2Y5cEVGWXF3TlFUajkySmpXTk00"
+      ]
+    },
+    {
+      "review_id": "R2-027",
+      "company": "Usawa Care",
+      "group": "R2-027",
+      "grade": 1,
+      "outer_fold": 1,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.26606624452870387,
+          0.3371048661475726,
+          0.39682888932372345
+        ],
+        "score": 1.527591534118743
+      },
+      "description_first": {
+        "grade": 2,
+        "probabilities": [
+          0.32796701002161105,
+          0.33245075359853293,
+          0.33958223637985596
+        ],
+        "score": 1.3511974627381007
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Portugal's Usawa raises $3M seed to bring its AI health platform to the US - Dealroom\n\nProvides families with ongoing access to dedicated doctors and remote healthcare guidance, including pediatric care.",
+      "revision_text": "Provides families with ongoing access to dedicated doctors and remote healthcare guidance, including pediatric care.",
+      "description_url": "https://usawacare.com/about",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTFyRDlObnBpcGhhSl93cGgwbFRCSWtacmFnMDhpcXZwLUVDaThLN1R6U20zMVVWakRoMlN6WXdIdTA5ZzdIaHBVWVNsdnQ0cEFLTWs1eGdXeXc2cWUyc3k1YVYyb19DdUszLVkwOE8wS2dpTlpyNWswY1ktUUJHaEJpOXhxM25qVml1SE1YbzQtdDJ2ZTN0emNSemhqbmtROWI1UzlBc0JBUUU"
+      ]
+    },
+    {
+      "review_id": "R2-028",
+      "company": "OptoVista Holdings, LLC",
+      "group": "R2-028",
+      "grade": 0,
+      "outer_fold": 1,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.41213902689078735,
+          0.4054987321609834,
+          0.18236224094822917
+        ],
+        "score": 0.9525854550056709
+      },
+      "description_first": {
+        "grade": 1,
+        "probabilities": [
+          0.343492860208689,
+          0.3443091831036539,
+          0.3121979566876571
+        ],
+        "score": 1.2809030531666252
+      },
+      "description_sourced": false,
+      "source_group": "SEC-containing",
+      "original_text": "OptoVista Holdings, LLC — SEC Form D filed 2026-09-25\nBiotechnology\n",
+      "revision_text": "OptoVista Holdings, LLC — SEC Form D filed 2026-09-25\nBiotechnology\n",
+      "description_url": "",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2036372/000203637226000003/0002036372-26-000003-index.htm"
+      ]
+    },
+    {
+      "review_id": "R2-036",
+      "company": "Chamelio",
+      "group": "R2-036",
+      "grade": 1,
+      "outer_fold": 1,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.29075861379744916,
+          0.34885242414515294,
+          0.36038896205739784
+        ],
+        "score": 1.4300193103173464
+      },
+      "description_first": {
+        "grade": 1,
+        "probabilities": [
+          0.3328990808863002,
+          0.33821281682013543,
+          0.3288881022935644
+        ],
+        "score": 1.3248771237008286
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Israel-Based Legal AI Co. Chamelio Raises $26M Series A - Law360\n\nProvides an AI platform for in-house legal teams to organize contract knowledge and automate intake, review, redlining and other legal workflows.",
+      "revision_text": "Provides an AI platform for in-house legal teams to organize contract knowledge and automate intake, review, redlining and other legal workflows.",
+      "description_url": "https://www.chamelio.ai/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZy1mT09RMVJrbVNFU3E5Q2hNTkVBSnEyQW9ROTVsOUJuUlJfR3Z2a3F3aGRVYjBMWFBZclVJd1ppV3FMNU1sR0ZwT2dmQTZSTTh2RFlmbUlQRW13aUNfU2M0WFNHZTU5Ym5xY2k2SDIySUg0ejN6anRtSllyQUR1d01hY2JjTmEweDNWS0xGdXQxWGNVOVBaRllxVzhjYVhP0gFeQVVfeXFMT2pMNXBQZUsxR0l4WU9naGY4WDV3clJvZ0N2bEs1M09fVDY3dzhJZG5YbTE5VXZtUDd3cUs2dEFMcFBYUlhwZG0wZFM4dG1kV3ZRdERuSVJqRWc1Ym04QQ"
+      ]
+    },
+    {
+      "review_id": "R2-037",
+      "company": "p°Motion",
+      "group": "R2-037",
+      "grade": 0,
+      "outer_fold": 3,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.29511690448152667,
+          0.30350735135844326,
+          0.40137574416003
+        ],
+        "score": 1.5076345838385334
+      },
+      "description_first": {
+        "grade": 2,
+        "probabilities": [
+          0.33468234770149935,
+          0.32455642747293323,
+          0.3407612248255674
+        ],
+        "score": 1.3468401019496354
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "p°Motion Raises Series A To Expand AI-Powered Predictive Movement Health Platform - Pulse 2.0\n\nDevelops a movement intelligence platform for athletes, applying movement science to sports performance and youth sports.",
+      "revision_text": "Develops a movement intelligence platform for athletes, applying movement science to sports performance and youth sports.",
+      "description_url": "https://www.linkedin.com/company/pmotiontech",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdXhqNkNMb2xHamhlTDFFRVJGWVlEallsVzhJUWNfay1ybWRQWDZ4dFpQcGFmMVU5aUh5OXZQd1dKNDBpWl9HMjdXV3lsLXpQUzZmSENIWFlJSWtIaWhHRVNkZnhIQzVINW56WWwwQkhzc3Z5SGhJTTktM04wOHViN0RVUV9xZXVqbXdPSWpaTGR1X203QjhHNmZ1MDEyY0JzNEHSAacBQVVfeXFMTUxwNVVtQTM1XzhObGd2V0hvU3lzdUpxUDktaG9pZFh4Q1Z1MHJCRy1kM0Y5dWc5X1FHZGtsZXhHWDl4ak5FVFBlendoN25qaGZXV0tBaVYzUGRMOFplaURkeHFFU29PcnQtVHVVejM5eHJ6aUV2NjJ2STBEbTZGTXlJWjlNSUE5SkNLNllnenRteHkxTlVNUjZMdGNnbDVMakRmTVB1TW8"
+      ]
+    },
+    {
+      "review_id": "R2-041",
+      "company": "Destro AI",
+      "group": "R2-041",
+      "grade": 0,
+      "outer_fold": 2,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.32366267930129733,
+          0.32973984758713176,
+          0.3465974731115709
+        ],
+        "score": 1.3695322669218446
+      },
+      "description_first": {
+        "grade": 2,
+        "probabilities": [
+          0.3273428204989241,
+          0.3273664463578156,
+          0.3452907331432603
+        ],
+        "score": 1.3632386457875965
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Destro AI Raises $8M in Seed Funding to Coordinate Warehouse Robot Fleets - AI Insider\n\nBuilds industrial AI and robotics software that coordinates human and robot workflows, including autonomous forklifts and mobile robots.",
+      "revision_text": "Builds industrial AI and robotics software that coordinates human and robot workflows, including autonomous forklifts and mobile robots.",
+      "description_url": "https://www.destroai.com/mothership-os",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWlZSV3VyZlN2RFQwN0RrOVhWVGd4SWpicFh5RG5lQ1FJOFlFM0RyNzlBM3Fmb1ZwWlQyaGl0WTZLdWdNVy1QUlhmRVpheS1pbUlDbWoyWVV6dWVVbk9KdUU0Y3VoejR6NE9uMjVhdGZBQnZOSFhWTGk3Sk9NRWRRQ01QUldxMnN2RXVWZFhSSTZpaThxYzlWUTNnSk0tSmlaeDM0ZkhqYmFmbVBuak9N"
+      ]
+    },
+    {
+      "review_id": "R2-042",
+      "company": "Spott",
+      "group": "R2-042",
+      "grade": 1,
+      "outer_fold": 1,
+      "original": {
+        "grade": 1,
+        "probabilities": [
+          0.322984964515811,
+          0.3428406234353495,
+          0.33417441204883946
+        ],
+        "score": 1.3453638595818678
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.3361598446545072,
+          0.33290649787327103,
+          0.33093365747222175
+        ],
+        "score": 1.3257074702899363
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Ex-McKinsey, Bain and BCG trio’s Spott lands $21M to build AI recruiting platform\n\nProvides an AI-based applicant tracking and customer relationship management platform for recruiting firms, including candidate outreach and recruitment workflows.",
+      "revision_text": "Provides an AI-based applicant tracking and customer relationship management platform for recruiting firms, including candidate outreach and recruitment workflows.",
+      "description_url": "https://spott.io/press",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSk5XUWF1a25nYWJ6VUFocnMzNnVLSmRibDdiRXBmOHdTcGpMNEF2X3Q0UEZVTlppVmFPWFR6YmlJU1c5MUNESUo1eGcxN2cwYVZsZW1tV2R1VHZYakVmUlFGS3d4V0kySFhkdlR0LWVLU2tsMWRpVk1HSjhVY29aYXpoTlNlUk9NaC1VVG91dndJMWFkZG9QblY4dU8xNU1hNmtyb1BFZ01rVjQ"
+      ]
+    },
+    {
+      "review_id": "R2-043",
+      "company": "Aligator",
+      "group": "R2-043",
+      "grade": 0,
+      "outer_fold": 1,
+      "original": {
+        "grade": 1,
+        "probabilities": [
+          0.3000939371594941,
+          0.384807361584413,
+          0.3150987012560928
+        ],
+        "score": 1.3301034653526913
+      },
+      "description_first": {
+        "grade": 1,
+        "probabilities": [
+          0.3310538813824833,
+          0.33607401058102065,
+          0.33287210803649603
+        ],
+        "score": 1.3346903346905088
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Aligator Raises $1.2M in Seed Funding\n\nProvides AI media monitoring, sentiment analysis and reputation management software for communications teams in Middle Eastern and multilingual markets.",
+      "revision_text": "Provides AI media monitoring, sentiment analysis and reputation management software for communications teams in Middle Eastern and multilingual markets.",
+      "description_url": "https://www.linkedin.com/company/aligator-ai",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vcldzTDVGU2RKdXdCZE92MFFWLTVYaWJERmRveDdyUUgwbkZCR19QWVJ0cEctUEJ4Zlg5eWR0UXhZeFhSQlI4SUZuNmc4NlBsY2tkX2k3VHBTQUgtREtvWTU3Q3AxSkh3WmxCRDRHcjRzWEtBbHF5Y3d1MGZ6dw"
+      ]
+    },
+    {
+      "review_id": "R2-044",
+      "company": "YYForce",
+      "group": "R2-044",
+      "grade": 0,
+      "outer_fold": 3,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.4140685933702905,
+          0.3205787407138951,
+          0.2653526659158144
+        ],
+        "score": 1.1166367384613383
+      },
+      "description_first": {
+        "grade": 1,
+        "probabilities": [
+          0.3366293332797037,
+          0.34624173654572604,
+          0.3171289301745703
+        ],
+        "score": 1.297628527069437
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "YYForce Secures S$15.96 Million in New Multi-Year Singapore Facility Services Contracts - GlobeNewswire\n\nProvides workforce deployment and facilities management services, using digital platforms, AI, automation and robotics.",
+      "revision_text": "Provides workforce deployment and facilities management services, using digital platforms, AI, automation and robotics.",
+      "description_url": "https://yyforce.ai/about-us/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUDQxYzM5cmg4WC1yZVUtcWJ2SEpacFZxa2RZNjg1WjJKU2p0YkMxdGJTN2pFbXlLNDJrTlh1TFQ1NlNWYjVPN1E1SnhqUFBxWDAxc1RSTTdvSE9wLWVNbFNfeE9qdVJpakpaVFUtNkFyQU52RGc1bTRLSFEyeHowV2pXT0stTVRscGhOYkpQcHdIODhRbU1VQl9odlRxU29zSDlhS0VCVFlfMXV0aHB2ZWJwWXRjLTJsTFdoeUpRWGJoQ25WemVLTG1Oc2Y2bV82VTMtV2RkUnR2ODM1LW9lRmJ1MEx1cGRQYk5Ib2o3Y04"
+      ]
+    },
+    {
+      "review_id": "R2-046",
+      "company": "Corridor",
+      "group": "R2-046",
+      "grade": 2,
+      "outer_fold": 3,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.3382414985691196,
+          0.2852124862324375,
+          0.37654601519844294
+        ],
+        "score": 1.4148505318277662
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.34116155937443826,
+          0.32547365258562877,
+          0.33336478803993297
+        ],
+        "score": 1.3255680167054278
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Corridor Raises $25M Seed Round to Use AI for Small Business Health Benefits - citybiz\n\nCombines human advisors and AI to provide employee health benefits brokerage and guidance for small businesses.",
+      "revision_text": "Combines human advisors and AI to provide employee health benefits brokerage and guidance for small businesses.",
+      "description_url": "https://corridoradvisors.com/newsroom/corridor-launches-with-25m-seed-round-led-by-bain-capital-ventures",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmtGcE5adC11UTZLM1h3aWNjNm0xVW9ZY1puckpEbl90aVFzazNxRWk3OFpQdGZRSTNHckxvcGVCcU81eGpWcEFnZUlwbUtoTnJFY3ZPSzNkM2RMek1CN0lqUTJYZzJvY1J4R0cxMTJWUUxieU5iWmNCYUlacjVQRWRIdGV0c21ZYWtxS2Z3U3lyalJiY1ZQUXdwX3ZpR041Mi1tSnVodG9adGhLQVBGaHI1dm4"
+      ]
+    },
+    {
+      "review_id": "R2-047",
+      "company": "Penelope Health",
+      "group": "R2-047",
+      "grade": 2,
+      "outer_fold": 3,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.40758138036097885,
+          0.28095908679201875,
+          0.31145953284700223
+        ],
+        "score": 1.2153376853330253
+      },
+      "description_first": {
+        "grade": 2,
+        "probabilities": [
+          0.3294874167661085,
+          0.3262258251283223,
+          0.34428675810556925
+        ],
+        "score": 1.35908609944503
+      },
+      "description_sourced": true,
+      "source_group": "SEC-containing",
+      "original_text": "Penelope Health — SEC Form D filed 2026-09-30\nOther Technology\nProvides medical coverage policy intelligence, including payer requirements and updates used for claim checking, prior authorization and appeals.",
+      "revision_text": "Other Technology\nProvides medical coverage policy intelligence, including payer requirements and updates used for claim checking, prior authorization and appeals.",
+      "description_url": "https://penelope.health/",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2131697/000147083126000913/0001470831-26-000913-index.htm"
+      ]
+    },
+    {
+      "review_id": "R2-048",
+      "company": "Kanu AI",
+      "group": "R2-048",
+      "grade": 2,
+      "outer_fold": 3,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.37730264858339546,
+          0.3458659055412719,
+          0.27683144587533265
+        ],
+        "score": 1.1763602431672697
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.3414488362332963,
+          0.3314699693137281,
+          0.3270811944529756
+        ],
+        "score": 1.312713552672655
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Kanu AI raises $11.7m to turn how staff work into software they own - The Next Web\n\nBuilds enterprise AI applications and workflow tools that connect to an organization's existing systems and infrastructure.",
+      "revision_text": "Builds enterprise AI applications and workflow tools that connect to an organization's existing systems and infrastructure.",
+      "description_url": "https://www.getkanu.com/platform/apps",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFFHajUyamFGcEtZWmg4eUtDT2NKYktza3lEU0ZzdU5Dd1VXb0p3MURPYjVSSXZYVUxNT0RWZmEza0ppY1NVdVJMLWRDUTdlTjFIVmtpTWFkWU54VTFzS0U4MURNOXBjdmFFSlJvcEtvTVVUT04yQV9oTTNoeVRPbUhZWmw"
+      ]
+    },
+    {
+      "review_id": "company:171757c9d9566f8f",
+      "company": "Health Professionals Alliance Inc.",
+      "group": "company:171757c9d9566f8f",
+      "grade": 1,
+      "outer_fold": 2,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.35203852095332905,
+          0.33176933016673227,
+          0.31619214887993863
+        ],
+        "score": 1.280345776806548
+      },
+      "description_first": {
+        "grade": 1,
+        "probabilities": [
+          0.3345158232745515,
+          0.3349689046716886,
+          0.3305152720537599
+        ],
+        "score": 1.3265147208329684
+      },
+      "description_sourced": true,
+      "source_group": "SEC-containing",
+      "original_text": "Health Professionals Alliance Inc. — SEC Form D filed 2026-07-13\nOther\nHealth Professionals Alliance works with Dentists and Physicians to help them build equity in the ever changing healthcare landscape.",
+      "revision_text": "Other\nHealth Professionals Alliance works with Dentists and Physicians to help them build equity in the ever changing healthcare landscape.",
+      "description_url": "https://www.linkedin.com/company/health-professionals-alliance",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1789220/000178922026000001/0001789220-26-000001-index.html"
+      ]
+    },
+    {
+      "review_id": "company:1d554ad3bda8e2f4",
+      "company": "French insurtech Panora",
+      "group": "company:1d554ad3bda8e2f4",
+      "grade": 0,
+      "outer_fold": 3,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.20914374999377988,
+          0.3475777457136533,
+          0.4432785042925668
+        ],
+        "score": 1.6774132585913537
+      },
+      "description_first": {
+        "grade": 2,
+        "probabilities": [
+          0.3015821596944794,
+          0.3359682612711523,
+          0.3624495790343683
+        ],
+        "score": 1.4233169983742573
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "French insurtech Panora raises $5 mn for AI insurance broker automation - Beinsure\n\nPanora, the AI platform for B2B insurance brokers",
+      "revision_text": "Panora, the AI platform for B2B insurance brokers",
+      "description_url": "https://www.panora.co/en/news/panora-raises-4-5m-seed-round",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXRTU3BidmdLQ242V3ZUbENsZzhyV3FKTWxPMGdLaGVqQzlQSzdmM0JCSnR0WGx0T0tsMXdIdE9FSXE1cl9lb2JIUFZKUV9WZjNZTDF6T01JQmV4TWQ5VGh2aFpRdDFKYms2Yk5odDlfcWxFdTdUTjVRTGluSDRaaVZwNVcxUQ?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:1e553db2a5315f1e",
+      "company": "Healia",
+      "group": "company:1e553db2a5315f1e",
+      "grade": 2,
+      "outer_fold": 1,
+      "original": {
+        "grade": 1,
+        "probabilities": [
+          0.3430975420571068,
+          0.34351452477302896,
+          0.31338793316986424
+        ],
+        "score": 1.2836783242826217
+      },
+      "description_first": {
+        "grade": 1,
+        "probabilities": [
+          0.33379489165992327,
+          0.3342616954649862,
+          0.3319434128750905
+        ],
+        "score": 1.3300919340902577
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Healia Raises $18 Million to Help Employers Reduce Healthcare Costs for Dual-Income Families - citybiz\n\nHealia helps employers reduce their healthcare costs significantly while providing families a benefit that covers up to 100% of their out-of-pocket costs.",
+      "revision_text": "Healia helps employers reduce their healthcare costs significantly while providing families a benefit that covers up to 100% of their out-of-pocket costs.",
+      "description_url": "https://healiahealth.com/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZHlZOWZETXVjbGVaWHNfOThsaVZhZm4wZy0ycmtVV2h3WUVBOUdkaFJaVWFTTmFfWUEzanlQRVZnRDBtVlJmMWFhWHJjT3gxV3ZwUlBqMnVrZHhFRjVNa3QxNkRtVmFqRGdWbElPQ1g1Wk04dXpxTldRby1xbDdHVjdjaG9ibUV4TUFTamxYTEFTdGtrQjZqTGdJbWFMcG1Cd0NGa0hXclg5YmhGdV9XdDlqSjJ5UUJKc0xGWDh1SkZxTndUTTlITjlR?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:2ac0379e5d8134a9",
+      "company": "Fisent Technologies",
+      "group": "company:2ac0379e5d8134a9",
+      "grade": 2,
+      "outer_fold": 1,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.38492657986384,
+          0.3446882568808175,
+          0.2703851632553425
+        ],
+        "score": 1.155843746646845
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.3457284689268318,
+          0.3343730667395685,
+          0.31989846433359975
+        ],
+        "score": 1.2940684597403678
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Fisent Technologies raises $4.3 million USD to help enterprises automate AI use - betakit.com\n\nBizAI automates mission critical processes across a variety of business functions and industries.",
+      "revision_text": "BizAI automates mission critical processes across a variety of business functions and industries.",
+      "description_url": "https://fisent.com/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa0U4REthN3I1eWd6aktUc0hObmdVc1dybWo1aTVvY1B6Q1FMQXFobkJCOEtQWE1hbHRESnN5ZTBLM0JTNXlqLTF5MDd2dXgzMFZxVUpneXYwQjRDdFJISFhPRU9qd2d4UWxIZDVWUzJyREpZb09RaDVWSHVwOWlSSlExallhaVg1Wm9wUldzSTFaV1pNQVpTLVVMOU43dGZ3?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:2dd18d9c9a3e6587",
+      "company": "Athene",
+      "group": "company:2dd18d9c9a3e6587",
+      "grade": 2,
+      "outer_fold": 2,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.329720833928405,
+          0.3311865060194696,
+          0.3390926600521253
+        ],
+        "score": 1.3484644861758455
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.3491140531170208,
+          0.3278656046075348,
+          0.3230203422754444
+        ],
+        "score": 1.2969266314338679
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Athene raises $1bn for insurance growth - Royal Gazette | Bermuda\n\nAthene is a leading retirement solutions company",
+      "revision_text": "Athene is a leading retirement solutions company",
+      "description_url": "https://ir.athene.com/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONXJGVV9lNFNnbC0tMHdFaWp0TThObzZfM1E3ZnFGa2o2M0l6d0FvVjFTcFFFZUxHRFBTR2pPN1Q5VnVXTzJJa2ZIaGp6NEtES1Q3RUIwX2p3MURIaUFta0hvTkVZUU81TjF5S256Wk12amVnaE9fVnNPeTlJZS10VWRabDNDOWtaRlM5WVNDVG00U1dQZ3VlR3RadGQ4YkFzYTRTdXY5b1h4dmxCWGJnT2xBaFczcElSWVBPTnlVeXZIOTNZNHloMA?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:2df1a8fbcfddb0b3",
+      "company": "Temasek-backed agritech startup Rize",
+      "group": "company:2df1a8fbcfddb0b3",
+      "grade": 0,
+      "outer_fold": 2,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.33687973508012553,
+          0.3226045528522166,
+          0.34051571206765785
+        ],
+        "score": 1.3441516890551901
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.34428187849758446,
+          0.324856175092428,
+          0.33086194640998745
+        ],
+        "score": 1.3174420143223904
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Temasek-backed agritech startup Rize raises $31 million to fund expansion - The Economic Times\n\nFintech, AI and new production systems addressing resource constrained and unsustainable rice farming",
+      "revision_text": "Fintech, AI and new production systems addressing resource constrained and unsustainable rice farming",
+      "description_url": "https://www.rize.farm/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQWZ6VDg1T1BvdlBOQWtqX05kZmNDNlRqRTdNLXUwdjYwYVk1UU9pdmZ3VG8zbzZnU2ZHZlpfX3VhSWN2VzN4SW1JR0tzTzJva0tyeFdSUDJvbE4zX2pLQnhrVUZoY2k1SGx3R1M1TTZZOVhTUldQbG5fcjBfSWFfUTdQNzBXUDk2cExXUk1kNUFYYk5xdFlLd09GX2tTdGk0VVBhMk5TNWM4TEJOT1NpbktINF9oOF9BWnlKTnFob3JTRVB0ODNHUzZicUY3THVsdTdmcXR30gHbAUFVX3lxTE1ndlBWMHlQUy1meTlsQ0lWNXVpMEVxZGFYNFhRR0hvWkRWWS1pNzFKejBBMjZWMllUWnp0UF9lcW1QZEc0RDdHTGV0MVZKWW5rbFJDZXVEUTVJYVJ1RGR6a3h6OEJ3MzZqVW1zQ2ExZmR5dWVkdjUyR21OOGJSQ05aQTlmTFkxZExfbW05ZGJjbnpyNWZ5Y0I3Q2NZUVZHd1V3OWVTYUF6d0xQbXJZM3FrLWlhdm1aZzhBd3BBdVAxTUVfc0MzdGp2NF9qNUo4RGNpTWdma2dNY0dpTQ?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:42035b1daf372833",
+      "company": "Glycotest Inc.",
+      "group": "company:42035b1daf372833",
+      "grade": 1,
+      "outer_fold": 1,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.43800087494688417,
+          0.3069553950070308,
+          0.2550437300460849
+        ],
+        "score": 1.0720865851452854
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.3476889867168723,
+          0.32379513896910833,
+          0.3285158743140194
+        ],
+        "score": 1.3093427619111666
+      },
+      "description_sourced": true,
+      "source_group": "SEC-containing",
+      "original_text": "Glycotest Inc. — SEC Form D filed 2026-07-16\nOther Health Care\nGlycotest is a private liver disease diagnostics company commercializing novel clinical laboratory testing services for patients at risk for liver cancers and fibrosis-cirrhosis.",
+      "revision_text": "Other Health Care\nGlycotest is a private liver disease diagnostics company commercializing novel clinical laboratory testing services for patients at risk for liver cancers and fibrosis-cirrhosis.",
+      "description_url": "https://www.glycotest.com/glycotest-hcc-panel-completes-successful-clinical-product-evaluation/",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2144866/000214486626000001/0002144866-26-000001-index.html"
+      ]
+    },
+    {
+      "review_id": "company:52013b05c0cff81a",
+      "company": "CORGI INSURANCE SERVICES, INC.",
+      "group": "company:52013b05c0cff81a",
+      "grade": 2,
+      "outer_fold": 1,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.45181543058404716,
+          0.3004776867723196,
+          0.24770688264363316
+        ],
+        "score": 1.0435983347032192
+      },
+      "description_first": {
+        "grade": 2,
+        "probabilities": [
+          0.33397451468678097,
+          0.33090874326704106,
+          0.3351167420461779
+        ],
+        "score": 1.3362589694055749
+      },
+      "description_sourced": true,
+      "source_group": "SEC-containing",
+      "original_text": "CORGI INSURANCE SERVICES, INC. — SEC Form D filed 2026-08-24\nCORGI INSURANCE SERVICES, INC. — SEC Form D filed 2026-09-04\nInsurance\nCorgi is an AI-native, full-stack insurance platform built for technology companies.",
+      "revision_text": "Insurance\nCorgi is an AI-native, full-stack insurance platform built for technology companies.",
+      "description_url": "https://www.corgi.insure/",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2074564/000207456426000004/0002074564-26-000004-index.html",
+        "https://www.sec.gov/Archives/edgar/data/2074564/000207456426000005/0002074564-26-000005-index.html"
+      ]
+    },
+    {
+      "review_id": "company:5b6224b33ded775a",
+      "company": "Cloverleaf Bio",
+      "group": "company:5b6224b33ded775a",
+      "grade": 1,
+      "outer_fold": 3,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.49792235174266375,
+          0.2719914945644023,
+          0.23008615369293398
+        ],
+        "score": 0.9622499556432043
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.3495876285429658,
+          0.32751186987295516,
+          0.3229005015840791
+        ],
+        "score": 1.2962133746251925
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Cloverleaf Bio Raises $33 Million Seed Financing to Advance Novel RNA-Based Cancer Therapeutics - GlobeNewswire\n\nDeveloping a new class of RNA therapeutics to revolutionize cancer therapy.",
+      "revision_text": "Developing a new class of RNA therapeutics to revolutionize cancer therapy.",
+      "description_url": "https://cloverleafbio.com/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRXpkbTc4d2F5blJxWkRqblB5bG1tVVBNZjAtNkFtNGxYa1J1Sk9KMkk3bVl6YUxvclMwcDB2b255X2FTX0c1RDNjWktDTUVVcGdnYzd4T2lPbFJEQ2VZVmpaWnJPbDVuYkVkeU1ic1VLLW5pOFVnanp6dkpUUlBGSU5UTC15MmoyVlp5TmE5X2JFYkxQVTJpc1NDZFZudk82SXNJOFVJNTdkQWJGeTdvUkZiWHZwZVM4bHhDSmVLVTJzY0l5bzREM3E3NFpvR1JNMF80OXI2TkVEYTdDbGNob1pyN3hFQWQxTkNFSkRtblFSblFjbFA4Umtn?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:626cd24d731355b7",
+      "company": "KALEIDOSCOPE VENTURES, INC.",
+      "group": "company:626cd24d731355b7",
+      "grade": 0,
+      "outer_fold": 3,
+      "original": {
+        "grade": 1,
+        "probabilities": [
+          0.3503477269507362,
+          0.3838621140768276,
+          0.2657901589724363
+        ],
+        "score": 1.1812325909941364
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.3562707785414911,
+          0.32939791947546965,
+          0.31433130198303927
+        ],
+        "score": 1.2723918254245874
+      },
+      "description_sourced": false,
+      "source_group": "SEC-containing",
+      "original_text": "KALEIDOSCOPE VENTURES, INC. — SEC Form D filed 2026-07-16\nOther\n",
+      "revision_text": "KALEIDOSCOPE VENTURES, INC. — SEC Form D filed 2026-07-16\nOther\n",
+      "description_url": null,
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2138436/000213843626000001/0002138436-26-000001-index.html"
+      ]
+    },
+    {
+      "review_id": "company:63b84be5ba04dfa3",
+      "company": "Teal Health",
+      "group": "company:63b84be5ba04dfa3",
+      "grade": 0,
+      "outer_fold": 3,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.3081089210038257,
+          0.2545176275478645,
+          0.43737345144830986
+        ],
+        "score": 1.566637981892794
+      },
+      "description_first": {
+        "grade": 2,
+        "probabilities": [
+          0.3284817154963078,
+          0.32008844523854685,
+          0.3514298392651453
+        ],
+        "score": 1.3743779630339827
+      },
+      "description_sourced": true,
+      "source_group": "SEC-containing",
+      "original_text": "Teal Health Raises $22 Million Series A To Expand FDA-Authorized At-Home Cervical Cancer Screening - Pulse 2.0\nTeal Health Raises $22 Million Series A to Expand Access to the Most Accurate FDA-Authorized At-Home HPV Cervical Cancer Screening - PR Newswire\nTeal Health, Inc. — SEC Form D filed 2026-08-13\nOther\nA women's health company on a mission to eliminate cervical cancer through comfortable, accurate at-home screening.",
+      "revision_text": "Other\nA women's health company on a mission to eliminate cervical cancer through comfortable, accurate at-home screening.",
+      "description_url": "https://www.getteal.com/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRV81dFcxZnJKdGhkeXYxVko2bXlvQlZuT0h4Sk92WTNKeHFBcXBkOVZ6ZVpScWdEb3dEVFBZWHlmMjk5VlJyaVdYZWZKSUVXZU5MODdIYnFFMDdJelFRblU3anV6dzJaajJvQ0p6blBBRDhGMm9SNndGRVVmNXAwbHVjdnJ0NGR0MzlLSGhyMGJkYkVxaGwzNkcyUlF1S2VieEtPWTJ5eDhocmhKSDZySFNoanp3ampFTVl0Uk9sX3VmS0todnVNeEtTc0YwU1lBTTJkZWI1bGlDNmhKckxPVEgyUFlUSDVjRHBhVTZxd3VOblJIbVZGdmZOLUNzams3LTF6Wk1wckk5cXk3NkZEcHhNUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXJNWnAxdnJueXNWb2xkY0xMYjU2WDd1Wnh6d1lBc1Q4bnVYUXpsNFpyeDk3SnRDZUhHa0JLZEtkZ0xXLXZrVWtuaUcxZmgtcjNRcE5HMlhRX0NMUEhMOUVCa3lHN2VQQXRUZndZN08yUV95NkxGeTRGbmJLUzU5UTJWd18yWTBmRzdiX2w3NjE5aGt0TW9JTEpTakdIczZaRHprWjRVNzlGWWEyUnJ3bjJhUlF6Q2JL0gG-AUFVX3lxTFBVMjFaS0RIbTNCZkVIS1YxcGZSQnk1ZEpxc3hEUnJTR1JQTnpraWwzWjY3dnhHUHNyY2JTamdBTldZTlMxd1h2aDY5SjgtUVZJMDRicll5c2JlZDNlc0VaSXB0TVlzUm1WLW5IWGI3eV9nOHdpN0pDRXVqR0RWdTZSVWUxYUVLTWVCWGhnb0ZUNXU2MFZjWllTSkVxMFlIQzU5T2x2LUwzLTdUVnpwbjg1SFBCcUFQRUtBVGVTNkE?oc=5",
+        "https://www.sec.gov/Archives/edgar/data/2046595/000123191926000877/0001231919-26-000877-index.html"
+      ]
+    },
+    {
+      "review_id": "company:66f40998f3bb489b",
+      "company": "Baylor Genetics Holdings, Inc.",
+      "group": "company:66f40998f3bb489b",
+      "grade": 1,
+      "outer_fold": 2,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.3666823975338776,
+          0.33977543631847706,
+          0.2935421661476454
+        ],
+        "score": 1.2204019347614132
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.35016070046341274,
+          0.33171083704134563,
+          0.31812846249524174
+        ],
+        "score": 1.2860962245270708
+      },
+      "description_sourced": true,
+      "source_group": "SEC-containing",
+      "original_text": "Baylor Genetics Holdings, Inc. — SEC Form D filed 2026-07-16\nOther Health Care\nBaylor Genetics is a leading diagnostic genomics partner offering a full spectrum of clinically relevant genetic testing, including Whole Genome Sequencing, Whole Exome Sequencing, and …",
+      "revision_text": "Other Health Care\nBaylor Genetics is a leading diagnostic genomics partner offering a full spectrum of clinically relevant genetic testing, including Whole Genome Sequencing, Whole Exome Sequencing, and …",
+      "description_url": "https://www.linkedin.com/company/baylorgenetics",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2145246/000123191926000766/0001231919-26-000766-index.html"
+      ]
+    },
+    {
+      "review_id": "company:68668bd77d7692dd",
+      "company": "Sherpa",
+      "group": "company:68668bd77d7692dd",
+      "grade": 2,
+      "outer_fold": 1,
+      "original": {
+        "grade": 1,
+        "probabilities": [
+          0.3257481675894141,
+          0.41676213850979565,
+          0.25748969390079035
+        ],
+        "score": 1.1892312202121667
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.34360841351981114,
+          0.33703598860658135,
+          0.3193555978736075
+        ],
+        "score": 1.295102782227404
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Sherpa Raises $2.2M in Pre-Seed Funding - FinSMEs\nSherpa, AI Platform For External Workforce Management, Raises $2.2m Pre-seed - HRTech Series\n\nOne platform across every worker type, fully autonomous from intake and classification to sourcing, contracting, onboarding, billing and payment.",
+      "revision_text": "One platform across every worker type, fully autonomous from intake and classification to sourcing, contracting, onboarding, billing and payment.",
+      "description_url": "https://sherpahq.ai/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUmtyQV9lSUNtYTZtQlJYeDVibHRkaHVLTE1ZR1JDVU1fdU5xTDRvUkxnYzVTbUNOMVU3QkR6dVkxenFiNTAtdTl5aFl5MFA1Z3RMNW5DZ0FjamJidXM1aTRNaXJQS1AwOFlva25KZlNlWWs0XzRUTHE2X0F2VHJNQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRTlvSFMxUUNwSW9MaTc3cHE2WXNKS0xMc05fVlR1V0lHWHA1aGlZZ2xOVmFlMEg2Vzljc20wX25mQXF4ZmhlMDFweDJaaE9Ldk9RbTRWVHJyQkU4Z3BrNUYwV3k0TVFjMmpYX1p5dlVOTno2UmpmdkZuUy1fZURvZXBOcmViNzdrU0JsWDdmNzV4QWtEaGNMZVJ2LUgtemtGd21rOTZfU3FuUXlfYXlVd3NhVlowMHZ0WkE?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:6bc95cd1f9801179",
+      "company": "Kontext",
+      "group": "company:6bc95cd1f9801179",
+      "grade": 1,
+      "outer_fold": 1,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.34825621533261725,
+          0.33839560355316467,
+          0.313348181114218
+        ],
+        "score": 1.2784401468958189
+      },
+      "description_first": {
+        "grade": 2,
+        "probabilities": [
+          0.3248710533334776,
+          0.3357058427952702,
+          0.33942310387125213
+        ],
+        "score": 1.3539751544090266
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Kontext Secures $4M to Control AI Agents in Finance - n24.com.tr\nKontext raises $4 mn for AI agent runtime security - Beinsure\n\nKontext builds runtime authorization infrastructure for AI agents, helping teams enforce least privilege, issue scoped credentials, and audit every tool call.",
+      "revision_text": "Kontext builds runtime authorization infrastructure for AI agents, helping teams enforce least privilege, issue scoped credentials, and audit every tool call.",
+      "description_url": "https://kontext.security/about",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSmxDeGt1X0lRZ3FFdU8xMlFzWDlyWHVpVXRqa0lQb2xaMXI3NHZDMFZsZWRKeGFCUDFGRzA1TUtxZ0dKSEVxWm5rRUItQkdhSlBRTUQyb3R4OGprU1ZyMW8zbVF4MzlUOXlVbVVRemFkckZhamJyY3JnbUJmcldBb2ZR?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWkF4UHpldDRDbTFCNnVZUmkzTUZDZ0JZLWQ0T3h5NV8zYVpzNEE4Q3M2b2p4YjBPUm5rTUtOZFI1aHdrSmdGeU5Lc2VydzhodklfWS1Rb0FOaGhybmg3MDhELWd6TEhQUF9TVTl6NG9QNTdTX0lZaWJBejh4NzVSd292bjVzcVRIcS1XTXkza1Q?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:6c8e6f30ca8fe0c0",
+      "company": "Primero",
+      "group": "company:6c8e6f30ca8fe0c0",
+      "grade": 1,
+      "outer_fold": 2,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.3328752277732894,
+          0.3251244156194464,
+          0.3420003566072643
+        ],
+        "score": 1.3511254854412393
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.33601618099152053,
+          0.33370905278716695,
+          0.3302747662213126
+        ],
+        "score": 1.3245333514511046
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Primero raises $12M seed round led by Kaszek and General Catalyst - LatamList\n\nWe are the AI transformation company of Latin America, helping the region's largest organizations modernize their operations with AI and unlock new revenue opportunities.",
+      "revision_text": "We are the AI transformation company of Latin America, helping the region's largest organizations modernize their operations with AI and unlock new revenue opportunities.",
+      "description_url": "https://primero.com/about",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd3d4WVNtU3NLZjZXRTJsVDZwVUxWYkV4OXNCLVNMcGJqNkZ4ZkZhUi1STGdhRm5VRlpmWjJtMFkxSDRaRWdncjdORHViWWNvc0VfaWQ3WDJvem4ySi1kSzdRLXhpaUdyTk5oODVpM05RQ2hoMGFIVE9tV0pteWdxVVBUdUVBVlIyU0p0bTYtRnLSAZYBQVVfeXFMUDRUZzNKSmV1UWJiek4ya2N6b1RxUkllVjRwOUZ2MU5BS2d0aXdPRE5aMUdjczd0RFBIV0poZW13cG9fbXNtUHpIc2xNY3AwaFNvSFFDd2lzbW9NbjFBVlB0ME9OZEY5M0JWNmxkWkJIQ2FXZjVnSHREZzJoczVwOTR4Vk05TWZkcHpXaTk2VXZERUFINDJ3?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:709cd9b1de72700b",
+      "company": "LYNCH REGENERATIVE MEDICINE, LLC",
+      "group": "company:709cd9b1de72700b",
+      "grade": 0,
+      "outer_fold": 1,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.4113974990897993,
+          0.3207908447726523,
+          0.2678116561375484
+        ],
+        "score": 1.1242258131852976
+      },
+      "description_first": {
+        "grade": 2,
+        "probabilities": [
+          0.33797976760945103,
+          0.3228900552656017,
+          0.3391301771249472
+        ],
+        "score": 1.3402805866404432
+      },
+      "description_sourced": true,
+      "source_group": "SEC-containing",
+      "original_text": "LYNCH REGENERATIVE MEDICINE, LLC — SEC Form D filed 2026-07-15\nOther Health Care\nLynch Regenerative Medicine is a leader and pioneer in regenerative biotherapeutics.",
+      "revision_text": "Other Health Care\nLynch Regenerative Medicine is a leader and pioneer in regenerative biotherapeutics.",
+      "description_url": "https://www.lynchregen.com/about/",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2008439/000200843926000005/0002008439-26-000005-index.html"
+      ]
+    },
+    {
+      "review_id": "company:84106f64d95f9ed1",
+      "company": "Precision Digital Health, Inc.",
+      "group": "company:84106f64d95f9ed1",
+      "grade": 1,
+      "outer_fold": 3,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.37515663899374885,
+          0.35850416445743855,
+          0.26633919654881266
+        ],
+        "score": 1.1575217541038765
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.34218183916621525,
+          0.33730089620189835,
+          0.32051726463188634
+        ],
+        "score": 1.2988526900975574
+      },
+      "description_sourced": true,
+      "source_group": "SEC-containing",
+      "original_text": "Precision Digital Health, Inc. — SEC Form D filed 2026-07-20\nOther Technology\nPrecision Digital Health is a team of experienced clinical research professionals dedicated to accelerating patient therapy innovation.",
+      "revision_text": "Other Technology\nPrecision Digital Health is a team of experienced clinical research professionals dedicated to accelerating patient therapy innovation.",
+      "description_url": "https://precisiondigitalhealth.com/about/",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2144484/000214448426000001/0002144484-26-000001-index.html"
+      ]
+    },
+    {
+      "review_id": "company:92c84866da296e91",
+      "company": "Cancer MRD Testing Startup Pairidex",
+      "group": "company:92c84866da296e91",
+      "grade": 1,
+      "outer_fold": 3,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.4036392539392118,
+          0.2862387553234814,
+          0.31012199073730673
+        ],
+        "score": 1.2166047275354015
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.34706982536198233,
+          0.32674674276978943,
+          0.3261834318682281
+        ],
+        "score": 1.3052970383744738
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Cancer MRD Testing Startup Pairidex Raises $4.9M in Seed Financing - GenomeWeb\n\nPairidex is the developer of FusionMRD™, a droplet digital PCR assay designed to enable accurate detection of gene fusions in blood cancer.",
+      "revision_text": "Pairidex is the developer of FusionMRD™, a droplet digital PCR assay designed to enable accurate detection of gene fusions in blood cancer.",
+      "description_url": "https://pairidex.com/contact/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHlfQjZTOWNQSDR5eTFzQTBnZFhpRmt2bVdxMzdIeTQ5YUZBTGhJeEgxZnoxLXZlYlZKMVhhYks1dV9ueUhrWFFFX09zMzFVU0FrLXNUdWJ6ODVINHJXc1ptRk5mY3ExaW9ROThlRTdDcUtib3hYajhBTC13TzhzZ0hXNjdZZ1pXS0w2SGRrTW5mTjh4cnhKLTN4dw?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:9afbd023b4a146cd",
+      "company": "Flourish Health",
+      "group": "company:9afbd023b4a146cd",
+      "grade": 2,
+      "outer_fold": 1,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.3055815466189706,
+          0.29169356641968,
+          0.4027248869613495
+        ],
+        "score": 1.4998682273037285
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.3421795064803498,
+          0.3223411017419487,
+          0.33547939177770164
+        ],
+        "score": 1.3287792770750535
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Flourish Health Raises $26M Series A to Expand High-Acuity Youth Mental Healthcare - hlth.com\nFlourish Health Raises $26M Series A to Scale High-Acuity Youth Psychiatric Care - Behavioral Health Business\nFlourish Health raises $46M to bring psychiatrist-led teams into homes as an alternative to psychiatric wards - Startup Fortune\n\nWith Flourish Health, your kid can get expert care from home, so they can stay in school and recover in their community.",
+      "revision_text": "With Flourish Health, your kid can get expert care from home, so they can stay in school and recover in their community.",
+      "description_url": "https://www.flourish.health/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVmRuaXl1bzlPTVFIRVdIYml3bjBmSXJwZ3BsOTZnWTlLZWVucmwxc1hLRXQwc0YtYlQ4NFVFZTEyU1B0TVhGbEJQZVJMWHR1YnBZdGtLSUxMbFAyOVZURkNyTk90UFhLbXJSSDV6d0hDX0tXcE5HX3Q0OHo3YzNlWTZoclNzQmhfNWdaaUJWd29EVVRlMEREeFVOd09hVlZmNy1UTEVJX3FKb3V5cXlEbTBRbE5ycFY3SGw5cUFSZl9kM2tNVkxiaHlSdmRPcWNWcXc?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWUlsMVB2djRrZmRueHpuODNBem1XejdkOW1fV0NRSGFNZVpGQk9zQy0wMkZfX3M5T1hrVWRsV2REaFI1OHZQSTUwVHN0M3Q5Z01rTE5yQWw5UW5jcmtRTzY5SGR4TkdEWGFQdXRyZFFINDVzTm5HQVE0a2t3VWdIQ3d2d2RfcC1tTHM5cUFTckxaTFpoRGw0amR2RlJCWGxxLXlhNVRtZE5ocE9aeVNQYWRR?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkVCS2xJakpNdkNuaDI2d2dzaUZaVFJWcDdVci1kVWZMcER6NXI1ZlR0aXdIN2J5Mm12cjdGREs0bXR1WlZGc0w2aDFXVVpVYWpNNzBNNVE3UFJsYXlpZHlWY3BGZXZ6SFNCamZWY2hBWWlIM01kVFM0X04yM3pQMDRlTDY3R0Zwb2kxM05FUEtsN1pvS2pPMU5Ha1k1UEI3TjZVRElhNjhLTEZOWjVTN19SOWE?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:9c5b9a879cc481e5",
+      "company": "SoundHealth",
+      "group": "company:9c5b9a879cc481e5",
+      "grade": 2,
+      "outer_fold": 3,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.3400750465209713,
+          0.26126293634947956,
+          0.3986620171295491
+        ],
+        "score": 1.4572489877381267
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.3442541476041859,
+          0.32362444958940084,
+          0.33212140280641317
+        ],
+        "score": 1.3199886580086404
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "SoundHealth Raises $12.25M | Assured Raises $19M Series A - Healthcare IT Today\n\nSoundHealth, a leader in personalized, AI-enabled non-invasive medical and wellness devices",
+      "revision_text": "SoundHealth, a leader in personalized, AI-enabled non-invasive medical and wellness devices",
+      "description_url": "https://soundhealth.life/blogs/press/soundhealth-raises-12-25m-to-accelerate-growth-of-its-ai-enabled-non-invasive-devices-for-breathing-and-sleep-disorders",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQk9yLXN5ZUtmU2ZQcVBqSllVX2hOZTFSQzFqXzhCTndVUkxWS1FCZzhVWXgwWXBuX0FILTVFdUtnMmI5eU91Ul9oa29BMkZLNjJaa2tNVno3QmY5ZjdfSWY1WHhCazBlVUhBUHAtOG5TUm0wTGFvT0xhdmh1aXZMVjZLRnJVeU1DaVM2TmVfaGlGS0FTOENJWHFqbG1sNF9Q?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:b242b736f634b71e",
+      "company": "5th Medical, Inc.",
+      "group": "company:b242b736f634b71e",
+      "grade": 2,
+      "outer_fold": 2,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.3960620051854075,
+          0.3157581695692321,
+          0.2881798252453604
+        ],
+        "score": 1.1802976453053133
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.4188119750227101,
+          0.3120214476057783,
+          0.26916657737151145
+        ],
+        "score": 1.1195211797203126
+      },
+      "description_sourced": false,
+      "source_group": "SEC-containing",
+      "original_text": "5th Medical, Inc. — SEC Form D filed 2026-07-20\nOther Health Care\n",
+      "revision_text": "5th Medical, Inc. — SEC Form D filed 2026-07-20\nOther Health Care\n",
+      "description_url": null,
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2146432/000214643226000001/0002146432-26-000001-index.html"
+      ]
+    },
+    {
+      "review_id": "company:b85078fd308621bd",
+      "company": "Cherub",
+      "group": "company:b85078fd308621bd",
+      "grade": 1,
+      "outer_fold": 2,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.3242899612234227,
+          0.3278476705254509,
+          0.3478623682511263
+        ],
+        "score": 1.3714347752788298
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.3373103792734569,
+          0.3283244050818685,
+          0.3343652156446746
+        ],
+        "score": 1.3314200520158923
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Cherub raises $4.5M pre-seed to connect founders, investors, and creators - Dealroom\n\nFounders raising, angels investing, and creators turning audience into ownership, all in one place.",
+      "revision_text": "Founders raising, angels investing, and creators turning audience into ownership, all in one place.",
+      "description_url": "https://www.investwithcherub.com/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN2o4ZkYyektLY3pmSVUzXzNUQy03VFF6XzRwVWpXaTdyclFIVWpUWWc3S3pJM3U4VUV4cjdiNTZKM3lqTjZIREJ4SGFTb0R3VGtFVzFZUlBEQm5BOG85b2p4UUhhVElFeGFMa0M1ZzczRnFFNEJSbzFVX1d6d1pJOC1Qdlc5LTgwT3pjcEd2ZzRtOXVTN2JHczl4OGdKbVRjZ19zQWdMaw?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:c02fad1a0fc76c5e",
+      "company": "Swift Ride",
+      "group": "company:c02fad1a0fc76c5e",
+      "grade": 1,
+      "outer_fold": 2,
+      "original": {
+        "grade": 1,
+        "probabilities": [
+          0.3306000462006979,
+          0.33626316455136696,
+          0.33313678924793527
+        ],
+        "score": 1.3356735322951727
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.33884368207752935,
+          0.32795063926736795,
+          0.33320567865510275
+        ],
+        "score": 1.3275676752326762
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Swift Ride Raises Series A to Expand Vehicle Access for Gig Workers - citybiz\n\nWhether you're driving for Uber, DoorDash, Instacart, or any other gig platform Swift Ride gives you the wheels to earn without the baggage of ownership.",
+      "revision_text": "Whether you're driving for Uber, DoorDash, Instacart, or any other gig platform Swift Ride gives you the wheels to earn without the baggage of ownership.",
+      "description_url": "https://swiftride.net/services",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHY3VVZQc0tJdEV6Rk1telpmcTdUbVBVSDJpV05YeEZZVC14MmFsRTkzOGs2NEhMSEtsclFuX2d6Yk5CMVpYaTNGWGxLTmdIVmNqdEZ6V19oWkRhQjljMGxOY1dweWxxT1hkNkgwQ09tMnJXRnlIVEVHdzhNeWxiSWlYSGxOdlh2czZELUQ0ZVJVYjNFdTlyd0NtZ3RnS2dQa2VrcTJrMmpndw?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:eaa448c3887ccca9",
+      "company": "Convex",
+      "group": "company:eaa448c3887ccca9",
+      "grade": 1,
+      "outer_fold": 3,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.3786678453821484,
+          0.26900443550576886,
+          0.35232771911208277
+        ],
+        "score": 1.3259875928420173
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.3417498700544182,
+          0.33416434491691716,
+          0.32408578502866464
+        ],
+        "score": 1.306421700002911
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Convex Raises $57 Million Series B, Bringing Total Funding To $110.5 Million - pulse2.com\nConvex Raises $57M Series B to Expand AI Software Infrastructure - citybiz\nConvex Raises $57M in Series B Funding - FinSMEs\n\nSoftware is now written by developers and their agents together, and both need a backend that keeps up. That's Convex.",
+      "revision_text": "Software is now written by developers and their agents together, and both need a backend that keeps up. That's Convex.",
+      "description_url": "https://news.convex.dev/convex-raises-57m/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WanNxcTV2STRzZWQyeFRLN2pfUWFjbHF1M0VVS0ZYMlVjazg0WEJ6eGxQb1pHOUh2OTZ0eDZQZk41WURUTzRUaW1teFBUeWg0WWRFMzVkamJXemduUXF1RXlKazhnN0J5djU0U1JyM3VMZUk2c1U5cE8xMGQtbVk?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb09SRjlzaTZCcUljZ21VWXRHVnBkcWtscExPRExuVXZ1MEdWTW5wMm9FNk9YSG1ub3lGQk1TODhVNlJfc0NaZVFkUVNiX0I0eVZ5M3lDZXFJZUtYaUFhZXJweV9kU3N4cVVFSU5OVWtsQktIYUFIdHRGU2VfZDMwRFFHS0FwMF9xN3JRZTVmZUhya0hnZFdCetIBngFBVV95cUxOS1BUM1Q3OFh2a1Rfam93YTdQaTNCaWgtM1pRWFJWd2lHT0h6N3JDSDRIcTd0c3pqemsweWRTbnFGWmpqX29PbUk3LVhKWFlJQVZfZm52dGJxTlhsUVpkVWR1UzdJdkxCclNiOEdhU1FKbXg1Z1hTMENyT3V2SmxQTndYNVczWWMxYm9NLVZYdnBPWFZ5Njl1c2hpcWo0QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeElKZ3I3MzB5ODJvR2tfcEFtYTJVbGExdEtRT1M4TVhUMDBFcmcwWFdLYkJraFZSMVpXWlYwRFVmYzVyNmpLUENZYmpOdmF3V3dDMjAzVFprQzRQNTRMdS1IR1VucTFPYkZsZ1NTa2RFZXVLRHhITExaSl9FVHhtcmQxTXZjZ1hrUHpuTFIxTzJtYnR4RENkc2lfUlFyaVppbkw2MA?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:ec726e34ec449920",
+      "company": "AAI Management Aggregator LLC",
+      "group": "company:ec726e34ec449920",
+      "grade": 1,
+      "outer_fold": 2,
+      "original": {
+        "grade": 0,
+        "probabilities": [
+          0.36137029870166587,
+          0.32904956022933324,
+          0.309580141069001
+        ],
+        "score": 1.2577899834363362
+      },
+      "description_first": {
+        "grade": 0,
+        "probabilities": [
+          0.3789968095606999,
+          0.3283551953201388,
+          0.2926479951191613
+        ],
+        "score": 1.2062991806776227
+      },
+      "description_sourced": false,
+      "source_group": "SEC-containing",
+      "original_text": "AAI Management Aggregator LLC — SEC Form D filed 2026-07-20\nInsurance\n",
+      "revision_text": "AAI Management Aggregator LLC — SEC Form D filed 2026-07-20\nInsurance\n",
+      "description_url": null,
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2146211/000214621126000001/0002146211-26-000001-index.html"
+      ]
+    },
+    {
+      "review_id": "company:f0ec117e0e50f9e8",
+      "company": "Morgan Stanley",
+      "group": "company:f0ec117e0e50f9e8",
+      "grade": 0,
+      "outer_fold": 1,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.3297251190988056,
+          0.33183767018820576,
+          0.33843721071298866
+        ],
+        "score": 1.3471493023271717
+      },
+      "description_first": {
+        "grade": 1,
+        "probabilities": [
+          0.3369614464633901,
+          0.33763971369238677,
+          0.325398839844223
+        ],
+        "score": 1.313836233225056
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Morgan Stanley Raises Hartford Insurance Price Target to $145 From $142, Maintains Equal Weight Rating - Moomoo\n\nMorgan Stanley helps people, institutions and governments raise, manage and distribute the capital they need to achieve their goals.",
+      "revision_text": "Morgan Stanley helps people, institutions and governments raise, manage and distribute the capital they need to achieve their goals.",
+      "description_url": "https://www.morganstanley.com/about-us",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUhYclhISjVrc0lOR2hPakdVWnlQZWFOd0hHMkZsYjUtbVR6S2NTRnBJUFoxOGNkUnFfX3YwclJ1Vy1ZVG5pQ2M3UzFQckVpZm1BRDJkWmVaQ2xUdGFIRXVTOVJVUTFCbThNclM4QUk2SnJpMTB2Mk8xb3lGQVl3YnJBTm9kZG9mbWo2YldWY3hYODRwZGZLNTdmdTJKSkRFSUUzdF9PQlpYczg?oc=5"
+      ]
+    },
+    {
+      "review_id": "company:f2cebbde27735cf0",
+      "company": "Encore AI",
+      "group": "company:f2cebbde27735cf0",
+      "grade": 1,
+      "outer_fold": 2,
+      "original": {
+        "grade": 2,
+        "probabilities": [
+          0.3164982899717217,
+          0.3284713889217161,
+          0.35503032110656213
+        ],
+        "score": 1.3935623522414025
+      },
+      "description_first": {
+        "grade": 2,
+        "probabilities": [
+          0.32982645530397403,
+          0.33418278275508495,
+          0.3359907619409411
+        ],
+        "score": 1.3421550685779082
+      },
+      "description_sourced": true,
+      "source_group": "news-only",
+      "original_text": "Encore AI Raises $30M to Expand Revenue-Focused Enterprise AI Platform - Ventureburn\nEncore AI raises $30 million Series A to teach AI agents how top employees work - calcalistech.com\nEncore AI raises $30M after its bank and insurer customers decided to become investors - Startup Fortune\n\nYour best people can only be at one place at a time. Encore turns their expertise into AI agents - everywhere and always on.",
+      "revision_text": "Your best people can only be at one place at a time. Encore turns their expertise into AI agents - everywhere and always on.",
+      "description_url": "https://www.gainencore.ai/",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16NUNYbFRhT2lSaVU1OVFqbGJiRlRHWEVOM1JnNklfT0V6ZzlXSm9ldm1DMGFSTkRTeUtoRTZuakhQRGtubk1SajhyVkZXR21RZ2J3S2hfZjdncUFtN0dHMDhvYWdDUFBr?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NXh1V3JBUG1sdnYtQ0RKZC13Z2NJcnBXa2hPSk5SeWtjQUZreE00YkZLTFpmYnF0SHN6ckxYZS1vdkx5Z0xhTGtXd2RmODY0ZlhOd00wcXBPX09pQlY0MmxZSk1Pd0VnbU5jWDl4WGtiaGpibmdj0gF3QVVfeXFMUDU1eHVXckFQbWx2di1DREpkLXdnY0lycFdraE9KTlJ5a2NBRmt4TTRiRktMWmZicXRIc3pyTFhlLW92THlnTGFMa1d3ZGY4NjRmWE53TTBxcE9fT2lCVjQybFlKTU93RWdtTmNYOXhYa2JoamJuZ2M?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTmJkUWQxYnBzY0tCN0tLakxNZUdQMUhFV1dCNHRjT1ZXUDQwZlZTLVlSQ1VYaFRKclRaRnZyTmc3Wm8tem1jY3YxUUlEVlVSQXhTZ2RJN0Rqdm9HMlJUY3lwaTRnVTZUQTBpd3U3c3pFVzFJX2YzbUc3Q0FHMmlPWE8wU2FscWdyckphX25TNTRMNEtNc0k5X2FzNFJ2aDRKLUV4a3F4TXNGOHYyN19PcGVfQQ?oc=5"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "review_id": "R2-003",
+      "company": "STARTRADER",
+      "actual_label": "Low",
+      "original_label": "High",
+      "revision_label": "Low",
+      "observation": "The headline concerns client-fund insurance coverage; the description identifies a trading brokerage. Relevance and whether this is a venture financing event are separate questions."
+    },
+    {
+      "review_id": "company:f0ec117e0e50f9e8",
+      "company": "Morgan Stanley",
+      "actual_label": "Low",
+      "original_label": "High",
+      "revision_label": "Medium",
+      "observation": "The headline concerns a price-target change for Hartford; the description identifies a financial-services firm. The original model treated the record as High."
+    },
+    {
+      "review_id": "R2-047",
+      "company": "Penelope Health",
+      "actual_label": "High",
+      "original_label": "Low",
+      "revision_label": "High",
+      "observation": "The description explicitly mentions payer requirements and claim checking, but the original model predicted Low."
+    },
+    {
+      "review_id": "R2-012",
+      "company": "Numerant, Inc.",
+      "actual_label": "Medium",
+      "original_label": "Low",
+      "revision_label": "Low",
+      "observation": "No sourced business description was available to the model. The human Medium label is preserved; text alone cannot explain its rationale."
+    },
+    {
+      "review_id": "R2-015",
+      "company": "Tiny Health",
+      "actual_label": "High",
+      "original_label": "Medium",
+      "revision_label": "High",
+      "observation": "The description discusses consumer microbiome testing; the human label is High. The supplied text does not explicitly establish an insurer workflow."
+    },
+    {
+      "review_id": "R2-023",
+      "company": "EliseAI",
+      "actual_label": "Medium",
+      "original_label": "High",
+      "revision_label": "Medium",
+      "observation": "The supplied text emphasizes housing and healthcare-provider operations, while the human label is Medium. This illustrates the Medium/High boundary."
+    },
+    {
+      "review_id": "R2-001",
+      "company": "Miter",
+      "actual_label": "Low",
+      "original_label": "High",
+      "revision_label": "High",
+      "observation": "The description targets construction contractors. The original model predicted High despite the human Low label."
+    }
+  ],
+  "original_other_model_confusions": {
+    "frozen_keywords": [
+      [
+        52,
+        1,
+        0
+      ],
+      [
+        20,
+        2,
+        0
+      ],
+      [
+        16,
+        4,
+        0
+      ]
+    ],
+    "semantic_embeddings": [
+      [
+        36,
+        11,
+        6
+      ],
+      [
+        11,
+        3,
+        8
+      ],
+      [
+        4,
+        7,
+        9
+      ]
+    ]
+  },
+  "limits": "Potential error causes are hypotheses from frozen text, not verified causal explanations. All labels unchanged; no additional data collection or final-test use."
+}
