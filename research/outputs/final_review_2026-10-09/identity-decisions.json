@@ -1,0 +1,198 @@
+{
+  "date": "2026-10-09",
+  "basis": "Identity reconciliation before scoring or human review. Explicit company names in stored headlines, plus cited identity checks. No relevance-based selection.",
+  "stable_id_rule": "For merged collector-name groups, retain the lexicographically smallest pre-existing stable_company_id. Display-name corrections do not change that ID. Sort SHA256('20261008|' + stable_company_id) within source stratum.",
+  "canonical_groups": {
+    "Verda": [
+      "AI cloud startup Verda",
+      "Verda",
+      "Helsinki’s Verda becomes Europe’s newest AI cloud unicorn after $189M"
+    ],
+    "Fleuret AI": [
+      "Fleuret AI",
+      "Pitch deck: French AI pentesting startup Fleuret AI"
+    ],
+    "Varda Space Industries": [
+      "Varda",
+      "Varda Space Industries"
+    ],
+    "Armadin": [
+      "Mandiant founder's AI hacking startup Armadin",
+      "Exclusive | AI Cyber Startup Armadin",
+      "Kevin Mandia's new 'agent swarm' security startup Armadin",
+      "Armadin"
+    ],
+    "Photon": [
+      "Photon",
+      "Vercel-backed Photon"
+    ],
+    "Flow Engineering": [
+      "AI hardware startup Flow Engineering",
+      "Flow Engineering",
+      "Flow"
+    ],
+    "Ascerta": [
+      "Pay-i rebrands as Ascerta and",
+      "Ascerta"
+    ],
+    "Instinct": [
+      "AI agent firm Instinct",
+      "AI Agent Startup Instinct",
+      "Instinct",
+      "Viral AI agent Instinct"
+    ],
+    "Modulate": [
+      "'Frontier Audio AI Company' Modulate",
+      "Modulate"
+    ],
+    "Morphotonics": [
+      "Dutch nanoimprint firm Morphotonics",
+      "Morphotonics"
+    ],
+    "Baselayer": [
+      "Baselayer",
+      "Exclusive: Can You Trust That AI Agent? Baselayer"
+    ],
+    "PicoJool": [
+      "Pat Gelsinger-backed startup PicoJool",
+      "PicoJool"
+    ],
+    "Halluminate": [
+      "Exclusive: Nine-Person Halluminate",
+      "Halluminate"
+    ],
+    "Charter Space": [
+      "Space Insurer Charter Space",
+      "Charter Space"
+    ],
+    "Numeral": [
+      "Numeral",
+      "AI tax platform Numeral"
+    ],
+    "Metaview": [
+      "Metaview",
+      "‘Recruiting is next’: Metaview",
+      "Metaview Technologies Inc."
+    ],
+    "General Intuition": [
+      "General Intuition",
+      "General Intuition Holding B.V."
+    ],
+    "Zenithon AI": [
+      "Zenithon",
+      "Zenithon AI"
+    ],
+    "Presto Phoenix": [
+      "Presto",
+      "Presto Phoenix"
+    ],
+    "SiMa.ai": [
+      "SiMa.ai",
+      "Fidelity and Amplify back SiMa.ai's $150M"
+    ],
+    "Dextr AI": [
+      "Exclusive: From Booking Calls To Late Check-Ins",
+      "Dextr AI"
+    ],
+    "Atomic": [
+      "Atomic",
+      "Ex-Tesla planners"
+    ],
+    "Scholar Education": [
+      "Tampa edtech startup"
+    ],
+    "Chamelio": [
+      "Israeli-founded AI contract review start-up Chamelio",
+      "Israeli legal-tech startup Chamelio"
+    ],
+    "Go.AI": [
+      "Fintech funding: Go.AI"
+    ],
+    "EliseAI": [
+      "a16z-backed EliseAI"
+    ],
+    "Aptadir Therapeutics": [
+      "APTADIR"
+    ],
+    "Ghost": [
+      "At 19"
+    ],
+    "Reclinker": [
+      "Cambridge-based Reclinker"
+    ],
+    "enso": [
+      "RapidAPI co-founder"
+    ],
+    "Snorkel AI": [
+      "Training data provider Snorkel AI"
+    ],
+    "Xirang Kaiwu": [
+      "Physical AI startup Xirang Kaiwu"
+    ],
+    "Thri5": [
+      "Canadian retail tech company Thri5"
+    ],
+    "Rig Security": [
+      "Wiz veteran"
+    ],
+    "Klang": [
+      "Sweden's Klang"
+    ],
+    "semiQa": [
+      "Poland's semiQa"
+    ],
+    "Cornelis Networks": [
+      "Chesterbrook AI Startup Cornelis Networks"
+    ],
+    "Aptatek Biosciences": [
+      "Aptatek Biosciences Holds Initial"
+    ],
+    "newcleo": [
+      "newcleo Completes Business Combination"
+    ],
+    "Ando": [
+      "Ando Launches Agent-Native Messaging Platform"
+    ],
+    "Vals": [
+      "AI Benchmarking Startup Vals"
+    ],
+    "Noxtua": [
+      "German legal AI platform Noxtua"
+    ],
+    "AIONA": [
+      "Japan's AIONA"
+    ],
+    "mika": [
+      "Exclusive: mika"
+    ],
+    "ORA": [
+      "Uzbekistan's ORA"
+    ],
+    "GFG Resources Inc.": [
+      "GFG"
+    ]
+  },
+  "exclude_groups": {
+    "10 Cool Companies That": "Multi-company listicle, not a single identifiable company.",
+    "Governor Hochul": "Accelerator winner announcement, not a single company record.",
+    "Anthropic": "Headline describes Bessemer fundraising, not Anthropic financing.",
+    "Peak XV": "Investor program/cohort announcement, not an operating-company financing record.",
+    "Two Google alumni": "Headline describes a new fund backing startups, not an identifiable operating company.",
+    "Realset AI and Flatkey": "Joint-company record cannot be assigned exclusively to one company. Flatkey's separate record retained.",
+    "Sernova and Seraxis": "Joint-company record cannot be assigned exclusively to one company.",
+    "LMA 2026-1, LLC": "Asset-backed securities vehicle, rather than an operating-company venture round. DealX identifies LMA 2026-1 as an ABS deal; filing reports Investing."
+  },
+  "external_checks": [
+    {
+      "company": "Scholar Education",
+      "url": "https://www.bizjournals.com/tampabay/news/2026/09/24/scholar-raise.html",
+      "finding": "The truncated Tampa edtech headline names previously reviewed Scholar Education."
+    },
+    {
+      "company": "LMA 2026-1, LLC",
+      "url": "https://dealx.com/reportstream/deal/lma-2026-1",
+      "finding": "Listed as an asset-backed securities deal. Excluded under non-operating investment-vehicle rule, before any predictions or labels."
+    }
+  ],
+  "limitations": "Parent/subsidiary relationships and unverified legal-name matches are not automatically merged. Missing descriptions and uncertain funding eligibility do not justify replacement. Explicit fund-name exclusions in the initial frame were reviewed as pooled-vehicle names."
+}
