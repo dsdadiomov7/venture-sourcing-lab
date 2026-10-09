@@ -1,0 +1,1002 @@
+[
+  {
+    "review_id": "R2-001",
+    "company": "Miter",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "45359db9d56c1a18358c18206246a22c30995f9bbe8559c6e1c3fd10d04a70c8",
+    "cosine_similarity": 0.16707845261794352,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-002",
+    "company": "McAllen Digestive Surgery Center, LLC",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "c295352bebbfd45ba4033e2053a1632e33436f096ea875c50c333768e19a4b11",
+    "cosine_similarity": 0.14957172226796533,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-003",
+    "company": "STARTRADER",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "5f5fcd1f43ed98c711c1c5437c0c45249f80d78c817124033438933cbb471bfa",
+    "cosine_similarity": 0.24879339921013308,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-004",
+    "company": "Sunflower Labs",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "a48eb664606bcf5c6bc6ea2b0bea251d3fb9a762b3a6267962c8e5f73fe5863c",
+    "cosine_similarity": 0.17567217667329238,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-005",
+    "company": "Endovia Health Sciences",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "fa6ab771bc9b0c680014623bbf4a47f67405cea79fc8019667b775e2849dc03a",
+    "cosine_similarity": 0.16796384537189,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-006",
+    "company": "ARTBnk / ARTDAI",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "17239440a8562be15e5556a34a77b03bdc4df18c4de09673ad903e752816c630",
+    "cosine_similarity": 0.23895739460514698,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-007",
+    "company": "Upstream Metabolics, Inc.",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "a91355798f4c5dc79c0119825f6da4155b862063747d88cf35a1299d8942d3d1",
+    "cosine_similarity": 0.19790815233663844,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-008",
+    "company": "Frequency Exchange",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "87d7d5ff38ca036a92e7e1fee330cfa500f6bc5c66a4b1d6cfe35f1bc82ff69a",
+    "cosine_similarity": 0.28346595161806953,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-009",
+    "company": "Celaid Therapeutics",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "be3c3f580c5234c311d21581eafcebac91986e4882c4227c0c3fb20f55049824",
+    "cosine_similarity": 0.11535557497704543,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-010",
+    "company": "Advantage Insurance",
+    "grade": 1,
+    "outer_fold": 1,
+    "source_text_sha256": "945dab0afc49a227707f64a000c4fa1bdfb21150d61b32a4e66e8f81994bb372",
+    "cosine_similarity": 0.4417888207597558,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-011",
+    "company": "Longtail Insurance Holdings Ltd.",
+    "grade": 1,
+    "outer_fold": 3,
+    "source_text_sha256": "a388c6c77a46c2319ea37b262b047e13b6fca431ca2eadbcdb8620a20cb18ea8",
+    "cosine_similarity": 0.30202283823456555,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-012",
+    "company": "Numerant, Inc.",
+    "grade": 1,
+    "outer_fold": 1,
+    "source_text_sha256": "9ceb41067bae256de0848c728857ace2cb702770b30f2ddb876dade19e7acc70",
+    "cosine_similarity": 0.2516616082322325,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-013",
+    "company": "Westport Fuel Systems",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "889148d107a118ef48325057e7830a6785685b491202acea26c820bc273b587d",
+    "cosine_similarity": 0.08003729205979887,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-014",
+    "company": "Serán Bioscience",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "b21a96adf2d7471d16e8dd86b60a1553f95c61e82d03be9db7261ef80c5b55d8",
+    "cosine_similarity": 0.1321915627160879,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-015",
+    "company": "Tiny Health",
+    "grade": 2,
+    "outer_fold": 2,
+    "source_text_sha256": "e4b886d26c48b4b0cea42a9f03287de3385fa08e4760e9177295cf6485269fc9",
+    "cosine_similarity": 0.23167817535744267,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-016",
+    "company": "Sironin",
+    "grade": 1,
+    "outer_fold": 3,
+    "source_text_sha256": "0a55b11537d53bde7b01ff47c0275eb3d95fd5d0c4ff75d5c0fd078c7eb86e00",
+    "cosine_similarity": 0.12690697041426116,
+    "description_sourced": false,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-017",
+    "company": "Precision Neuroscience",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "7b9df449fbc25074ce3913a63c5ac01cf4134447f54b6cbd2f602b1373ba756e",
+    "cosine_similarity": 0.20032555502576022,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-018",
+    "company": "mutex",
+    "grade": 2,
+    "outer_fold": 2,
+    "source_text_sha256": "fa4763711ae8693ca1217b5bc52b551d3ea5fe7d0b4c1a8e612646caea43fbc1",
+    "cosine_similarity": 0.2724948016054123,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-019",
+    "company": "Artificial Labs",
+    "grade": 2,
+    "outer_fold": 3,
+    "source_text_sha256": "c9c51c5c5a115462e9d79fd4550e1205e2b851981be1185b84eae1f6a679f0f6",
+    "cosine_similarity": 0.3845392548472025,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-020",
+    "company": "Zenflow",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "d24bd4b9712b16e5fe97cb2289687389b8451cfe6c335ca9b8088ea8fb01b934",
+    "cosine_similarity": 0.2708480808230887,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-021",
+    "company": "Circlz Labs, Inc.",
+    "grade": null,
+    "outer_fold": null,
+    "source_text_sha256": "dd6ee3b9b3450fcc5dfa4c14ace829edfb1db8764c975495e7fb0cf9680f8993",
+    "cosine_similarity": 0.24312167415108704,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-022",
+    "company": "First Atlantic Nickel & Cobalt",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "045f03cc5a0c7936b5f4d08ce9800b64eec2e1e1d01b1be42687589792f28b5e",
+    "cosine_similarity": 0.02268263335468576,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-023",
+    "company": "EliseAI",
+    "grade": 1,
+    "outer_fold": 2,
+    "source_text_sha256": "b658077ecba1d764201fc619dbc64e856e206bb255dddc56daf9eecf069174e8",
+    "cosine_similarity": 0.19744799881192404,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-024",
+    "company": "Aptadir Therapeutics",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "378ed2b379078d858cb0ab048b10e6c7b71f9acc12ad2c548e8e1634262dd639",
+    "cosine_similarity": 0.06566739651238723,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-025",
+    "company": "PFARADIGM Health, Inc.",
+    "grade": null,
+    "outer_fold": null,
+    "source_text_sha256": "842bc35e21fdb16e6761ed4cef2493f66572f19a4a7fd81de72aa06c76025241",
+    "cosine_similarity": 0.22382210732486568,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-026",
+    "company": "Parakeet Health",
+    "grade": 1,
+    "outer_fold": 3,
+    "source_text_sha256": "33fe9f15e5426fda3d938f10f1f3b622e58ca56f40c39683d22df0e6e794515d",
+    "cosine_similarity": 0.2557907906179385,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-027",
+    "company": "Usawa Care",
+    "grade": 1,
+    "outer_fold": 1,
+    "source_text_sha256": "56a67635a378c2f0af8c8726157735d12d9a6d75d28ee5a2769d1e8b518c47ef",
+    "cosine_similarity": 0.20722007662468375,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-028",
+    "company": "OptoVista Holdings, LLC",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "72fb00370b2f3fdc81fbf7c4b11148d24b72347fa1c32d293468888dc73f9ee6",
+    "cosine_similarity": 0.16594784155697645,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-029",
+    "company": "Cargo Produce",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "8519bffe31737bdf8a1cf8187b41130600b66ecd835e1f434e63696152d70fdc",
+    "cosine_similarity": 0.16139167244376895,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-030",
+    "company": "Tandem Health",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "7fb5ec4a5dfcfdc7aea694948e189f2d39bfeaf36e18771a850e4bfc8c1d9525",
+    "cosine_similarity": 0.30805998499042025,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-031",
+    "company": "Pocket Bard",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "cb47af6c1fa7200c8e8bc607fd01d2ef06104d61b632c6cebe051a4160c699e7",
+    "cosine_similarity": 0.17051169118204806,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-032",
+    "company": "Kasvu Therapeutics",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "07530b02a76ca21e91071cea413d19a574d09d4bf42d48b019c1f5110ea16c8a",
+    "cosine_similarity": 0.12501255854608184,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-033",
+    "company": "Yerk, Inc.",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "7f2a0c9e9b37e9b40183369fc873716d8fc809bc162d8ad3800f78ac5b0ce399",
+    "cosine_similarity": 0.2611415524310181,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-034",
+    "company": "ALTHEA TECHNOLOGIES PBC",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "447a7c131ddbab42fe4e48d0d1308cf8166e749d01808fc89f915c6e248c662b",
+    "cosine_similarity": 0.2565806516592882,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-035",
+    "company": "Xisiid Intelligence",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "753ab960ec2b296b7076493f4f63133182e3f2bb9f28c6b80163fd6c98d02aef",
+    "cosine_similarity": 0.2613305301516939,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-036",
+    "company": "Chamelio",
+    "grade": 1,
+    "outer_fold": 1,
+    "source_text_sha256": "f78dcf14655eda40ec223522fc77ea38f7e7825b534ec5a13fa66caa2be96473",
+    "cosine_similarity": 0.24476367879182956,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-037",
+    "company": "p°Motion",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "1bc75ae1ef565b3b3874df04bcb737748f716355acd9a7d9173dd4a2e8a76f86",
+    "cosine_similarity": 0.2533045026616176,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-038",
+    "company": "Outmarket AI",
+    "grade": 2,
+    "outer_fold": 2,
+    "source_text_sha256": "75440ea0eba0cbd2ff90c2590e4bdf73c64ec749d0b7a218c7ee1eff45951eed",
+    "cosine_similarity": 0.3457191711724966,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-039",
+    "company": "Iovance Biotherapeutics",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "a43b9a785ef5b11d37547b54091bd89277402a488d2486e6316ca7ad0f9abf4a",
+    "cosine_similarity": 0.23822985650050488,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-040",
+    "company": "Audivi AI",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "f7dcd2b459b9aa21d7cfb431ca468fc18ad920ddf0e92b8d9065c967326b5673",
+    "cosine_similarity": 0.3031721149342017,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-041",
+    "company": "Destro AI",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "961e5b5fc3586295f299674264e00191c1d9fea2f062d556ba0ac7bd1d626839",
+    "cosine_similarity": 0.1098509865662606,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-042",
+    "company": "Spott",
+    "grade": 1,
+    "outer_fold": 1,
+    "source_text_sha256": "cf7b1efc86dd3839b3037d7c82b766f605904d59d8f4cb6869f6dc310d732ef2",
+    "cosine_similarity": 0.20246876059880298,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-043",
+    "company": "Aligator",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "9f555a3ef9671bc06aae9e50c9a3e3d2369f4d07e6db7c0f85862c3cfb4dffe3",
+    "cosine_similarity": 0.0759938375192837,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-044",
+    "company": "YYForce",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "8d540bdef0e70917a2e947f7c029e9bd863f8070df1d397c2391e2ddbb737a9a",
+    "cosine_similarity": 0.16974232625402216,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-045",
+    "company": "Niobium Microsystems",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "7da1e53630c0fd27aae1a0e852e9d1c8bf807fee9b0369786b7d37a8f6f597b5",
+    "cosine_similarity": 0.2521651651411305,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-046",
+    "company": "Corridor",
+    "grade": 2,
+    "outer_fold": 3,
+    "source_text_sha256": "19bdf9630b9f2e1f1c2a7b66bfbf43f932b4b9371d43c64bf8c1fb0694c4825f",
+    "cosine_similarity": 0.2791226516840769,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-047",
+    "company": "Penelope Health",
+    "grade": 2,
+    "outer_fold": 3,
+    "source_text_sha256": "d1d962f8bbb343699342c8240b266319d126a7708cb2590f885c8e7687d6a976",
+    "cosine_similarity": 0.41976935056546116,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-048",
+    "company": "Kanu AI",
+    "grade": 2,
+    "outer_fold": 3,
+    "source_text_sha256": "5417f97c916427862db318f69e01c8a92b5fcccdd168a06fefd170be4f99da8d",
+    "cosine_similarity": 0.16967381676704058,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "R2-049",
+    "company": "Acuitive Technologies",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "087ae517e02f76ed23c4da45044c7f29eb4b1ba90fbcc5df26f780e3c11c10f4",
+    "cosine_similarity": 0.41400191524809543,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "R2-050",
+    "company": "BigHat Biosciences",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "aba8771ced353fd317f63652a181b7d924d3e659887525b4c5c2224a0bd8f181",
+    "cosine_similarity": 0.18185742771128638,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:11ba932a0f041897",
+    "company": "410 Medical, Inc.",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "cdf7f55610f0fc72c12ae36af789757fcc19537cd2fb6c6fc33921def04e8a37",
+    "cosine_similarity": 0.32532686753760465,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:171757c9d9566f8f",
+    "company": "Health Professionals Alliance Inc.",
+    "grade": 1,
+    "outer_fold": 2,
+    "source_text_sha256": "86be969d1d07d692e3d287f0ea1194605433020e44dc9499815c9d6e75599647",
+    "cosine_similarity": 0.2925154568673446,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:1d554ad3bda8e2f4",
+    "company": "French insurtech Panora",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "75bdcbbec30400cf8f647cf7c0990b3c224815f9f7b10f005b1a0fc0091da7fa",
+    "cosine_similarity": 0.42112874977807513,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:1e553db2a5315f1e",
+    "company": "Healia",
+    "grade": 2,
+    "outer_fold": 1,
+    "source_text_sha256": "4c40e882d8a87231ede992ba14924c5f1cd8e310a942547e8294d9dbd90a163d",
+    "cosine_similarity": 0.25319107056791385,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:251ea77935660473",
+    "company": "PACIFIC LIFE INSURANCE CO",
+    "grade": null,
+    "outer_fold": null,
+    "source_text_sha256": "a362ef4bd3923c81986c6b04feaa2cfb9f5d191e63a4be9cff58baf50cd926aa",
+    "cosine_similarity": 0.4008745259015809,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:25f6f3cb79bf892b",
+    "company": "Startup Energetics Manufacturer CMG",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "1888deaa290f42b85046daf6127bfcf7bdbc0a50d596788118d5569ef40e70f0",
+    "cosine_similarity": 0.06472065096187121,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:2ac0379e5d8134a9",
+    "company": "Fisent Technologies",
+    "grade": 2,
+    "outer_fold": 1,
+    "source_text_sha256": "16e11063b6e9ad4ad80462a4033d2b76ae353a05574a6be48fc16de3f9d5375a",
+    "cosine_similarity": 0.2341587552186365,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:2dd18d9c9a3e6587",
+    "company": "Athene",
+    "grade": 2,
+    "outer_fold": 2,
+    "source_text_sha256": "69234269a2ec414fcca208aa3e1aa8ff918c7636bda2ab2c755edc924cf7590c",
+    "cosine_similarity": 0.2746850139453911,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:2df1a8fbcfddb0b3",
+    "company": "Temasek-backed agritech startup Rize",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "5ef8d007a048452a08823dc3eeab846af0ab9ddffc2dafc012719a56ac3fd3ac",
+    "cosine_similarity": 0.03528472736371796,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:378603818263c43f",
+    "company": "Fresenius Medical Care North Dallas, LLC",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "7ed02833b1c3fdd50c25cf573733bcc68c0d86aca4cf4605d75df6b3b7ae93dc",
+    "cosine_similarity": 0.26938968616231773,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:42035b1daf372833",
+    "company": "Glycotest Inc.",
+    "grade": 1,
+    "outer_fold": 1,
+    "source_text_sha256": "39ebb8965378b661180b9d6b3355c82cd52203c30c628535e7280f9128a08268",
+    "cosine_similarity": 0.11982042673248491,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:4c4f2a5830d4577f",
+    "company": "CollPlant Biotechnologies Ltd",
+    "grade": null,
+    "outer_fold": null,
+    "source_text_sha256": "d43b55b379618e18a782fdaf507d55618f986f3b5a4846b598f5723388de3019",
+    "cosine_similarity": 0.16177099397585915,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:4e88083a7395c120",
+    "company": "DeFi protection layer Firelight",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "7b99b382ccc7e3aa0ce88a7b95b5179ccf06497be01e79a4cb85aa8228616d2b",
+    "cosine_similarity": 0.19284045666788757,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:52013b05c0cff81a",
+    "company": "CORGI INSURANCE SERVICES, INC.",
+    "grade": 2,
+    "outer_fold": 1,
+    "source_text_sha256": "1a95136e9c109d20bdf068edc28a937a11b2e737632a424e338cf95c2bdc6802",
+    "cosine_similarity": 0.3642472521235685,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:5201a4fdca20f53e",
+    "company": "Integral",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "80402aa397413f7712992b7e947260622afc76ef032dbc0f5bfbaacec4912138",
+    "cosine_similarity": 0.2629796312157633,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:5b6224b33ded775a",
+    "company": "Cloverleaf Bio",
+    "grade": 1,
+    "outer_fold": 3,
+    "source_text_sha256": "2fea87c40c760a73dcb9e959b5c740e527b04be3a8dc06559edd9f16041a63af",
+    "cosine_similarity": 0.060402552079859256,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:5cc8c81dc9dcca2f",
+    "company": "EnTrust Global’s Blue Ocean",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "1c2270df9360ba5b41886f32f9259aa8ebfaeb548d405ea228d7312dc574054d",
+    "cosine_similarity": 0.16606594848197048,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:60686e4988577923",
+    "company": "Huskeys",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "8b584b0196f8632dda1821d58919512eda681a2a3698c031d33d215ba9e66d76",
+    "cosine_similarity": 0.10154848313975723,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:62562973904cfaa1",
+    "company": "METROPOLITAN TOWER LIFE INSURANCE CO",
+    "grade": 2,
+    "outer_fold": 1,
+    "source_text_sha256": "643895d73d24a8b7fbf5fb07bd4549cef23ce0db6f60133b4185b09ee6e7ffac",
+    "cosine_similarity": 0.36649249127353456,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:626cd24d731355b7",
+    "company": "KALEIDOSCOPE VENTURES, INC.",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "9150b5442c54254c23c81c01b5ba1a6d056fd9e1d6a9af0c01a09ac16cfe27eb",
+    "cosine_similarity": 0.18584941460325566,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:63b84be5ba04dfa3",
+    "company": "Teal Health",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "3de2e21e020c70bcd3a90fce00268bc8faaada8f298edbbbdd1d2b50c34fd835",
+    "cosine_similarity": 0.24116390283992656,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:65439caf115a301c",
+    "company": "Mycelia Movement, LLC",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "534c981fda22da6a9db1e7568de4332477d78951048230336b2add8d61cd017b",
+    "cosine_similarity": 0.23543643829842728,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:66f40998f3bb489b",
+    "company": "Baylor Genetics Holdings, Inc.",
+    "grade": 1,
+    "outer_fold": 2,
+    "source_text_sha256": "d5543c381ae647fafb8168d1dbf4228c59f1fcb0680b03732e618496b0c19b3c",
+    "cosine_similarity": 0.17105389502454393,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:68668bd77d7692dd",
+    "company": "Sherpa",
+    "grade": 2,
+    "outer_fold": 1,
+    "source_text_sha256": "622fd874d6835c10e2d90cf7491ca42dd9691e5032f3b9d78da4e822d114e82f",
+    "cosine_similarity": 0.13022588663990903,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:6bc95cd1f9801179",
+    "company": "Kontext",
+    "grade": 1,
+    "outer_fold": 1,
+    "source_text_sha256": "efacaa825c700650d28e3a64d6b6de10000e8b3144373fb0b14670d09402b6ef",
+    "cosine_similarity": 0.2593177259784158,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:6c8e6f30ca8fe0c0",
+    "company": "Primero",
+    "grade": 1,
+    "outer_fold": 2,
+    "source_text_sha256": "8d8914fd2a8121ccb949d31bf698be65ab9895121375da98074611b84479dfdc",
+    "cosine_similarity": 0.09583670467299896,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:709cd9b1de72700b",
+    "company": "LYNCH REGENERATIVE MEDICINE, LLC",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "5ea590198816e5509fec1bd9262a8880f878232b3f8ad0121e712b7f0dbe2db9",
+    "cosine_similarity": 0.11653554286802241,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:74c1e02ed1ff2c34",
+    "company": "AI insurance startup Axle",
+    "grade": 2,
+    "outer_fold": 3,
+    "source_text_sha256": "82638bedc6fbe1103b2ffc8a4815e4a392b083f147e5d5c18c952fffcf7506d7",
+    "cosine_similarity": 0.4041520152734414,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:7c17e174e9f97779",
+    "company": "Piedmont Stone Center PLLC",
+    "grade": 0,
+    "outer_fold": 3,
+    "source_text_sha256": "fb162c62cf413dc4f311aeeea0a58ff7eee8aee65b216a1c68cb989f8fbd129e",
+    "cosine_similarity": 0.15376298967488075,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:84106f64d95f9ed1",
+    "company": "Precision Digital Health, Inc.",
+    "grade": 1,
+    "outer_fold": 3,
+    "source_text_sha256": "5705faaaa58d4ca46097c3658d085c63eba272fbb7d110453068696f6d732576",
+    "cosine_similarity": 0.3462983860018601,
+    "description_sourced": true,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:92c84866da296e91",
+    "company": "Cancer MRD Testing Startup Pairidex",
+    "grade": 1,
+    "outer_fold": 3,
+    "source_text_sha256": "e7eca65cb13e04527e2bb0a1ed07efe9716696576c39d433cdaac2dc8056c485",
+    "cosine_similarity": 0.09814670779896977,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:9afbd023b4a146cd",
+    "company": "Flourish Health",
+    "grade": 2,
+    "outer_fold": 1,
+    "source_text_sha256": "a60f8c06fbfc4530eecca855a417d2624beccd753b42edfe9c542be4a76851fc",
+    "cosine_similarity": 0.13462701031283542,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:9c5b9a879cc481e5",
+    "company": "SoundHealth",
+    "grade": 2,
+    "outer_fold": 3,
+    "source_text_sha256": "3a8ec9fab1024b8ac54c2ffab533be137472e57cb810ddca698dbb958214a20d",
+    "cosine_similarity": 0.3425552274186032,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:a265af842b594451",
+    "company": "AI-Insurtech NeuralKart",
+    "grade": 2,
+    "outer_fold": 1,
+    "source_text_sha256": "b74bbf80c1872bed8dea78cf0cf815f3e1c59efa3c18a1e3b63cfdbda615bf27",
+    "cosine_similarity": 0.2955553470368282,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:a8a782e74d449cf5",
+    "company": "TSMC",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "f7a0ba1bdab76d508d2edcf89745a4e64dea3db34cac5f9741eaf24ecf239e7e",
+    "cosine_similarity": 0.2602532889000265,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:ace7a257f84bb539",
+    "company": "Venus Aerospace",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "f3842c480dc70ced8ebedb2c839ade1a0ed19f47ba4d542c552d49cf2046c36b",
+    "cosine_similarity": 0.05314630050045072,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:ad6b10c3ce3b40fd",
+    "company": "Endoscopy Center of West Central Ohio, LLC",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "b2e858b9fa4b989d5d1216d6fd70283c06c000ce5eacc27966cd46ef68378df2",
+    "cosine_similarity": 0.22109423712642765,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:b242b736f634b71e",
+    "company": "5th Medical, Inc.",
+    "grade": 2,
+    "outer_fold": 2,
+    "source_text_sha256": "1e0735d9e1b5df04a9a6eabe518fb60c15c64e85da92d00cebf441be75d6aefb",
+    "cosine_similarity": 0.3365257873378039,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:b85078fd308621bd",
+    "company": "Cherub",
+    "grade": 1,
+    "outer_fold": 2,
+    "source_text_sha256": "93c417e3f5f76c5dd5766a73a10b23301b09a4af5a7996b029f85fdfe8cf8906",
+    "cosine_similarity": -0.03293286691417421,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:c02fad1a0fc76c5e",
+    "company": "Swift Ride",
+    "grade": 1,
+    "outer_fold": 2,
+    "source_text_sha256": "d308bab23a29c8de9e204ef73eff4694145d992d5a345b60cc0a65bef39f4536",
+    "cosine_similarity": 0.16937515415882892,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:cdd1939beac47903",
+    "company": "Strucvue Medical, Inc.",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "11e7185183a9dfe6bbe52fa78ffa75ff1a8fed30c9be2947c3e6c13e43744abe",
+    "cosine_similarity": 0.21018520458183698,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:d43d3f857316dc68",
+    "company": "Consint.AI",
+    "grade": 2,
+    "outer_fold": 2,
+    "source_text_sha256": "2b65022dadb1dbaccea60820f4a4a8bef1d41f987122d1b36b8b283a1a2c2023",
+    "cosine_similarity": 0.40673223918565793,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:d8ef32eeca869738",
+    "company": "TrucksUp",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "09b835e372a71ed7d3cc12b724ffeefd1eb541af317011fdcf816f2f2520bdd5",
+    "cosine_similarity": 0.03988295547920234,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:e94954ddee613aa8",
+    "company": "Handspring",
+    "grade": 2,
+    "outer_fold": 2,
+    "source_text_sha256": "ac3c676b733e92f961bee4a7c3f1764ace3b3d252b0a957763bd0c6c8f6f6ac2",
+    "cosine_similarity": 0.07899134073031722,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:eaa448c3887ccca9",
+    "company": "Convex",
+    "grade": 1,
+    "outer_fold": 3,
+    "source_text_sha256": "83766f39825120e538b7afd09490f91fa5071dc3da7818657e42f02b4f254d4d",
+    "cosine_similarity": 0.0869004760023599,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:ec726e34ec449920",
+    "company": "AAI Management Aggregator LLC",
+    "grade": 1,
+    "outer_fold": 2,
+    "source_text_sha256": "4527b3103334216119b5c1c65ae827a8bb0b9786cb3842f431792bea471aa0a9",
+    "cosine_similarity": 0.40249445475853934,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:ed12703cbb5c117e",
+    "company": "Elevationshot Inc",
+    "grade": null,
+    "outer_fold": null,
+    "source_text_sha256": "08c3cf720dcb5dd56ed5049ad80f857d4030bf1ab0f09fe98c4031f1d659b53c",
+    "cosine_similarity": 0.28002873294327907,
+    "description_sourced": false,
+    "source_group": "SEC-containing"
+  },
+  {
+    "review_id": "company:f0ec117e0e50f9e8",
+    "company": "Morgan Stanley",
+    "grade": 0,
+    "outer_fold": 1,
+    "source_text_sha256": "907c972dc966e733a49e172df19b2c10c79f4433b3d0f15dd188370ec27a65b4",
+    "cosine_similarity": 0.1530066258427158,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:f2cebbde27735cf0",
+    "company": "Encore AI",
+    "grade": 1,
+    "outer_fold": 2,
+    "source_text_sha256": "89f6c489c03a0905fe4a1dbad1447903d94ab88a556356ffd3ac9e114801d2c2",
+    "cosine_similarity": 0.2427735545334421,
+    "description_sourced": true,
+    "source_group": "news-only"
+  },
+  {
+    "review_id": "company:f61cbc325cbcfc48",
+    "company": "REGENT Craft",
+    "grade": 0,
+    "outer_fold": 2,
+    "source_text_sha256": "cd67050b6db5af12794a22bd9210073e9ffe46a77c2bb3c82b5c57f13fc7223f",
+    "cosine_similarity": 0.05210161885106611,
+    "description_sourced": true,
+    "source_group": "news-only"
+  }
+]
