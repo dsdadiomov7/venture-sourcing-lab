@@ -1,0 +1,2377 @@
+[
+  {
+    "review_id": "R2-001",
+    "company": "Miter",
+    "group": "R2-001",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.33177935444734674,
+        0.32123412483754477,
+        0.34698652071510855
+      ],
+      "score": 1.3621936869828704
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.336028268898613,
+        0.3215323135646806,
+        0.34243941753670654
+      ],
+      "score": 1.3488505661748003
+    }
+  },
+  {
+    "review_id": "R2-002",
+    "company": "McAllen Digestive Surgery Center, LLC",
+    "group": "R2-002",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4303602109936525,
+        0.33576965981663925,
+        0.2338701291897082
+      ],
+      "score": 1.037380047385764
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34358827372588535,
+        0.3412780032733804,
+        0.3151337230007342
+      ],
+      "score": 1.286679172275583
+    }
+  },
+  {
+    "review_id": "R2-003",
+    "company": "STARTRADER",
+    "group": "R2-003",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.3270368366773961,
+        0.3354086436684279,
+        0.33755451965417604
+      ],
+      "score": 1.348072202630956
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34588599754674254,
+        0.32764108718794654,
+        0.3264729152653109
+      ],
+      "score": 1.3070598329838794
+    }
+  },
+  {
+    "review_id": "R2-004",
+    "company": "Sunflower Labs",
+    "group": "R2-004",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.48548704917102586,
+        0.24630408525683534,
+        0.2682088655721389
+      ],
+      "score": 1.050930681973252
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34760078095202135,
+        0.3198247952683366,
+        0.3325744237796421
+      ],
+      "score": 1.3175480666072628
+    }
+  },
+  {
+    "review_id": "R2-005",
+    "company": "Endovia Health Sciences",
+    "group": "R2-005",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.35882210808632364,
+        0.3208158299601904,
+        0.320362061953486
+      ],
+      "score": 1.2819020158206484
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.36270534137906935,
+        0.31728614049154213,
+        0.32000851812938846
+      ],
+      "score": 1.2773116948797076
+    }
+  },
+  {
+    "review_id": "R2-006",
+    "company": "ARTBnk / ARTDAI",
+    "group": "R2-006",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4738952606031689,
+        0.3282161087797154,
+        0.19788863061711573
+      ],
+      "score": 0.9218820006310626
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34210645094558684,
+        0.3363494079959191,
+        0.32154414105849405
+      ],
+      "score": 1.3009818311714012
+    }
+  },
+  {
+    "review_id": "R2-007",
+    "company": "Upstream Metabolics, Inc.",
+    "group": "R2-007",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4764610396649929,
+        0.276552873904244,
+        0.24698608643076314
+      ],
+      "score": 1.0175111331965334
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3486343681888601,
+        0.33339014047574994,
+        0.31797549133538994
+      ],
+      "score": 1.2873166144819197
+    }
+  },
+  {
+    "review_id": "R2-008",
+    "company": "Frequency Exchange",
+    "group": "R2-008",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.469515672318034,
+        0.2542787041691004,
+        0.27620562351286554
+      ],
+      "score": 1.0828955747076972
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34344566488615025,
+        0.32209333684437685,
+        0.33446099826947295
+      ],
+      "score": 1.3254763316527958
+    }
+  },
+  {
+    "review_id": "R2-009",
+    "company": "Celaid Therapeutics",
+    "group": "R2-009",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4571936834748631,
+        0.2977372766712151,
+        0.24506903985392178
+      ],
+      "score": 1.0329443962329805
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3506093176163112,
+        0.33212705460981573,
+        0.31726362777387307
+      ],
+      "score": 1.283917937931435
+    }
+  },
+  {
+    "review_id": "R2-010",
+    "company": "Advantage Insurance",
+    "group": "R2-010",
+    "grade": 1,
+    "outer_fold": 1,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.3505718066862942,
+        0.293758580680167,
+        0.3556696126335388
+      ],
+      "score": 1.3607674185807834
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.3314747820558099,
+        0.3264867464257413,
+        0.3420384715184488
+      ],
+      "score": 1.3526021609810877
+    }
+  },
+  {
+    "review_id": "R2-011",
+    "company": "Longtail Insurance Holdings Ltd.",
+    "group": "R2-011",
+    "grade": 1,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4021718454464197,
+        0.2938984098570129,
+        0.3039297446965673
+      ],
+      "score": 1.2056876439467148
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3447878492006082,
+        0.3239667538920621,
+        0.3312453969073297
+      ],
+      "score": 1.3177029446140511
+    }
+  },
+  {
+    "review_id": "R2-012",
+    "company": "Numerant, Inc.",
+    "group": "R2-012",
+    "grade": 1,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.519683097635911,
+        0.28526465281692315,
+        0.19505224954716588
+      ],
+      "score": 0.8704214014584208
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.350979854224647,
+        0.3336894537016247,
+        0.3153306920737283
+      ],
+      "score": 1.2796815299228097
+    }
+  },
+  {
+    "review_id": "R2-013",
+    "company": "Westport Fuel Systems",
+    "group": "R2-013",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.5244841041044395,
+        0.2561225176395131,
+        0.21939337825604746
+      ],
+      "score": 0.9143026524076555
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.35407248568876387,
+        0.32341057549096813,
+        0.322516938820268
+      ],
+      "score": 1.2909613919517722
+    }
+  },
+  {
+    "review_id": "R2-014",
+    "company": "Serán Bioscience",
+    "group": "R2-014",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4391370487458908,
+        0.28867863485151285,
+        0.2721843164025963
+      ],
+      "score": 1.1052315840593019
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3423139651153679,
+        0.3339635738606194,
+        0.3237224610240126
+      ],
+      "score": 1.3051309569326572
+    }
+  },
+  {
+    "review_id": "R2-015",
+    "company": "Tiny Health",
+    "group": "R2-015",
+    "grade": 2,
+    "outer_fold": 2,
+    "original": {
+      "grade": 1,
+      "probabilities": [
+        0.3217857854807816,
+        0.3431059591067501,
+        0.3351082554124683
+      ],
+      "score": 1.348430725344155
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.32539344873506454,
+        0.33451818372347975,
+        0.34008836754145577
+      ],
+      "score": 1.354783286347847
+    }
+  },
+  {
+    "review_id": "R2-016",
+    "company": "Sironin",
+    "group": "R2-016",
+    "grade": 1,
+    "outer_fold": 3,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.27745127908859757,
+        0.32273692198769005,
+        0.39981179892371244
+      ],
+      "score": 1.5221723187588274
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.3309554142707265,
+        0.32485047021610663,
+        0.3441941155131669
+      ],
+      "score": 1.3574328167556073
+    }
+  },
+  {
+    "review_id": "R2-017",
+    "company": "Precision Neuroscience",
+    "group": "R2-017",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.36989692524181683,
+        0.32389165647910245,
+        0.30621141827908077
+      ],
+      "score": 1.2425259113163447
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3740748573901565,
+        0.3131559691564072,
+        0.31276917345343636
+      ],
+      "score": 1.2514634895167163
+    }
+  },
+  {
+    "review_id": "R2-018",
+    "company": "mutex",
+    "group": "R2-018",
+    "grade": 2,
+    "outer_fold": 2,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.33026558995553085,
+        0.3212810079996449,
+        0.34845340204482433
+      ],
+      "score": 1.366641214134118
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.3283199937395483,
+        0.3254793682430058,
+        0.34620063801744594
+      ],
+      "score": 1.3640812822953436
+    }
+  },
+  {
+    "review_id": "R2-019",
+    "company": "Artificial Labs",
+    "group": "R2-019",
+    "grade": 2,
+    "outer_fold": 3,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.3415195262796512,
+        0.3003533451869904,
+        0.35812712853335843
+      ],
+      "score": 1.3747347307870657
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.3294439602569756,
+        0.3330021006504253,
+        0.3375539390925992
+      ],
+      "score": 1.3456639179282228
+    }
+  },
+  {
+    "review_id": "R2-020",
+    "company": "Zenflow",
+    "group": "R2-020",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.35939662134383843,
+        0.3250990691941357,
+        0.31550430946202584
+      ],
+      "score": 1.2716119975802131
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3643264533165495,
+        0.32058661623777956,
+        0.3150869304456709
+      ],
+      "score": 1.265847407574792
+    }
+  },
+  {
+    "review_id": "R2-022",
+    "company": "First Atlantic Nickel & Cobalt",
+    "group": "R2-022",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.3459374762448207,
+        0.3358497550209835,
+        0.3182127687341957
+      ],
+      "score": 1.2904880612235705
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3491893017755739,
+        0.3329301791309463,
+        0.31788051909347975
+      ],
+      "score": 1.2865717364113856
+    }
+  },
+  {
+    "review_id": "R2-023",
+    "company": "EliseAI",
+    "group": "R2-023",
+    "grade": 1,
+    "outer_fold": 2,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.3237534258676236,
+        0.3352292718750015,
+        0.34101730225737487
+      ],
+      "score": 1.358281178647126
+    },
+    "description_first": {
+      "grade": 1,
+      "probabilities": [
+        0.32856295936541274,
+        0.3471510445744504,
+        0.3242859960601369
+      ],
+      "score": 1.3200090327548613
+    }
+  },
+  {
+    "review_id": "R2-024",
+    "company": "Aptadir Therapeutics",
+    "group": "R2-024",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.3475081624318622,
+        0.34565943479174654,
+        0.3068324027763913
+      ],
+      "score": 1.2661566431209204
+    },
+    "description_first": {
+      "grade": 1,
+      "probabilities": [
+        0.34339462545060495,
+        0.35113624378220765,
+        0.30546913076718746
+      ],
+      "score": 1.26754363608377
+    }
+  },
+  {
+    "review_id": "R2-026",
+    "company": "Parakeet Health",
+    "group": "R2-026",
+    "grade": 1,
+    "outer_fold": 3,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.2906289313212025,
+        0.3390420859816027,
+        0.3703289826971949
+      ],
+      "score": 1.4500290340731874
+    },
+    "description_first": {
+      "grade": 1,
+      "probabilities": [
+        0.32105251493709225,
+        0.34507100324692563,
+        0.3338764818159821
+      ],
+      "score": 1.346700448694872
+    }
+  },
+  {
+    "review_id": "R2-027",
+    "company": "Usawa Care",
+    "group": "R2-027",
+    "grade": 1,
+    "outer_fold": 1,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.26606624452870387,
+        0.3371048661475726,
+        0.39682888932372345
+      ],
+      "score": 1.527591534118743
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.32796701002161105,
+        0.33245075359853293,
+        0.33958223637985596
+      ],
+      "score": 1.3511974627381007
+    }
+  },
+  {
+    "review_id": "R2-028",
+    "company": "OptoVista Holdings, LLC",
+    "group": "R2-028",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.41213902689078735,
+        0.4054987321609834,
+        0.18236224094822917
+      ],
+      "score": 0.9525854550056709
+    },
+    "description_first": {
+      "grade": 1,
+      "probabilities": [
+        0.343492860208689,
+        0.3443091831036539,
+        0.3121979566876571
+      ],
+      "score": 1.2809030531666252
+    }
+  },
+  {
+    "review_id": "R2-029",
+    "company": "Cargo Produce",
+    "group": "R2-029",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.5071847840047751,
+        0.28017357328701,
+        0.21264164270821498
+      ],
+      "score": 0.9180985014116549
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34586269500071604,
+        0.33405067280515877,
+        0.32008663219412514
+      ],
+      "score": 1.2943105693875343
+    }
+  },
+  {
+    "review_id": "R2-030",
+    "company": "Tandem Health",
+    "group": "R2-030",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.3379454353685913,
+        0.33385413856966295,
+        0.3282004260617458
+      ],
+      "score": 1.3184554167549005
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34419738574507186,
+        0.33933678039445214,
+        0.316465833860476
+      ],
+      "score": 1.2887342819758802
+    }
+  },
+  {
+    "review_id": "R2-031",
+    "company": "Pocket Bard",
+    "group": "R2-031",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.5524448171190921,
+        0.2664642610655502,
+        0.18109092181535774
+      ],
+      "score": 0.8097370265116235
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.35826303087338346,
+        0.322997800441093,
+        0.31873916868552354
+      ],
+      "score": 1.2792153064976637
+    }
+  },
+  {
+    "review_id": "R2-032",
+    "company": "Kasvu Therapeutics",
+    "group": "R2-032",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.35243258983678366,
+        0.3368210914749584,
+        0.3107463186882579
+      ],
+      "score": 1.2690600475397322
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3579210430154721,
+        0.32566900311953323,
+        0.31640995386499454
+      ],
+      "score": 1.2748988647145167
+    }
+  },
+  {
+    "review_id": "R2-033",
+    "company": "Yerk, Inc.",
+    "group": "R2-033",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.40618100110106636,
+        0.3089066040784407,
+        0.28491239482049296
+      ],
+      "score": 1.1636437885399196
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.40509385970370687,
+        0.3254179874868725,
+        0.26948815280942057
+      ],
+      "score": 1.1338824459151342
+    }
+  },
+  {
+    "review_id": "R2-034",
+    "company": "ALTHEA TECHNOLOGIES PBC",
+    "group": "R2-034",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4855428159460906,
+        0.2572743892744415,
+        0.2571827947794679
+      ],
+      "score": 1.0288227736128452
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3667952481343449,
+        0.32429852037793094,
+        0.3089062314877242
+      ],
+      "score": 1.2510172148411036
+    }
+  },
+  {
+    "review_id": "R2-035",
+    "company": "Xisiid Intelligence",
+    "group": "R2-035",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4423556940131281,
+        0.2722696806839379,
+        0.28537462530293395
+      ],
+      "score": 1.1283935565927399
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3561278018811471,
+        0.32088876024010077,
+        0.3229834378787522
+      ],
+      "score": 1.2898390738763574
+    }
+  },
+  {
+    "review_id": "R2-036",
+    "company": "Chamelio",
+    "group": "R2-036",
+    "grade": 1,
+    "outer_fold": 1,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.29075861379744916,
+        0.34885242414515294,
+        0.36038896205739784
+      ],
+      "score": 1.4300193103173464
+    },
+    "description_first": {
+      "grade": 1,
+      "probabilities": [
+        0.3328990808863002,
+        0.33821281682013543,
+        0.3288881022935644
+      ],
+      "score": 1.3248771237008286
+    }
+  },
+  {
+    "review_id": "R2-037",
+    "company": "p°Motion",
+    "group": "R2-037",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.29511690448152667,
+        0.30350735135844326,
+        0.40137574416003
+      ],
+      "score": 1.5076345838385334
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.33468234770149935,
+        0.32455642747293323,
+        0.3407612248255674
+      ],
+      "score": 1.3468401019496354
+    }
+  },
+  {
+    "review_id": "R2-038",
+    "company": "Outmarket AI",
+    "group": "R2-038",
+    "grade": 2,
+    "outer_fold": 2,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.29941912562601686,
+        0.3215582585634367,
+        0.37902261581054636
+      ],
+      "score": 1.4586261059950758
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.3100647787054836,
+        0.3294418508402986,
+        0.3604933704542178
+      ],
+      "score": 1.410921962202952
+    }
+  },
+  {
+    "review_id": "R2-039",
+    "company": "Iovance Biotherapeutics",
+    "group": "R2-039",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4582702632822848,
+        0.2914149933903619,
+        0.2503147433273534
+      ],
+      "score": 1.0423592233724222
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3498719355022172,
+        0.32737765508533995,
+        0.3227504094124429
+      ],
+      "score": 1.2956288833226686
+    }
+  },
+  {
+    "review_id": "R2-040",
+    "company": "Audivi AI",
+    "group": "R2-040",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.525319061124302,
+        0.24194034300360745,
+        0.23274059587209053
+      ],
+      "score": 0.9401621306198791
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3540527815212786,
+        0.3172525427822112,
+        0.3286946756965102
+      ],
+      "score": 1.3033365698717416
+    }
+  },
+  {
+    "review_id": "R2-041",
+    "company": "Destro AI",
+    "group": "R2-041",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.32366267930129733,
+        0.32973984758713176,
+        0.3465974731115709
+      ],
+      "score": 1.3695322669218446
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.3273428204989241,
+        0.3273664463578156,
+        0.3452907331432603
+      ],
+      "score": 1.3632386457875965
+    }
+  },
+  {
+    "review_id": "R2-042",
+    "company": "Spott",
+    "group": "R2-042",
+    "grade": 1,
+    "outer_fold": 1,
+    "original": {
+      "grade": 1,
+      "probabilities": [
+        0.322984964515811,
+        0.3428406234353495,
+        0.33417441204883946
+      ],
+      "score": 1.3453638595818678
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3361598446545072,
+        0.33290649787327103,
+        0.33093365747222175
+      ],
+      "score": 1.3257074702899363
+    }
+  },
+  {
+    "review_id": "R2-043",
+    "company": "Aligator",
+    "group": "R2-043",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 1,
+      "probabilities": [
+        0.3000939371594941,
+        0.384807361584413,
+        0.3150987012560928
+      ],
+      "score": 1.3301034653526913
+    },
+    "description_first": {
+      "grade": 1,
+      "probabilities": [
+        0.3310538813824833,
+        0.33607401058102065,
+        0.33287210803649603
+      ],
+      "score": 1.3346903346905088
+    }
+  },
+  {
+    "review_id": "R2-044",
+    "company": "YYForce",
+    "group": "R2-044",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4140685933702905,
+        0.3205787407138951,
+        0.2653526659158144
+      ],
+      "score": 1.1166367384613383
+    },
+    "description_first": {
+      "grade": 1,
+      "probabilities": [
+        0.3366293332797037,
+        0.34624173654572604,
+        0.3171289301745703
+      ],
+      "score": 1.297628527069437
+    }
+  },
+  {
+    "review_id": "R2-045",
+    "company": "Niobium Microsystems",
+    "group": "R2-045",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4284907608400403,
+        0.3283831092961415,
+        0.24312612986381826
+      ],
+      "score": 1.0577614988875963
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.35112851454463384,
+        0.32029084234336946,
+        0.32858064311199664
+      ],
+      "score": 1.3060327716793594
+    }
+  },
+  {
+    "review_id": "R2-046",
+    "company": "Corridor",
+    "group": "R2-046",
+    "grade": 2,
+    "outer_fold": 3,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.3382414985691196,
+        0.2852124862324375,
+        0.37654601519844294
+      ],
+      "score": 1.4148505318277662
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34116155937443826,
+        0.32547365258562877,
+        0.33336478803993297
+      ],
+      "score": 1.3255680167054278
+    }
+  },
+  {
+    "review_id": "R2-047",
+    "company": "Penelope Health",
+    "group": "R2-047",
+    "grade": 2,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.40758138036097885,
+        0.28095908679201875,
+        0.31145953284700223
+      ],
+      "score": 1.2153376853330253
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.3294874167661085,
+        0.3262258251283223,
+        0.34428675810556925
+      ],
+      "score": 1.35908609944503
+    }
+  },
+  {
+    "review_id": "R2-048",
+    "company": "Kanu AI",
+    "group": "R2-048",
+    "grade": 2,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.37730264858339546,
+        0.3458659055412719,
+        0.27683144587533265
+      ],
+      "score": 1.1763602431672697
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3414488362332963,
+        0.3314699693137281,
+        0.3270811944529756
+      ],
+      "score": 1.312713552672655
+    }
+  },
+  {
+    "review_id": "R2-049",
+    "company": "Acuitive Technologies",
+    "group": "R2-049",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4554920049481964,
+        0.23460116822489266,
+        0.309906826826911
+      ],
+      "score": 1.1643216487056256
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3442562182601276,
+        0.31151787341511594,
+        0.34422590832475647
+      ],
+      "score": 1.3441955983893854
+    }
+  },
+  {
+    "review_id": "R2-050",
+    "company": "BigHat Biosciences",
+    "group": "R2-050",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.39323637858630567,
+        0.3148468203512453,
+        0.29191680106244894
+      ],
+      "score": 1.190597223538592
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.33807918495579203,
+        0.3366867839315864,
+        0.3252340311126215
+      ],
+      "score": 1.312388877269451
+    }
+  },
+  {
+    "review_id": "company:11ba932a0f041897",
+    "company": "410 Medical, Inc.",
+    "group": "company:11ba932a0f041897",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.443179500807343,
+        0.2770496156732827,
+        0.2797708835193744
+      ],
+      "score": 1.1163622662314059
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3447238199733561,
+        0.3265254655267941,
+        0.3287507144998498
+      ],
+      "score": 1.3127776090263437
+    }
+  },
+  {
+    "review_id": "company:171757c9d9566f8f",
+    "company": "Health Professionals Alliance Inc.",
+    "group": "company:171757c9d9566f8f",
+    "grade": 1,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.35203852095332905,
+        0.33176933016673227,
+        0.31619214887993863
+      ],
+      "score": 1.280345776806548
+    },
+    "description_first": {
+      "grade": 1,
+      "probabilities": [
+        0.3345158232745515,
+        0.3349689046716886,
+        0.3305152720537599
+      ],
+      "score": 1.3265147208329684
+    }
+  },
+  {
+    "review_id": "company:1d554ad3bda8e2f4",
+    "company": "French insurtech Panora",
+    "group": "company:1d554ad3bda8e2f4",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.20914374999377988,
+        0.3475777457136533,
+        0.4432785042925668
+      ],
+      "score": 1.6774132585913537
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.3015821596944794,
+        0.3359682612711523,
+        0.3624495790343683
+      ],
+      "score": 1.4233169983742573
+    }
+  },
+  {
+    "review_id": "company:1e553db2a5315f1e",
+    "company": "Healia",
+    "group": "company:1e553db2a5315f1e",
+    "grade": 2,
+    "outer_fold": 1,
+    "original": {
+      "grade": 1,
+      "probabilities": [
+        0.3430975420571068,
+        0.34351452477302896,
+        0.31338793316986424
+      ],
+      "score": 1.2836783242826217
+    },
+    "description_first": {
+      "grade": 1,
+      "probabilities": [
+        0.33379489165992327,
+        0.3342616954649862,
+        0.3319434128750905
+      ],
+      "score": 1.3300919340902577
+    }
+  },
+  {
+    "review_id": "company:25f6f3cb79bf892b",
+    "company": "Startup Energetics Manufacturer CMG",
+    "group": "company:25f6f3cb79bf892b",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4016877265552954,
+        0.3337098224972703,
+        0.26460245094743434
+      ],
+      "score": 1.1275171753395734
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34485137989795533,
+        0.3300703125046639,
+        0.32507830759738077
+      ],
+      "score": 1.3053052352968062
+    }
+  },
+  {
+    "review_id": "company:2ac0379e5d8134a9",
+    "company": "Fisent Technologies",
+    "group": "company:2ac0379e5d8134a9",
+    "grade": 2,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.38492657986384,
+        0.3446882568808175,
+        0.2703851632553425
+      ],
+      "score": 1.155843746646845
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3457284689268318,
+        0.3343730667395685,
+        0.31989846433359975
+      ],
+      "score": 1.2940684597403678
+    }
+  },
+  {
+    "review_id": "company:2dd18d9c9a3e6587",
+    "company": "Athene",
+    "group": "company:2dd18d9c9a3e6587",
+    "grade": 2,
+    "outer_fold": 2,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.329720833928405,
+        0.3311865060194696,
+        0.3390926600521253
+      ],
+      "score": 1.3484644861758455
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3491140531170208,
+        0.3278656046075348,
+        0.3230203422754444
+      ],
+      "score": 1.2969266314338679
+    }
+  },
+  {
+    "review_id": "company:2df1a8fbcfddb0b3",
+    "company": "Temasek-backed agritech startup Rize",
+    "group": "company:2df1a8fbcfddb0b3",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.33687973508012553,
+        0.3226045528522166,
+        0.34051571206765785
+      ],
+      "score": 1.3441516890551901
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34428187849758446,
+        0.324856175092428,
+        0.33086194640998745
+      ],
+      "score": 1.3174420143223904
+    }
+  },
+  {
+    "review_id": "company:378603818263c43f",
+    "company": "Fresenius Medical Care North Dallas, LLC",
+    "group": "company:378603818263c43f",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.3746248690719009,
+        0.2920305371402305,
+        0.3333445937878686
+      ],
+      "score": 1.2920643185038363
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34118251460069915,
+        0.327895233867383,
+        0.33092225153191784
+      ],
+      "score": 1.3206619884631365
+    }
+  },
+  {
+    "review_id": "company:42035b1daf372833",
+    "company": "Glycotest Inc.",
+    "group": "company:42035b1daf372833",
+    "grade": 1,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.43800087494688417,
+        0.3069553950070308,
+        0.2550437300460849
+      ],
+      "score": 1.0720865851452854
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3476889867168723,
+        0.32379513896910833,
+        0.3285158743140194
+      ],
+      "score": 1.3093427619111666
+    }
+  },
+  {
+    "review_id": "company:4e88083a7395c120",
+    "company": "DeFi protection layer Firelight",
+    "group": "company:4e88083a7395c120",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.3394703187703493,
+        0.3244384509785958,
+        0.3360912302510549
+      ],
+      "score": 1.3327121417317604
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3466171385296325,
+        0.31812068195006454,
+        0.33526217952030296
+      ],
+      "score": 1.3239072205109734
+    }
+  },
+  {
+    "review_id": "company:52013b05c0cff81a",
+    "company": "CORGI INSURANCE SERVICES, INC.",
+    "group": "company:52013b05c0cff81a",
+    "grade": 2,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.45181543058404716,
+        0.3004776867723196,
+        0.24770688264363316
+      ],
+      "score": 1.0435983347032192
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.33397451468678097,
+        0.33090874326704106,
+        0.3351167420461779
+      ],
+      "score": 1.3362589694055749
+    }
+  },
+  {
+    "review_id": "company:5201a4fdca20f53e",
+    "company": "Integral",
+    "group": "company:5201a4fdca20f53e",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4244004133538456,
+        0.2808183291184782,
+        0.2947812575276762
+      ],
+      "score": 1.1651621017015068
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3463849609442738,
+        0.32597968465224375,
+        0.32763535440348246
+      ],
+      "score": 1.3088857478626912
+    }
+  },
+  {
+    "review_id": "company:5b6224b33ded775a",
+    "company": "Cloverleaf Bio",
+    "group": "company:5b6224b33ded775a",
+    "grade": 1,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.49792235174266375,
+        0.2719914945644023,
+        0.23008615369293398
+      ],
+      "score": 0.9622499556432043
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3495876285429658,
+        0.32751186987295516,
+        0.3229005015840791
+      ],
+      "score": 1.2962133746251925
+    }
+  },
+  {
+    "review_id": "company:5cc8c81dc9dcca2f",
+    "company": "EnTrust Global’s Blue Ocean",
+    "group": "company:5cc8c81dc9dcca2f",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.33405344565893147,
+        0.333495136015378,
+        0.33245141832569053
+      ],
+      "score": 1.3308493909924497
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3511498305366787,
+        0.31775282331648935,
+        0.331097346146832
+      ],
+      "score": 1.3110448617569854
+    }
+  },
+  {
+    "review_id": "company:60686e4988577923",
+    "company": "Huskeys",
+    "group": "company:60686e4988577923",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.3627021620806484,
+        0.3143021345885631,
+        0.3229957033307884
+      ],
+      "score": 1.2832892445809283
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3384431557042615,
+        0.3238439097390149,
+        0.33771293455672363
+      ],
+      "score": 1.3369827134091858
+    }
+  },
+  {
+    "review_id": "company:62562973904cfaa1",
+    "company": "METROPOLITAN TOWER LIFE INSURANCE CO",
+    "group": "company:62562973904cfaa1",
+    "grade": 2,
+    "outer_fold": 1,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.33103845546458316,
+        0.3234854116082145,
+        0.3454761329272023
+      ],
+      "score": 1.3599138103898214
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.32434530714914966,
+        0.3285575184872267,
+        0.3470971743636236
+      ],
+      "score": 1.3698490415780975
+    }
+  },
+  {
+    "review_id": "company:626cd24d731355b7",
+    "company": "KALEIDOSCOPE VENTURES, INC.",
+    "group": "company:626cd24d731355b7",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 1,
+      "probabilities": [
+        0.3503477269507362,
+        0.3838621140768276,
+        0.2657901589724363
+      ],
+      "score": 1.1812325909941364
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3562707785414911,
+        0.32939791947546965,
+        0.31433130198303927
+      ],
+      "score": 1.2723918254245874
+    }
+  },
+  {
+    "review_id": "company:63b84be5ba04dfa3",
+    "company": "Teal Health",
+    "group": "company:63b84be5ba04dfa3",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.3081089210038257,
+        0.2545176275478645,
+        0.43737345144830986
+      ],
+      "score": 1.566637981892794
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.3284817154963078,
+        0.32008844523854685,
+        0.3514298392651453
+      ],
+      "score": 1.3743779630339827
+    }
+  },
+  {
+    "review_id": "company:65439caf115a301c",
+    "company": "Mycelia Movement, LLC",
+    "group": "company:65439caf115a301c",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.40773938261457265,
+        0.3603894881345866,
+        0.2318711292508407
+      ],
+      "score": 1.0560028758871087
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.36081163591393767,
+        0.3256928024095875,
+        0.31349556167647485
+      ],
+      "score": 1.266179487439012
+    }
+  },
+  {
+    "review_id": "company:66f40998f3bb489b",
+    "company": "Baylor Genetics Holdings, Inc.",
+    "group": "company:66f40998f3bb489b",
+    "grade": 1,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.3666823975338776,
+        0.33977543631847706,
+        0.2935421661476454
+      ],
+      "score": 1.2204019347614132
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.35016070046341274,
+        0.33171083704134563,
+        0.31812846249524174
+      ],
+      "score": 1.2860962245270708
+    }
+  },
+  {
+    "review_id": "company:68668bd77d7692dd",
+    "company": "Sherpa",
+    "group": "company:68668bd77d7692dd",
+    "grade": 2,
+    "outer_fold": 1,
+    "original": {
+      "grade": 1,
+      "probabilities": [
+        0.3257481675894141,
+        0.41676213850979565,
+        0.25748969390079035
+      ],
+      "score": 1.1892312202121667
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34360841351981114,
+        0.33703598860658135,
+        0.3193555978736075
+      ],
+      "score": 1.295102782227404
+    }
+  },
+  {
+    "review_id": "company:6bc95cd1f9801179",
+    "company": "Kontext",
+    "group": "company:6bc95cd1f9801179",
+    "grade": 1,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.34825621533261725,
+        0.33839560355316467,
+        0.313348181114218
+      ],
+      "score": 1.2784401468958189
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.3248710533334776,
+        0.3357058427952702,
+        0.33942310387125213
+      ],
+      "score": 1.3539751544090266
+    }
+  },
+  {
+    "review_id": "company:6c8e6f30ca8fe0c0",
+    "company": "Primero",
+    "group": "company:6c8e6f30ca8fe0c0",
+    "grade": 1,
+    "outer_fold": 2,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.3328752277732894,
+        0.3251244156194464,
+        0.3420003566072643
+      ],
+      "score": 1.3511254854412393
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.33601618099152053,
+        0.33370905278716695,
+        0.3302747662213126
+      ],
+      "score": 1.3245333514511046
+    }
+  },
+  {
+    "review_id": "company:709cd9b1de72700b",
+    "company": "LYNCH REGENERATIVE MEDICINE, LLC",
+    "group": "company:709cd9b1de72700b",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4113974990897993,
+        0.3207908447726523,
+        0.2678116561375484
+      ],
+      "score": 1.1242258131852976
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.33797976760945103,
+        0.3228900552656017,
+        0.3391301771249472
+      ],
+      "score": 1.3402805866404432
+    }
+  },
+  {
+    "review_id": "company:74c1e02ed1ff2c34",
+    "company": "AI insurance startup Axle",
+    "group": "company:74c1e02ed1ff2c34",
+    "grade": 2,
+    "outer_fold": 3,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.2739169265315067,
+        0.32318071984966346,
+        0.40290235361882987
+      ],
+      "score": 1.531887780706153
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.3258637948853516,
+        0.33630250419080226,
+        0.33783370092384607
+      ],
+      "score": 1.3498036069623405
+    }
+  },
+  {
+    "review_id": "company:7c17e174e9f97779",
+    "company": "Piedmont Stone Center PLLC",
+    "group": "company:7c17e174e9f97779",
+    "grade": 0,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.44820241122365767,
+        0.3228338041030028,
+        0.22896378467333955
+      ],
+      "score": 1.0097251581230213
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.35405339608651626,
+        0.32341221256761415,
+        0.3225343913458697
+      ],
+      "score": 1.2910153866052232
+    }
+  },
+  {
+    "review_id": "company:84106f64d95f9ed1",
+    "company": "Precision Digital Health, Inc.",
+    "group": "company:84106f64d95f9ed1",
+    "grade": 1,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.37515663899374885,
+        0.35850416445743855,
+        0.26633919654881266
+      ],
+      "score": 1.1575217541038765
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34218183916621525,
+        0.33730089620189835,
+        0.32051726463188634
+      ],
+      "score": 1.2988526900975574
+    }
+  },
+  {
+    "review_id": "company:92c84866da296e91",
+    "company": "Cancer MRD Testing Startup Pairidex",
+    "group": "company:92c84866da296e91",
+    "grade": 1,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.4036392539392118,
+        0.2862387553234814,
+        0.31012199073730673
+      ],
+      "score": 1.2166047275354015
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34706982536198233,
+        0.32674674276978943,
+        0.3261834318682281
+      ],
+      "score": 1.3052970383744738
+    }
+  },
+  {
+    "review_id": "company:9afbd023b4a146cd",
+    "company": "Flourish Health",
+    "group": "company:9afbd023b4a146cd",
+    "grade": 2,
+    "outer_fold": 1,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.3055815466189706,
+        0.29169356641968,
+        0.4027248869613495
+      ],
+      "score": 1.4998682273037285
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3421795064803498,
+        0.3223411017419487,
+        0.33547939177770164
+      ],
+      "score": 1.3287792770750535
+    }
+  },
+  {
+    "review_id": "company:9c5b9a879cc481e5",
+    "company": "SoundHealth",
+    "group": "company:9c5b9a879cc481e5",
+    "grade": 2,
+    "outer_fold": 3,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.3400750465209713,
+        0.26126293634947956,
+        0.3986620171295491
+      ],
+      "score": 1.4572489877381267
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3442541476041859,
+        0.32362444958940084,
+        0.33212140280641317
+      ],
+      "score": 1.3199886580086404
+    }
+  },
+  {
+    "review_id": "company:a265af842b594451",
+    "company": "AI-Insurtech NeuralKart",
+    "group": "company:a265af842b594451",
+    "grade": 2,
+    "outer_fold": 1,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.2927131975227617,
+        0.31387763357444987,
+        0.3934091689027884
+      ],
+      "score": 1.494105140282815
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.3259043037771435,
+        0.3353050055637763,
+        0.3387906906590802
+      ],
+      "score": 1.3516770775410167
+    }
+  },
+  {
+    "review_id": "company:a8a782e74d449cf5",
+    "company": "TSMC",
+    "group": "company:a8a782e74d449cf5",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.3476520919300101,
+        0.3218707428264143,
+        0.33047716524357557
+      ],
+      "score": 1.313302238557141
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.34806460332615463,
+        0.32342065111213736,
+        0.32851474556170795
+      ],
+      "score": 1.3089648877972613
+    }
+  },
+  {
+    "review_id": "company:ace7a257f84bb539",
+    "company": "Venus Aerospace",
+    "group": "company:ace7a257f84bb539",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.340713726668923,
+        0.3302525895552042,
+        0.3290336837758727
+      ],
+      "score": 1.3173536408828224
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3449111601294982,
+        0.3404461589327767,
+        0.3146426809377252
+      ],
+      "score": 1.2843742017459523
+    }
+  },
+  {
+    "review_id": "company:ad6b10c3ce3b40fd",
+    "company": "Endoscopy Center of West Central Ohio, LLC",
+    "group": "company:ad6b10c3ce3b40fd",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.40860409696526795,
+        0.34383614365360987,
+        0.2475597593811222
+      ],
+      "score": 1.0865154217969766
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3443228739292545,
+        0.3347755138791013,
+        0.3209016121916442
+      ],
+      "score": 1.297480350454034
+    }
+  },
+  {
+    "review_id": "company:b242b736f634b71e",
+    "company": "5th Medical, Inc.",
+    "group": "company:b242b736f634b71e",
+    "grade": 2,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.3960620051854075,
+        0.3157581695692321,
+        0.2881798252453604
+      ],
+      "score": 1.1802976453053133
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.4188119750227101,
+        0.3120214476057783,
+        0.26916657737151145
+      ],
+      "score": 1.1195211797203126
+    }
+  },
+  {
+    "review_id": "company:b85078fd308621bd",
+    "company": "Cherub",
+    "group": "company:b85078fd308621bd",
+    "grade": 1,
+    "outer_fold": 2,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.3242899612234227,
+        0.3278476705254509,
+        0.3478623682511263
+      ],
+      "score": 1.3714347752788298
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3373103792734569,
+        0.3283244050818685,
+        0.3343652156446746
+      ],
+      "score": 1.3314200520158923
+    }
+  },
+  {
+    "review_id": "company:c02fad1a0fc76c5e",
+    "company": "Swift Ride",
+    "group": "company:c02fad1a0fc76c5e",
+    "grade": 1,
+    "outer_fold": 2,
+    "original": {
+      "grade": 1,
+      "probabilities": [
+        0.3306000462006979,
+        0.33626316455136696,
+        0.33313678924793527
+      ],
+      "score": 1.3356735322951727
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.33884368207752935,
+        0.32795063926736795,
+        0.33320567865510275
+      ],
+      "score": 1.3275676752326762
+    }
+  },
+  {
+    "review_id": "company:cdd1939beac47903",
+    "company": "Strucvue Medical, Inc.",
+    "group": "company:cdd1939beac47903",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.39175534802766093,
+        0.2704198920486709,
+        0.3378247599236681
+      ],
+      "score": 1.2838941718196752
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3397811412977055,
+        0.3252539643380217,
+        0.3349648943642729
+      ],
+      "score": 1.3301486474308404
+    }
+  },
+  {
+    "review_id": "company:d43d3f857316dc68",
+    "company": "Consint.AI",
+    "group": "company:d43d3f857316dc68",
+    "grade": 2,
+    "outer_fold": 2,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.3105111965534949,
+        0.3361539756608457,
+        0.3533348277856594
+      ],
+      "score": 1.396158459017824
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.33601937040816643,
+        0.3239615743880446,
+        0.3400190552037889
+      ],
+      "score": 1.3440187399994112
+    }
+  },
+  {
+    "review_id": "company:d8ef32eeca869738",
+    "company": "TrucksUp",
+    "group": "company:d8ef32eeca869738",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.3412820454965656,
+        0.3386695173956241,
+        0.3200484371078102
+      ],
+      "score": 1.2988148287190548
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.33599710398117666,
+        0.33013232902290773,
+        0.33387056699591555
+      ],
+      "score": 1.3317440300106544
+    }
+  },
+  {
+    "review_id": "company:e94954ddee613aa8",
+    "company": "Handspring",
+    "group": "company:e94954ddee613aa8",
+    "grade": 2,
+    "outer_fold": 2,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.32778376578581303,
+        0.33115170348369766,
+        0.3410645307304893
+      ],
+      "score": 1.3543452956751656
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.3308774213854186,
+        0.334123848282063,
+        0.3349987303325185
+      ],
+      "score": 1.3391200392796185
+    }
+  },
+  {
+    "review_id": "company:eaa448c3887ccca9",
+    "company": "Convex",
+    "group": "company:eaa448c3887ccca9",
+    "grade": 1,
+    "outer_fold": 3,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.3786678453821484,
+        0.26900443550576886,
+        0.35232771911208277
+      ],
+      "score": 1.3259875928420173
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3417498700544182,
+        0.33416434491691716,
+        0.32408578502866464
+      ],
+      "score": 1.306421700002911
+    }
+  },
+  {
+    "review_id": "company:ec726e34ec449920",
+    "company": "AAI Management Aggregator LLC",
+    "group": "company:ec726e34ec449920",
+    "grade": 1,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.36137029870166587,
+        0.32904956022933324,
+        0.309580141069001
+      ],
+      "score": 1.2577899834363362
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3789968095606999,
+        0.3283551953201388,
+        0.2926479951191613
+      ],
+      "score": 1.2062991806776227
+    }
+  },
+  {
+    "review_id": "company:f0ec117e0e50f9e8",
+    "company": "Morgan Stanley",
+    "group": "company:f0ec117e0e50f9e8",
+    "grade": 0,
+    "outer_fold": 1,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.3297251190988056,
+        0.33183767018820576,
+        0.33843721071298866
+      ],
+      "score": 1.3471493023271717
+    },
+    "description_first": {
+      "grade": 1,
+      "probabilities": [
+        0.3369614464633901,
+        0.33763971369238677,
+        0.325398839844223
+      ],
+      "score": 1.313836233225056
+    }
+  },
+  {
+    "review_id": "company:f2cebbde27735cf0",
+    "company": "Encore AI",
+    "group": "company:f2cebbde27735cf0",
+    "grade": 1,
+    "outer_fold": 2,
+    "original": {
+      "grade": 2,
+      "probabilities": [
+        0.3164982899717217,
+        0.3284713889217161,
+        0.35503032110656213
+      ],
+      "score": 1.3935623522414025
+    },
+    "description_first": {
+      "grade": 2,
+      "probabilities": [
+        0.32982645530397403,
+        0.33418278275508495,
+        0.3359907619409411
+      ],
+      "score": 1.3421550685779082
+    }
+  },
+  {
+    "review_id": "company:f61cbc325cbcfc48",
+    "company": "REGENT Craft",
+    "group": "company:f61cbc325cbcfc48",
+    "grade": 0,
+    "outer_fold": 2,
+    "original": {
+      "grade": 0,
+      "probabilities": [
+        0.34864535735998753,
+        0.3248143540299139,
+        0.32654028861009865
+      ],
+      "score": 1.3044352198602098
+    },
+    "description_first": {
+      "grade": 0,
+      "probabilities": [
+        0.3556753845432303,
+        0.3226622824521398,
+        0.32166233300462993
+      ],
+      "score": 1.2876492814660296
+    }
+  }
+]
