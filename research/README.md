@@ -1,8 +1,18 @@
 # Current study: early-stage life and health insurance
 
-## Local LLM runner ready — October 8, 2026
+## Verified local Qwen comparison — October 8, 2026
 
-Follow the [Mac setup and run guide](docs/local_llm_mac.md) for the next experiment. The new `scripts/run_local_llm.py` sends frozen label-blind requests to a downloaded Qwen3 1.7B model through local Ollama, saves raw answers and progress, and resumes completed work safely. `scripts/evaluate_local_llm.py` scores the results against the same labels/folds and saved MiniLM comparison. Seven synthetic-response tests pass; the actual LLM experiment has **not** run yet. No new model-performance scores or website ranking changes are claimed.
+The user's Mac completed the local Qwen run. Start with the [raw-answer audit and diagnostic](outputs/local_qwen_diagnostic_2026-10-08/README.md), the unchanged [original evaluation](outputs/local_qwen_2026-10-08/report.md), and the [fresh-company test protocol](docs/final_test_protocol_2026-10-08.md).
+
+All 100 raw answers were verified and the original evaluation reproduced. Evidence-checked Qwen broad precision/recall/F1 are 78.3%/42.9%/55.4%. A separately marked post-hoc labels-only diagnostic gives 80.0%/57.1%/66.7%; three-class macro F1 is 44.2%, versus 46.5% for the TF-IDF selection procedure. Qwen correctly classified none of the 22 Medium labels. All 16 evidence failures are documented; original answers and scores are preserved.
+
+The fresh-test rules separate classification from evidence compliance and retain a single blinded human reviewer. No fresh companies have been selected. Before sampling, the frozen MiniLM training procedure still needs its final classifier artifact, and a separate fresh-test adapter must be saved and verified. The target is 50 unseen companies (25 SEC-containing, 25 news-only), subject to available records and identity checks. No final-test performance or deployment is claimed.
+
+The [Mac guide](docs/local_llm_mac.md) remains available for reproducing the local inference workflow. To reproduce the offline audit:
+
+```bash
+python research/scripts/audit_local_llm.py --output research/outputs/local-llm-audit-recheck
+```
 
 ## October 6, 2026: combined development comparison
 
@@ -13,7 +23,7 @@ The local embeddings run completed on the user's Mac. MiniLM + logistic regressi
 - One reviewer has reviewed 100 company rows across R1 and R2. There are 95 known relevance labels and five unknowns; Numerant is Medium.
 - R1 and R2 are now development data. The original [R2 evaluation](outputs/r2_holdout_2026-10-06/report.md) and [Numerant correction](outputs/r2_numerant_correction_2026-10-06/report.md) remain preserved.
 - The nested model-selection procedure reached 72.2% broad precision, 61.9% broad recall and 46.5% three-class macro F1 on outer development folds. On the same sample, frozen keywords reached 85.7%, 14.3% and 29.2%, respectively. These are exploratory development results, not a new final test.
-- Word-only, word-plus-character and frozen MiniLM embedding classifiers have run. LLM classification remains pending; label-blind requests are ready for a local LLM experiment. No paid inference API was used in the supplied MiniLM workflow.
+- Word-only, word-plus-character, frozen MiniLM embedding classifiers and local Qwen have run. The October 8 Qwen results and limitations are linked above. No paid inference API was used in these local workflows.
 - The [final-test exclusion registry](outputs/final_test_boundary_2026-10-06/registry.json) includes both reviewed batches and historical pilots. No fresh final-test sample has been selected. Check aliases and SEC issuers before freezing one.
 - Six focused checks pass, including exact metric recomputation and fold/label-leakage safeguards. The trained model is a research candidate; live search has not changed.
 
