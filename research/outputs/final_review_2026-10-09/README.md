@@ -29,11 +29,12 @@ SEC amounts sold are issuer-reported cumulative securities sales, not confirmed 
 From the repository root:
 
 ```sh
+python research/scripts/restore_review_inputs.py
 python research/scripts/prepare_fresh_review.py
 python research/scripts/build_fresh_packet.py
 ```
 
-`collector-snapshot.json` and `initial-frame.json` are immutable captured inputs. The former preserves the API response; the latter preserves the initial identity/date filtering and exclusions. The sampler reproduces reconciliation and selection from those inputs. `enrichment.json` records the manual source enrichment. `manifest.json` hashes the inputs, packet, validation and preparation scripts.
+`collector-snapshot.json` and `initial-frame.json` are immutable captured inputs. These two files and `selection.json` are stored losslessly in three `captured-inputs.part*.b64` chunks to keep individual repository uploads small; the restore command reconstructs their exact bytes and checks them against the manifest before writing. The former preserves the API response; the latter preserves the initial identity/date filtering and exclusions. The sampler reproduces reconciliation and selection from those inputs. `enrichment.json` records the manual source enrichment. `manifest.json` hashes the inputs, packet, validation and preparation scripts.
 
 Packet SHA-256: `44cc9ce9c89737bf11e5c0cdff8a99e05c3a6ee4e70a706ed41cc463cd30be5e`.
 
