@@ -1,0 +1,26 @@
+{
+  "version": "description-first-development-2026-10-09-v1",
+  "status": "exploratory_revision_after_development_error_inspection",
+  "registered_before_candidate_fit": true,
+  "registration_note": "Recorded locally before fitting this candidate; not external preregistration. Original development labels and errors have already been inspected.",
+  "hypothesis": "When a sourced company description exists, removing the financing headline may reduce reliance on fundraising phrasing, publisher names and incidental sector terms while retaining business activity and SEC industry information.",
+  "single_change": "For a row with description_sourced=true and a nonempty product_description, join nonempty industry and product_description with newline. Otherwise retain the exact original text. Do not fetch, rewrite or relabel any row.",
+  "reference": "outputs/local_minilm_2026-10-06",
+  "model_selection": "Unchanged inner_selected TF-IDF word/character feature-family and regularization search from config/development_2026-10-06.json. Same three outer/three inner company-grouped folds and seed. Vocabulary/IDF fitted inside each training fold.",
+  "primary_metric": "three_class_macro_f1_on_all_95_known_labels",
+  "secondary_metrics": [
+    "per_class_precision_recall_f1",
+    "exact_accuracy",
+    "broad_precision_recall_f1",
+    "Precision@10",
+    "Recall@10",
+    "NDCG@10",
+    "Precision@20",
+    "Recall@20",
+    "NDCG@20"
+  ],
+  "adoption_rule": "Compare the primary development metric with the reproducible original TF-IDF selection procedure. If it does not improve, reject this revision and retain the previous candidate. If it improves, report all tradeoffs and treat it only as a development candidate requiring fresh testing. Do not try further variants in this experiment.",
+  "unknowns": "Five human Unknowns excluded from training/primary metrics; all 100 rows remain excluded from final testing.",
+  "labels": "Keep all human labels, including Numerant=Medium. Disagreement is not permission to change a label. Flag insufficient evidence and apparent rubric/label tension as analysis limitations.",
+  "final_test": "No fresh companies selected or scored, no final-test protocol rewritten, no deployment. Freeze a prospective protocol revision before adding or changing final-test methods."
+}
