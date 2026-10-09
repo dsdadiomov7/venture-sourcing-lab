@@ -93,7 +93,7 @@ def find_model(explicit, expected):
     roots = [ROOT.parent, Path.cwd()]
     for desktop in [Path.home() / 'Desktop', Path.home() / 'Downloads']:
         roots.extend(p for p in desktop.glob('venture-sourcing-lab*') if p.is_dir())
-    candidates = []
+    candidates = [Path.home() / '.cache/venture-sourcing-models/minilm']
     for root in dict.fromkeys(roots):
         for base in [root / 'models', root / 'research' / 'models', root / '.models']:
             if base.is_dir():
