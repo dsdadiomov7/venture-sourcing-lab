@@ -1,5 +1,11 @@
 # Current study: early-stage life and health insurance
 
+## Direct thesis-similarity comparison — October 9, 2026
+
+The proposal's direct company-to-thesis ranking experiment is now implemented separately from the trained MiniLM classifier. Follow the [Mac run guide](docs/thesis_similarity_mac.md): `python research/scripts/compare_thesis_similarity.py`. It reuses the frozen company texts, thesis, original checkpoint and evaluation pools, then compares Precision@10/20, Recall@10/20 and NDCG@10/20 with the saved keyword, TF-IDF and MiniLM-classifier results. It produces an offline visual report and one uploadable ZIP.
+
+**Implementation verified; similarity inference and performance results are still pending the Mac run.** No classifier thresholds, new human labels, paid API, live-site ranking changes or final-test claims are introduced. The October 8 final-test protocol is preserved; adding similarity to that test requires a prospective revision before selecting fresh companies. The [guide](docs/thesis_similarity_mac.md#final-test-boundary-and-proposal-completion) records the other proposal work still outstanding.
+
 ## Verified local Qwen comparison — October 8, 2026
 
 The user's Mac completed the local Qwen run. Start with the [raw-answer audit and diagnostic](outputs/local_qwen_diagnostic_2026-10-08/README.md), the unchanged [original evaluation](outputs/local_qwen_2026-10-08/report.md), and the [fresh-company test protocol](docs/final_test_protocol_2026-10-08.md).
