@@ -14,15 +14,15 @@ This adds the proposal's company-to-thesis similarity method alongside the exist
 python research/scripts/compare_thesis_similarity.py
 ```
 
-The helper searches for the original checkpoint in project `models`, `research/models`, and `.models` directories, the corresponding locations in other `venture-sourcing-lab*` folders under Desktop/Downloads, and the standard MiniLM Hugging Face cache. It accepts only the file hashes from your previous run. No network access, remote model code, API credential, or automatic download is used.
+The helper first checks the original saved checkpoint at `~/.cache/venture-sourcing-models/minilm`, then searches project `models`, `research/models`, and `.models` directories, the corresponding locations in other `venture-sourcing-lab*` folders under Desktop/Downloads, and the standard MiniLM Hugging Face cache. It accepts only the file hashes from your previous run. No network access, remote model code, API credential, or automatic download is used.
 
 If it cannot find the checkpoint, locate the folder containing `modules.json`, `model.safetensors`, and `download-revision.txt` from the previous MiniLM run. Use that folder's absolute path:
 
 ```bash
-python research/scripts/compare_thesis_similarity.py --model "/absolute/path/to/original/model-folder"
+python research/scripts/compare_thesis_similarity.py --model "$HOME/.cache/venture-sourcing-models/minilm"
 ```
 
-Replace the example path; it is not a literal location on your Mac. The checkpoint includes both weights and tokenizer/configuration files. A different revision is rejected instead of silently changing the experiment. `--check` validates inputs and checkpoint without running inference. If the environment reports `No module named sentence_transformers`, use the original MiniLM environment rather than the environment used only for Qwen. Missing or incompatible dependencies should be resolved explicitly, not by changing the checkpoint or suppressing validation.
+This is the exact save location used in the October 6 Mac setup. If you deliberately moved the saved model, substitute its actual location. The raw Hugging Face cache may have different serialized files from the exported checkpoint; use the saved copy. The checkpoint includes both weights and tokenizer/configuration files. A different revision is rejected instead of silently changing the experiment. `--check` validates inputs and checkpoint without running inference. If the environment reports `No module named sentence_transformers`, use the original MiniLM environment rather than the environment used only for Qwen. Missing or incompatible dependencies should be resolved explicitly, not by changing the checkpoint or suppressing validation.
 
 ## What to return
 
