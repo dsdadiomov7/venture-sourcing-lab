@@ -1,5 +1,9 @@
 # Current study: early-stage life and health insurance
 
+## Local LLM runner ready — October 8, 2026
+
+Follow the [Mac setup and run guide](docs/local_llm_mac.md) for the next experiment. The new `scripts/run_local_llm.py` sends frozen label-blind requests to a downloaded Qwen3 1.7B model through local Ollama, saves raw answers and progress, and resumes completed work safely. `scripts/evaluate_local_llm.py` scores the results against the same labels/folds and saved MiniLM comparison. Seven synthetic-response tests pass; the actual LLM experiment has **not** run yet. No new model-performance scores or website ranking changes are claimed.
+
 ## October 6, 2026: combined development comparison
 
 Start with the [verified local MiniLM comparison](outputs/local_minilm_2026-10-06/README.md). The [original development comparison](outputs/development_2026-10-06/report.md) and [experiment handoff](docs/development_handoff_2026-10-06.md) remain available.
