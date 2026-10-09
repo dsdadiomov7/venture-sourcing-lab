@@ -1,6 +1,6 @@
 # Direct thesis similarity — local development experiment
 
-Status: implementation prepared on October 9, 2026. The encoder has not been run for this experiment yet. No new performance results or live search changes are claimed.
+Status: the October 9 Mac run is complete and its saved vectors, scores and metrics have been verified. See the [results](../outputs/thesis_similarity_2026-10-09/README.md). Instructions below reproduce inference; no live search change or final-test performance is claimed.
 
 This adds the proposal's company-to-thesis similarity method alongside the existing MiniLM + logistic-regression classifier. It does not replace or retrain the existing models. The frozen October 6 MiniLM checkpoint encodes the exact archived company text and the unchanged `semantic_query`. Cosine similarity ranks companies; labels are used only afterward to evaluate the ranking.
 
