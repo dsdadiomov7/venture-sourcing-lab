@@ -1,10 +1,12 @@
 # Current study: early-stage life and health insurance
 
-## Direct thesis-similarity comparison — October 9, 2026
+## Direct thesis-similarity comparison — verified October 9, 2026
 
-The proposal's direct company-to-thesis ranking experiment is now implemented separately from the trained MiniLM classifier. Follow the [Mac run guide](docs/thesis_similarity_mac.md): `python research/scripts/compare_thesis_similarity.py`. It reuses the frozen company texts, thesis, original checkpoint and evaluation pools, then compares Precision@10/20, Recall@10/20 and NDCG@10/20 with the saved keyword, TF-IDF and MiniLM-classifier results. It produces an offline visual report and one uploadable ZIP.
+The local Mac run is complete. Start with the [verified results and interpretation](outputs/thesis_similarity_2026-10-09/README.md) and the offline visual report `outputs/thesis_similarity_2026-10-09/report.html`. All 100 cosine scores and every ranking metric were recomputed against the saved vectors and frozen evaluation pools. There are 95 known labels and five Unknowns; this remains exploratory development evidence.
 
-**Implementation verified; similarity inference and performance results are still pending the Mac run.** No classifier thresholds, new human labels, paid API, live-site ranking changes or final-test claims are introduced. The October 8 final-test protocol is preserved; adding similarity to that test requires a prospective revision before selecting fresh companies. The [guide](docs/thesis_similarity_mac.md#final-test-boundary-and-proposal-completion) records the other proposal work still outstanding.
+Mean Precision@10: direct similarity **66.7%**, keywords **52.9%**, TF-IDF and MiniLM classifiers **73.3%** each. Direct similarity NDCG@10 was **0.635**, nearly identical to MiniLM + classifier (**0.633**); this small difference is not a superiority claim. At K=20 the trained embedding classifier had higher NDCG. Similarity has no class thresholds, so classification F1 is not applicable. Existing model results are preserved.
+
+The [Mac guide](docs/thesis_similarity_mac.md) describes reproducing inference. The [offline verifier](scripts/verify_thesis_similarity.py) checks the archived results without model weights. No live-site ranking or final-test result is claimed. Before including similarity in the final test, freeze a prospective protocol revision; the October 8 protocol remains intact.
 
 ## Verified local Qwen comparison — October 8, 2026
 
