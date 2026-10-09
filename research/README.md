@@ -1,5 +1,13 @@
 # Current study: early-stage life and health insurance
 
+## Error analysis and one focused revision — October 9, 2026
+
+The [description-first experiment](outputs/description_first_2026-10-09/README.md) is complete, with a visual report, all source-linked disagreements and reproducible code. Original TF-IDF predictions reproduced before testing the one input-policy change; labels and company-grouped nested folds are unchanged.
+
+Three-class macro F1 increased **46.5% → 49.9%**, and Medium correct increased **2/22 → 4/22**. However, broad recall fell **61.9% → 50.0%**, broad F1 **66.7% → 56.8%**, and mean Precision@10 **73.3% → 66.7%**. Exact accuracy stayed 60.0%: 10 errors fixed, 10 introduced. This is a classification-versus-sourcing tradeoff, not an overall improvement or final-test winner. Preserve both experiments and retain the original operational reference; live search is unchanged.
+
+Four artifact/feature checks passed. The revision used existing development data and no paid API or Mac run. No fresh companies were selected. Final protocol revision, classifier/scoring artifact gates and blind fresh-company evaluation remain ahead.
+
 ## Direct thesis-similarity comparison — verified October 9, 2026
 
 The local Mac run is complete. Start with the [verified results and interpretation](outputs/thesis_similarity_2026-10-09/README.md) and the offline visual report `outputs/thesis_similarity_2026-10-09/report.html`. All 100 cosine scores and every ranking metric were recomputed against the saved vectors and frozen evaluation pools. There are 95 known labels and five Unknowns; this remains exploratory development evidence.
