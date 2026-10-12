@@ -1,0 +1,122 @@
+[
+  {
+    "review_id": "F1-001",
+    "company": "Exp MHP III LLC",
+    "category": "Unsupported added insurance claim",
+    "raw_label": "high",
+    "human_relevance": "Low",
+    "evidence": "Form D - Commercial - Insurance-related customer or workflow",
+    "frozen_source_text": "Form D\nCommercial\n",
+    "word_count": 9
+  },
+  {
+    "review_id": "F1-006",
+    "company": "PELVITAL USA, INC.",
+    "category": "Quote longer than 20 words",
+    "raw_label": "low",
+    "human_relevance": "Low",
+    "evidence": "Form D\nOther Health Care\nFlyte is the first pelvic floor product to use the proven modality of mechanotherapy to treat urinary incontinence.",
+    "frozen_source_text": "Form D\nOther Health Care\nFlyte is the first pelvic floor product to use the proven modality of mechanotherapy to treat urinary incontinence.",
+    "word_count": 23
+  },
+  {
+    "review_id": "F1-009",
+    "company": "WhiteHawk Minerals Corp.",
+    "category": "Quote longer than 20 words",
+    "raw_label": "low",
+    "human_relevance": "Low",
+    "evidence": "Form D\nOil and Gas\nWhiteHawk is focused on being the premier natural gas mineral and royalty business in the United States.",
+    "frozen_source_text": "Form D\nOil and Gas\nWhiteHawk is focused on being the premier natural gas mineral and royalty business in the United States.",
+    "word_count": 22
+  },
+  {
+    "review_id": "F1-012",
+    "company": "SDP Greensboro McCloud LP, LLC",
+    "category": "Unsupported added insurance claim",
+    "raw_label": "high",
+    "human_relevance": "Low",
+    "evidence": "Form D - Commercial - Insurance-related customer or workflow",
+    "frozen_source_text": "Form D\nCommercial\n",
+    "word_count": 9
+  },
+  {
+    "review_id": "F1-025",
+    "company": "HH OH Beacon Ortho LLC",
+    "category": "Unsupported added insurance claim",
+    "raw_label": "high",
+    "human_relevance": "Low",
+    "evidence": "Form D - Commercial - Insurance-related customer or workflow",
+    "frozen_source_text": "Form D\nCommercial\n",
+    "word_count": 9
+  },
+  {
+    "review_id": "F1-027",
+    "company": "SKB-Trellis West LLC",
+    "category": "Whitespace-only quote mismatch",
+    "raw_label": "low",
+    "human_relevance": "Low",
+    "evidence": "Form D Other Real Estate",
+    "frozen_source_text": "Form D\nOther Real Estate\n",
+    "word_count": 5
+  },
+  {
+    "review_id": "F1-028",
+    "company": "Old Glory Holding Co",
+    "category": "Quote longer than 20 words",
+    "raw_label": "low",
+    "human_relevance": "Low",
+    "evidence": "Form D\nOther Banking and Financial Services\nOld Glory Bank will be a chartered, FDIC insured bank, providing digital-first banking solutions throughout America.",
+    "frozen_source_text": "Form D\nOther Banking and Financial Services\nOld Glory Bank will be a chartered, FDIC insured bank, providing digital-first banking solutions throughout America.",
+    "word_count": 23
+  },
+  {
+    "review_id": "F1-029",
+    "company": "Cruitical, Inc.",
+    "category": "Quote longer than 20 words",
+    "raw_label": "low",
+    "human_relevance": "Medium",
+    "evidence": "Form D\nComputers\nSee how candidates work, use AI, and solve real problems via virtual work trials, even before the first interview.",
+    "frozen_source_text": "Form D\nComputers\nSee how candidates work, use AI, and solve real problems via virtual work trials, even before the first interview.",
+    "word_count": 22
+  },
+  {
+    "review_id": "F1-034",
+    "company": "ARS X Merritt REIT",
+    "category": "Whitespace-only quote mismatch",
+    "raw_label": "low",
+    "human_relevance": "Low",
+    "evidence": "Form D REITS and Finance",
+    "frozen_source_text": "Form D\nREITS and Finance\n",
+    "word_count": 5
+  },
+  {
+    "review_id": "F1-035",
+    "company": "Ameritec IPS, LLC",
+    "category": "Quote longer than 20 words",
+    "raw_label": "low",
+    "human_relevance": "Low",
+    "evidence": "Form D\nOther Technology\nAmeritec IPS is an Intrusion Prevention System company organized under the laws of the State of Texas, USA.",
+    "frozen_source_text": "Form D\nOther Technology\nAmeritec IPS is an Intrusion Prevention System company organized under the laws of the State of Texas, USA.",
+    "word_count": 22
+  },
+  {
+    "review_id": "F1-038",
+    "company": "Bounce Systems, Inc.",
+    "category": "Whitespace-only quote mismatch",
+    "raw_label": "low",
+    "human_relevance": "Unknown",
+    "evidence": "Form D Other Technology",
+    "frozen_source_text": "Form D\nOther Technology\n",
+    "word_count": 4
+  },
+  {
+    "review_id": "F1-049",
+    "company": "Azulene Labs",
+    "category": "Quote longer than 20 words",
+    "raw_label": "low",
+    "human_relevance": "Low",
+    "evidence": "Our AI and physics methods support structure-based design by predicting molecular properties, binding affinities, and reaction energetics, with a focus on accuracy for unseen chemistry.",
+    "frozen_source_text": "Azulene Labs Raises $3.4 Million Pre-Seed Round to Build Physics-Grounded AI Foundation Models for Chemistry - Quantum Computing Report\nAzulene Labs Raises $3.4 Million Pre-Seed Round to Build Physics-Grounded AI Foundation Models for Chemistry &nbsp;&nbsp; Quantum Computing Report\nOur AI and physics methods support structure-based design by predicting molecular properties, binding affinities, and reaction energetics, with a focus on accuracy for unseen chemistry.",
+    "word_count": 25
+  }
+]
