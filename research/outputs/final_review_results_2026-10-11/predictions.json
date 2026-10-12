@@ -1,0 +1,2507 @@
+{
+  "protocol_version": "fresh-company-test-2026-10-11-v3-ollama0402",
+  "packet_sha256": "44cc9ce9c89737bf11e5c0cdff8a99e05c3a6ee4e70a706ed41cc463cd30be5e",
+  "readiness_sha256": "110c340d394954c339237713a704dde06cbfc01cb7a552436d448cb089b5a9dd",
+  "records": [
+    {
+      "review_id": "F1-001",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.17944068601188762
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.4333736133190549,
+          "probabilities": [
+            0.7545555103689088,
+            0.15147992778710942,
+            0.09396456184398182
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 1,
+          "score": 0.7628177774738665,
+          "probabilities": [
+            0.3936528238385143,
+            0.5281118755052953,
+            0.07823530065619039
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.2760633160065349,
+          "probabilities": [
+            0.35598171437192844,
+            0.32799577043883976,
+            0.31602251518923175
+          ]
+        },
+        "qwen_labels": {
+          "grade": 2,
+          "score": 1,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": -1,
+          "score": null,
+          "status": "invalid_response"
+        }
+      }
+    },
+    {
+      "review_id": "F1-002",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.20504648760014352
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.8471930816809159,
+          "probabilities": [
+            0.5543325694509486,
+            0.24490460498311933,
+            0.20076282556593217
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.39893140607097327,
+          "probabilities": [
+            0.7118263911335482,
+            0.23279471026419093,
+            0.05537889860226078
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.2965733639975185,
+          "probabilities": [
+            0.34333867483005404,
+            0.3367053057561596,
+            0.3199560194137863
+          ]
+        },
+        "qwen_labels": {
+          "grade": 2,
+          "score": 1,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 2,
+          "score": 1,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-003",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.2782620526622064
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.7648601809261453,
+          "probabilities": [
+            0.49312038246750545,
+            0.377889335835669,
+            0.12899028169682542
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 1,
+          "score": 1.1705762080514122,
+          "probabilities": [
+            0.28844448058916905,
+            0.48204517509054035,
+            0.2295103443202906
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.2912625330001888,
+          "probabilities": [
+            0.3428250546168822,
+            0.3401311515745824,
+            0.3170437938085355
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-004",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.06671232862051309
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.3091464075507638,
+          "probabilities": [
+            0.8045116922526616,
+            0.13865925784562566,
+            0.05682904990171271
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.10099357444822508,
+          "probabilities": [
+            0.9196034604656728,
+            0.07009802207737824,
+            0.01029851745694895
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3015239007223864,
+          "probabilities": [
+            0.3448961127526642,
+            0.3318938805098105,
+            0.3232100067375253
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-005",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": -0.021307252347162676
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 1.1621764554067353,
+          "probabilities": [
+            0.5051048855192959,
+            0.16125444401768854,
+            0.3336406704630156
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.7078787861759542,
+          "probabilities": [
+            0.7354124166105037,
+            0.04294198199626749,
+            0.2216456013932289
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3169682642571616,
+          "probabilities": [
+            0.34151115792721964,
+            0.32924913098058967,
+            0.3292397110921907
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-006",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.23713633306334014
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.8953834268831444,
+          "probabilities": [
+            0.6174634831109018,
+            0.12611306189207508,
+            0.2564234549970231
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.2836526951476725,
+          "probabilities": [
+            0.8700154035776331,
+            0.053150547059714184,
+            0.07683404936265277
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.297142609700611,
+          "probabilities": [
+            0.3526084941263512,
+            0.3225159539601678,
+            0.32487555191348105
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": -1,
+          "score": null,
+          "status": "invalid_response"
+        }
+      }
+    },
+    {
+      "review_id": "F1-007",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.1499130873120425
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 1.0084439808238772,
+          "probabilities": [
+            0.5576265681089677,
+            0.15933815742460963,
+            0.28303527446642257
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 1.2346298009625236,
+          "probabilities": [
+            0.5418733079516627,
+            0.06987513759124427,
+            0.3882515544570931
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.321993343015284,
+          "probabilities": [
+            0.33959234690661,
+            0.3296148081324431,
+            0.33079284496094696
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-008",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.159093519657654
+        },
+        "tfidf": {
+          "grade": 2,
+          "score": 1.5855551148905371,
+          "probabilities": [
+            0.36026962080367386,
+            0.16681801134922075,
+            0.47291236784710544
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 2,
+          "score": 1.5397584323890396,
+          "probabilities": [
+            0.31345563919721714,
+            0.2599373250096543,
+            0.4266070357931285
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3217289617941381,
+          "probabilities": [
+            0.3360097155741504,
+            0.3351209457417054,
+            0.3288693386841442
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-009",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.05214419235183136
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.7822573681460288,
+          "probabilities": [
+            0.5829404082596857,
+            0.23446070353745704,
+            0.18259888820285725
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.20951052312020788,
+          "probabilities": [
+            0.8116641139703304,
+            0.1777485674844004,
+            0.010587318545269155
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3126135887350046,
+          "probabilities": [
+            0.34432414616622753,
+            0.3272069863831565,
+            0.32846886745061604
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": -1,
+          "score": null,
+          "status": "invalid_response"
+        }
+      }
+    },
+    {
+      "review_id": "F1-010",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.33316611205498725
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.6890417321540745,
+          "probabilities": [
+            0.5678796573174815,
+            0.3036596479467408,
+            0.1284606947357779
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 1,
+          "score": 0.9806679499513183,
+          "probabilities": [
+            0.3600997507944141,
+            0.4695163988327197,
+            0.17038385037286624
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.309474988495325,
+          "probabilities": [
+            0.34028563140487544,
+            0.33483405864502436,
+            0.3248803099501002
+          ]
+        },
+        "qwen_labels": {
+          "grade": 2,
+          "score": 0.9,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 2,
+          "score": 0.9,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-011",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": -0.05875304882936749
+        },
+        "tfidf": {
+          "grade": 2,
+          "score": 1.5791849926241437,
+          "probabilities": [
+            0.2514666151288635,
+            0.33320758099463293,
+            0.41532580387650364
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.7161768046716722,
+          "probabilities": [
+            0.5646127620650433,
+            0.2949924545665987,
+            0.14039478336835784
+          ]
+        },
+        "description_first": {
+          "grade": 1,
+          "score": 1.3112002057880348,
+          "probabilities": [
+            0.33306231104478035,
+            0.34480643053881205,
+            0.32213125841640755
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-012",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.17944068601188762
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.4333736133190549,
+          "probabilities": [
+            0.7545555103689088,
+            0.15147992778710942,
+            0.09396456184398182
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 1,
+          "score": 0.7628177774738665,
+          "probabilities": [
+            0.3936528238385143,
+            0.5281118755052953,
+            0.07823530065619039
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.2760633160065349,
+          "probabilities": [
+            0.35598171437192844,
+            0.32799577043883976,
+            0.31602251518923175
+          ]
+        },
+        "qwen_labels": {
+          "grade": 2,
+          "score": 1,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": -1,
+          "score": null,
+          "status": "invalid_response"
+        }
+      }
+    },
+    {
+      "review_id": "F1-013",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.19645341645092546
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 1.0975215374440468,
+          "probabilities": [
+            0.4425795964806429,
+            0.28736983655701215,
+            0.2700505669623449
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 1,
+          "score": 1.2457980962227064,
+          "probabilities": [
+            0.21738351930691055,
+            0.551025672928281,
+            0.23159080776480848
+          ]
+        },
+        "description_first": {
+          "grade": 1,
+          "score": 1.3468047886549628,
+          "probabilities": [
+            0.3256809567870103,
+            0.3380761704920031,
+            0.3362428727209865
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-014",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.31303329980332584
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.8695166211760428,
+          "probabilities": [
+            0.6117612566988435,
+            0.14759980436371342,
+            0.2406389389374431
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.5620001635306386,
+          "probabilities": [
+            0.6444115685344762,
+            0.25238256543296633,
+            0.10320586603255744
+          ]
+        },
+        "description_first": {
+          "grade": 2,
+          "score": 1.3395825703911801,
+          "probabilities": [
+            0.33896622587610803,
+            0.3217593759902479,
+            0.3392743981336441
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0.3,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0.3,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-015",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.05527715766125378
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.5721940379258216,
+          "probabilities": [
+            0.6843414038772698,
+            0.18739087522118436,
+            0.12826772090154573
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.08602575453171918,
+          "probabilities": [
+            0.9216689360128621,
+            0.07448371871484735,
+            0.0038473452722906105
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3102466008731528,
+          "probabilities": [
+            0.34426247066126886,
+            0.32848299357152005,
+            0.3272545357672109
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-016",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.11249848753508962
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.6379650377604876,
+          "probabilities": [
+            0.7075237760692001,
+            0.11973181701595607,
+            0.17274440691484386
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.319788111920026,
+          "probabilities": [
+            0.8025277365196223,
+            0.1363143392605537,
+            0.061157924219824085
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3348617899779642,
+          "probabilities": [
+            0.3414362669494802,
+            0.3204147045867976,
+            0.3381490284637222
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-017",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.1256454191295817
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.5870553867629603,
+          "probabilities": [
+            0.6335999491840038,
+            0.256072382842514,
+            0.1103276679734821
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 1,
+          "score": 0.6794893055800593,
+          "probabilities": [
+            0.3894109758925113,
+            0.5761388833712034,
+            0.03445014073628526
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.2724684869026128,
+          "probabilities": [
+            0.35363394199349935,
+            0.33331484355844465,
+            0.313051214448056
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-018",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.1814054950721692
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.5427582376578217,
+          "probabilities": [
+            0.6921427566924058,
+            0.19040674613248035,
+            0.1174504971751138
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.2827066802306303,
+          "probabilities": [
+            0.7809487710568653,
+            0.18722350329938692,
+            0.03182772564374778
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3206720319134346,
+          "probabilities": [
+            0.3395197486725713,
+            0.33038436103442576,
+            0.33009589029300296
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-019",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.06120486879927981
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.4472666242347437,
+          "probabilities": [
+            0.7504938272091475,
+            0.150625947068907,
+            0.09888022572194556
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 1,
+          "score": 0.6799686185571587,
+          "probabilities": [
+            0.4453373887129341,
+            0.4920096076520194,
+            0.06265300363504646
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.2847714876619114,
+          "probabilities": [
+            0.35216925597893584,
+            0.32936037220064035,
+            0.3184703718204237
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-020",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.08281038330784754
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 1.0287645261224811,
+          "probabilities": [
+            0.5320120261838336,
+            0.18759969766300896,
+            0.28038827615315737
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.3913267033652448,
+          "probabilities": [
+            0.7609054639234425,
+            0.16297845243221376,
+            0.07611608364434368
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3154079245482122,
+          "probabilities": [
+            0.3445035484034634,
+            0.3255407151206989,
+            0.32995573647583776
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-021",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.12467910840139412
+        },
+        "tfidf": {
+          "grade": 2,
+          "score": 1.5388184630601247,
+          "probabilities": [
+            0.30919935506532026,
+            0.2667917358719573,
+            0.4240089090627225
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 1,
+          "score": 1.3676590441416798,
+          "probabilities": [
+            0.2778165386808727,
+            0.3994456699078512,
+            0.3227377914112762
+          ]
+        },
+        "description_first": {
+          "grade": 1,
+          "score": 1.3401445111329262,
+          "probabilities": [
+            0.32279981588603274,
+            0.3457280206044876,
+            0.33147216350947956
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-022",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.20236516602762178
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.2545619654822861,
+          "probabilities": [
+            0.8709480948912212,
+            0.06629687492202505,
+            0.06275503018675369
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.2526058227256473,
+          "probabilities": [
+            0.8820584231744292,
+            0.05060945387553264,
+            0.06733212295003822
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.311704829767025,
+          "probabilities": [
+            0.3494316164341063,
+            0.320000160465328,
+            0.3305682231005657
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-023",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.0009707104217254875
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 1.0700626513602747,
+          "probabilities": [
+            0.48547312127795766,
+            0.23675899240292617,
+            0.2777678863191162
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.3954214254247133,
+          "probabilities": [
+            0.747864347980139,
+            0.1804927653174347,
+            0.0716428867024262
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3052413002590881,
+          "probabilities": [
+            0.3412007425857624,
+            0.33557823599181236,
+            0.32322102142242526
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-024",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.24975540882567526
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.6960208119035057,
+          "probabilities": [
+            0.587048975593519,
+            0.27141613065796855,
+            0.14153489374851239
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.6333792281214687,
+          "probabilities": [
+            0.5419981805881383,
+            0.3703131150570582,
+            0.08768870435480353
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3124888984400245,
+          "probabilities": [
+            0.3403493472323018,
+            0.3332315299315351,
+            0.32641912283616314
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-025",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.17944073000080996
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.4333736133190549,
+          "probabilities": [
+            0.7545555103689088,
+            0.15147992778710942,
+            0.09396456184398182
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 1,
+          "score": 0.7628179813571762,
+          "probabilities": [
+            0.39365257771263373,
+            0.5281121427524613,
+            0.07823527953490494
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.2760633160065349,
+          "probabilities": [
+            0.35598171437192844,
+            0.32799577043883976,
+            0.31602251518923175
+          ]
+        },
+        "qwen_labels": {
+          "grade": 2,
+          "score": 1,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": -1,
+          "score": null,
+          "status": "invalid_response"
+        }
+      }
+    },
+    {
+      "review_id": "F1-026",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.11081641430809996
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 1.1760121867029798,
+          "probabilities": [
+            0.3682439796603253,
+            0.3596279371580221,
+            0.2721280831816526
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.827670535707584,
+          "probabilities": [
+            0.594397382875093,
+            0.1945686578335685,
+            0.2110339592913385
+          ]
+        },
+        "description_first": {
+          "grade": 1,
+          "score": 1.309737091562095,
+          "probabilities": [
+            0.3368550260384405,
+            0.3398489151612917,
+            0.3232960588002678
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-027",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.1595553607657682
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.5870553867629603,
+          "probabilities": [
+            0.6335999491840038,
+            0.256072382842514,
+            0.1103276679734821
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 1,
+          "score": 0.896539195401843,
+          "probabilities": [
+            0.20221676147980072,
+            0.7484052600793771,
+            0.04937797844082195
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.2724684869026128,
+          "probabilities": [
+            0.35363394199349935,
+            0.33331484355844465,
+            0.313051214448056
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": -1,
+          "score": null,
+          "status": "invalid_response"
+        }
+      }
+    },
+    {
+      "review_id": "F1-028",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.2994801448199198
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 1.0113043675984068,
+          "probabilities": [
+            0.46956224112763406,
+            0.2900044545093457,
+            0.24043330436302035
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 1,
+          "score": 0.816497975842319,
+          "probabilities": [
+            0.23144329985588707,
+            0.7445860622950099,
+            0.023970637849103034
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3308485987322818,
+          "probabilities": [
+            0.3368829984844763,
+            0.32925120290714477,
+            0.333865798608379
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": -1,
+          "score": null,
+          "status": "invalid_response"
+        }
+      }
+    },
+    {
+      "review_id": "F1-029",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.2823510311844308
+        },
+        "tfidf": {
+          "grade": 2,
+          "score": 1.6653970389386588,
+          "probabilities": [
+            0.28334394783671885,
+            0.24228555877559224,
+            0.47437049338768883
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 1,
+          "score": 1.3636376279068596,
+          "probabilities": [
+            0.07298512933242511,
+            0.7087034920479327,
+            0.2183113786196423
+          ]
+        },
+        "description_first": {
+          "grade": 2,
+          "score": 1.3676075492242075,
+          "probabilities": [
+            0.31989172240855646,
+            0.3363586417750617,
+            0.3437496358163819
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": -1,
+          "score": null,
+          "status": "invalid_response"
+        }
+      }
+    },
+    {
+      "review_id": "F1-030",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.18075605774176384
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.5130237397262963,
+          "probabilities": [
+            0.7115619040251288,
+            0.1761452740991585,
+            0.11229282187571263
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.4035484894935487,
+          "probabilities": [
+            0.755092069018432,
+            0.1655876517255778,
+            0.07932027925599032
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.2977202897583404,
+          "probabilities": [
+            0.34733838882230367,
+            0.33013227188737415,
+            0.3225293392903221
+          ]
+        },
+        "qwen_labels": {
+          "grade": 2,
+          "score": 0.8,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 2,
+          "score": 0.8,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-031",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.20630183908890976
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.6738105357100315,
+          "probabilities": [
+            0.6835924410569033,
+            0.13770607055962922,
+            0.17870148838346742
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.2772476741191431,
+          "probabilities": [
+            0.8066391608039647,
+            0.15141742173448144,
+            0.04194341746155387
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3230407247216962,
+          "probabilities": [
+            0.3427031217743319,
+            0.3244249549776541,
+            0.332871923248014
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-032",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.10064579866211797
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.6711188349476879,
+          "probabilities": [
+            0.5506455059589284,
+            0.33847232358776363,
+            0.11088217045330807
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 1,
+          "score": 0.7484133842102819,
+          "probabilities": [
+            0.32025850413364254,
+            0.6454055516943953,
+            0.03433594417196221
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.2959005630554488,
+          "probabilities": [
+            0.3424172527898339,
+            0.3384238392875248,
+            0.31915890792264134
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-033",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.13139989479757047
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.6259147782114284,
+          "probabilities": [
+            0.680271461261077,
+            0.16663541900267032,
+            0.1530931197362527
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.459767640083687,
+          "probabilities": [
+            0.6814678672829272,
+            0.24791437903376556,
+            0.07061775368330714
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3048590614392932,
+          "probabilities": [
+            0.3469499187708965,
+            0.32714559112400865,
+            0.3259044901050948
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-034",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.1480748334149252
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.5433779674574704,
+          "probabilities": [
+            0.6596830480461221,
+            0.23878644420208167,
+            0.1015305077517962
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 1,
+          "score": 0.7174458614378794,
+          "probabilities": [
+            0.4437648613594955,
+            0.4756297772418172,
+            0.0806053613986874
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.2724684869026128,
+          "probabilities": [
+            0.35363394199349935,
+            0.33331484355844465,
+            0.313051214448056
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": -1,
+          "score": null,
+          "status": "invalid_response"
+        }
+      }
+    },
+    {
+      "review_id": "F1-035",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.21593470974744206
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.4899323542257453,
+          "probabilities": [
+            0.7132756791001693,
+            0.18512030423687353,
+            0.10160401666295726
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.5653937377064163,
+          "probabilities": [
+            0.6098420165445496,
+            0.3025401063299674,
+            0.08761787712548297
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3001242682625302,
+          "probabilities": [
+            0.34949768284705457,
+            0.325691341598153,
+            0.32481097555479244
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": -1,
+          "score": null,
+          "status": "invalid_response"
+        }
+      }
+    },
+    {
+      "review_id": "F1-036",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.18816250354196304
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.4670805059830443,
+          "probabilities": [
+            0.7249411828025181,
+            0.17904797280470064,
+            0.09601084439278121
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.2910567381029636,
+          "probabilities": [
+            0.8769068080862945,
+            0.03911141881907627,
+            0.08398177309462912
+          ]
+        },
+        "description_first": {
+          "grade": 2,
+          "score": 1.3408757204992212,
+          "probabilities": [
+            0.3311944879980225,
+            0.33277040775335553,
+            0.33603510424862193
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-037",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": -0.0015469734606701323
+        },
+        "tfidf": {
+          "grade": 1,
+          "score": 1.1873272818867666,
+          "probabilities": [
+            0.31882847254345004,
+            0.42809365024144175,
+            0.25307787721510827
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.6568287170431861,
+          "probabilities": [
+            0.5959646426866185,
+            0.2776386774484789,
+            0.1263966798649024
+          ]
+        },
+        "description_first": {
+          "grade": 1,
+          "score": 1.3112002057880348,
+          "probabilities": [
+            0.33306231104478035,
+            0.34480643053881205,
+            0.32213125841640755
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-038",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.3302459130897495
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.46999723846992136,
+          "probabilities": [
+            0.7283194822733976,
+            0.17252215735494283,
+            0.0991583603716595
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.24999935826788236,
+          "probabilities": [
+            0.8742866585481788,
+            0.06357033304379081,
+            0.06214300840803052
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.2625821172627856,
+          "probabilities": [
+            0.3610845297082686,
+            0.32708214680620434,
+            0.31183332348552706
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": -1,
+          "score": null,
+          "status": "invalid_response"
+        }
+      }
+    },
+    {
+      "review_id": "F1-039",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.08154059797210138
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 1.1751628638450544,
+          "probabilities": [
+            0.40608366133840007,
+            0.30329307606987266,
+            0.2906232625917272
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.9587348863893337,
+          "probabilities": [
+            0.6214605301615659,
+            0.08844176156298425,
+            0.29009770827544984
+          ]
+        },
+        "description_first": {
+          "grade": 1,
+          "score": 1.33790714637641,
+          "probabilities": [
+            0.32686588669973454,
+            0.3407475967621933,
+            0.3323865165380722
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-040",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.03484538708835431
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.3297115098394021,
+          "probabilities": [
+            0.7792258022724214,
+            0.16630554167166697,
+            0.05446865605591171
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.01759868352426524,
+          "probabilities": [
+            0.9885578218527397,
+            0.008363925458757956,
+            0.0030782526885024283
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.2976838882793522,
+          "probabilities": [
+            0.34298831006541697,
+            0.3366755907621983,
+            0.32033609917238465
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-041",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.15445868915530234
+        },
+        "tfidf": {
+          "grade": 1,
+          "score": 1.4918250539398565,
+          "probabilities": [
+            0.17031969492421312,
+            0.4986079306437521,
+            0.3310723744320348
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.6705040133837967,
+          "probabilities": [
+            0.4872454089464734,
+            0.4338798798883916,
+            0.07887471116513503
+          ]
+        },
+        "description_first": {
+          "grade": 1,
+          "score": 1.3057101576649202,
+          "probabilities": [
+            0.32697064527184116,
+            0.35668895325977823,
+            0.31634040146838066
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-042",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.07370905822174874
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.5511897891049747,
+          "probabilities": [
+            0.7538054973146792,
+            0.09369685947549401,
+            0.1524976432098269
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.5545370865482129,
+          "probabilities": [
+            0.7878753190248017,
+            0.04091847818869098,
+            0.1712062027865073
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3195052653671642,
+          "probabilities": [
+            0.3416855013820477,
+            0.3277191152433462,
+            0.33059538337460603
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-043",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.28103170082627976
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 0.8654487785794638,
+          "probabilities": [
+            0.4718758738771712,
+            0.35946179989451116,
+            0.16866232622831756
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 2,
+          "score": 1.7597941279379712,
+          "probabilities": [
+            0.18479680107936125,
+            0.3429077344119723,
+            0.47229546450866633
+          ]
+        },
+        "description_first": {
+          "grade": 1,
+          "score": 1.3227673208215731,
+          "probabilities": [
+            0.32970434860259773,
+            0.34405981668531666,
+            0.3262358347120855
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-044",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.2525246056584363
+        },
+        "tfidf": {
+          "grade": 2,
+          "score": 1.907819199173677,
+          "probabilities": [
+            0.2504129679844997,
+            0.17047094843641192,
+            0.5791160835790884
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 2,
+          "score": 2.0210166359045854,
+          "probabilities": [
+            0.16198281419168298,
+            0.24651746076018277,
+            0.5914997250481342
+          ]
+        },
+        "description_first": {
+          "grade": 1,
+          "score": 1.325694197070392,
+          "probabilities": [
+            0.3314846930796798,
+            0.3399258618452844,
+            0.3285894450750358
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-045",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.08004755243773559
+        },
+        "tfidf": {
+          "grade": 2,
+          "score": 1.542712702646022,
+          "probabilities": [
+            0.2519291992629518,
+            0.3507498497825614,
+            0.39732095095448683
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.9566433499413072,
+          "probabilities": [
+            0.5060394728375701,
+            0.26261911577299124,
+            0.23134141138943864
+          ]
+        },
+        "description_first": {
+          "grade": 1,
+          "score": 1.3085920897274292,
+          "probabilities": [
+            0.33051922375016524,
+            0.3499251195110374,
+            0.3195556567387973
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-046",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.06077418406334302
+        },
+        "tfidf": {
+          "grade": 2,
+          "score": 1.6941456537689379,
+          "probabilities": [
+            0.29978656653047697,
+            0.20324732331981576,
+            0.4969661101497074
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 1.2868469606577768,
+          "probabilities": [
+            0.3861105525476048,
+            0.2774106908497043,
+            0.33647875660269083
+          ]
+        },
+        "description_first": {
+          "grade": 2,
+          "score": 1.3380734338233955,
+          "probabilities": [
+            0.33143113423633214,
+            0.33381658173380396,
+            0.33475228402986384
+          ]
+        },
+        "qwen_labels": {
+          "grade": 2,
+          "score": 0.8,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 2,
+          "score": 0.8,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-047",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.15398459323779357
+        },
+        "tfidf": {
+          "grade": 1,
+          "score": 1.4715615880538415,
+          "probabilities": [
+            0.22949392839505448,
+            0.41997831338049735,
+            0.3505277582244481
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 1.3520299460064171,
+          "probabilities": [
+            0.4904391619673745,
+            0.0883262840457296,
+            0.42123455398689585
+          ]
+        },
+        "description_first": {
+          "grade": 1,
+          "score": 1.3348299212994705,
+          "probabilities": [
+            0.3229020018631102,
+            0.3482320365555993,
+            0.32886596158129044
+          ]
+        },
+        "qwen_labels": {
+          "grade": 2,
+          "score": 1,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 2,
+          "score": 1,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-048",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.16326101629303336
+        },
+        "tfidf": {
+          "grade": 2,
+          "score": 1.8675235000373196,
+          "probabilities": [
+            0.2134287206271887,
+            0.24609516904055712,
+            0.5404761103322542
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 2,
+          "score": 2.1060751597918284,
+          "probabilities": [
+            0.10045463398023133,
+            0.29628046913373884,
+            0.6032648968860298
+          ]
+        },
+        "description_first": {
+          "grade": 2,
+          "score": 1.361261990270711,
+          "probabilities": [
+            0.3257126750002065,
+            0.33079999236433466,
+            0.34348733263545883
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    },
+    {
+      "review_id": "F1-049",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.15232627577860872
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 1.2718493989219257,
+          "probabilities": [
+            0.4068825360457086,
+            0.25375149647047446,
+            0.33936596748381703
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.5548950898320897,
+          "probabilities": [
+            0.6860310116641108,
+            0.19350593758778892,
+            0.12046305074810026
+          ]
+        },
+        "description_first": {
+          "grade": 1,
+          "score": 1.3237683468523238,
+          "probabilities": [
+            0.33489558538694886,
+            0.335772448493415,
+            0.3293319661196363
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": -1,
+          "score": null,
+          "status": "invalid_response"
+        }
+      }
+    },
+    {
+      "review_id": "F1-050",
+      "methods": {
+        "keywords": {
+          "grade": 0,
+          "score": 0
+        },
+        "direct_similarity": {
+          "grade": null,
+          "score": 0.08328220630191108
+        },
+        "tfidf": {
+          "grade": 0,
+          "score": 1.0757974768217653,
+          "probabilities": [
+            0.530488966564217,
+            0.16636781174279194,
+            0.3031432216929911
+          ]
+        },
+        "minilm_classifier": {
+          "grade": 0,
+          "score": 0.29107948260642247,
+          "probabilities": [
+            0.883393852044731,
+            0.029369480629692336,
+            0.08723666732557671
+          ]
+        },
+        "description_first": {
+          "grade": 0,
+          "score": 1.3168353789293545,
+          "probabilities": [
+            0.34085406261269113,
+            0.330301216616286,
+            0.32884472077102284
+          ]
+        },
+        "qwen_labels": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        },
+        "qwen_evidence_checked": {
+          "grade": 0,
+          "score": 0,
+          "status": "valid"
+        }
+      }
+    }
+  ]
+}
