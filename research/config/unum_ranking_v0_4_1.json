@@ -1,0 +1,30 @@
+{
+  "version": "unum-ranking-development-0.4.1",
+  "status": "exploratory_development_not_deployed",
+  "scope_version": "unum-use-cases-0.4",
+  "model_policy": "Reuse frozen description-first TF-IDF logistic regression; do not refit on 15 calibration judgments. Learned output is an old-scope tie-break signal, not calibrated Unum-fit probability.",
+  "input_policy": "Only sourced company description and its source URL enter capability checks. Legacy ML receives that description plus supplied industry; never financing headlines, reviewer labels, notes or proposed use-case questions.",
+  "ranking_order": [
+    "Direct workflow evidence",
+    "Potential transfer",
+    "Adjacent market",
+    "No supported match",
+    "Insufficient evidence"
+  ],
+  "patterns": {
+    "insurance": "\\b(?:insurance|insurers?|underwriters?|insurtech)\\b",
+    "benefits": "\\b(?:employee benefits|health benefits|benefits (?:brokerage|administration|navigation|enrollment)|employer health reimbursement|leave management|disability management)\\b",
+    "ai": "\\b(?:AI|artificial intelligence|machine learning|agentic|automates?|automated|automation)\\b",
+    "workflow": "\\b(?:claims?|underwriting|policy|policies|brokers?|brokerages?|documents?|enrollment|reimbursement|fraud|servicing|billing|compliance|renewals?|endorsement|complaint|quotation|quotes?)\\b",
+    "life_health": "\\b(?:life|health|employee benefits|group insurance|disability)\\b",
+    "pc": "\\b(?:property|casualty|commercial insurance|specialty|motor|auto|renters|flood|industrial risk)\\b",
+    "provider": "\\b(?:healthcare providers?|patient|clinicians?|medical coverage policy|prior authorization|payer documentation|clinical|hospital)\\b",
+    "construction": "\\bconstruction\\b",
+    "general_ops": "\\b(?:contracts?|legal teams?|external workers?|contractor|onboarding|timesheets?|workflow|process automation)\\b",
+    "technology": "\\b(?:AI|software|platform|tools?|automates?|automated|automation|agents?)\\b"
+  },
+  "interpretation": "Pattern matches are analyst-authored screening rules, not verified product suitability. Evidence snippets quote supplied descriptions, which may themselves be paraphrases. No company-name exceptions.",
+  "funding_policy": "Keep financing eligibility separate and unverified unless independently assessed. Form D amounts do not establish stage, round size or open raise.",
+  "review_policy": "Manual High/Medium/Low/Unknown and verbatim notes are a separate review board. No silent reinterpretation of a strategic label into public-only ground truth.",
+  "future_evaluation": "Use a new independently sampled company set after freezing rules and method. Preserve previous test, report model-only results separately from any human-assisted worklist."
+}
