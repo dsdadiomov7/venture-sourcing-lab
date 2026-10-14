@@ -1,0 +1,81 @@
+{
+  "version": "unum-fresh-test-2026-10-13-v1",
+  "status": "frozen_before_selection",
+  "method_version": "unum-ranking-development-0.4.1",
+  "reviewers": 1,
+  "target_n": 50,
+  "strata": {
+    "SEC-containing": 25,
+    "news-only": 25
+  },
+  "selection_seed": 20261013,
+  "selection": "Lowest SHA256(seed|stable_company_id) per source stratum after prior-identity exclusions. No capability, model-score, funding-stage or relevance selection.",
+  "sampling_frame": "Archived October 9 collector snapshot; reconciled_candidates in final_review_2026-10-09/selection.json. This is an independent company holdout, not a prospective temporal sample or a live refresh.",
+  "sampling_window": [
+    "2026-07-12",
+    "2026-10-09"
+  ],
+  "excluded": "All original 100 development companies and completed 50-company test, including Unknowns; current 15 are a subset of development. Match normalized names, known aliases, URLs, SEC CIKs and official domains once enriched.",
+  "replacement_policy": "Only verified prior-review identity overlap or duplicate selected entity can trigger replacement. Document evidence and take next hash-ordered candidate in the same stratum. Keep missing descriptions, ambiguous entities and apparently irrelevant companies; no relevance-based replacements.",
+  "enrichment": "Official company website or public LinkedIn. Maximum 60-word analyst paraphrase or <=25-word verbatim excerpt per company. Record exact URL, access date, identity evidence and uncertainty. Search up to two distinct queries per missing identity; preserve Unknown when unresolved. No inferred company facts.",
+  "freeze_text": "Freeze enriched packet and hashes before human labeling or model scoring. No predictions, suggested use cases or inferred labels in workbook.",
+  "primary_ground_truth": "Public capability fit: High/Medium/Low/Unknown judged from supplied descriptions and links under Unum scope. Existing vendors, confidential business demand and prior diligence go in separate optional Unum priority and notes. Record additional sources consulted. Do not infer public labels from strategic labels.",
+  "public_fit_rubric": {
+    "High": "Clear supported capability for a concrete Unum-relevant insurance automation, related InsurTech or employee-benefits AI use case.",
+    "Medium": "Plausible application, but transfer to Unum activities or direct evidence is incomplete.",
+    "Low": "Enough information indicates no meaningful target use case, including unrelated provider/clinical or P&C-only activity without supported transfer.",
+    "Unknown": "Insufficient evidence to judge; missing description is not automatically Low."
+  },
+  "methods": [
+    "unum_v041",
+    "legacy_description_first",
+    "keywords_common_input"
+  ],
+  "model_inputs": "Same sourced description plus collected industry for legacy ML and keyword comparator. New tier checks description only. All abstain without a usable sourced description; no financing headlines or human information.",
+  "new_class_mapping": {
+    "Direct workflow evidence": "High",
+    "Potential transfer": "Medium",
+    "Adjacent market": "Low",
+    "No supported match": "Low",
+    "Insufficient evidence": "abstain"
+  },
+  "rank_score": "unum_v041=(4-tier_index)*4+legacy_expected_gain; lower tier_index is better. Legacy expected gain=P(Medium)+3P(High). Missing legacy score=-1; missing keyword score=-1000000. All unknown ties averaged.",
+  "primary_metric": "Paired Precision@10 difference: unum_v041 minus legacy_description_first, known public-fit labels only.",
+  "secondary_metrics": [
+    "binary precision recall F1 (Medium/High positive)",
+    "three-class macro F1 and accuracy; abstentions count as errors",
+    "Precision@20",
+    "Recall@10 and @20",
+    "NDCG@10 and @20 using gains 0/1/3",
+    "source-stratum classification",
+    "prediction/evidence coverage",
+    "full-pool Precision@K bounds with Unknowns assigned Low versus High"
+  ],
+  "unknown_policy": "Human Unknown excluded from known-label classification/ranking; never silently negative. Report counts, full-pool bounds and prediction coverage. If fewer than K known, metric unavailable. Abstentions on known labels count as misses; show fourth confusion column.",
+  "bootstrap": {
+    "iterations": 2000,
+    "seed": 20261013,
+    "unit": "company",
+    "paired": true,
+    "stratified_by": "SEC-containing versus news-only",
+    "interval": "95% percentile for primary P@10 difference; descriptive uncertainty, not marketplace recall"
+  },
+  "adoption_rule": "Report all tradeoffs. No deployment or broad superiority claim from one small sample. A positive point difference alone is not proof; report uncertainty, evidence coverage, class counts and source mix. Do not tune on these labels.",
+  "history": "Rules developed after the first test and assisted 15-company calibration. This second company holdout has new scope, refreshed evidence and public-fit labels. Do not compare its absolute metrics to earlier tests as a controlled improvement.",
+  "network_or_local_model_requirement": "No Ollama or embeddings run needed for this three-method comparison; reuse existing frozen TF-IDF model.",
+  "frozen_files_sha256": {
+    "config/unum_ranking_v0_4_1.json": "46b06e91c4acf80aaf9f4c08a949995f1c8bb03f063aea0d10d64091f8339fb1",
+    "config/life_health_thesis.json": "441ceb722d98b7ae55709df6cea2dc589a90beab889ccd8b4ff1bf83c16f9c9c",
+    "src/venture_sourcing/unum_ranking.py": "ab28b8598da53fc3e0e695e72b5a29acb9d2241faffb8ba58ca108f4c034b688",
+    "src/venture_sourcing/baseline.py": "84530dafd03ba4c5c7637cd1b6c2e0257236feda51ca51c278c3626440cdbe70",
+    "scripts/evaluate_unum_fresh.py": "fefd09d6d2435558c9756091e2d25737951a9c254a4b28dcc2ccbdaa0ff3bb70",
+    "scripts/select_unum_fresh.py": "4d5ab1e446639edc71bce27b4f3ff558974654da37d27ad14a996f79ad806bda",
+    "scripts/compare_development.py": "1b459667ad47c8b89d9116d9c089f362c9a5e65735e2b158741c7d59f7ea1863",
+    "scripts/evaluate_r2_holdout.py": "552bfef948e7497c2f6cb9a894c0f7ca8ed9d2283edb63de1a7d2941dbe4119c",
+    "scripts/evaluate_r1_calibration.py": "73e59d671100437e21e1cf1e5a7ee34e372bf0924dde9ec23dbc611945c4443d",
+    "outputs/description_first_2026-10-09/revision-model.json": "2b49148e01cd2f702948b31d231f8f02b1268fdefc68ab817b5de9a321494586",
+    "outputs/final_test_boundary_2026-10-06/registry.json": "1d55e252337016ec49664e731e95a238c0ebd6326da52116b7884e9272217109",
+    "outputs/final_review_2026-10-09/review-packet.json": "44cc9ce9c89737bf11e5c0cdff8a99e05c3a6ee4e70a706ed41cc463cd30be5e",
+    "outputs/final_review_2026-10-09/selection.json": "44bfe9453f7f340e507bfce1f1eb3870d2b807ed01b04c1f426b0538bc469a10"
+  }
+}
