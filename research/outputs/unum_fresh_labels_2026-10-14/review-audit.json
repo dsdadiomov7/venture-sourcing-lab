@@ -1,0 +1,127 @@
+{
+  "returned_workbook_sha256": "7957347f9b302d137dcf6677b708580c708ebcc0e96b400eb4b67e1a6e7f767d",
+  "original_workbook_sha256": "3269485365b577192eb67142bcef14d918a0dfc7973b7c64d3701bfdf324b882",
+  "packet_sha256": "8aa96d4947f43606fbe7bdbf0b264d662194dbf92790dea080dcd7b124b3f68d",
+  "record_count": 50,
+  "unique_ids": 50,
+  "blank_required_ratings": 0,
+  "public_fit_counts": {
+    "Medium": 10,
+    "Low": 39,
+    "Unknown": 1
+  },
+  "priority_count": 50,
+  "notes_count": 49,
+  "priority_same_as_public_count": 50,
+  "source_text_or_identity_changes": [],
+  "equivalent_longtext_formula_rewrites": [
+    {
+      "sheet": "Evidence",
+      "cell": "J7",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWNaZXdPNlUtZEhyTUxaTTNCdl9OSFdhUGJvLWFrVWF6RVV2Vkd0MnJHZU9VNEVxNHRwOFFiM3otejJ4YnJhRVlHU0lKS2VKdllFLWJBRDZ5S2JhVVdFS2F3MnJIenJMa1lsQjltVzlsTUFvSGxWS2ZfVk0tTmNNNlEzd3lOOEQwSGtubHpuTkJVTGRXLU1mY1haX2w5aXJB\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWNaZXdPNlUtZEhyTUxaTTNCdl9OSFdhUGJvLWFrVWF6RVV2Vkd0MnJHZU9VNEVxNHRwOFFiM3otejJ4YnJhRVlHU0lKS2VKdllFLWJBRDZ5S2JhVVdFS2F3MnJIenJMa1lsQjltVzlsTUFvSGxWS2ZfVk0tTmNNNlEzd3lOOEQwSGtubHpuTkJVTGRXLU1mY1haX2w5aX\",\"JB\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J8",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN2kwT3dfVHgtYnJXQW5nV1lQTkxWbTAyZUt3T0tEWTNva1NycmVzQnpid0h1U1FMYUVUS19CUk9vVi1lV1hjUjZXaWh2VXM4TXItUkJKMHF5UExyRTY0Ti1rTmh4R2VvdmJBLVBtVXcwaEtlMUF4T0k2X0hkSFJKdFVtMUh0RkNzZm54cE5YTklOUEw5dnVaSXVtVzBYdDBwNlVHUTNkRVNNU0QwQmtoNWFMdmplbFE0dUNOR2pFZlo\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN2kwT3dfVHgtYnJXQW5nV1lQTkxWbTAyZUt3T0tEWTNva1NycmVzQnpid0h1U1FMYUVUS19CUk9vVi1lV1hjUjZXaWh2VXM4TXItUkJKMHF5UExyRTY0Ti1rTmh4R2VvdmJBLVBtVXcwaEtlMUF4T0k2X0hkSFJKdFVtMUh0RkNzZm54cE5YTklOUEw5dnVaSXVtVzBYdD\",\"BwNlVHUTNkRVNNU0QwQmtoNWFMdmplbFE0dUNOR2pFZlo\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J9",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSWlQUWZxdHZVenM3aHdxM0pybVllNGw1NmtGaXc5QVFhZFMyYzQtZG82alV3YzVQcGowbjBRdkY2blZNTXd0R3RON3lwTUhTQ2pWTXJCeEFPU2tBdVVUWmstcDVKby0xbmdvako2aU94SkR4aWgwbWFpZDZ3eGNWdGcyckNaS3dOMDdmb3BSZHpFSW5vS09Yc3lzNGtPeWFZek1IMkg4a1hDVV9hck1USm1SVUxJQ2dRMXNwa2Y0VHJyYVBGdjlmc3VqUHMySG00dWM0dHhGaTI0ZHBKeGZkUWlvVXN3cW5CbUk3RjFXUHRyYms\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSWlQUWZxdHZVenM3aHdxM0pybVllNGw1NmtGaXc5QVFhZFMyYzQtZG82alV3YzVQcGowbjBRdkY2blZNTXd0R3RON3lwTUhTQ2pWTXJCeEFPU2tBdVVUWmstcDVKby0xbmdvako2aU94SkR4aWgwbWFpZDZ3eGNWdGcyckNaS3dOMDdmb3BSZHpFSW5vS09Yc3lzNGtPeW\",\"FZek1IMkg4a1hDVV9hck1USm1SVUxJQ2dRMXNwa2Y0VHJyYVBGdjlmc3VqUHMySG00dWM0dHhGaTI0ZHBKeGZkUWlvVXN3cW5CbUk3RjFXUHRyYms\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J11",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxPa3g0d1pBWFFZemdPTmtScFpqUEFTVXB0blRLeTdnaVdmSTdzMkdOUG1IazRWQ3N3b0hJOUN5UllJX0hoZHNNSHAxT0pQM1BjSFNNZnhFZmtYekRwMFZCYzJlQnR3Q19EVnRNcWkyVnJ1QlNwSUdVb3A5SUxZdjhMOVI3czByRE5aWlplZDNtTW1jMTI0d1JUQ2FkaUxWT0pldjg4VU5oVHBseVVtak5fX0VEekxzSjZTWmJ0U1NLXzVnYWFoc2lmODE1RGtJYlB1TlA3cmZYMmo0cG9xRGg2alc2M1ByVGFYMDZWaE5OSTdwOEk\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxPa3g0d1pBWFFZemdPTmtScFpqUEFTVXB0blRLeTdnaVdmSTdzMkdOUG1IazRWQ3N3b0hJOUN5UllJX0hoZHNNSHAxT0pQM1BjSFNNZnhFZmtYekRwMFZCYzJlQnR3Q19EVnRNcWkyVnJ1QlNwSUdVb3A5SUxZdjhMOVI3czByRE5aWlplZDNtTW1jMTI0d1JUQ2FkaUxWT0\",\"pldjg4VU5oVHBseVVtak5fX0VEekxzSjZTWmJ0U1NLXzVnYWFoc2lmODE1RGtJYlB1TlA3cmZYMmo0cG9xRGg2alc2M1ByVGFYMDZWaE5OSTdwOEk\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J15",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTi13endLa2JvY3JQUk9iSEhlS3FNbTdkNi1HYzFJZUhvSTRxbWk2OFpPdUN0RlFTOGdYaDA4d3loTTJZUWRHekhKWjVjci1HR2dfUkVfcTUzaTI0YmY3NGhScjJLeTlHdEk1SUlBX1kxT3ptazBHaHN3QWNKWDJSSDdWMHBXS0pMWGpvdUZOdmc3WDhBaGh1VmQ2ejNwOE5aNkNHbVp0cm4yWVJXZWJqRWR4Rl83Wjk2SU50SWM5UFdYdW10ODlPaDZ6S3VBeEJYUjN3VWRXWmQyaVEyUXF6NHJBX3pNcEVaQlBpWDBNbng5eVB3QzhB\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTi13endLa2JvY3JQUk9iSEhlS3FNbTdkNi1HYzFJZUhvSTRxbWk2OFpPdUN0RlFTOGdYaDA4d3loTTJZUWRHekhKWjVjci1HR2dfUkVfcTUzaTI0YmY3NGhScjJLeTlHdEk1SUlBX1kxT3ptazBHaHN3QWNKWDJSSDdWMHBXS0pMWGpvdUZOdmc3WDhBaGh1VmQ2ejNwOE\",\"5aNkNHbVp0cm4yWVJXZWJqRWR4Rl83Wjk2SU50SWM5UFdYdW10ODlPaDZ6S3VBeEJYUjN3VWRXWmQyaVEyUXF6NHJBX3pNcEVaQlBpWDBNbng5eVB3QzhB\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J25",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSHFlSE1EUTB6N0RRUlRfcUVLT0p6Nm1yeDFjVEJyaHVEbWhzRzV1bTFEUVAzb3pVN0RuMkQ2dk9WejhsQ3RCd2dENWRzWnJDT1RNelFQZ1FzRnZSX3p5b1dfVEw5Z1NNRWVuVGRoQ3JiZXJpVjlTTXlDaXN2NkMxV1RzbVRla1JlR0dfb0RsV0MyblM1em5QZ1Y0V21xZGhYU2YtNDJqTzdHZFVFZGtxR3NZdDc2ajIzR2h3U2NuOUg5Sm9BNmJFY2RhaXNQWGZlTGJmTjAtTWw4SVZfZ09wQTZ2dE5FakdzRU55OUhBVkNTMWFoTVQ5SkZaUjI\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSHFlSE1EUTB6N0RRUlRfcUVLT0p6Nm1yeDFjVEJyaHVEbWhzRzV1bTFEUVAzb3pVN0RuMkQ2dk9WejhsQ3RCd2dENWRzWnJDT1RNelFQZ1FzRnZSX3p5b1dfVEw5Z1NNRWVuVGRoQ3JiZXJpVjlTTXlDaXN2NkMxV1RzbVRla1JlR0dfb0RsV0MyblM1em5QZ1Y0V21xZG\",\"hYU2YtNDJqTzdHZFVFZGtxR3NZdDc2ajIzR2h3U2NuOUg5Sm9BNmJFY2RhaXNQWGZlTGJmTjAtTWw4SVZfZ09wQTZ2dE5FakdzRU55OUhBVkNTMWFoTVQ5SkZaUjI\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J26",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOdm56VEV6MmZhczNSanZyenZwbWhNVlhySWFkdDllQmlrNFhmdmprS0NaRkI0UWlOeEVKYWJQSmxibVRkbXNLNlY0dnI1SEZ2R0VJOGtMaWJNZFhfN2tmZzcyRGhTdzRITndwQWQwc3d1UThvcEFKVEJveWFzWXNhNENIWmZPc3Fpa29wT1hIejhqdEdISVhsREZkeDNBa3B4Y1HSAacBQVVfeXFMT1ZPdnpBU3paQUVSVjlONURqUm9WUzhxYklubnpZVkdXcW9pcXNpSmtTblMtbktJRUlta3ZCVWcxdzVlSHZhR3psbW1jZV9sRlFKUkNDNzZ3T1pBZFltelFuLWJJbGYzMzR6YVpyS0ljY05vVTVqdlpGVFBUeVFMdXY5Z1V0dC1jRlBKTHZLOWZ4c2JJdEV0bXZwelV2bE5RV1pmeXl4ckE\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOdm56VEV6MmZhczNSanZyenZwbWhNVlhySWFkdDllQmlrNFhmdmprS0NaRkI0UWlOeEVKYWJQSmxibVRkbXNLNlY0dnI1SEZ2R0VJOGtMaWJNZFhfN2tmZzcyRGhTdzRITndwQWQwc3d1UThvcEFKVEJveWFzWXNhNENIWmZPc3Fpa29wT1hIejhqdEdISVhsREZkeDNBa3\",\"B4Y1HSAacBQVVfeXFMT1ZPdnpBU3paQUVSVjlONURqUm9WUzhxYklubnpZVkdXcW9pcXNpSmtTblMtbktJRUlta3ZCVWcxdzVlSHZhR3psbW1jZV9sRlFKUkNDNzZ3T1pBZFltelFuLWJJbGYzMzR6YVpyS0ljY05vVTVqdlpGVFBUeVFMdXY5Z1V0dC1jRlBKTHZLOWZ4c2JJdEV0bXZwelV2bE5RV1pmeXl4ckE\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J39",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjdXVnlINTh2SGQxS2Q4UGFQbEVreGQyck55WTRKTnB6cjFEeC04SXo3Tmo4RFE0bDlHcE94RmRTSUF1TlZJZm9mTVc1dFpMeVRTQVJYU0xaSjQ0UFRwaHFoVS1HVmtJSFlLbzdqd0dLRm5jYWV5NXd3eGJVZzVZVXFReEV2WTJWRk9IRW5GdlhQTzdhUmZsMHItN2daamd0ZVBRSDNkUHNITGRQblFUTjlNdG4\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjdXVnlINTh2SGQxS2Q4UGFQbEVreGQyck55WTRKTnB6cjFEeC04SXo3Tmo4RFE0bDlHcE94RmRTSUF1TlZJZm9mTVc1dFpMeVRTQVJYU0xaSjQ0UFRwaHFoVS1HVmtJSFlLbzdqd0dLRm5jYWV5NXd3eGJVZzVZVXFReEV2WTJWRk9IRW5GdlhQTzdhUmZsMHItN2daam\",\"d0ZVBRSDNkUHNITGRQblFUTjlNdG4\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J42",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQOTBtNkR3aUFCaVEzMDVoaTRfX3Iwc21GLU5BV3FjQjUtR0d3UEZ1aS1PdkFtQnFjQlZtQ2tlLThIdHY5ZnlDcEU0WkU3Unk4V0U1WmFnMjRCTGd3b3UyTGQ4eFJZaFFkTTUzUnpsWDdQYlpnRjdvMmZNLXFpdjBnck43WVdyY2RPM1pKVmwxZGhzWHptNTI2enRpSDgwS0JyNmwycXc4d2RiRTRkWU5z\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQOTBtNkR3aUFCaVEzMDVoaTRfX3Iwc21GLU5BV3FjQjUtR0d3UEZ1aS1PdkFtQnFjQlZtQ2tlLThIdHY5ZnlDcEU0WkU3Unk4V0U1WmFnMjRCTGd3b3UyTGQ4eFJZaFFkTTUzUnpsWDdQYlpnRjdvMmZNLXFpdjBnck43WVdyY2RPM1pKVmwxZGhzWHptNTI2enRpSDgwS0\",\"JyNmwycXc4d2RiRTRkWU5z\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J44",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWp5clFkRDZiME0xSVVlYUpYMDR5dEF5aVpub0dabjQtcGQ0cXVrZ3RXWGJSVFlud2x4SEhDNDlwQ3F3dVJfSFFfMzNhNC1UTndqbzRtOWJrUkhEeHl2N3ZmdllOSlJ6R2ZYUXpTbkFTNl9sRnQzUzdXUDNzNjhiRFhJMEN5UUxvN3ZGWnVEaWFtRWJzS09NbUdkQndzOGk5dmwwVExPQWJuRV9oSWhMQTNDZw\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWp5clFkRDZiME0xSVVlYUpYMDR5dEF5aVpub0dabjQtcGQ0cXVrZ3RXWGJSVFlud2x4SEhDNDlwQ3F3dVJfSFFfMzNhNC1UTndqbzRtOWJrUkhEeHl2N3ZmdllOSlJ6R2ZYUXpTbkFTNl9sRnQzUzdXUDNzNjhiRFhJMEN5UUxvN3ZGWnVEaWFtRWJzS09NbUdkQndzOG\",\"k5dmwwVExPQWJuRV9oSWhMQTNDZw\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J46",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVFZSTHlSWHdiZWcxNHNISklQMmIybDE0U3NZd0IxU3VfWWNZanhKUTQ4V29iNUFVbG1SaXYtUFBTU2piMEhGQU53VFpRc05XMkFzUFB0UHNiZ05KY080UzkySnl5dmtQVU16NHJOTkhZN0JPbks4eHd3ZjJZRnVPdEpfTEloMFlONVFCVmZBSXEwSjdBUlhpYzl3VEdfelRpVEVrYld2dmtGdTdxQVhLM0puMkNBWDJkS0cwZ2pDNmZnemhCTGtwSmlXWmRac2FXYjB0MWZEeTM3VjJCTElETlU0c0pxd3psN2VkbDUxeE5ZZGU4SkdZdWNjVENyZw\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVFZSTHlSWHdiZWcxNHNISklQMmIybDE0U3NZd0IxU3VfWWNZanhKUTQ4V29iNUFVbG1SaXYtUFBTU2piMEhGQU53VFpRc05XMkFzUFB0UHNiZ05KY080UzkySnl5dmtQVU16NHJOTkhZN0JPbks4eHd3ZjJZRnVPdEpfTEloMFlONVFCVmZBSXEwSjdBUlhpYzl3VEdfel\",\"RpVEVrYld2dmtGdTdxQVhLM0puMkNBWDJkS0cwZ2pDNmZnemhCTGtwSmlXWmRac2FXYjB0MWZEeTM3VjJCTElETlU0c0pxd3psN2VkbDUxeE5ZZGU4SkdZdWNjVENyZw\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J52",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPLVdIbWNyVXVmMTlFWXpZSmMxM3ZmUlZQY1l3V0NFdFJXdmNjWGx6LXlmclAxXzJUdmRjMEx1WXRxVktyd3pOVVFnRnRCM20zWTJRczVlYllJR29vR2JVa1VVdDVfVEYxcU5nNDBMcTlrZTRHdG9VTU9DVU5RTS1jNGlSaGdwaVozUmNWNjB5SUR3S0xNUDNCNHp2ZkJITE5vUlgyaWdCVVY2MkdsazBDdHYtTlYtVVg2dXVqRG9kYw\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPLVdIbWNyVXVmMTlFWXpZSmMxM3ZmUlZQY1l3V0NFdFJXdmNjWGx6LXlmclAxXzJUdmRjMEx1WXRxVktyd3pOVVFnRnRCM20zWTJRczVlYllJR29vR2JVa1VVdDVfVEYxcU5nNDBMcTlrZTRHdG9VTU9DVU5RTS1jNGlSaGdwaVozUmNWNjB5SUR3S0xNUDNCNHp2ZkJITE\",\"5vUlgyaWdCVVY2MkdsazBDdHYtTlYtVVg2dXVqRG9kYw\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J53",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaG9EVkhTblVZRGlGR2NEZkRHRThxSm5Ecng4UVFjZDBzY29qbk9qckV5Z1o3UngwQjkxOUlCLVZVWXM4bE5LLXVZN2lOQ0ppQUFVQ0l3YU1uOTJheW5tYkdwV2t0bG5faVJOZGRROS1aRVRyckNHNWRiZVlyWWx3c194M1ZTVDQ1clU4a012R3NIVFIwdDhibEYwblNmQ09rTmd0SVZCLUgyWVhuWWxBcWdVdDRTZUlpUFg1bGRIbVZHY1VFaXN5X3dxQ1cydFN5RDFabC1jLS1xT3FZNUhsNnJ1TQ\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaG9EVkhTblVZRGlGR2NEZkRHRThxSm5Ecng4UVFjZDBzY29qbk9qckV5Z1o3UngwQjkxOUlCLVZVWXM4bE5LLXVZN2lOQ0ppQUFVQ0l3YU1uOTJheW5tYkdwV2t0bG5faVJOZGRROS1aRVRyckNHNWRiZVlyWWx3c194M1ZTVDQ1clU4a012R3NIVFIwdDhibEYwblNmQ0\",\"9rTmd0SVZCLUgyWVhuWWxBcWdVdDRTZUlpUFg1bGRIbVZHY1VFaXN5X3dxQ1cydFN5RDFabC1jLS1xT3FZNUhsNnJ1TQ\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J54",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPWEo2Z3g4bWQ2TGFsVTE5cmJxRVpTd0lqR2U2TFZqbzMxZFNEb1daZHBsMUdaQkhveVFsdkhka1Exc2Fsb0R4b0FpSzExMkctbGlrRVNRVEdoRmljeURibmhHeTQ4b1hPTnppMlhWNWxpNGE4VURpNzhObVY1SkxCYWlmNlRsS1daZDVxQ1BiMzBJSFZLQnU0N0tmVUdWLVVjbGVCdA\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPWEo2Z3g4bWQ2TGFsVTE5cmJxRVpTd0lqR2U2TFZqbzMxZFNEb1daZHBsMUdaQkhveVFsdkhka1Exc2Fsb0R4b0FpSzExMkctbGlrRVNRVEdoRmljeURibmhHeTQ4b1hPTnppMlhWNWxpNGE4VURpNzhObVY1SkxCYWlmNlRsS1daZDVxQ1BiMzBJSFZLQnU0N0tmVUdWLV\",\"VjbGVCdA\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J57",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTzdMZ1U5WXZwNFBadXZFQ19nMG9QM28zREtRTVBlR04zeFJ3OWttQmlyNmpibmpzeVM0bFFsZWFZNExHRkJURk1fcXNSekcxaFE0cXplbDVGMnhHWmUwQTBySFA4YXoyaE11QjBMX05LUTBEU3JvVW1ncGs2TWtHVTB6eWw1OWV2cWdiU19YQVJBNDBGUGI1Z3lnV2JFVWlnN01PSEpiUjNkeTBxWTE3NllHdzk3OHk1LWg4WEVQN01YaF9hY05hRk92QjViMXRsUjJzTVcyV2ZjNEV5cnFXVG53\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTzdMZ1U5WXZwNFBadXZFQ19nMG9QM28zREtRTVBlR04zeFJ3OWttQmlyNmpibmpzeVM0bFFsZWFZNExHRkJURk1fcXNSekcxaFE0cXplbDVGMnhHWmUwQTBySFA4YXoyaE11QjBMX05LUTBEU3JvVW1ncGs2TWtHVTB6eWw1OWV2cWdiU19YQVJBNDBGUGI1Z3lnV2JFVW\",\"lnN01PSEpiUjNkeTBxWTE3NllHdzk3OHk1LWg4WEVQN01YaF9hY05hRk92QjViMXRsUjJzTVcyV2ZjNEV5cnFXVG53\"),\"Read original source\"),\"Read original source\")"
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "J58",
+      "before": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQTl83ZG5fdGpFdERIVFFyUGNaX2tocVhXVUdPYjV3dURBWlV4MlhrbE5YQ1lCWXpHVXdlNEVTaTBMUlFHNGFVY1Joc3FEdGdodk1MT2d5S0U3Vjc4OHNmTkZzTjQzLUxvaHBpbHNwTUpmUUFCR0dwaXdjUEx5d0gzTTVQdFdITUg2Zi1ib0VUN2pWMjFHX09QRUF3UE5oOGd6OGtQU0poSF8zQUFPWl9GYnNVTmFlTmc\",\"Read original source\"),\"Read original source\")",
+      "after": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQTl83ZG5fdGpFdERIVFFyUGNaX2tocVhXVUdPYjV3dURBWlV4MlhrbE5YQ1lCWXpHVXdlNEVTaTBMUlFHNGFVY1Joc3FEdGdodk1MT2d5S0U3Vjc4OHNmTkZzTjQzLUxvaHBpbHNwTUpmUUFCR0dwaXdjUEx5d0gzTTVQdFdITUg2Zi1ib0VUN2pWMjFHX09QRUF3UE5oOG\",\"d6OGtQU0poSF8zQUFPWl9GYnNVTmFlTmc\"),\"Read original source\"),\"Read original source\")"
+    }
+  ],
+  "comparison_scope": "Cell values and formulas; row IDs support whole-table sorting. Formatting/cached values not compared. LONGTEXT string fragments rejoined exactly and checked against original URL.",
+  "label_changes_by_importer": 0,
+  "real_company_scoring_performed_before_label_freeze": false,
+  "review_minutes": null,
+  "quality_observations": [
+    "No High labels: High-class recall and ability to find top-priority opportunities cannot be estimated.",
+    "Public fit and optional priority match on all 50 rows. Their agreement is not independent reviewer agreement.",
+    "U5-023 is Low with note no idea. Preserve Low; do not retrospectively change it to Unknown.",
+    "U5-029 is Low with note not differentiated. This may mix strategic preference with public capability fit.",
+    "U5-041 supplies a business description in reviewer notes without a source URL. Preserve the frozen missing description; do not add the human text to model inputs.",
+    "Several notes characterize entities with missing descriptions. Treat these as reviewer assertions, not verified business descriptions. Missing model evidence remains missing."
+  ]
+}
