@@ -1,0 +1,8 @@
+{
+  "report_html_structure": "passed",
+  "tables": 7,
+  "chart_visual_review": "passed: labels and axes legible, values agree with metrics",
+  "browser_visual_review": "Not performed; static HTML structure checked and scientific figure rendered and inspected.",
+  "report_sha256": "c119813c6525b4632d071a911748125b8c7d3912997c86c0f0ac1a099ec43233",
+  "figure_sha256": "079eb7ac49e2e43cea949218860931aa98a454c587f6148ffd8efe388900c828"
+}
