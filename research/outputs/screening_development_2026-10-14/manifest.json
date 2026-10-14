@@ -1,0 +1,24 @@
+{
+  "screening_version": "source-screening-0.1",
+  "inputs_sha256": {
+    "outputs/final_review_2026-10-09/selection.json": "44bfe9453f7f340e507bfce1f1eb3870d2b807ed01b04c1f426b0538bc469a10",
+    "outputs/final_test_boundary_2026-10-06/registry.json": "1d55e252337016ec49664e731e95a238c0ebd6326da52116b7884e9272217109",
+    "outputs/final_review_2026-10-09/review-packet.json": "44cc9ce9c89737bf11e5c0cdff8a99e05c3a6ee4e70a706ed41cc463cd30be5e",
+    "outputs/unum_fresh_review_2026-10-13/review-packet.json": "8aa96d4947f43606fbe7bdbf0b264d662194dbf92790dea080dcd7b124b3f68d",
+    "data/enrichment/screening_development_2026-10-14.json": "605b3180b289db89eb2aed10cb7fd273113216b09e400a73a59012f5791ff26f"
+  },
+  "code_sha256": {
+    "src/venture_sourcing/source_screening.py": "3ca3a258dcf85925afb04705b540d216cb099812c5d59931f6e01146c5bedc0c",
+    "scripts/prepare_screening_development.py": "5875c0b94ddb2dc95eeecb5f3737b0d69b734360281e331f653e4849714bb73b"
+  },
+  "outputs_sha256": {
+    "development-packet.json": "ffddecaf096d7dfeae2f060571f3ea8d0ff680bd72a6c3b87f7de7bcada3e138",
+    "labels-template.json": "6a4fc3f4c00c9920b41bf7de0988344715134682f1a1d01c53424b82ce7c980c",
+    "quality-audit.json": "1a5b0ef1d5911426a9ba9d9404a8a1afeefa317be98f8f6f5c5a1191237a6073",
+    "review.html": "0e478815c80cc6d518bc477ce29fd8ec3bd5183747a5267f1146048652f37bb5"
+  },
+  "as_of": "2026-10-14",
+  "live_site_modified": false,
+  "completed_test_labels_read": false,
+  "new_model_trained": false
+}
