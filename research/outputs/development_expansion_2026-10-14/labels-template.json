@@ -1,0 +1,175 @@
+{
+  "packet_sha256": "ef74d84b70edffca4ef3dc46ee153d7c430978e3a2c0a3f7a61ce545eb1915f5",
+  "purpose": "development_only",
+  "labels_frozen": false,
+  "records": [
+    {
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-003",
+      "company": "Heron",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-004",
+      "company": "Pace",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "D7-024",
+      "company": "Ando",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    }
+  ]
+}
