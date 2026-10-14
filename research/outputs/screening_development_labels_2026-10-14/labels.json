@@ -1,0 +1,121 @@
+{
+  "version": "unum-development-d6-labels-2026-10-14-v1",
+  "packet_version": "unum-development-d6-2026-10-14",
+  "packet_sha256": "ffddecaf096d7dfeae2f060571f3ea8d0ff680bd72a6c3b87f7de7bcada3e138",
+  "source": "User ratings in project conversation, 2026-10-14 12:26 America/Los_Angeles",
+  "reviewer_count": 1,
+  "labels_frozen": true,
+  "purpose": "development_only_not_holdout",
+  "public_fit_counts": {
+    "High": 1,
+    "Medium": 4,
+    "Low": 3
+  },
+  "normalization": "Meduim -> Medium; low -> Low. Notes retained verbatim; trailing HTML whitespace omitted. No relevance ratings changed.",
+  "label_semantics": "Submitted as public-fit ratings, but reasons include organizational interest, existing alternatives, uncertainty and proposed applications. Preserve these distinctions before choosing a supervised target.",
+  "training_status": "not_used_for_training",
+  "automatic_public_capability_training": "blocked_pending_label_semantics_review",
+  "policy": [
+    "Preserve submitted labels; flags are analyst cautions, not replacement labels.",
+    "Do not use human notes, preferences, ratings or proposed use cases as model input or company facts.",
+    "Do not duplicate these ratings into a strategic-priority field the reviewer did not separately fill.",
+    "Eight purposeful examples are development feedback, not an accuracy benchmark.",
+    "F1 and U5 completed tests remain unchanged."
+  ],
+  "records": [
+    {
+      "review_id": "D6-001",
+      "company": "Tundr",
+      "public_fit": "High",
+      "label_as_submitted": "High",
+      "notes_verbatim": "",
+      "interpretation_flags": [],
+      "optional_strategic_priority": null,
+      "source_supported_workflow_added": false
+    },
+    {
+      "review_id": "D6-002",
+      "company": "Mezisa Systems Inc.",
+      "public_fit": "Medium",
+      "label_as_submitted": "Meduim",
+      "notes_verbatim": "because need to explore use cases",
+      "interpretation_flags": [
+        "Applicability needs exploration; preserve Medium, do not infer a documented use case."
+      ],
+      "optional_strategic_priority": null,
+      "source_supported_workflow_added": false
+    },
+    {
+      "review_id": "D6-003",
+      "company": "Baselayer",
+      "public_fit": "Medium",
+      "label_as_submitted": "Meduim",
+      "notes_verbatim": "need to understand product more",
+      "interpretation_flags": [
+        "Product uncertainty; preserve Medium rather than silently relabel Unknown."
+      ],
+      "optional_strategic_priority": null,
+      "source_supported_workflow_added": false
+    },
+    {
+      "review_id": "D6-004",
+      "company": "Palma.ai",
+      "public_fit": "Low",
+      "label_as_submitted": "Low",
+      "notes_verbatim": "not alot of interest around AI goverance",
+      "interpretation_flags": [
+        "Stated organizational interest, not evidence of absent capability."
+      ],
+      "optional_strategic_priority": null,
+      "source_supported_workflow_added": false
+    },
+    {
+      "review_id": "D6-005",
+      "company": "RiskScout",
+      "public_fit": "Low",
+      "label_as_submitted": "low",
+      "notes_verbatim": "same as above",
+      "interpretation_flags": [
+        "Ambiguous reference to prior interest rationale. RiskScout source describes banking compliance and fraud automation; do not recategorize it as AI governance or infer a new rationale."
+      ],
+      "optional_strategic_priority": null,
+      "source_supported_workflow_added": false
+    },
+    {
+      "review_id": "D6-006",
+      "company": "Siftwell Analytics, Inc.",
+      "public_fit": "Medium",
+      "label_as_submitted": "Meduim",
+      "notes_verbatim": "could be interesting for helping underwriting",
+      "interpretation_flags": [
+        "Reviewer-proposed underwriting use case; not verified product functionality."
+      ],
+      "optional_strategic_priority": null,
+      "source_supported_workflow_added": false
+    },
+    {
+      "review_id": "D6-007",
+      "company": "Oliver Software, Inc.",
+      "public_fit": "Low",
+      "label_as_submitted": "low",
+      "notes_verbatim": "we have similar internal solution",
+      "interpretation_flags": [
+        "Existing internal alternative is strategic context, not a public capability fact."
+      ],
+      "optional_strategic_priority": null,
+      "source_supported_workflow_added": false
+    },
+    {
+      "review_id": "D6-008",
+      "company": "Orca Advisor, Inc.",
+      "public_fit": "Medium",
+      "label_as_submitted": "Meduim",
+      "notes_verbatim": "coulkd be intersting for colonial life",
+      "interpretation_flags": [
+        "Reviewer-proposed Colonial Life application; not a verified customer or product integration."
+      ],
+      "optional_strategic_priority": null,
+      "source_supported_workflow_added": false
+    }
+  ]
+}
