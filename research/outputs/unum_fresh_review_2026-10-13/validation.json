@@ -1,0 +1,43 @@
+{
+  "packet_sha256": "8aa96d4947f43606fbe7bdbf0b264d662194dbf92790dea080dcd7b124b3f68d",
+  "protocol_sha256": "47fb1d7d0f3354215dc2e1192a2b452f1d43cbadcf69d8de8a26df0ea919fb3b",
+  "selection_sha256": "93fd87305cff9934c95242999eeaef4b4c761db73dda3064d2ab8f481c0a7077",
+  "enrichment_sha256": "03588c556dbedda3f5732cbd567e89ca818ab7b3cffdac3af5bea012658a8130",
+  "count": 50,
+  "source_counts": {
+    "news-only": 25,
+    "SEC-containing": 25
+  },
+  "descriptions_sourced": 32,
+  "description_coverage_by_source": {
+    "SEC-containing": 9,
+    "news-only": 23
+  },
+  "prior_exclusion_registry_entries": 198,
+  "prior_fresh_test_records": 50,
+  "verified_prior_overlap": 0,
+  "within_packet_duplicates": 0,
+  "identity_checks": [
+    "normalized legal names and aliases",
+    "SEC CIK",
+    "source URLs",
+    "verified company website host / LinkedIn company slug"
+  ],
+  "unresolved_identity_policy": "Keep missing descriptions and Unknown option; unseen status is relative to verified identities, not proof against hidden aliases.",
+  "replacements": [],
+  "corrections": [
+    {
+      "review_id": "U5-041",
+      "from": "A serial entrepreneur",
+      "to": "Arceus"
+    }
+  ],
+  "blank_required_labels": 50,
+  "real_company_predictions_generated": false,
+  "protocol_deviations": [
+    {
+      "review_id": "U5-041",
+      "detail": "Three distinct identity searches were issued rather than the two-query limit. The third, an official LinkedIn search, supplied no usable company description. The corrected name comes from the original article; the description remains missing. No selected company was scored or replaced."
+    }
+  ]
+}
