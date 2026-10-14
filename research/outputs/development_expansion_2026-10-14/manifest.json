@@ -1,0 +1,11 @@
+{
+  "version": "d7-development-expansion-v1",
+  "files_sha256": {
+    "README.md": "666831f5ac9301980a75510a3a733b99a4fe1a93b4b190a8961cade8de69fff5",
+    "labels-template.json": "8ce145018a8e9041720be316cb023fac28ea7ab6ef171f08705c5da98a2917d9",
+    "review-packet.json": "ef74d84b70edffca4ef3dc46ee153d7c430978e3a2c0a3f7a61ce545eb1915f5",
+    "review.html": "897a7e5f6ecde39de3310a1c1f0c6afea2c5d31ef4cfd42578e5249c88cea01a",
+    "validation.json": "a867d631fd33a11dbe4189f68efa241f7f56825af05523436aa781b60821ed3d"
+  },
+  "builder_sha256": "fd85be5c802ae34d00c98b82c4a435097d0048a4422231aad4b48686cb1e8c6e"
+}
