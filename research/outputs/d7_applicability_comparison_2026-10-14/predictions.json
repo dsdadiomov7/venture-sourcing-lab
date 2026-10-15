@@ -1,0 +1,6964 @@
+{
+  "records": [
+    {
+      "seed": 20261014,
+      "fold": 4,
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "375039b36447d44372d8839d3cb3b886c188824057c810f63b413e01df25d4ac",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 5.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5020751046827253,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 4,
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "f52cf79a33dd336973d7aa2256db231d3f67f3e75fc0457ca7ade7348216da64",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5054518968719884,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 1,
+      "review_id": "D7-003",
+      "company": "Heron",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "6411ab7e5f149c7ccccf57fbca9dad10d36ef31658ebc0845b5d6d16d3ef5cad",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 6.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -1.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5431665324257434,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 2,
+      "review_id": "D7-004",
+      "company": "Pace",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "641550b689e37086bb57477615ef4b967877c6c4a4d1ec354fcda7e8d0e8d48d",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5361623343404052,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 4,
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "45887aafa8407087a2eeaf8965312351c0468da3487ad04e312e8ddfffa6eae2",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5433678614568516,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 1,
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "704cdf5ee073fc6f539bccf6df31f61f307b9b73f7ac7bd641b16a555d2ff106",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5572424587851549,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 1,
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "b115061333809b852e31d41f27617c2548e035531df028352567506d96cef2b5",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5213921516306698,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 3,
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a71e13ada76f6131526e61047df44fd8fbfacd64d196894be30ab4c03eea873b",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 12.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 11.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5311702474453457,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 2,
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "5f6d58f00a1c34dc47b57e484ae3adaf198c6ac592b6bf0e2aa869a8b3ea775f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 3.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5290804712837668,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 3,
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "fa9c70a9fadc0f6a8c1b018721179282b91a9f1d859c25da159c76392feb4e42",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.498540072064065,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 3,
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "51992b3d727585f6b18e7593d23e8555eafe6000292c8582915885b39be00b89",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5110128640397397,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 4,
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c8533d12357831047dc3eee92a7c0f07a38030d94320aa91087801655f86116c",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.48493641599771603,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 1,
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "b59fc1ba3732113a5e406dff607ea41e9d215de54e33c0392762179651ebdd82",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.519187529382405,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 2,
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "1f71a7d992aae9663ae9e981a534e68ddf48f73b1ae562041fef0c7c1cbf4e02",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5126205727453157,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 2,
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "01197a5f641d82721a9898ae35214d419add5c4878f075712f9a8d71f73f0aea",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5255811645994145,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 3,
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "3e08e9ee77a2fd074a6c0bc95af666a11f456c20d4f3afcb60faa8a6fe5f2f48",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5108046193852005,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 2,
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c082b6046670980026c12d4536606ecf71f44a8c330cbe0f36fb28bae888906f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -3.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.49024968140074343,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 2,
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a10ffb94b8d01eb55ac9091929b63a59d62094bfa3b0bb13bac6b6bdb2ef97b9",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -2.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5147318069615879,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 1,
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "0e65291d017df3f5fae3a7c25789350b4855b6fb21693a4c71af17493248d2bc",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.4706436366611488,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 3,
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "297b1d9256c1bb3ad6d1206e7ac5b17df2fd2dd800c3aa616034071895d91966",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.524625623013674,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 4,
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "6a421b8e7811836736fa4fc2996cac46d44273d29fe1a198e41c837c095f433e",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5038747571154578,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 4,
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c6e6a8edebad3a611b628cbdb5e16231656029b8b8cbe3aa46bf24ea62e9dfc6",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5080455617427403,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 3,
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "1a2da82572235107cf3b023a9d10337ab3b6a533490b2a7ae60d452e12af031a",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.528424894955999,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "fold": 1,
+      "review_id": "D7-024",
+      "company": "Ando",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c570f4b30e5e971e8eb897b35f4a9ab8c14cf32dfcc5f49370c975fd91e440ff",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.537419783732456,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 4,
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "375039b36447d44372d8839d3cb3b886c188824057c810f63b413e01df25d4ac",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 5.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5209323681828432,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 3,
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "f52cf79a33dd336973d7aa2256db231d3f67f3e75fc0457ca7ade7348216da64",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5340393016234064,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 1,
+      "review_id": "D7-003",
+      "company": "Heron",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "6411ab7e5f149c7ccccf57fbca9dad10d36ef31658ebc0845b5d6d16d3ef5cad",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 6.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -1.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5557585932945749,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 2,
+      "review_id": "D7-004",
+      "company": "Pace",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "641550b689e37086bb57477615ef4b967877c6c4a4d1ec354fcda7e8d0e8d48d",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5189677613875103,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 1,
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "45887aafa8407087a2eeaf8965312351c0468da3487ad04e312e8ddfffa6eae2",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5534412213287023,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 2,
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "704cdf5ee073fc6f539bccf6df31f61f307b9b73f7ac7bd641b16a555d2ff106",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5570307440769244,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 4,
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "b115061333809b852e31d41f27617c2548e035531df028352567506d96cef2b5",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5416409551001823,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 1,
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a71e13ada76f6131526e61047df44fd8fbfacd64d196894be30ab4c03eea873b",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 12.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 11.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.55036816987742,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 1,
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "5f6d58f00a1c34dc47b57e484ae3adaf198c6ac592b6bf0e2aa869a8b3ea775f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 3.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5108848922507717,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 1,
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "fa9c70a9fadc0f6a8c1b018721179282b91a9f1d859c25da159c76392feb4e42",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.4835395732257962,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 3,
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "51992b3d727585f6b18e7593d23e8555eafe6000292c8582915885b39be00b89",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5172701559756495,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 4,
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c8533d12357831047dc3eee92a7c0f07a38030d94320aa91087801655f86116c",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.48823469004079134,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 2,
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "b59fc1ba3732113a5e406dff607ea41e9d215de54e33c0392762179651ebdd82",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5260028314852607,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 3,
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "1f71a7d992aae9663ae9e981a534e68ddf48f73b1ae562041fef0c7c1cbf4e02",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5103081491823106,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 2,
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "01197a5f641d82721a9898ae35214d419add5c4878f075712f9a8d71f73f0aea",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5259196966182071,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 4,
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "3e08e9ee77a2fd074a6c0bc95af666a11f456c20d4f3afcb60faa8a6fe5f2f48",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5212184860827627,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 1,
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c082b6046670980026c12d4536606ecf71f44a8c330cbe0f36fb28bae888906f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -3.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5009263956484667,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 2,
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a10ffb94b8d01eb55ac9091929b63a59d62094bfa3b0bb13bac6b6bdb2ef97b9",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -2.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5189567465851189,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 3,
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "0e65291d017df3f5fae3a7c25789350b4855b6fb21693a4c71af17493248d2bc",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.49222628173105426,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 3,
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "297b1d9256c1bb3ad6d1206e7ac5b17df2fd2dd800c3aa616034071895d91966",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5480583071392968,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 2,
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "6a421b8e7811836736fa4fc2996cac46d44273d29fe1a198e41c837c095f433e",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5383157762482548,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 3,
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c6e6a8edebad3a611b628cbdb5e16231656029b8b8cbe3aa46bf24ea62e9dfc6",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5136324900308049,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 4,
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "1a2da82572235107cf3b023a9d10337ab3b6a533490b2a7ae60d452e12af031a",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5431517529193804,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "fold": 4,
+      "review_id": "D7-024",
+      "company": "Ando",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c570f4b30e5e971e8eb897b35f4a9ab8c14cf32dfcc5f49370c975fd91e440ff",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5495468481858141,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 4,
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "375039b36447d44372d8839d3cb3b886c188824057c810f63b413e01df25d4ac",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 5.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.522481796123414,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 1,
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "f52cf79a33dd336973d7aa2256db231d3f67f3e75fc0457ca7ade7348216da64",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.490216433191665,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 3,
+      "review_id": "D7-003",
+      "company": "Heron",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "6411ab7e5f149c7ccccf57fbca9dad10d36ef31658ebc0845b5d6d16d3ef5cad",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 6.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -1.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5487248960935975,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 1,
+      "review_id": "D7-004",
+      "company": "Pace",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "641550b689e37086bb57477615ef4b967877c6c4a4d1ec354fcda7e8d0e8d48d",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.4907633194726635,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 4,
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "45887aafa8407087a2eeaf8965312351c0468da3487ad04e312e8ddfffa6eae2",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5557102585401292,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 2,
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "704cdf5ee073fc6f539bccf6df31f61f307b9b73f7ac7bd641b16a555d2ff106",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5566899639570886,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 2,
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "b115061333809b852e31d41f27617c2548e035531df028352567506d96cef2b5",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.526782538320739,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 2,
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a71e13ada76f6131526e61047df44fd8fbfacd64d196894be30ab4c03eea873b",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 12.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 11.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5234569392846206,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 2,
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "5f6d58f00a1c34dc47b57e484ae3adaf198c6ac592b6bf0e2aa869a8b3ea775f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 3.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5025663697042702,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 3,
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "fa9c70a9fadc0f6a8c1b018721179282b91a9f1d859c25da159c76392feb4e42",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.4811996678920758,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 1,
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "51992b3d727585f6b18e7593d23e8555eafe6000292c8582915885b39be00b89",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5266594479575212,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 1,
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c8533d12357831047dc3eee92a7c0f07a38030d94320aa91087801655f86116c",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.48956519206275884,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 2,
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "b59fc1ba3732113a5e406dff607ea41e9d215de54e33c0392762179651ebdd82",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5202963477176814,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 2,
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "1f71a7d992aae9663ae9e981a534e68ddf48f73b1ae562041fef0c7c1cbf4e02",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5204936024751206,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 1,
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "01197a5f641d82721a9898ae35214d419add5c4878f075712f9a8d71f73f0aea",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5045904121256635,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 3,
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "3e08e9ee77a2fd074a6c0bc95af666a11f456c20d4f3afcb60faa8a6fe5f2f48",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.4952495814510934,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 3,
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c082b6046670980026c12d4536606ecf71f44a8c330cbe0f36fb28bae888906f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -3.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5156266817141396,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 4,
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a10ffb94b8d01eb55ac9091929b63a59d62094bfa3b0bb13bac6b6bdb2ef97b9",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -2.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5060677703724374,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 4,
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "0e65291d017df3f5fae3a7c25789350b4855b6fb21693a4c71af17493248d2bc",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.4791524043276114,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 3,
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "297b1d9256c1bb3ad6d1206e7ac5b17df2fd2dd800c3aa616034071895d91966",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5129836215014714,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 1,
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "6a421b8e7811836736fa4fc2996cac46d44273d29fe1a198e41c837c095f433e",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5042733992447586,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 4,
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c6e6a8edebad3a611b628cbdb5e16231656029b8b8cbe3aa46bf24ea62e9dfc6",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.49955411470594907,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 3,
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "1a2da82572235107cf3b023a9d10337ab3b6a533490b2a7ae60d452e12af031a",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5404444931018031,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "fold": 4,
+      "review_id": "D7-024",
+      "company": "Ando",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c570f4b30e5e971e8eb897b35f4a9ab8c14cf32dfcc5f49370c975fd91e440ff",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5316131438616272,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 1,
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "375039b36447d44372d8839d3cb3b886c188824057c810f63b413e01df25d4ac",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 5.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5238397014372351,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 4,
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "f52cf79a33dd336973d7aa2256db231d3f67f3e75fc0457ca7ade7348216da64",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5217920905684414,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 1,
+      "review_id": "D7-003",
+      "company": "Heron",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "6411ab7e5f149c7ccccf57fbca9dad10d36ef31658ebc0845b5d6d16d3ef5cad",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 6.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -1.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5407728934388129,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 1,
+      "review_id": "D7-004",
+      "company": "Pace",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "641550b689e37086bb57477615ef4b967877c6c4a4d1ec354fcda7e8d0e8d48d",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5451969661218357,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 1,
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "45887aafa8407087a2eeaf8965312351c0468da3487ad04e312e8ddfffa6eae2",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5505893459616762,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 3,
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "704cdf5ee073fc6f539bccf6df31f61f307b9b73f7ac7bd641b16a555d2ff106",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5541037438970724,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 3,
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "b115061333809b852e31d41f27617c2548e035531df028352567506d96cef2b5",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5281022251115105,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 3,
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a71e13ada76f6131526e61047df44fd8fbfacd64d196894be30ab4c03eea873b",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 12.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 11.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5253493499649274,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 3,
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "5f6d58f00a1c34dc47b57e484ae3adaf198c6ac592b6bf0e2aa869a8b3ea775f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 3.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.502123938831143,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 4,
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "fa9c70a9fadc0f6a8c1b018721179282b91a9f1d859c25da159c76392feb4e42",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5174078325184576,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 4,
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "51992b3d727585f6b18e7593d23e8555eafe6000292c8582915885b39be00b89",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5169003899386647,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 3,
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c8533d12357831047dc3eee92a7c0f07a38030d94320aa91087801655f86116c",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.4803170842946548,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 4,
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "b59fc1ba3732113a5e406dff607ea41e9d215de54e33c0392762179651ebdd82",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5323656571036719,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 3,
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "1f71a7d992aae9663ae9e981a534e68ddf48f73b1ae562041fef0c7c1cbf4e02",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5146249910307679,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 1,
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "01197a5f641d82721a9898ae35214d419add5c4878f075712f9a8d71f73f0aea",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5166539769347757,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 2,
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "3e08e9ee77a2fd074a6c0bc95af666a11f456c20d4f3afcb60faa8a6fe5f2f48",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5072101346638627,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 2,
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c082b6046670980026c12d4536606ecf71f44a8c330cbe0f36fb28bae888906f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -3.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5325203891790742,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 1,
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a10ffb94b8d01eb55ac9091929b63a59d62094bfa3b0bb13bac6b6bdb2ef97b9",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -2.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5283731068560495,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 2,
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "0e65291d017df3f5fae3a7c25789350b4855b6fb21693a4c71af17493248d2bc",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.47792385535259424,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 2,
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "297b1d9256c1bb3ad6d1206e7ac5b17df2fd2dd800c3aa616034071895d91966",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5233376444921026,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 4,
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "6a421b8e7811836736fa4fc2996cac46d44273d29fe1a198e41c837c095f433e",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5279974830296241,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 4,
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c6e6a8edebad3a611b628cbdb5e16231656029b8b8cbe3aa46bf24ea62e9dfc6",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5309365208316661,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 2,
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "1a2da82572235107cf3b023a9d10337ab3b6a533490b2a7ae60d452e12af031a",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5574399155730986,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "fold": 2,
+      "review_id": "D7-024",
+      "company": "Ando",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c570f4b30e5e971e8eb897b35f4a9ab8c14cf32dfcc5f49370c975fd91e440ff",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5703300016046361,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 4,
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "375039b36447d44372d8839d3cb3b886c188824057c810f63b413e01df25d4ac",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 5.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5017188423963377,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 3,
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "f52cf79a33dd336973d7aa2256db231d3f67f3e75fc0457ca7ade7348216da64",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.532495215703783,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 2,
+      "review_id": "D7-003",
+      "company": "Heron",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "6411ab7e5f149c7ccccf57fbca9dad10d36ef31658ebc0845b5d6d16d3ef5cad",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 6.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -1.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5437915578704381,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 2,
+      "review_id": "D7-004",
+      "company": "Pace",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "641550b689e37086bb57477615ef4b967877c6c4a4d1ec354fcda7e8d0e8d48d",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5460462641364958,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 1,
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "45887aafa8407087a2eeaf8965312351c0468da3487ad04e312e8ddfffa6eae2",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5564095537024131,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 4,
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "704cdf5ee073fc6f539bccf6df31f61f307b9b73f7ac7bd641b16a555d2ff106",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5621210844522563,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 3,
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "b115061333809b852e31d41f27617c2548e035531df028352567506d96cef2b5",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5330678045594576,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 2,
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a71e13ada76f6131526e61047df44fd8fbfacd64d196894be30ab4c03eea873b",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 12.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 11.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5326339645132444,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 1,
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "5f6d58f00a1c34dc47b57e484ae3adaf198c6ac592b6bf0e2aa869a8b3ea775f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 3.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5374637998514105,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 3,
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "fa9c70a9fadc0f6a8c1b018721179282b91a9f1d859c25da159c76392feb4e42",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5190491401361101,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 3,
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "51992b3d727585f6b18e7593d23e8555eafe6000292c8582915885b39be00b89",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5213924992616171,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 3,
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c8533d12357831047dc3eee92a7c0f07a38030d94320aa91087801655f86116c",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.4816519670986426,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 4,
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "b59fc1ba3732113a5e406dff607ea41e9d215de54e33c0392762179651ebdd82",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5320899968625024,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 2,
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "1f71a7d992aae9663ae9e981a534e68ddf48f73b1ae562041fef0c7c1cbf4e02",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5102385331960698,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 1,
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "01197a5f641d82721a9898ae35214d419add5c4878f075712f9a8d71f73f0aea",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.49536333386177495,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 2,
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "3e08e9ee77a2fd074a6c0bc95af666a11f456c20d4f3afcb60faa8a6fe5f2f48",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5099971153661494,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 4,
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c082b6046670980026c12d4536606ecf71f44a8c330cbe0f36fb28bae888906f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -3.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5017863362577787,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 4,
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a10ffb94b8d01eb55ac9091929b63a59d62094bfa3b0bb13bac6b6bdb2ef97b9",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -2.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.504738699248324,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 2,
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "0e65291d017df3f5fae3a7c25789350b4855b6fb21693a4c71af17493248d2bc",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.47753013941908634,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 1,
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "297b1d9256c1bb3ad6d1206e7ac5b17df2fd2dd800c3aa616034071895d91966",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5309934849430631,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 4,
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "6a421b8e7811836736fa4fc2996cac46d44273d29fe1a198e41c837c095f433e",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5406253459213397,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 3,
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c6e6a8edebad3a611b628cbdb5e16231656029b8b8cbe3aa46bf24ea62e9dfc6",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5277749278906081,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 1,
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "1a2da82572235107cf3b023a9d10337ab3b6a533490b2a7ae60d452e12af031a",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5255538137728126,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "fold": 1,
+      "review_id": "D7-024",
+      "company": "Ando",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c570f4b30e5e971e8eb897b35f4a9ab8c14cf32dfcc5f49370c975fd91e440ff",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5514940343763786,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 3,
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "375039b36447d44372d8839d3cb3b886c188824057c810f63b413e01df25d4ac",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 5.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5136492708808896,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 4,
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "f52cf79a33dd336973d7aa2256db231d3f67f3e75fc0457ca7ade7348216da64",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5097760439043768,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 3,
+      "review_id": "D7-003",
+      "company": "Heron",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "6411ab7e5f149c7ccccf57fbca9dad10d36ef31658ebc0845b5d6d16d3ef5cad",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 6.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -1.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5337121317054894,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 4,
+      "review_id": "D7-004",
+      "company": "Pace",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "641550b689e37086bb57477615ef4b967877c6c4a4d1ec354fcda7e8d0e8d48d",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.505408982524788,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 1,
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "45887aafa8407087a2eeaf8965312351c0468da3487ad04e312e8ddfffa6eae2",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.542659005581599,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 4,
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "704cdf5ee073fc6f539bccf6df31f61f307b9b73f7ac7bd641b16a555d2ff106",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.556796053423624,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 1,
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "b115061333809b852e31d41f27617c2548e035531df028352567506d96cef2b5",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5317643160617457,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 1,
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a71e13ada76f6131526e61047df44fd8fbfacd64d196894be30ab4c03eea873b",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 12.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 11.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5347858733284734,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 3,
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "5f6d58f00a1c34dc47b57e484ae3adaf198c6ac592b6bf0e2aa869a8b3ea775f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 3.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.504169917040367,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 2,
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "fa9c70a9fadc0f6a8c1b018721179282b91a9f1d859c25da159c76392feb4e42",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.4833434518367199,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 3,
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "51992b3d727585f6b18e7593d23e8555eafe6000292c8582915885b39be00b89",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5159094316348245,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 4,
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c8533d12357831047dc3eee92a7c0f07a38030d94320aa91087801655f86116c",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.4969053508308394,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 4,
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "b59fc1ba3732113a5e406dff607ea41e9d215de54e33c0392762179651ebdd82",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5304671799601015,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 2,
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "1f71a7d992aae9663ae9e981a534e68ddf48f73b1ae562041fef0c7c1cbf4e02",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5134283703796457,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 2,
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "01197a5f641d82721a9898ae35214d419add5c4878f075712f9a8d71f73f0aea",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5041304615783321,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 1,
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "3e08e9ee77a2fd074a6c0bc95af666a11f456c20d4f3afcb60faa8a6fe5f2f48",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5238498494044249,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 3,
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c082b6046670980026c12d4536606ecf71f44a8c330cbe0f36fb28bae888906f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -3.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5078796166985641,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 4,
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a10ffb94b8d01eb55ac9091929b63a59d62094bfa3b0bb13bac6b6bdb2ef97b9",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -2.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5069462046282034,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 3,
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "0e65291d017df3f5fae3a7c25789350b4855b6fb21693a4c71af17493248d2bc",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.4924267643058691,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 2,
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "297b1d9256c1bb3ad6d1206e7ac5b17df2fd2dd800c3aa616034071895d91966",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5453783926656139,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 3,
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "6a421b8e7811836736fa4fc2996cac46d44273d29fe1a198e41c837c095f433e",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5355952936529013,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 2,
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c6e6a8edebad3a611b628cbdb5e16231656029b8b8cbe3aa46bf24ea62e9dfc6",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5095194849676721,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 1,
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "1a2da82572235107cf3b023a9d10337ab3b6a533490b2a7ae60d452e12af031a",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5266674084001646,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "fold": 1,
+      "review_id": "D7-024",
+      "company": "Ando",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c570f4b30e5e971e8eb897b35f4a9ab8c14cf32dfcc5f49370c975fd91e440ff",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5519038814628775,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 3,
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "375039b36447d44372d8839d3cb3b886c188824057c810f63b413e01df25d4ac",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 5.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5225269375802138,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 1,
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "f52cf79a33dd336973d7aa2256db231d3f67f3e75fc0457ca7ade7348216da64",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.546762767932235,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 4,
+      "review_id": "D7-003",
+      "company": "Heron",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "6411ab7e5f149c7ccccf57fbca9dad10d36ef31658ebc0845b5d6d16d3ef5cad",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 6.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -1.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5440101126521882,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 2,
+      "review_id": "D7-004",
+      "company": "Pace",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "641550b689e37086bb57477615ef4b967877c6c4a4d1ec354fcda7e8d0e8d48d",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5325711635492163,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 4,
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "45887aafa8407087a2eeaf8965312351c0468da3487ad04e312e8ddfffa6eae2",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5346131151873229,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 3,
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "704cdf5ee073fc6f539bccf6df31f61f307b9b73f7ac7bd641b16a555d2ff106",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5717765877707569,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 2,
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "b115061333809b852e31d41f27617c2548e035531df028352567506d96cef2b5",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5354952196521208,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 3,
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a71e13ada76f6131526e61047df44fd8fbfacd64d196894be30ab4c03eea873b",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 12.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 11.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5314929199562619,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 2,
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "5f6d58f00a1c34dc47b57e484ae3adaf198c6ac592b6bf0e2aa869a8b3ea775f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 3.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5110783861419502,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 3,
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "fa9c70a9fadc0f6a8c1b018721179282b91a9f1d859c25da159c76392feb4e42",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.4872484393646672,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 1,
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "51992b3d727585f6b18e7593d23e8555eafe6000292c8582915885b39be00b89",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5177195781071188,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 2,
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c8533d12357831047dc3eee92a7c0f07a38030d94320aa91087801655f86116c",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.49176579692068917,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 1,
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "b59fc1ba3732113a5e406dff607ea41e9d215de54e33c0392762179651ebdd82",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5241517771002532,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 4,
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "1f71a7d992aae9663ae9e981a534e68ddf48f73b1ae562041fef0c7c1cbf4e02",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5053129116427478,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 4,
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "01197a5f641d82721a9898ae35214d419add5c4878f075712f9a8d71f73f0aea",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5037075012227978,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 4,
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "3e08e9ee77a2fd074a6c0bc95af666a11f456c20d4f3afcb60faa8a6fe5f2f48",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5057245544615231,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 1,
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c082b6046670980026c12d4536606ecf71f44a8c330cbe0f36fb28bae888906f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -3.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5007712776442335,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 3,
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a10ffb94b8d01eb55ac9091929b63a59d62094bfa3b0bb13bac6b6bdb2ef97b9",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -2.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.513611620991518,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 1,
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "0e65291d017df3f5fae3a7c25789350b4855b6fb21693a4c71af17493248d2bc",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5032818476856916,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 1,
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "297b1d9256c1bb3ad6d1206e7ac5b17df2fd2dd800c3aa616034071895d91966",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5349712072819623,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 4,
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "6a421b8e7811836736fa4fc2996cac46d44273d29fe1a198e41c837c095f433e",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5461169889391222,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 2,
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c6e6a8edebad3a611b628cbdb5e16231656029b8b8cbe3aa46bf24ea62e9dfc6",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5166182794749701,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 3,
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "1a2da82572235107cf3b023a9d10337ab3b6a533490b2a7ae60d452e12af031a",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5190225629764527,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "fold": 2,
+      "review_id": "D7-024",
+      "company": "Ando",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c570f4b30e5e971e8eb897b35f4a9ab8c14cf32dfcc5f49370c975fd91e440ff",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5334068821865702,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 4,
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "375039b36447d44372d8839d3cb3b886c188824057c810f63b413e01df25d4ac",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 5.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5199650095144831,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 1,
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "f52cf79a33dd336973d7aa2256db231d3f67f3e75fc0457ca7ade7348216da64",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5368325671798194,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 2,
+      "review_id": "D7-003",
+      "company": "Heron",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "6411ab7e5f149c7ccccf57fbca9dad10d36ef31658ebc0845b5d6d16d3ef5cad",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 6.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -1.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5358944069369685,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 2,
+      "review_id": "D7-004",
+      "company": "Pace",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "641550b689e37086bb57477615ef4b967877c6c4a4d1ec354fcda7e8d0e8d48d",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5535654506830922,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 3,
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "45887aafa8407087a2eeaf8965312351c0468da3487ad04e312e8ddfffa6eae2",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5271203857400242,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 4,
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "704cdf5ee073fc6f539bccf6df31f61f307b9b73f7ac7bd641b16a555d2ff106",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5704881551964728,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 3,
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "b115061333809b852e31d41f27617c2548e035531df028352567506d96cef2b5",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.498797953217956,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 4,
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a71e13ada76f6131526e61047df44fd8fbfacd64d196894be30ab4c03eea873b",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 12.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 11.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5236685000585004,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 4,
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "5f6d58f00a1c34dc47b57e484ae3adaf198c6ac592b6bf0e2aa869a8b3ea775f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 3.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5078820656081882,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 1,
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "fa9c70a9fadc0f6a8c1b018721179282b91a9f1d859c25da159c76392feb4e42",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.48901027708506045,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 4,
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "51992b3d727585f6b18e7593d23e8555eafe6000292c8582915885b39be00b89",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5230623592777671,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 3,
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c8533d12357831047dc3eee92a7c0f07a38030d94320aa91087801655f86116c",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.46969119297902195,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 4,
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "b59fc1ba3732113a5e406dff607ea41e9d215de54e33c0392762179651ebdd82",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5291452249914469,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 3,
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "1f71a7d992aae9663ae9e981a534e68ddf48f73b1ae562041fef0c7c1cbf4e02",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5173760421501679,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 1,
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "01197a5f641d82721a9898ae35214d419add5c4878f075712f9a8d71f73f0aea",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5263249118136656,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 2,
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "3e08e9ee77a2fd074a6c0bc95af666a11f456c20d4f3afcb60faa8a6fe5f2f48",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5108722782871669,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 2,
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c082b6046670980026c12d4536606ecf71f44a8c330cbe0f36fb28bae888906f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -3.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5100882891509714,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 1,
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a10ffb94b8d01eb55ac9091929b63a59d62094bfa3b0bb13bac6b6bdb2ef97b9",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -2.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5173967988249203,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 3,
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "0e65291d017df3f5fae3a7c25789350b4855b6fb21693a4c71af17493248d2bc",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.4552435214533019,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 1,
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "297b1d9256c1bb3ad6d1206e7ac5b17df2fd2dd800c3aa616034071895d91966",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5448273617943795,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 2,
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "6a421b8e7811836736fa4fc2996cac46d44273d29fe1a198e41c837c095f433e",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5404179811260748,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 1,
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c6e6a8edebad3a611b628cbdb5e16231656029b8b8cbe3aa46bf24ea62e9dfc6",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5122698244723118,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 2,
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "1a2da82572235107cf3b023a9d10337ab3b6a533490b2a7ae60d452e12af031a",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5306147992515914,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "fold": 3,
+      "review_id": "D7-024",
+      "company": "Ando",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c570f4b30e5e971e8eb897b35f4a9ab8c14cf32dfcc5f49370c975fd91e440ff",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5165701355895258,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 1,
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "375039b36447d44372d8839d3cb3b886c188824057c810f63b413e01df25d4ac",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 5.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.529636898064719,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 4,
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "f52cf79a33dd336973d7aa2256db231d3f67f3e75fc0457ca7ade7348216da64",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.543491082332522,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 4,
+      "review_id": "D7-003",
+      "company": "Heron",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "6411ab7e5f149c7ccccf57fbca9dad10d36ef31658ebc0845b5d6d16d3ef5cad",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 6.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -1.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5399963265832943,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 2,
+      "review_id": "D7-004",
+      "company": "Pace",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "641550b689e37086bb57477615ef4b967877c6c4a4d1ec354fcda7e8d0e8d48d",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5222352367651957,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 3,
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "45887aafa8407087a2eeaf8965312351c0468da3487ad04e312e8ddfffa6eae2",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.550694310274952,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 4,
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "704cdf5ee073fc6f539bccf6df31f61f307b9b73f7ac7bd641b16a555d2ff106",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5500056563868048,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 4,
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "b115061333809b852e31d41f27617c2548e035531df028352567506d96cef2b5",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.530803115900441,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 1,
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a71e13ada76f6131526e61047df44fd8fbfacd64d196894be30ab4c03eea873b",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 12.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 11.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5258529515119192,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 2,
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "5f6d58f00a1c34dc47b57e484ae3adaf198c6ac592b6bf0e2aa869a8b3ea775f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 3.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5026996566385645,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 4,
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "fa9c70a9fadc0f6a8c1b018721179282b91a9f1d859c25da159c76392feb4e42",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.4849319528607911,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 3,
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "51992b3d727585f6b18e7593d23e8555eafe6000292c8582915885b39be00b89",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5214888482879866,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 2,
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c8533d12357831047dc3eee92a7c0f07a38030d94320aa91087801655f86116c",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.4943730656834708,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 2,
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "b59fc1ba3732113a5e406dff607ea41e9d215de54e33c0392762179651ebdd82",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5247325621806798,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 1,
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "1f71a7d992aae9663ae9e981a534e68ddf48f73b1ae562041fef0c7c1cbf4e02",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5471702988901395,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 3,
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "01197a5f641d82721a9898ae35214d419add5c4878f075712f9a8d71f73f0aea",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5112816227039638,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 1,
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "3e08e9ee77a2fd074a6c0bc95af666a11f456c20d4f3afcb60faa8a6fe5f2f48",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5193433318565136,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 2,
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c082b6046670980026c12d4536606ecf71f44a8c330cbe0f36fb28bae888906f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -3.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5010263132967896,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 4,
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a10ffb94b8d01eb55ac9091929b63a59d62094bfa3b0bb13bac6b6bdb2ef97b9",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -2.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5000119505350804,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 3,
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "0e65291d017df3f5fae3a7c25789350b4855b6fb21693a4c71af17493248d2bc",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5011533222794184,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 3,
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "297b1d9256c1bb3ad6d1206e7ac5b17df2fd2dd800c3aa616034071895d91966",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5535703672039322,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 2,
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "6a421b8e7811836736fa4fc2996cac46d44273d29fe1a198e41c837c095f433e",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5204877258848046,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 3,
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c6e6a8edebad3a611b628cbdb5e16231656029b8b8cbe3aa46bf24ea62e9dfc6",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5123515835371713,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 1,
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "1a2da82572235107cf3b023a9d10337ab3b6a533490b2a7ae60d452e12af031a",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.531184530081211,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "fold": 1,
+      "review_id": "D7-024",
+      "company": "Ando",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c570f4b30e5e971e8eb897b35f4a9ab8c14cf32dfcc5f49370c975fd91e440ff",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5360852016659486,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 1,
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "375039b36447d44372d8839d3cb3b886c188824057c810f63b413e01df25d4ac",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 5.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5206400864360418,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 4,
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "f52cf79a33dd336973d7aa2256db231d3f67f3e75fc0457ca7ade7348216da64",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5244072701883771,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 1,
+      "review_id": "D7-003",
+      "company": "Heron",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "6411ab7e5f149c7ccccf57fbca9dad10d36ef31658ebc0845b5d6d16d3ef5cad",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 6.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -1.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5463994404533786,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 4,
+      "review_id": "D7-004",
+      "company": "Pace",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "641550b689e37086bb57477615ef4b967877c6c4a4d1ec354fcda7e8d0e8d48d",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5263737827927565,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 3,
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "45887aafa8407087a2eeaf8965312351c0468da3487ad04e312e8ddfffa6eae2",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5259034682226241,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 2,
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "704cdf5ee073fc6f539bccf6df31f61f307b9b73f7ac7bd641b16a555d2ff106",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.567155985844496,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 3,
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "High",
+      "binary_label": 1,
+      "graded_gain": 3,
+      "description_sha256": "b115061333809b852e31d41f27617c2548e035531df028352567506d96cef2b5",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 7.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 8.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5155940550847673,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 4,
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "source_group": "targeted-discovery",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a71e13ada76f6131526e61047df44fd8fbfacd64d196894be30ab4c03eea873b",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 12.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 11.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5356778292927178,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 2,
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "5f6d58f00a1c34dc47b57e484ae3adaf198c6ac592b6bf0e2aa869a8b3ea775f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 3.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5182193603684446,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 1,
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "fa9c70a9fadc0f6a8c1b018721179282b91a9f1d859c25da159c76392feb4e42",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.4882176234494931,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 2,
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "51992b3d727585f6b18e7593d23e8555eafe6000292c8582915885b39be00b89",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5248093890922213,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 3,
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c8533d12357831047dc3eee92a7c0f07a38030d94320aa91087801655f86116c",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.4825645694452636,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 1,
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "b59fc1ba3732113a5e406dff607ea41e9d215de54e33c0392762179651ebdd82",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5323980877064439,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 1,
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "1f71a7d992aae9663ae9e981a534e68ddf48f73b1ae562041fef0c7c1cbf4e02",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5209669051677749,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 3,
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "01197a5f641d82721a9898ae35214d419add5c4878f075712f9a8d71f73f0aea",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5101830163500781,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 2,
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "source_group": "SEC-containing",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "3e08e9ee77a2fd074a6c0bc95af666a11f456c20d4f3afcb60faa8a6fe5f2f48",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.515819411355479,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 4,
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c082b6046670980026c12d4536606ecf71f44a8c330cbe0f36fb28bae888906f",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -3.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.4908484990549588,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 1,
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "a10ffb94b8d01eb55ac9091929b63a59d62094bfa3b0bb13bac6b6bdb2ef97b9",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -2.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5193092356596783,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 4,
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "0e65291d017df3f5fae3a7c25789350b4855b6fb21693a4c71af17493248d2bc",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.474290644500535,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 4,
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "297b1d9256c1bb3ad6d1206e7ac5b17df2fd2dd800c3aa616034071895d91966",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 2.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5313912104626652,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 3,
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "source_group": "news-only",
+      "reviewer_applicability": "Medium",
+      "binary_label": 1,
+      "graded_gain": 1,
+      "description_sha256": "6a421b8e7811836736fa4fc2996cac46d44273d29fe1a198e41c837c095f433e",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 4.0,
+          "predicted_relevant": true
+        },
+        "tfidf_logistic": {
+          "score": 0.5317858211691389,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 3,
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c6e6a8edebad3a611b628cbdb5e16231656029b8b8cbe3aa46bf24ea62e9dfc6",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5191200831084433,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 2,
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "1a2da82572235107cf3b023a9d10337ab3b6a533490b2a7ae60d452e12af031a",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5340077664990028,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "fold": 2,
+      "review_id": "D7-024",
+      "company": "Ando",
+      "source_group": "news-only",
+      "reviewer_applicability": "Low",
+      "binary_label": 0,
+      "graded_gain": 0,
+      "description_sha256": "c570f4b30e5e971e8eb897b35f4a9ab8c14cf32dfcc5f49370c975fd91e440ff",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false
+        },
+        "tfidf_logistic": {
+          "score": 0.5521153415957676,
+          "predicted_relevant": true
+        }
+      }
+    }
+  ]
+}
