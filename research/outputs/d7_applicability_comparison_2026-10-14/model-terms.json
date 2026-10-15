@@ -1,0 +1,127 @@
+{
+  "interpretation": "Largest fitted associations on all 24 development examples; descriptive, not causal or independent evidence. Names may occur within public descriptions.",
+  "positive_terms": [
+    {
+      "term": "benefits",
+      "weight": 0.18381677662570908
+    },
+    {
+      "term": "include",
+      "weight": 0.17077510740120294
+    },
+    {
+      "term": "claims",
+      "weight": 0.16722786707329165
+    },
+    {
+      "term": "policy",
+      "weight": 0.16660388402060003
+    },
+    {
+      "term": "plan",
+      "weight": 0.14808207307438864
+    },
+    {
+      "term": "integrations",
+      "weight": 0.14176448748242734
+    },
+    {
+      "term": "systems",
+      "weight": 0.14176050486801375
+    },
+    {
+      "term": "tools",
+      "weight": 0.13906479514582232
+    },
+    {
+      "term": "workflows include",
+      "weight": 0.13894465277714893
+    },
+    {
+      "term": "decisions",
+      "weight": 0.13155171294782148
+    },
+    {
+      "term": "documents",
+      "weight": 0.12638414154629296
+    },
+    {
+      "term": "employee",
+      "weight": 0.1246856514774234
+    },
+    {
+      "term": "audits",
+      "weight": 0.10962871719481597
+    },
+    {
+      "term": "intake",
+      "weight": 0.10558492277926736
+    },
+    {
+      "term": "analyze",
+      "weight": 0.10373039472789825
+    }
+  ],
+  "negative_terms": [
+    {
+      "term": "platform",
+      "weight": -0.1941671198412923
+    },
+    {
+      "term": "space",
+      "weight": -0.13668384441761497
+    },
+    {
+      "term": "loan",
+      "weight": -0.1342106069371292
+    },
+    {
+      "term": "operational",
+      "weight": -0.1298522334570217
+    },
+    {
+      "term": "certification",
+      "weight": -0.1293869529520922
+    },
+    {
+      "term": "requests",
+      "weight": -0.1262989412751571
+    },
+    {
+      "term": "post",
+      "weight": -0.12245750826004007
+    },
+    {
+      "term": "technology",
+      "weight": -0.11870399976575279
+    },
+    {
+      "term": "missions",
+      "weight": -0.11734157817884498
+    },
+    {
+      "term": "serving",
+      "weight": -0.11734157817884498
+    },
+    {
+      "term": "creators",
+      "weight": -0.11477173305969325
+    },
+    {
+      "term": "cyber",
+      "weight": -0.11421807991368925
+    },
+    {
+      "term": "including",
+      "weight": -0.11296940122542976
+    },
+    {
+      "term": "forms",
+      "weight": -0.10870900374772262
+    },
+    {
+      "term": "loan lifecycle",
+      "weight": -0.07926694647581908
+    }
+  ]
+}
