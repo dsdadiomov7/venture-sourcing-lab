@@ -1,0 +1,84 @@
+{
+  "identity_validation": "All 24 IDs and company names exactly match the saved packet; no duplicates.",
+  "public_fit_counts": {
+    "High": 5,
+    "Medium": 1,
+    "Low": 2
+  },
+  "strategic_priority_counts": {
+    "High": 6,
+    "Low": 2
+  },
+  "completed": 8,
+  "pending": 16,
+  "pending_ids": [
+    "D7-009",
+    "D7-010",
+    "D7-011",
+    "D7-012",
+    "D7-013",
+    "D7-014",
+    "D7-015",
+    "D7-016",
+    "D7-017",
+    "D7-018",
+    "D7-019",
+    "D7-020",
+    "D7-021",
+    "D7-022",
+    "D7-023",
+    "D7-024"
+  ],
+  "normalization": "None. Labels, notes, original spelling and whitespace retained. Nulls remain unreviewed, not Low or Unknown.",
+  "flags": [
+    {
+      "review_id": "D7-002",
+      "type": "evidence_clarification",
+      "note": "Medium retained. Reviewer requests evidence of insurer work; the packet already contains company-described insurance operations and a company-issued Roots/Bevaya announcement. This does not independently establish implementation quality or a life/health deployment."
+    },
+    {
+      "review_id": "D7-003",
+      "type": "scope_refinement",
+      "note": "Low retained. Reviewer explicitly rejects commercial-insurance-only relevance. The broad packet rubric did not clearly encode this distinction; align a new development rubric before training."
+    },
+    {
+      "review_id": "D7-004",
+      "type": "private_context",
+      "note": "Prior relationship is reviewer context, not public product evidence or a model feature."
+    },
+    {
+      "review_id": "D7-005",
+      "type": "private_context",
+      "note": "Investment relationship is user-reported private context, not independently verified, not a model feature, and not a public cap-table fact."
+    },
+    {
+      "review_id": "D7-006",
+      "type": "private_context",
+      "note": "Pilot and investment-decision context is user-reported, not independently verified and not a model feature."
+    },
+    {
+      "review_id": "D7-007",
+      "type": "private_context",
+      "note": "Pilot relationship is user-reported, not independently verified and not a model feature."
+    },
+    {
+      "review_id": "D7-008",
+      "type": "scope_refinement",
+      "note": "Low retained. Reviewer would need a claims-evidence application; the source describes underwriting and distribution. Do not invent claims capabilities or generalize this single judgment into rejection of all underwriting tools."
+    }
+  ],
+  "automatic_training": "blocked_pending_scope_alignment_and_remaining_review",
+  "model_features_allowed": [
+    "features.product_description"
+  ],
+  "excluded_from_model_inputs": [
+    "public_fit",
+    "strategic_priority",
+    "reviewer_note",
+    "private_relationships",
+    "funding",
+    "source_group"
+  ],
+  "test_boundaries": "F1/U5 and all earlier results unchanged; no model scoring, tuning or performance metrics performed.",
+  "selection_limitation": "Batch 1 is deliberately targeted discovery. Five High labels are not a precision estimate, and several companies were already known to the reviewer. No recent-funding eligibility follows from these labels."
+}
