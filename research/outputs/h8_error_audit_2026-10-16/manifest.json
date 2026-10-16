@@ -1,0 +1,10 @@
+{
+  "script_sha256": "b1d21179a7d3b6e26fa529c519f5f465598e460d56d36f48dfb30a542416fd6a",
+  "files_sha256": {
+    "report.md": "09c8dc639cd10dbd3573072b4ad642c369bf7be272fb4863d998eab26f973815",
+    "report.html": "999df71e9cde38521ff5125489af45e156dd7374ca4fbe965749c2b532d57a58",
+    "audit.json": "834bd0a7f5130b496cdd2d666a66afce36d0daf8e566129bbc52d96c2b38aa5c"
+  },
+  "existing_files_verified_unchanged": 222,
+  "score_reconstruction_verified": true
+}
