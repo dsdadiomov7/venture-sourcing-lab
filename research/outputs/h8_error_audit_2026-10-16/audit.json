@@ -1,0 +1,531 @@
+{
+  "training_n": 24,
+  "training_source_labels": {
+    "SEC-containing": {
+      "Medium": 4,
+      "Low": 4
+    },
+    "news-only": {
+      "Low": 5,
+      "Medium": 3
+    },
+    "targeted-discovery": {
+      "High": 5,
+      "Medium": 1,
+      "Low": 2
+    }
+  },
+  "selected_training_document_frequencies": {
+    "include": 4,
+    "systems": 12,
+    "ai": 14,
+    "semiconductor": 0,
+    "military": 1,
+    "frontline": 0,
+    "employee benefits": 2,
+    "insurance": 7
+  },
+  "h8_errors": [
+    {
+      "review_id": "H8-008",
+      "company": "Maase Inc.",
+      "label": "Low",
+      "error": "false_positive",
+      "score": 0.5213514507064337,
+      "description": "Maase provides and operates AI-focused digital systems. Its business description covers computing infrastructure, smart hardware, energy deployment and commercial network operations, with an aim to deploy AI systems across industries.",
+      "intercept": -0.0029423285667271285,
+      "logit": 0.08545777326925683,
+      "positive_contributions": [
+        {
+          "term": "systems",
+          "contribution": 0.052928907945041785
+        },
+        {
+          "term": "ai",
+          "contribution": 0.032977796638697765
+        },
+        {
+          "term": "infrastructure",
+          "contribution": 0.02521526094847207
+        },
+        {
+          "term": "operations",
+          "contribution": 0.007116053200687425
+        },
+        {
+          "term": "provides",
+          "contribution": 0.0010278202515509316
+        }
+      ],
+      "negative_contributions": [
+        {
+          "term": "commercial",
+          "contribution": -0.03018189204020922
+        },
+        {
+          "term": "business",
+          "contribution": -0.0006838451082568108
+        }
+      ]
+    },
+    {
+      "review_id": "H8-011",
+      "company": "Swarm Defense Technologies, Inc.",
+      "label": "Low",
+      "error": "false_positive",
+      "score": 0.5237010484276876,
+      "description": "Swarm Defense Technologies develops drone hardware and software for coordinated military drone operations. Its product descriptions include mission planning, training systems, fleet coordination and systems enabling one operator to manage multiple aircraft.",
+      "intercept": -0.0029423285667271285,
+      "logit": 0.09487529663327528,
+      "positive_contributions": [
+        {
+          "term": "include",
+          "contribution": 0.05926861305930497
+        },
+        {
+          "term": "systems",
+          "contribution": 0.05279823316128518
+        },
+        {
+          "term": "software",
+          "contribution": 0.013930827833522955
+        },
+        {
+          "term": "operations",
+          "contribution": 0.007098484564769868
+        }
+      ],
+      "negative_contributions": [
+        {
+          "term": "military",
+          "contribution": -0.03163313659977665
+        },
+        {
+          "term": "planning",
+          "contribution": -0.003520503004792891
+        },
+        {
+          "term": "develops",
+          "contribution": -0.00012489381431102692
+        }
+      ]
+    },
+    {
+      "review_id": "H8-014",
+      "company": "Varda Space Industries",
+      "label": "Low",
+      "error": "false_positive",
+      "score": 0.5064120014799747,
+      "description": "Varda Space Industries develops systems for processing materials in orbit and returning them to Earth. Its life-sciences work uses microgravity and terrestrial laboratory screening to support pharmaceutical material development.",
+      "intercept": -0.0029423285667271285,
+      "logit": 0.025649412040029178,
+      "positive_contributions": [
+        {
+          "term": "processing",
+          "contribution": 0.0266684106280581
+        },
+        {
+          "term": "systems",
+          "contribution": 0.026422527317472928
+        },
+        {
+          "term": "screening",
+          "contribution": 0.02326483768759201
+        },
+        {
+          "term": "work",
+          "contribution": 0.020735187311213155
+        }
+      ],
+      "negative_contributions": [
+        {
+          "term": "space",
+          "contribution": -0.05430864616456201
+        },
+        {
+          "term": "support",
+          "contribution": -0.009389851233567148
+        },
+        {
+          "term": "life",
+          "contribution": -0.004694899371700211
+        },
+        {
+          "term": "develops",
+          "contribution": -0.00010582556775051744
+        }
+      ]
+    },
+    {
+      "review_id": "H8-016",
+      "company": "Apogee Semiconductor, Inc.",
+      "label": "Low",
+      "error": "false_positive",
+      "score": 0.5059563235062805,
+      "description": "Apogee Semiconductor develops radiation-hardened and radiation-tolerant semiconductor products for space, defense and other demanding environments. Its products include logic components and power-management devices for mission-critical electronics.",
+      "intercept": -0.0029423285667271285,
+      "logit": 0.023826421146122743,
+      "positive_contributions": [
+        {
+          "term": "include",
+          "contribution": 0.06925259280550947
+        },
+        {
+          "term": "management",
+          "contribution": 0.032553252024197024
+        }
+      ],
+      "negative_contributions": [
+        {
+          "term": "space",
+          "contribution": -0.07489116255626584
+        },
+        {
+          "term": "develops",
+          "contribution": -0.00014593256059077902
+        }
+      ]
+    },
+    {
+      "review_id": "H8-022",
+      "company": "Relay",
+      "label": "Medium",
+      "error": "false_negative",
+      "score": 0.4882619651846682,
+      "description": "Relay provides voice-based communication and operational tools for frontline workers. Its platform converts workplace conversations into structured, searchable information and supports safety, productivity and operational coordination.",
+      "intercept": -0.0029423285667271285,
+      "logit": -0.046960767627175874,
+      "positive_contributions": [
+        {
+          "term": "tools",
+          "contribution": 0.02925011551111281
+        },
+        {
+          "term": "conversations",
+          "contribution": 0.018856891717617903
+        },
+        {
+          "term": "provides voice",
+          "contribution": 0.018856891717617903
+        },
+        {
+          "term": "voice",
+          "contribution": 0.018856891717617903
+        },
+        {
+          "term": "workplace",
+          "contribution": 0.010050400340138613
+        },
+        {
+          "term": "information",
+          "contribution": 0.006536305617192804
+        },
+        {
+          "term": "provides",
+          "contribution": 0.0007133586057553354
+        }
+      ],
+      "negative_contributions": [
+        {
+          "term": "operational",
+          "contribution": -0.06348233889448608
+        },
+        {
+          "term": "platform",
+          "contribution": -0.0408400319999213
+        },
+        {
+          "term": "structured",
+          "contribution": -0.0209477410007958
+        },
+        {
+          "term": "supports",
+          "contribution": -0.014296391166871826
+        },
+        {
+          "term": "communication",
+          "contribution": -0.00757279122542701
+        }
+      ]
+    },
+    {
+      "review_id": "H8-025",
+      "company": "EUCLYD",
+      "label": "Low",
+      "error": "false_positive",
+      "score": 0.5347360172382687,
+      "description": "EUCLYD develops processors, memory architecture and data-center systems for AI models. Its business is semiconductor and computing infrastructure designed to reduce the power and cost required to run advanced AI.",
+      "intercept": -0.0029423285667271285,
+      "logit": 0.139168250030762,
+      "positive_contributions": [
+        {
+          "term": "ai",
+          "contribution": 0.02841312182547029
+        },
+        {
+          "term": "systems",
+          "contribution": 0.026933670305999163
+        },
+        {
+          "term": "systems ai",
+          "contribution": 0.02251534963654374
+        },
+        {
+          "term": "models",
+          "contribution": 0.022346721107022252
+        },
+        {
+          "term": "infrastructure",
+          "contribution": 0.02172505000983752
+        },
+        {
+          "term": "data",
+          "contribution": 0.020873728059425254
+        }
+      ],
+      "negative_contributions": [
+        {
+          "term": "business",
+          "contribution": -0.00058918958666427
+        },
+        {
+          "term": "develops",
+          "contribution": -0.00010787276014481631
+        }
+      ]
+    },
+    {
+      "review_id": "H8-027",
+      "company": "Voltaback",
+      "label": "Low",
+      "error": "false_positive",
+      "score": 0.5214404589801546,
+      "description": "VoltaBack provides software for tracking home charging of company electric vehicles and preparing reimbursement records. It measures charging sessions, associates them with vehicles and automatically generates expense reports for employees and fleet management.",
+      "intercept": -0.0029423285667271285,
+      "logit": 0.08581445951021946,
+      "positive_contributions": [
+        {
+          "term": "records",
+          "contribution": 0.022915492059695616
+        },
+        {
+          "term": "management",
+          "contribution": 0.022106685519046338
+        },
+        {
+          "term": "tracking",
+          "contribution": 0.02178667100796954
+        },
+        {
+          "term": "reimbursement",
+          "contribution": 0.02068465872001913
+        },
+        {
+          "term": "generates",
+          "contribution": 0.018585636258301282
+        },
+        {
+          "term": "software",
+          "contribution": 0.011053948863079002
+        },
+        {
+          "term": "provides",
+          "contribution": 0.0008135498189302703
+        }
+      ],
+      "negative_contributions": [
+        {
+          "term": "company",
+          "contribution": -0.024234140053128336
+        },
+        {
+          "term": "provides software",
+          "contribution": -0.004955714116966244
+        }
+      ]
+    }
+  ],
+  "h8_feature_coverage": [
+    {
+      "review_id": "H8-001",
+      "analyzed_feature_occurrences": 0,
+      "in_vocabulary_occurrences": 0,
+      "fraction_in_vocabulary": null
+    },
+    {
+      "review_id": "H8-002",
+      "analyzed_feature_occurrences": 37,
+      "in_vocabulary_occurrences": 6,
+      "fraction_in_vocabulary": 0.16216216216216217
+    },
+    {
+      "review_id": "H8-003",
+      "analyzed_feature_occurrences": 0,
+      "in_vocabulary_occurrences": 0,
+      "fraction_in_vocabulary": null
+    },
+    {
+      "review_id": "H8-004",
+      "analyzed_feature_occurrences": 57,
+      "in_vocabulary_occurrences": 20,
+      "fraction_in_vocabulary": 0.3508771929824561
+    },
+    {
+      "review_id": "H8-005",
+      "analyzed_feature_occurrences": 43,
+      "in_vocabulary_occurrences": 5,
+      "fraction_in_vocabulary": 0.11627906976744186
+    },
+    {
+      "review_id": "H8-006",
+      "analyzed_feature_occurrences": 47,
+      "in_vocabulary_occurrences": 9,
+      "fraction_in_vocabulary": 0.19148936170212766
+    },
+    {
+      "review_id": "H8-007",
+      "analyzed_feature_occurrences": 0,
+      "in_vocabulary_occurrences": 0,
+      "fraction_in_vocabulary": null
+    },
+    {
+      "review_id": "H8-008",
+      "analyzed_feature_occurrences": 47,
+      "in_vocabulary_occurrences": 9,
+      "fraction_in_vocabulary": 0.19148936170212766
+    },
+    {
+      "review_id": "H8-009",
+      "analyzed_feature_occurrences": 0,
+      "in_vocabulary_occurrences": 0,
+      "fraction_in_vocabulary": null
+    },
+    {
+      "review_id": "H8-010",
+      "analyzed_feature_occurrences": 0,
+      "in_vocabulary_occurrences": 0,
+      "fraction_in_vocabulary": null
+    },
+    {
+      "review_id": "H8-011",
+      "analyzed_feature_occurrences": 51,
+      "in_vocabulary_occurrences": 8,
+      "fraction_in_vocabulary": 0.1568627450980392
+    },
+    {
+      "review_id": "H8-012",
+      "analyzed_feature_occurrences": 49,
+      "in_vocabulary_occurrences": 8,
+      "fraction_in_vocabulary": 0.16326530612244897
+    },
+    {
+      "review_id": "H8-013",
+      "analyzed_feature_occurrences": 51,
+      "in_vocabulary_occurrences": 4,
+      "fraction_in_vocabulary": 0.0784313725490196
+    },
+    {
+      "review_id": "H8-014",
+      "analyzed_feature_occurrences": 43,
+      "in_vocabulary_occurrences": 8,
+      "fraction_in_vocabulary": 0.18604651162790697
+    },
+    {
+      "review_id": "H8-015",
+      "analyzed_feature_occurrences": 41,
+      "in_vocabulary_occurrences": 4,
+      "fraction_in_vocabulary": 0.0975609756097561
+    },
+    {
+      "review_id": "H8-016",
+      "analyzed_feature_occurrences": 45,
+      "in_vocabulary_occurrences": 4,
+      "fraction_in_vocabulary": 0.08888888888888889
+    },
+    {
+      "review_id": "H8-017",
+      "analyzed_feature_occurrences": 0,
+      "in_vocabulary_occurrences": 0,
+      "fraction_in_vocabulary": null
+    },
+    {
+      "review_id": "H8-018",
+      "analyzed_feature_occurrences": 0,
+      "in_vocabulary_occurrences": 0,
+      "fraction_in_vocabulary": null
+    },
+    {
+      "review_id": "H8-019",
+      "analyzed_feature_occurrences": 35,
+      "in_vocabulary_occurrences": 0,
+      "fraction_in_vocabulary": 0.0
+    },
+    {
+      "review_id": "H8-020",
+      "analyzed_feature_occurrences": 49,
+      "in_vocabulary_occurrences": 2,
+      "fraction_in_vocabulary": 0.04081632653061224
+    },
+    {
+      "review_id": "H8-021",
+      "analyzed_feature_occurrences": 45,
+      "in_vocabulary_occurrences": 12,
+      "fraction_in_vocabulary": 0.26666666666666666
+    },
+    {
+      "review_id": "H8-022",
+      "analyzed_feature_occurrences": 41,
+      "in_vocabulary_occurrences": 13,
+      "fraction_in_vocabulary": 0.3170731707317073
+    },
+    {
+      "review_id": "H8-023",
+      "analyzed_feature_occurrences": 37,
+      "in_vocabulary_occurrences": 10,
+      "fraction_in_vocabulary": 0.2702702702702703
+    },
+    {
+      "review_id": "H8-024",
+      "analyzed_feature_occurrences": 41,
+      "in_vocabulary_occurrences": 3,
+      "fraction_in_vocabulary": 0.07317073170731707
+    },
+    {
+      "review_id": "H8-025",
+      "analyzed_feature_occurrences": 43,
+      "in_vocabulary_occurrences": 9,
+      "fraction_in_vocabulary": 0.20930232558139536
+    },
+    {
+      "review_id": "H8-026",
+      "analyzed_feature_occurrences": 37,
+      "in_vocabulary_occurrences": 6,
+      "fraction_in_vocabulary": 0.16216216216216217
+    },
+    {
+      "review_id": "H8-027",
+      "analyzed_feature_occurrences": 47,
+      "in_vocabulary_occurrences": 9,
+      "fraction_in_vocabulary": 0.19148936170212766
+    },
+    {
+      "review_id": "H8-028",
+      "analyzed_feature_occurrences": 45,
+      "in_vocabulary_occurrences": 11,
+      "fraction_in_vocabulary": 0.24444444444444444
+    },
+    {
+      "review_id": "H8-029",
+      "analyzed_feature_occurrences": 0,
+      "in_vocabulary_occurrences": 0,
+      "fraction_in_vocabulary": null
+    },
+    {
+      "review_id": "H8-030",
+      "analyzed_feature_occurrences": 41,
+      "in_vocabulary_occurrences": 7,
+      "fraction_in_vocabulary": 0.17073170731707318
+    }
+  ],
+  "interpretation": "Contributions exactly explain linear logits, not causal product relevance. Coverage measures analyzer unigrams/bigrams, not semantic coverage. No reviewer notes used as inputs."
+}
