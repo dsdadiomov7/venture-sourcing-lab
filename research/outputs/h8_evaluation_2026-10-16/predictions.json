@@ -1,0 +1,934 @@
+{
+  "records": [
+    {
+      "review_id": "H8-001",
+      "company": "Lateral Care Inc.",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "description_sourced": false,
+      "eligible_for_test": true,
+      "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "methods": {
+        "always_relevant": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "legacy_keyword_v0.3": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "tfidf_logistic": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        }
+      }
+    },
+    {
+      "review_id": "H8-002",
+      "company": "Steward Holdings (US), Inc.",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "3efc1ed87c5e7201d7281f862f8742726791b9f247b600475263ab2b5fd61590",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -3.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.46788487089672315,
+          "predicted_relevant": false,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-003",
+      "company": "VPP WHS LLC",
+      "source_group": "SEC-containing",
+      "label": "Unknown",
+      "description_sourced": false,
+      "eligible_for_test": true,
+      "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "methods": {
+        "always_relevant": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "legacy_keyword_v0.3": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "tfidf_logistic": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        }
+      }
+    },
+    {
+      "review_id": "H8-004",
+      "company": "Superhuman Platform Inc.",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "bc541d2cf89ba1ffcd427d184d1c776b8bee9ed092627746369cba60059155d8",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.5430476615440153,
+          "predicted_relevant": true,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-005",
+      "company": "Notes Frequencies, Inc.",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "9302c31dde067d95d4ea464f9f16660a8517abdc3f0373c901cdc636def2de74",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.4887234400685091,
+          "predicted_relevant": false,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-006",
+      "company": "Fortem Technologies",
+      "source_group": "news-only",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "f4d2e30e842e441f576b6d4702448503a496b854c737cf0e08e35e2415183f58",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.48829650913741673,
+          "predicted_relevant": false,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-007",
+      "company": "NDD on State Street LLC",
+      "source_group": "SEC-containing",
+      "label": "Unknown",
+      "description_sourced": false,
+      "eligible_for_test": true,
+      "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "methods": {
+        "always_relevant": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "legacy_keyword_v0.3": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "tfidf_logistic": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        }
+      }
+    },
+    {
+      "review_id": "H8-008",
+      "company": "Maase Inc.",
+      "source_group": "news-only",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "6816eff901eafbcea73548bf290052f429ffb9657ef321b7fbfd4c2cae2bf6fe",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.5213514507064337,
+          "predicted_relevant": true,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-009",
+      "company": "Jellicle Cast Album Ltd Liability Co",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "description_sourced": false,
+      "eligible_for_test": true,
+      "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "methods": {
+        "always_relevant": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "legacy_keyword_v0.3": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "tfidf_logistic": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        }
+      }
+    },
+    {
+      "review_id": "H8-010",
+      "company": "VBG XLIII GLOBAL REIT LLC",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "description_sourced": false,
+      "eligible_for_test": true,
+      "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "methods": {
+        "always_relevant": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "legacy_keyword_v0.3": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "tfidf_logistic": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        }
+      }
+    },
+    {
+      "review_id": "H8-011",
+      "company": "Swarm Defense Technologies, Inc.",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "1f0f609170ce21bbd756ac0bd9edd05c4db60ebe4c009eda1b36b35df76905fa",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.5237010484276876,
+          "predicted_relevant": true,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-012",
+      "company": "Erad",
+      "source_group": "news-only",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "8fc8ba0b416c0d98d047f6c15e3b1a0a534ed111a601f30095ad620d4a04c4b2",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.4776842094428303,
+          "predicted_relevant": false,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-013",
+      "company": "Evolution Metals & Technologies Corp.",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "8f0a7a4a0ed0cb4d465df5b503b95b555e5aebd00fd1be39f6037ede943dfd35",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.48675235426350644,
+          "predicted_relevant": false,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-014",
+      "company": "Varda Space Industries",
+      "source_group": "news-only",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "7524a27dbb378912e21a2a254a4a137dbfe33b61b3047e877c40739bd3d10a4d",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.5064120014799747,
+          "predicted_relevant": true,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-015",
+      "company": "Mangoceuticals",
+      "source_group": "news-only",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "8fb03a6d28698104bd11930a44368e5bf0a3c300ef19fc07c52d6d961567d5c9",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.48082897551983644,
+          "predicted_relevant": false,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-016",
+      "company": "Apogee Semiconductor, Inc.",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "714ea67dea0b28a8f3e79cd05eeabf207454cd6c954f132761ee961f1819f126",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": -4.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.5059563235062805,
+          "predicted_relevant": true,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-017",
+      "company": "Pictura Bio US, Inc.",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "description_sourced": false,
+      "eligible_for_test": true,
+      "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "methods": {
+        "always_relevant": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "legacy_keyword_v0.3": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "tfidf_logistic": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        }
+      }
+    },
+    {
+      "review_id": "H8-018",
+      "company": "UNLOKD, INC",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "description_sourced": false,
+      "eligible_for_test": true,
+      "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "methods": {
+        "always_relevant": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "legacy_keyword_v0.3": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "tfidf_logistic": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        }
+      }
+    },
+    {
+      "review_id": "H8-019",
+      "company": "South Pacific Metals Corp.",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "e2d3d3c08ad65cc9932759f5193854b5db4ebf30024e324010f12ebc3463fc31",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.4992644183889972,
+          "predicted_relevant": false,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-020",
+      "company": "Series 96-1 a series of StartEngine Private LLC",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "caad957ba85ee68f264e9029862c8cfc42c04336c4e0c2677e9e7496d453f94a",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.48365484743472464,
+          "predicted_relevant": false,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-021",
+      "company": "Serco",
+      "source_group": "news-only",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "d56cd8a8c25651354428cb1303933a05ff3a4c1fe89d5c432c92ef7e5ed13850",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.460946269363222,
+          "predicted_relevant": false,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-022",
+      "company": "Relay",
+      "source_group": "news-only",
+      "label": "Medium",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "deeb0cc6e582a8d6dc366f69d0e98130c2b5027ebddaba3339a7f2b8cb0fe183",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.4882619651846682,
+          "predicted_relevant": false,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-023",
+      "company": "Nscale",
+      "source_group": "news-only",
+      "label": "Medium",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "04aafc502813127d84965a0b7f31eeee7d99a47060154dd11856355821e48894",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.5099898014824834,
+          "predicted_relevant": true,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-024",
+      "company": "Global Uranium Corp.",
+      "source_group": "news-only",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "c47213b7b8b0aa8be214fb018f0e5c6eef54989b93d55e3a6e0d68143b61b93c",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.47971558860446895,
+          "predicted_relevant": false,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-025",
+      "company": "EUCLYD",
+      "source_group": "news-only",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "e0a22f69cc8a5354de7ac47a6d54ba240897ae6d336f8b1ed26da583534d7392",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.5347360172382687,
+          "predicted_relevant": true,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-026",
+      "company": "newcleo",
+      "source_group": "news-only",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "44c025f9aa65ace5c1f68db12810f2217ed05e50e37bd43309de09036728be19",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.49225093751401905,
+          "predicted_relevant": false,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-027",
+      "company": "Voltaback",
+      "source_group": "news-only",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "96e4420b8c7fd4f60a917c2039760401bcf091fe5849e0cd0d4dafef91a9f221",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.5214404589801546,
+          "predicted_relevant": true,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-028",
+      "company": "SafeSpace Global",
+      "source_group": "news-only",
+      "label": "Medium",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "80afa624978fcb68dc5219fd32d5bfa090fea9a5e04680e96eb69251085abd74",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.5214730668931508,
+          "predicted_relevant": true,
+          "status": "scored"
+        }
+      }
+    },
+    {
+      "review_id": "H8-029",
+      "company": "Xirang Kaiwu",
+      "source_group": "news-only",
+      "label": "Low",
+      "description_sourced": false,
+      "eligible_for_test": true,
+      "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "methods": {
+        "always_relevant": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "legacy_keyword_v0.3": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        },
+        "tfidf_logistic": {
+          "score": null,
+          "predicted_relevant": null,
+          "status": "abstain_missing_description"
+        }
+      }
+    },
+    {
+      "review_id": "H8-030",
+      "company": "Dialybrid",
+      "source_group": "news-only",
+      "label": "Low",
+      "description_sourced": true,
+      "eligible_for_test": true,
+      "description_sha256": "5cc9cf0b73b4a5f9f3c4a149982a0b0c9b7afc65d8a1bf2daf153dea9b4174b3",
+      "methods": {
+        "always_relevant": {
+          "score": 1.0,
+          "predicted_relevant": true,
+          "status": "scored"
+        },
+        "legacy_keyword_v0.3": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "scope_aligned_keyword_v0.5": {
+          "score": 0.0,
+          "predicted_relevant": false,
+          "status": "scored"
+        },
+        "tfidf_logistic": {
+          "score": 0.4888221591348399,
+          "predicted_relevant": false,
+          "status": "scored"
+        }
+      }
+    }
+  ]
+}
