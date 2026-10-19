@@ -1,0 +1,92 @@
+{
+  "version": "d8-reuse-review-v1",
+  "packet_sha256": "dd93bbb3369323f95c014c278567876e767281e3250d33365b7eacecc4bdb8e6",
+  "purpose": "development_relabeling_not_test",
+  "labels_frozen": false,
+  "records": [
+    {
+      "review_id": "D8-001",
+      "company": "Sherpa",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D8-002",
+      "company": "Tundr",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D8-003",
+      "company": "Baselayer",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D8-004",
+      "company": "Healia",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D8-005",
+      "company": "Penelope Health",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D8-006",
+      "company": "Axle",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D8-007",
+      "company": "Miter",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D8-008",
+      "company": "Consint.AI",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D8-009",
+      "company": "EliseAI",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D8-010",
+      "company": "Corridor",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D8-011",
+      "company": "Siftwell Analytics, Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D8-012",
+      "company": "Chamelio",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    }
+  ]
+}
