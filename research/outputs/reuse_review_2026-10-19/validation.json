@@ -1,0 +1,16 @@
+{
+  "records": 12,
+  "prior_U4": 9,
+  "prior_D6": 3,
+  "protected_or_D7_overlap": 0,
+  "within_packet_identity_overlap": 0,
+  "prior_ratings_or_scores_embedded": false,
+  "new_labels_filled": 0,
+  "primary_source_pages_accessed": 12,
+  "scope_version": "unum-applicability-d7-0.5",
+  "input_sha256": {
+    "outputs/unum_calibration_2026-10-13/review-packet.json": "5e3d61f12f6ff6d3ac34be731fa0b4337ea704abaef634a78a222963d8fcbf29",
+    "outputs/screening_development_2026-10-14/development-packet.json": "ffddecaf096d7dfeae2f060571f3ea8d0ff680bd72a6c3b87f7de7bcada3e138",
+    "outputs/label_reuse_audit_2026-10-19/inventory.json": "4ee95f031c72577a8755089a19fcaf729b3231d3a1fb5ace32a4da38d285e8b4"
+  }
+}
