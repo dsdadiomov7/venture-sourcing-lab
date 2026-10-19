@@ -1,0 +1,14 @@
+{
+  "archive_sha256": "cf6d286305231228358d961f2b013c95c416675dfbfbe78189ddb2d0495a4f86",
+  "file_hashes_verified": true,
+  "frozen_config_script_and_inputs_verified": true,
+  "checkpoint_hashes_match_reported_provenance": true,
+  "checkpoint_available_for_reencoding_here": false,
+  "embedding_shape_and_unit_norms_verified": true,
+  "embedding_fold_refits_verified": 80,
+  "saved_method_fold_assignments_verified": 160,
+  "company_seed_records_verified": 240,
+  "recomputed_classification_and_pooled_ranking_metrics": true,
+  "tfidf_matches_prior_local_run": true,
+  "limitation": "Encoder execution cannot be independently reproduced here without checkpoint; reported checkpoint hashes match. Refit verification uses uploaded vectors. Repeated CV remains exploratory."
+}
