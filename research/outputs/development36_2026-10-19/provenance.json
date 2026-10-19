@@ -1,0 +1,69 @@
+{
+  "source_sha256": {
+    "d7_structured_dataset": "9f35c55d440e0854ddab521237ff4976ae42e24fc8aa5bcb9fc04d4eeb768fb9",
+    "d8_packet": "dd93bbb3369323f95c014c278567876e767281e3250d33365b7eacecc4bdb8e6",
+    "d8_frozen_labels": "92207edb5e2a2779e77d3af21c2f3d4d416e86868bf98b355f91c10625417672"
+  },
+  "script_sha256": "9854b25b0c01bb954bc44710e5d954416539bf91aea581e5909c08d86f6932eb",
+  "validation": {
+    "records": 12,
+    "labels": {
+      "High": 5,
+      "Low": 4,
+      "Medium": 3
+    },
+    "changes_from_prior_review": [
+      {
+        "company": "Sherpa",
+        "review_id": "D8-001",
+        "prior_review_id": "U4-012",
+        "previous_label": "Medium",
+        "current_label": "High"
+      },
+      {
+        "company": "Baselayer",
+        "review_id": "D8-003",
+        "prior_review_id": "D6-003",
+        "previous_label": "Medium",
+        "current_label": "Low"
+      },
+      {
+        "company": "Healia",
+        "review_id": "D8-004",
+        "prior_review_id": "U4-006",
+        "previous_label": "Low",
+        "current_label": "Medium"
+      },
+      {
+        "company": "Penelope Health",
+        "review_id": "D8-005",
+        "prior_review_id": "U4-014",
+        "previous_label": "Low",
+        "current_label": "Medium"
+      },
+      {
+        "company": "Siftwell Analytics, Inc.",
+        "review_id": "D8-011",
+        "prior_review_id": "D6-006",
+        "previous_label": "Medium",
+        "current_label": "High"
+      }
+    ],
+    "private_notes_excluded_from_training": true,
+    "protected_test_overlap": 0,
+    "duplicate_identity_overlap": 0,
+    "combined_n": 36,
+    "combined_labels": {
+      "High": 10,
+      "Medium": 11,
+      "Low": 15
+    },
+    "training_performed": false,
+    "caveats": [
+      "Potential Unum workflows in notes are hypotheses, not independently verified product capabilities.",
+      "Ratings reflect one reviewer; refreshed evidence and scope can change judgments.",
+      "D8 narrative is assembled from refreshed fields, not the older U4/D6 prose; batch/style effects remain.",
+      "Do not duplicate these identities using older labels. H8/F1/U5 remain reserved."
+    ]
+  }
+}
