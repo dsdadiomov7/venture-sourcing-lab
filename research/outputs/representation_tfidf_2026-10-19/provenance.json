@@ -1,0 +1,13 @@
+{
+  "config_sha256": "0f79f01b64c68e318c1d0d58eda0befd89eabbf4239f012965e722e7c6cdec7e",
+  "input_sha256": {
+    "outputs/d7_structured_evidence_2026-10-16/dataset.json": "9f35c55d440e0854ddab521237ff4976ae42e24fc8aa5bcb9fc04d4eeb768fb9",
+    "outputs/d7_applicability_comparison_2026-10-14/folds.json": "43197602abfe552a130a555ef3a255b5baf36cf9afb007c8ba972313b72cfa6e"
+  },
+  "script_sha256": "0bd1511bb2d5b828e3594cee4b027e62d701fedff6d68aae60776053cdb4dc5a",
+  "encoder": null,
+  "python": "3.12.14",
+  "test_sets_used": false,
+  "training_n": 24,
+  "no_hyperparameter_or_threshold_search": true
+}
