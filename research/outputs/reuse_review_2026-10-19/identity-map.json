@@ -1,0 +1,257 @@
+{
+  "records": [
+    {
+      "review_id": "D8-001",
+      "prior_review_id": "U4-012",
+      "original_review_id": "company:68668bd77d7692dd",
+      "company": "Sherpa",
+      "identity_keys": [
+        [
+          "name",
+          "sherpa"
+        ],
+        [
+          "url",
+          "https://sherpahq.ai"
+        ]
+      ],
+      "original_identity_note": "Prior company-site association; financing identity not refreshed"
+    },
+    {
+      "review_id": "D8-002",
+      "prior_review_id": "D6-001",
+      "original_review_id": null,
+      "company": "Tundr",
+      "identity_keys": [
+        [
+          "description_host",
+          "tundr.tech"
+        ],
+        [
+          "name",
+          "tundr"
+        ],
+        [
+          "product_description",
+          "tundr provides employee benefits technology through a payment card a mobile app and an hr management console its company announcement describes making that technology available to welfare providers banks insurers employment agencies and payroll businesses"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZlFrdEs5UVVMSVlCbFN1a2pPTXJKUm1zc0M5dFhQblFJbjdFcUUxZjFhaUJhb3RlZVdHSk1VVGF6MlhoYmktdmhiNzhkLTY1SzdBVzhpa3RNR2xSbl8tblBJdHFTUjlRQWtQLVdRbXhaaGxhbWVMbVlCS0VwbERPTURMaktIclVBU0M3ellwa0Fyc0JyMTVGeUVBTm1IWDM2YkE"
+        ],
+        [
+          "url",
+          "https://tundr.tech"
+        ]
+      ],
+      "original_identity_note": "supported_match"
+    },
+    {
+      "review_id": "D8-003",
+      "prior_review_id": "D6-003",
+      "original_review_id": null,
+      "company": "Baselayer",
+      "identity_keys": [
+        [
+          "description_host",
+          "baselayer.com"
+        ],
+        [
+          "name",
+          "baselayer"
+        ],
+        [
+          "name",
+          "exclusive can you trust that ai agent baselayer"
+        ],
+        [
+          "product_description",
+          "baselayer provides business identity verification credit risk information and fraud tools for financial institutions and other organizations its products automate business checks and monitoring while its agent identity tools verify which business an ai agent represents and whether it is authorized to act"
+        ],
+        [
+          "url",
+          "https://baselayer.com/brand-facts"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qQ2E5ZmYyTDl4LTQxUW1OZVlXODdtaG0tZVlCTDljX1J3ZG1rcmxDMzZrUlZma3ZrTjVQbE9jcGNpSDhEZXc4SGtrMm13OWw2b2tqR3VENTJTdHhQU19oeC13MDhacmdqaHQ1ZHpmWjZ5dGVUZXZkZ3R5aw"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT3N0OVFCaDhJYno1SE9uMnBOOGtVZDhfcXV5LUxrQTJreWlvR1duS01iREpBdG5kbEJvZTB1MGZFc0hYRWY2cld2V2NWUHdtbEZqUmRfM2VSUzRWRGxqQV85TEdiaFpkbjlGVFJUengwT1hwRTI5Qy1aSjZBbTFzOXRJZ29tZ1lY"
+        ]
+      ],
+      "original_identity_note": "supported_match"
+    },
+    {
+      "review_id": "D8-004",
+      "prior_review_id": "U4-006",
+      "original_review_id": "company:1e553db2a5315f1e",
+      "company": "Healia",
+      "identity_keys": [
+        [
+          "name",
+          "healia"
+        ],
+        [
+          "url",
+          "https://healiahealth.com"
+        ]
+      ],
+      "original_identity_note": "Prior company-site association; financing identity not refreshed"
+    },
+    {
+      "review_id": "D8-005",
+      "prior_review_id": "U4-014",
+      "original_review_id": "R2-047",
+      "company": "Penelope Health",
+      "identity_keys": [
+        [
+          "name",
+          "penelope health"
+        ],
+        [
+          "url",
+          "https://penelope.health"
+        ]
+      ],
+      "original_identity_note": "Prior company-site association; financing identity not refreshed"
+    },
+    {
+      "review_id": "D8-006",
+      "prior_review_id": "U4-008",
+      "original_review_id": "company:74c1e02ed1ff2c34",
+      "company": "Axle",
+      "identity_keys": [
+        [
+          "name",
+          "axle"
+        ],
+        [
+          "url",
+          "https://www.axle.insure"
+        ]
+      ],
+      "original_identity_note": "Prior company-site association; financing identity not refreshed"
+    },
+    {
+      "review_id": "D8-007",
+      "prior_review_id": "U4-007",
+      "original_review_id": "R2-001",
+      "company": "Miter",
+      "identity_keys": [
+        [
+          "name",
+          "miter"
+        ],
+        [
+          "url",
+          "https://www.miter.com"
+        ]
+      ],
+      "original_identity_note": "Prior company-site association; financing identity not refreshed"
+    },
+    {
+      "review_id": "D8-008",
+      "prior_review_id": "U4-002",
+      "original_review_id": "company:d43d3f857316dc68",
+      "company": "Consint.AI",
+      "identity_keys": [
+        [
+          "name",
+          "consint ai"
+        ],
+        [
+          "url",
+          "https://consint.ai"
+        ]
+      ],
+      "original_identity_note": "Prior company-site association; financing identity not refreshed"
+    },
+    {
+      "review_id": "D8-009",
+      "prior_review_id": "U4-011",
+      "original_review_id": "R2-023",
+      "company": "EliseAI",
+      "identity_keys": [
+        [
+          "name",
+          "eliseai"
+        ],
+        [
+          "url",
+          "https://health.eliseai.com/voiceai"
+        ]
+      ],
+      "original_identity_note": "Prior company-site association; financing identity not refreshed"
+    },
+    {
+      "review_id": "D8-010",
+      "prior_review_id": "U4-003",
+      "original_review_id": "R2-046",
+      "company": "Corridor",
+      "identity_keys": [
+        [
+          "name",
+          "corridor"
+        ],
+        [
+          "url",
+          "https://corridoradvisors.com"
+        ]
+      ],
+      "original_identity_note": "Prior company-site association; financing identity not refreshed"
+    },
+    {
+      "review_id": "D8-011",
+      "prior_review_id": "D6-006",
+      "original_review_id": null,
+      "company": "Siftwell Analytics, Inc.",
+      "identity_keys": [
+        [
+          "description_host",
+          "siftwell.ai"
+        ],
+        [
+          "name",
+          "siftwell analytics"
+        ],
+        [
+          "product_description",
+          "siftwell provides analytics for community health plans its platform combines clinical social and environmental information to identify member risks and recommend targeted interventions the company describes applications in member acquisition retention and engagement"
+        ],
+        [
+          "sec_cik",
+          "1926185"
+        ],
+        [
+          "url",
+          "https://siftwell.ai"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1926185/000192618526000004/0001926185-26-000004-index.htm"
+        ]
+      ],
+      "original_identity_note": "supported_match"
+    },
+    {
+      "review_id": "D8-012",
+      "prior_review_id": "U4-013",
+      "original_review_id": "R2-036",
+      "company": "Chamelio",
+      "identity_keys": [
+        [
+          "name",
+          "chamelio"
+        ],
+        [
+          "url",
+          "https://www.chamelio.ai"
+        ]
+      ],
+      "original_identity_note": "Prior company-site association; financing identity not refreshed"
+    }
+  ],
+  "note": "No historical ratings copied. Preserve prior label versions when new ratings arrive."
+}
