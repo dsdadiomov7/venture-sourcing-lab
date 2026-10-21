@@ -1,0 +1,1 @@
+{"status":"passed","prediction_rows":360,"method_repetition_checks":60,"exported_models_reproduced":4,"folds":40,"notes":"Recomputed classification and primary ranking from saved predictions; model export coefficients and vocabulary reproduced. No old test sets scored."}
