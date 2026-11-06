@@ -1,0 +1,19 @@
+{
+  "records": 12,
+  "protected_or_current36_overlap": 0,
+  "within_packet_overlap": 0,
+  "labels_filled": 0,
+  "old_ratings_or_scores_embedded": false,
+  "input_sha256": {
+    "outputs/label_reuse_audit_2026-10-19/inventory.json": "4ee95f031c72577a8755089a19fcaf729b3231d3a1fb5ace32a4da38d285e8b4",
+    "outputs/development36_2026-10-19/dataset.json": "a6fb63b019d40803d2412bec0dd17e4beb0ed3423bd0d5b4319b622b65b60b22",
+    "outputs/final_review_2026-10-09/review-packet.json": "44cc9ce9c89737bf11e5c0cdff8a99e05c3a6ee4e70a706ed41cc463cd30be5e",
+    "outputs/unum_fresh_review_2026-10-13/review-packet.json": "8aa96d4947f43606fbe7bdbf0b264d662194dbf92790dea080dcd7b124b3f68d",
+    "outputs/h8_blind_review_2026-10-14/review-packet.json": "e3d6bfc545df05e5e17d8ff19d05be18793480a459cbe2da154aed55947c771b"
+  },
+  "form_validation": {
+    "javascript_syntax": "passed",
+    "mock_dom_blank_restore_export": "passed",
+    "real_browser_render": "not_verified_browser_launch_blocked_by_environment"
+  }
+}
