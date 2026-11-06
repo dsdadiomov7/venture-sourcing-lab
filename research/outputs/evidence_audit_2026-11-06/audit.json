@@ -1,0 +1,174 @@
+{
+  "status": "diagnostic_seven_company_audit_not_training_dataset",
+  "dataset_sha256": "34c0e0e88fb30c29d9d3b0e211ded98892e0b7a06b1a3f4b36e3412274ca2f71",
+  "selection": "Seven recurring ranking errors identified in the saved ranking48 comparison; purposive, not random or blinded.",
+  "records": [
+    {
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "checked_on": "2026-11-06",
+      "evidence_kind": "company_self_description",
+      "sources": [
+        {
+          "url": "https://www.prodoc.ai/about"
+        }
+      ],
+      "source_sections": "About, opening product description and human-oversight sections",
+      "factual_fields": {
+        "customer": "Hospitals and care teams",
+        "product": "Patient-journey coordination",
+        "workflow": "Patient intake, outpatient/inpatient coordination and follow-up alongside clinical and billing systems.",
+        "market": "Hospital/provider operations"
+      },
+      "unknown_or_unverified": "No insurer-side deployment established on the reviewed page.",
+      "audit_finding": "Customer and workflow already explicit; no material missing segment fact.",
+      "candidate_description": "Prodoc AI provides patient-journey coordination. Customers: Hospitals and care teams. Workflow: Patient intake, outpatient/inpatient coordination and follow-up alongside clinical and billing systems. Market: Hospital/provider operations.",
+      "old_description_sha256": "1a2da82572235107cf3b023a9d10337ab3b6a533490b2a7ae60d452e12af031a",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D8-007",
+      "company": "Miter",
+      "checked_on": "2026-11-06",
+      "evidence_kind": "company_self_description",
+      "sources": [
+        {
+          "url": "https://www.miter.com/"
+        }
+      ],
+      "source_sections": "Homepage Products and Compliance sections",
+      "factual_fields": {
+        "customer": "Construction contractors",
+        "product": "Workforce-management software",
+        "workflow": "Payroll, HR, recruiting, employee benefits, expenses and field time tracking; construction payroll compliance.",
+        "market": "Construction employer operations"
+      },
+      "unknown_or_unverified": "Benefits functions exist; insurer operations or applicability to other industries not established by this page.",
+      "audit_finding": "Customer and workflow already explicit; preserve benefits capability rather than suppress it to fit the Low rating.",
+      "candidate_description": "Miter provides workforce-management software. Customers: Construction contractors. Workflow: Payroll, HR, recruiting, employee benefits, expenses and field time tracking; construction payroll compliance. Market: Construction employer operations.",
+      "old_description_sha256": "93699bbebab23780c49046b35ab835a42389a8b04aac14966497790fc33ca17a",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-003",
+      "company": "Heron",
+      "checked_on": "2026-11-06",
+      "evidence_kind": "company_self_description",
+      "sources": [
+        {
+          "url": "https://www.herondata.io/insurance/email-submission-clearance"
+        }
+      ],
+      "source_sections": "Customer segment at page opening; format and workflow sections",
+      "factual_fields": {
+        "customer": "Commercial insurance MGAs, carriers, TPAs and wholesalers",
+        "product": "Submission-intake automation",
+        "workflow": "Read submission emails and attachments, extract risk data, check underwriting appetite and synchronize policy systems.",
+        "market": "Commercial insurance underwriting"
+      },
+      "unknown_or_unverified": "Life/health-specific deployment not established on this page.",
+      "audit_finding": "Fill the structured customer field currently marked Unknown; retain commercial-insurance scope.",
+      "candidate_description": "Heron provides submission-intake automation. Customers: Commercial insurance MGAs, carriers, TPAs and wholesalers. Workflow: Read submission emails and attachments, extract risk data, check underwriting appetite and synchronize policy systems. Market: Commercial insurance underwriting.",
+      "old_description_sha256": "6411ab7e5f149c7ccccf57fbca9dad10d36ef31658ebc0845b5d6d16d3ef5cad",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "checked_on": "2026-11-06",
+      "evidence_kind": "company_self_description",
+      "sources": [
+        {
+          "url": "https://www.furtherai.com/"
+        },
+        {
+          "url": "https://www.furtherai.com/lob/life-health"
+        }
+      ],
+      "source_sections": "Homepage customer statement; life/health product task sections",
+      "factual_fields": {
+        "customer": "Insurers, MGAs and brokers",
+        "product": "Insurance workflow automation",
+        "workflow": "Life/health page describes medical/application packet processing, policy/rider comparison, eligibility checks and claims-document extraction.",
+        "market": "Life and health insurance; other insurance lines also marketed"
+      },
+      "unknown_or_unverified": "Vendor-described capabilities; quantified outcomes and specific deployments not independently validated.",
+      "audit_finding": "Material specificity missing: the original general description does not contain the explicit life/health tasks.",
+      "candidate_description": "FurtherAI provides insurance workflow automation. Customers: Insurers, MGAs and brokers. Workflow: Life/health page describes medical/application packet processing, policy/rider comparison, eligibility checks and claims-document extraction. Market: Life and health insurance; other insurance lines also marketed.",
+      "old_description_sha256": "375039b36447d44372d8839d3cb3b886c188824057c810f63b413e01df25d4ac",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D8-001",
+      "company": "Sherpa",
+      "checked_on": "2026-11-06",
+      "evidence_kind": "company_self_description",
+      "sources": [
+        {
+          "url": "https://sherpahq.ai/"
+        }
+      ],
+      "source_sections": "Workflow phases and worker-type sections",
+      "factual_fields": {
+        "customer": "Organizations managing contingent labor, freelancers and service suppliers",
+        "product": "External-workforce management",
+        "workflow": "Work requests, sourcing, contracting, onboarding, compliance, timesheets and payments.",
+        "market": "Corporate workforce and procurement operations"
+      },
+      "unknown_or_unverified": "No insurance-specific deployment established on this page.",
+      "audit_finding": "Core customer and tasks already present. Transfer to an insurer is an analyst hypothesis, not a vendor deployment claim.",
+      "candidate_description": "Sherpa provides external-workforce management. Customers: Organizations managing contingent labor, freelancers and service suppliers. Workflow: Work requests, sourcing, contracting, onboarding, compliance, timesheets and payments. Market: Corporate workforce and procurement operations.",
+      "old_description_sha256": "2f42a6e34753b8e01493456fe971edaff9fc3aebd00c9d9c4ff5748318804762",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D8-008",
+      "company": "Consint.AI",
+      "checked_on": "2026-11-06",
+      "evidence_kind": "company_self_description",
+      "sources": [
+        {
+          "url": "https://consint.ai/"
+        }
+      ],
+      "source_sections": "Industries, Insurance and product sections",
+      "factual_fields": {
+        "customer": "Health insurers and TPAs; also general insurers, hospitals and financial institutions",
+        "product": "Claims, fraud and document software",
+        "workflow": "Risk AI addresses fraud and adjudication; DocInsight digitizes claims documents; AutoClaim checks coverage and clinical/coding information. CIPHR separately supports hospital patient journeys.",
+        "market": "Health/general insurance operations and separate provider/banking products"
+      },
+      "unknown_or_unverified": "Marketed capabilities, not independent performance verification; life insurance is listed but detailed life-specific functionality not established here.",
+      "audit_finding": "Separate insurer claims products from hospital products; name health-insurer/TPA buyers explicitly.",
+      "candidate_description": "Consint.AI provides claims, fraud and document software. Customers: Health insurers and TPAs; also general insurers, hospitals and financial institutions. Workflow: Risk AI addresses fraud and adjudication; DocInsight digitizes claims documents; AutoClaim checks coverage and clinical/coding information. CIPHR separately supports hospital patient journeys. Market: Health/general insurance operations and separate provider/banking products.",
+      "old_description_sha256": "1dd0dd5f3a64d511116880a34c82e8a1ec6d8604ced47a1593e7cdbe4a785dc7",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D8-011",
+      "company": "Siftwell Analytics, Inc.",
+      "checked_on": "2026-11-06",
+      "evidence_kind": "company_self_description",
+      "sources": [
+        {
+          "url": "https://siftwell.ai/"
+        },
+        {
+          "url": "https://siftwell.ai/solutions/"
+        }
+      ],
+      "source_sections": "Homepage customer statement and solutions action-planning sections",
+      "factual_fields": {
+        "customer": "Community health plans",
+        "product": "Member-risk and engagement analytics",
+        "workflow": "Combines clinical, social and environmental data to prioritize member cohorts and outreach actions; supports acquisition, retention and engagement.",
+        "market": "Health-plan member management"
+      },
+      "unknown_or_unverified": "Life/disability underwriting and claims adjudication not established on reviewed pages.",
+      "audit_finding": "Customer distinction already present. Add operational specificity without recasting member analytics as proven underwriting.",
+      "candidate_description": "Siftwell Analytics, Inc. provides member-risk and engagement analytics. Customers: Community health plans. Workflow: Combines clinical, social and environmental data to prioritize member cohorts and outreach actions; supports acquisition, retention and engagement. Market: Health-plan member management.",
+      "old_description_sha256": "3886a2cee510c3f3df3923f92b694df70d2cdfeb17acb5035f405c871db1f366",
+      "training_eligible": false
+    }
+  ]
+}
