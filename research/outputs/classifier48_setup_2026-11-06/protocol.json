@@ -1,0 +1,113 @@
+{
+  "purpose": "exploratory nested hyperparameter tuning; not a final test",
+  "input_sha256": {
+    "outputs/development48_2026-11-06/dataset.json": "34c0e0e88fb30c29d9d3b0e211ded98892e0b7a06b1a3f4b36e3412274ca2f71",
+    "outputs/classifier48_setup_2026-11-06/folds.json": "f7feaa93af0191f0026215266acf9fa5f29408cab7a705b47d55120f9bb80589",
+    "scripts/train_development36.py": "db14f802f837796087f8001e1815b727c08ee8a7aedfabf9f9377d71a16853fa",
+    "scripts/compare_customer_workflow36.py": "9f1f323ea1370994582bbf80334250d1590c6806e41c4b6f0a2ff4d8578ef0e1"
+  },
+  "candidates": [
+    {
+      "id": 0,
+      "C": 0.1,
+      "ngram_max": 1,
+      "class_weight": "balanced"
+    },
+    {
+      "id": 1,
+      "C": 0.1,
+      "ngram_max": 1,
+      "class_weight": null
+    },
+    {
+      "id": 2,
+      "C": 0.1,
+      "ngram_max": 2,
+      "class_weight": "balanced"
+    },
+    {
+      "id": 3,
+      "C": 0.1,
+      "ngram_max": 2,
+      "class_weight": null
+    },
+    {
+      "id": 4,
+      "C": 1.0,
+      "ngram_max": 1,
+      "class_weight": "balanced"
+    },
+    {
+      "id": 5,
+      "C": 1.0,
+      "ngram_max": 1,
+      "class_weight": null
+    },
+    {
+      "id": 6,
+      "C": 1.0,
+      "ngram_max": 2,
+      "class_weight": "balanced"
+    },
+    {
+      "id": 7,
+      "C": 1.0,
+      "ngram_max": 2,
+      "class_weight": null
+    },
+    {
+      "id": 8,
+      "C": 10.0,
+      "ngram_max": 1,
+      "class_weight": "balanced"
+    },
+    {
+      "id": 9,
+      "C": 10.0,
+      "ngram_max": 1,
+      "class_weight": null
+    },
+    {
+      "id": 10,
+      "C": 10.0,
+      "ngram_max": 2,
+      "class_weight": "balanced"
+    },
+    {
+      "id": 11,
+      "C": 10.0,
+      "ngram_max": 2,
+      "class_weight": null
+    }
+  ],
+  "selection": "maximize pooled inner out-of-fold three-class macro F1; exact tie uses first candidate in saved order (lower C, unigram, balanced)",
+  "inner_folds": 3,
+  "inner_seed": "20261107 + outer seed + fold",
+  "input": "original_description only",
+  "primary_metric": "High/Medium/Low macro F1",
+  "ranking": "Expected gain 0/1/3; within-fold P/R/NDCG@10 (12 validation companies per fold), within-fold NDCG@3; pooled P/R/NDCG@10/20 secondary.",
+  "reference": {
+    "C": 1.0,
+    "ngram_max": 2,
+    "class_weight": "balanced"
+  },
+  "fixed_classifier": {
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 20261021
+  },
+  "fixed_vectorizer": {
+    "min_df": 1,
+    "sublinear_tf": true,
+    "stop_words": "english",
+    "strip_accents": "unicode"
+  },
+  "scope": "Tune traditional classifier, not Qwen or MiniLM encoder. Fit vocabulary in each inner train split. Refit chosen candidate on outer training set. No threshold tuning, feature changes, website deployment or old test scoring.",
+  "limitations": [
+    "48 selected development companies, one reviewer",
+    "Prior development experiments informed candidate grid",
+    "Repeated partitions are dependent",
+    "Not a controlled before/after comparison with the 36-company scores",
+    "No independent test or deployment"
+  ]
+}
