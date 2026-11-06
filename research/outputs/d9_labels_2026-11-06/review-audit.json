@@ -1,0 +1,229 @@
+{
+  "submitted_records": 12,
+  "submitted_counts": {
+    "High": 2,
+    "Medium": 5,
+    "Low": 5
+  },
+  "eligible_new_records": 10,
+  "pending_records": 2,
+  "total_current_rubric_submitted": 48,
+  "training_eligible_n": 46,
+  "training_eligible_counts": {
+    "High": 12,
+    "Medium": 16,
+    "Low": 18
+  },
+  "records": [
+    {
+      "review_id": "D9-001",
+      "company": "Kanu AI",
+      "submitted_label": "High",
+      "training_status": "eligible",
+      "historical_ratings": [
+        {
+          "batch": "legacy",
+          "review_id": "R2-048",
+          "rating": 2
+        },
+        {
+          "batch": "U4",
+          "review_id": "U4-015",
+          "rating": "High"
+        }
+      ]
+    },
+    {
+      "review_id": "D9-002",
+      "company": "RiskScout",
+      "submitted_label": "Medium",
+      "training_status": "eligible",
+      "historical_ratings": [
+        {
+          "batch": "D6",
+          "review_id": "D6-005",
+          "rating": "Low"
+        }
+      ]
+    },
+    {
+      "review_id": "D9-003",
+      "company": "Fisent Technologies",
+      "submitted_label": "Medium",
+      "training_status": "eligible",
+      "historical_ratings": [
+        {
+          "batch": "legacy",
+          "review_id": "company:2ac0379e5d8134a9",
+          "rating": 2
+        },
+        {
+          "batch": "U4",
+          "review_id": "U4-009",
+          "rating": "Low"
+        }
+      ]
+    },
+    {
+      "review_id": "D9-004",
+      "company": "Integral",
+      "submitted_label": "Low",
+      "training_status": "eligible",
+      "historical_ratings": [
+        {
+          "batch": "legacy",
+          "review_id": "company:5201a4fdca20f53e",
+          "rating": 0
+        }
+      ]
+    },
+    {
+      "review_id": "D9-005",
+      "company": "Artificial Labs",
+      "submitted_label": "Medium",
+      "training_status": "eligible",
+      "historical_ratings": [
+        {
+          "batch": "legacy",
+          "review_id": "R2-019",
+          "rating": 2
+        },
+        {
+          "batch": "U4",
+          "review_id": "U4-001",
+          "rating": "Medium"
+        }
+      ]
+    },
+    {
+      "review_id": "D9-006",
+      "company": "Palma.ai",
+      "submitted_label": "Medium",
+      "training_status": "eligible",
+      "historical_ratings": [
+        {
+          "batch": "D6",
+          "review_id": "D6-004",
+          "rating": "Low"
+        }
+      ]
+    },
+    {
+      "review_id": "D9-007",
+      "company": "Outmarket AI",
+      "submitted_label": "High",
+      "training_status": "eligible",
+      "historical_ratings": [
+        {
+          "batch": "legacy",
+          "review_id": "R2-038",
+          "rating": 2
+        },
+        {
+          "batch": "U4",
+          "review_id": "U4-005",
+          "rating": "High"
+        }
+      ]
+    },
+    {
+      "review_id": "D9-008",
+      "company": "Panora",
+      "submitted_label": "Medium",
+      "training_status": "eligible",
+      "historical_ratings": [
+        {
+          "batch": "legacy",
+          "review_id": "company:1d554ad3bda8e2f4",
+          "rating": 0
+        },
+        {
+          "batch": "U4",
+          "review_id": "U4-010",
+          "rating": "High"
+        }
+      ]
+    },
+    {
+      "review_id": "D9-009",
+      "company": "Parakeet Health",
+      "submitted_label": "Low",
+      "training_status": "eligible",
+      "historical_ratings": [
+        {
+          "batch": "legacy",
+          "review_id": "R2-026",
+          "rating": 1
+        }
+      ]
+    },
+    {
+      "review_id": "D9-010",
+      "company": "Orca Advisor, Inc.",
+      "submitted_label": "Low",
+      "training_status": "eligible",
+      "historical_ratings": [
+        {
+          "batch": "D6",
+          "review_id": "D6-008",
+          "rating": "Medium"
+        }
+      ]
+    },
+    {
+      "review_id": "D9-011",
+      "company": "Mezisa Systems Inc.",
+      "submitted_label": "Low",
+      "training_status": "pending_clarification",
+      "historical_ratings": [
+        {
+          "batch": "D6",
+          "review_id": "D6-002",
+          "rating": "Medium"
+        }
+      ]
+    },
+    {
+      "review_id": "D9-012",
+      "company": "NeuralKart",
+      "submitted_label": "Low",
+      "training_status": "pending_clarification",
+      "historical_ratings": [
+        {
+          "batch": "legacy",
+          "review_id": "company:a265af842b594451",
+          "rating": 2
+        },
+        {
+          "batch": "U4",
+          "review_id": "U4-004",
+          "rating": "Medium"
+        }
+      ]
+    }
+  ],
+  "clarification_queue": [
+    {
+      "review_id": "D9-011",
+      "company": "Mezisa Systems Inc.",
+      "submitted_label": "Low",
+      "reason": "Review rationale says not US based, but reviewed primary source does not establish headquarters or US-market eligibility. Retain Low unchanged; ask whether it remains Low on product/workflow grounds.",
+      "source_url": "https://mezisa.com/",
+      "source_checked_on": "2026-11-06",
+      "source_reference": "turn249view0"
+    },
+    {
+      "review_id": "D9-012",
+      "company": "NeuralKart",
+      "submitted_label": "Low",
+      "reason": "Review rationale describes P&C-only applicability; company website also lists health and life insurance for InsureMind. Company claims do not prove fit; ask reviewer to confirm or revise Low with this distinction.",
+      "source_url": "https://www.neuralkart.com/",
+      "source_checked_on": "2026-11-06",
+      "source_reference": "turn249view1"
+    }
+  ],
+  "protected_test_overlap": 0,
+  "duplicate_identity_overlap": 0,
+  "training_performed": false,
+  "note": "Integral Low retained: described service is Germany-specific. Reviewer country rationale is not used as a factual headquarters field or a blanket US-only rule. Panora remains Medium as submitted; no geographic policy is inferred."
+}
