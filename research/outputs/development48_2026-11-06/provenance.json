@@ -1,0 +1,32 @@
+{
+  "input_sha256": {
+    "outputs/d9_labels_2026-11-06/labels.json": "0951091f2ffc6449957a1b2244e7ad387c9162d3a421125e421f38e065d52bd9",
+    "outputs/development46_2026-11-06/dataset.json": "e88e6253e067f5bd08cbdd220c363598744f1e5c5b3763e5cbaaae3c20f29542",
+    "outputs/d9_reuse_review_2026-11-06/review-packet.json": "803db4cb314480c88d080ac2c73de5f5bc817ed3e4d9b372fcf410e7728d72a6",
+    "outputs/d9_reuse_review_2026-11-06/identity-map.json": "f202a2b772b7ff7cbaab93d94baabaad870081070197e2c337e3ab4316367e6c",
+    "outputs/final_review_2026-10-09/review-packet.json": "44cc9ce9c89737bf11e5c0cdff8a99e05c3a6ee4e70a706ed41cc463cd30be5e",
+    "outputs/unum_fresh_review_2026-10-13/review-packet.json": "8aa96d4947f43606fbe7bdbf0b264d662194dbf92790dea080dcd7b124b3f68d",
+    "outputs/h8_blind_review_2026-10-14/review-packet.json": "e3d6bfc545df05e5e17d8ff19d05be18793480a459cbe2da154aed55947c771b"
+  },
+  "labels_revision2_sha256": "5e5cc31cbeb52a86fd2c1e224189e1f48b22b9a16392f8d660617913a7258886",
+  "script_sha256": "91fd7c6d1ba60957a4515779c93ff34072fc288bc3817b274007db38582b2167",
+  "validation": {
+    "eligible_records": 48,
+    "label_counts": {
+      "High": 12,
+      "Medium": 17,
+      "Low": 19
+    },
+    "d9_labels": {
+      "High": 2,
+      "Medium": 6,
+      "Low": 4
+    },
+    "pending_clarifications": 0,
+    "prior_46_records_unchanged": true,
+    "protected_test_overlap": 0,
+    "duplicate_identity_overlap": 0,
+    "training_performed": false,
+    "website_changed": false
+  }
+}
