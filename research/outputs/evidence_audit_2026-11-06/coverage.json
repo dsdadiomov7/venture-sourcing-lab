@@ -1,0 +1,295 @@
+{
+  "total": 48,
+  "source_audited": 7,
+  "remaining": 41,
+  "records": [
+    {
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "initial_source_url": "https://www.furtherai.com/",
+      "status": "audited_candidate_only"
+    },
+    {
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "initial_source_url": "https://www.bevaya.ai/platform/ai-agents/policy-servicing-automation",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-003",
+      "company": "Heron",
+      "initial_source_url": "https://www.herondata.io/insurance/email-submission-clearance",
+      "status": "audited_candidate_only"
+    },
+    {
+      "review_id": "D7-004",
+      "company": "Pace",
+      "initial_source_url": "https://withpace.com/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "initial_source_url": "https://www.nayya.com/platform",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "initial_source_url": "https://healthee.com/faqs/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "initial_source_url": "https://pasito.ai/what-we-do",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "initial_source_url": "https://www.pathwork.com/ai-life-insurance-underwriting",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "initial_source_url": "https://www.converus.ai/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "initial_source_url": "https://www.settledata.ai/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "initial_source_url": "https://www.clearofficehub.com/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "initial_source_url": "https://enquanta.com/company",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "initial_source_url": "https://cookiefinance.co/about-us",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "initial_source_url": "https://www.metaview.ai/about",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "initial_source_url": "https://twenty.io/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "initial_source_url": "https://prode.ai/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "initial_source_url": "https://www.kastle.ai/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "initial_source_url": "https://www.charter.space/news",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "initial_source_url": "https://modelml.com/product/workflows",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "initial_source_url": "https://www.modulate.ai/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "initial_source_url": "https://deepslate.eu/solutions/insurance",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "initial_source_url": "https://www.complaion.com/platform",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "initial_source_url": "https://www.prodoc.ai/about",
+      "status": "audited_candidate_only"
+    },
+    {
+      "review_id": "D7-024",
+      "company": "Ando",
+      "initial_source_url": "https://www.ando.so/blog/introducing-ando",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D8-001",
+      "company": "Sherpa",
+      "initial_source_url": "https://sherpahq.ai/",
+      "status": "audited_candidate_only"
+    },
+    {
+      "review_id": "D8-002",
+      "company": "Tundr",
+      "initial_source_url": "https://tundr.tech/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D8-003",
+      "company": "Baselayer",
+      "initial_source_url": "https://baselayer.com/brand-facts/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D8-004",
+      "company": "Healia",
+      "initial_source_url": "https://healiahealth.com/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D8-005",
+      "company": "Penelope Health",
+      "initial_source_url": "https://penelope.health/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D8-006",
+      "company": "Axle",
+      "initial_source_url": "https://www.axle.insure/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D8-007",
+      "company": "Miter",
+      "initial_source_url": "https://www.miter.com/",
+      "status": "audited_candidate_only"
+    },
+    {
+      "review_id": "D8-008",
+      "company": "Consint.AI",
+      "initial_source_url": "https://consint.ai/",
+      "status": "audited_candidate_only"
+    },
+    {
+      "review_id": "D8-009",
+      "company": "EliseAI",
+      "initial_source_url": "https://health.eliseai.com/voiceai",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D8-010",
+      "company": "Corridor",
+      "initial_source_url": "https://corridoradvisors.com/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D8-011",
+      "company": "Siftwell Analytics, Inc.",
+      "initial_source_url": "https://siftwell.ai/",
+      "status": "audited_candidate_only"
+    },
+    {
+      "review_id": "D8-012",
+      "company": "Chamelio",
+      "initial_source_url": "https://www.chamelio.ai/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D9-001",
+      "company": "Kanu AI",
+      "initial_source_url": "https://www.getkanu.com/industries/insurance",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D9-002",
+      "company": "RiskScout",
+      "initial_source_url": "https://www.riskscout.com/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D9-003",
+      "company": "Fisent Technologies",
+      "initial_source_url": "https://fisent.com/use-cases-insurance/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D9-004",
+      "company": "Integral",
+      "initial_source_url": "https://www.integral.de/en",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D9-005",
+      "company": "Artificial Labs",
+      "initial_source_url": "https://artificial.io/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D9-006",
+      "company": "Palma.ai",
+      "initial_source_url": "https://palma.ai/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D9-007",
+      "company": "Outmarket AI",
+      "initial_source_url": "https://outmarket.ai/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D9-008",
+      "company": "Panora",
+      "initial_source_url": "https://www.panora.co/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D9-009",
+      "company": "Parakeet Health",
+      "initial_source_url": "https://parakeethealth.com/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D9-010",
+      "company": "Orca Advisor, Inc.",
+      "initial_source_url": "https://www.orcaadvisor.com/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D9-011",
+      "company": "Mezisa Systems Inc.",
+      "initial_source_url": "https://mezisa.com/",
+      "status": "pending_uniform_source_check"
+    },
+    {
+      "review_id": "D9-012",
+      "company": "NeuralKart",
+      "initial_source_url": "https://www.neuralkart.com/",
+      "status": "pending_uniform_source_check"
+    }
+  ]
+}
