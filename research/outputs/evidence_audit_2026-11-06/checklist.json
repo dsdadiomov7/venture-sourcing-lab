@@ -1,0 +1,16 @@
+{
+  "status": "process_for_uniform_48_company_followup",
+  "fields": [
+    "customer",
+    "product",
+    "workflow",
+    "market"
+  ],
+  "source_policy": "Official product/customer pages first; LinkedIn only if official pages insufficient. Record URL, section and check date. Vendor claims are not independent validation.",
+  "research_budget": "Homepage plus at most two directly relevant product/customer pages per company; apply the same budget regardless of label. Record missing evidence explicitly.",
+  "model_input_policy": "Only sourced factual fields serialized in the same order. No reviewer labels, private notes, rating explanations, ranking errors, confidence labels or analyst transfer hypotheses in feature text.",
+  "review_policy": "Retain all 48 applicability labels and frozen baseline. This audit is label-exposed development; do not call it blinded.",
+  "unknown_policy": "Not established in reviewed sources does not mean absent. Do not infer life/health adoption from generic insurance, hospital workflows or a customer logo alone.",
+  "release_gate": "Complete equivalent evidence checks for all 48 before constructing a new training dataset; compare on identical saved folds, retain baseline and report exploratory status. Fresh independent cohort required for generalization.",
+  "funding_policy": "Keep funding eligibility separate; do not infer financing, round stage, amounts or current raises from capability pages."
+}
