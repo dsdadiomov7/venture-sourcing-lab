@@ -1,0 +1,221 @@
+{
+  "purpose": "exploratory feature ablation aligned with proposal; not independent final test",
+  "input_sha256": {
+    "outputs/development36_2026-10-19/dataset.json": "a6fb63b019d40803d2412bec0dd17e4beb0ed3423bd0d5b4319b622b65b60b22",
+    "outputs/development36_setup_2026-10-21/folds.json": "5a9137a2a036648fe99f5536e12c137d6faa08010fd356595c265b9750d71997",
+    "scripts/train_development36.py": "db14f802f837796087f8001e1815b727c08ee8a7aedfabf9f9377d71a16853fa"
+  },
+  "customer_terms": {
+    "insurance": [
+      "insurer",
+      "insurers",
+      "insurance",
+      "health plan",
+      "health plans",
+      "broker",
+      "brokers",
+      "managing general agents"
+    ],
+    "employer": [
+      "employer",
+      "employers",
+      "hr",
+      "human resources",
+      "businesses",
+      "employees"
+    ],
+    "care_provider": [
+      "healthcare providers",
+      "healthcare practices",
+      "medical practices",
+      "hospitals",
+      "clinics",
+      "healthcare organizations"
+    ],
+    "financial": [
+      "banks",
+      "banking",
+      "lenders",
+      "financial institutions",
+      "fintech",
+      "mortgage"
+    ],
+    "construction": [
+      "construction",
+      "contractors"
+    ],
+    "legal": [
+      "legal",
+      "lawyers",
+      "law firms"
+    ],
+    "technical": [
+      "developers",
+      "engineering",
+      "software teams",
+      "data teams"
+    ],
+    "general_enterprise": [
+      "enterprise",
+      "enterprises",
+      "companies",
+      "businesses",
+      "organizations"
+    ]
+  },
+  "workflow_terms": {
+    "claims": [
+      "claims",
+      "claim",
+      "adjudication",
+      "appeals"
+    ],
+    "policy_underwriting": [
+      "underwriting",
+      "policy",
+      "policies",
+      "coverage",
+      "submission",
+      "submissions"
+    ],
+    "benefits": [
+      "benefits",
+      "enrollment",
+      "reimbursement",
+      "reimbursements",
+      "health plans"
+    ],
+    "workforce": [
+      "payroll",
+      "recruiting",
+      "recruitment",
+      "hiring",
+      "onboarding",
+      "workforce",
+      "timesheets"
+    ],
+    "documents": [
+      "document",
+      "documents",
+      "documentation",
+      "forms",
+      "contracts",
+      "contract"
+    ],
+    "finance": [
+      "billing",
+      "payment",
+      "payments",
+      "accounting",
+      "financial",
+      "invoice",
+      "invoices"
+    ],
+    "customer_service": [
+      "calls",
+      "inquiries",
+      "support",
+      "scheduling",
+      "reminders"
+    ],
+    "risk_compliance": [
+      "risk",
+      "fraud",
+      "compliance",
+      "verification",
+      "verify",
+      "identity"
+    ],
+    "legal": [
+      "legal",
+      "redlining",
+      "contract review",
+      "contracting"
+    ],
+    "data_technical": [
+      "data",
+      "api",
+      "apis",
+      "integration",
+      "integrations",
+      "migration",
+      "software development"
+    ],
+    "care_delivery": [
+      "clinical",
+      "patients",
+      "patient",
+      "care",
+      "medical"
+    ]
+  },
+  "interactions": [
+    [
+      "insurance",
+      "claims"
+    ],
+    [
+      "insurance",
+      "policy_underwriting"
+    ],
+    [
+      "employer",
+      "benefits"
+    ],
+    [
+      "employer",
+      "workforce"
+    ],
+    [
+      "care_provider",
+      "care_delivery"
+    ],
+    [
+      "financial",
+      "risk_compliance"
+    ],
+    [
+      "legal",
+      "legal"
+    ],
+    [
+      "technical",
+      "data_technical"
+    ]
+  ],
+  "methods": [
+    "text_only",
+    "features_only",
+    "text_plus_features"
+  ],
+  "vectorizer": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 1,
+    "sublinear_tf": true,
+    "stop_words": "english",
+    "strip_accents": "unicode"
+  },
+  "classifier": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 20261021
+  },
+  "primary_classification": "three-class macro F1; argmax probabilities, no cutoff tuning",
+  "ranking": "expected gain P(Medium)+3P(High); pooled P/R/NDCG at 10 and 20, plus within-fold NDCG@3 diagnostic",
+  "feature_policy": "Customer matches only Customer segment field; workflow matches only Workflow field. Unknown indicators retained. Whole phrase matching; binary features. Matched evidence spans recorded. No reviewer notes/IDs/funding/stage/strategic labels as inputs.",
+  "normalization": "L2 normalize feature block; combined L2 normalization of hstack(TFIDF, feature block). No tuned weights.",
+  "scope": "One fixed ablation, no feature edits after inspecting this result. Shared existing outer folds, fit vocabulary/classifier on training fold only. No full-data model promotion.",
+  "limitations": [
+    "Feature design informed by prior development error inspection; validation remains exploratory",
+    "Lexical category indicators are rule-based extraction, not verified buyer/use-case truth",
+    "No fresh evidence collection; source snapshots retained",
+    "Customer missingness may limit utility",
+    "This is traditional ML feature engineering, not a new embedding or LLM comparison",
+    "Single reviewer per user choice; no inter-rater reliability claims"
+  ]
+}
