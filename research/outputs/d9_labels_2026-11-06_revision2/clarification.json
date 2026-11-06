@@ -1,0 +1,21 @@
+{
+  "received_on": "2026-11-06",
+  "reviewer_message": "nope both are correct. Neuralkart was healthcare focuysed but bump it up to meduim",
+  "decisions": [
+    {
+      "review_id": "D9-011",
+      "company": "Mezisa Systems Inc.",
+      "previous_label": "Low",
+      "confirmed_label": "Low",
+      "status": "reviewer_confirmed"
+    },
+    {
+      "review_id": "D9-012",
+      "company": "NeuralKart",
+      "previous_label": "Low",
+      "confirmed_label": "Medium",
+      "status": "reviewer_revised"
+    }
+  ],
+  "policy": "Explicit human clarification resolves training holds. Original notes and strategic_priority remain unchanged; only NeuralKart public_fit changes. Notes and clarification are not product facts or model inputs. No geography or sector fact is inferred from reviewer confirmation."
+}
