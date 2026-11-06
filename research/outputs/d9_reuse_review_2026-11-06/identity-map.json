@@ -1,0 +1,528 @@
+{
+  "records": [
+    {
+      "review_id": "D9-001",
+      "prior_group_id": "REUSE-048",
+      "prior_reviews": [
+        {
+          "batch": "legacy",
+          "review_id": "R2-048"
+        },
+        {
+          "batch": "U4",
+          "review_id": "U4-015"
+        }
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "getkanu.com"
+        ],
+        [
+          "name",
+          "kanu ai"
+        ],
+        [
+          "product_description",
+          "builds enterprise ai applications and workflow tools that connect to an organization s existing systems and infrastructure"
+        ],
+        [
+          "product_description",
+          "builds enterprise ai workflows connected to existing systems its insurance page describes underwriting policy servicing claim document organization and recommendations for adjuster review"
+        ],
+        [
+          "title",
+          "kanu ai raises 11 7m to turn how staff work into software they own the next web"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFFHajUyamFGcEtZWmg4eUtDT2NKYktza3lEU0ZzdU5Dd1VXb0p3MURPYjVSSXZYVUxNT0RWZmEza0ppY1NVdVJMLWRDUTdlTjFIVmtpTWFkWU54VTFzS0U4MURNOXBjdmFFSlJvcEtvTVVUT04yQV9oTTNoeVRPbUhZWmw"
+        ],
+        [
+          "url",
+          "https://www.getkanu.com/industries/insurance"
+        ],
+        [
+          "url",
+          "https://www.getkanu.com/platform/apps"
+        ]
+      ]
+    },
+    {
+      "review_id": "D9-002",
+      "prior_group_id": "REUSE-105",
+      "prior_reviews": [
+        {
+          "batch": "D6",
+          "review_id": "D6-005"
+        }
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "riskscout.com"
+        ],
+        [
+          "name",
+          "riskscout"
+        ],
+        [
+          "name",
+          "verileaf"
+        ],
+        [
+          "product_description",
+          "riskscout supplies banks and credit unions with software for anti money laundering compliance and fraud operations its ai assistants support investigations regulatory filing preparation customer onboarding and due diligence data collection"
+        ],
+        [
+          "sec_cik",
+          "2157439"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMidkFVX3lxTE04Q1pBSEtaS1pzeE1LUUx3S3AyalNieE40ODVsam9FRFp5cmtMcENsOUFDMldyR0Q5R2s2eG92ay11dUNtZHpfNDJ4ZzZtS05sZTNoaDd2ZV9qYkNqVk15MlNVVHNkN0cwN1RtNlBFcTJ4VmtacVE"
+        ],
+        [
+          "url",
+          "https://www.riskscout.com"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2157439/000215743926000001/0002157439-26-000001-index.htm"
+        ]
+      ]
+    },
+    {
+      "review_id": "D9-003",
+      "prior_group_id": "REUSE-057",
+      "prior_reviews": [
+        {
+          "batch": "legacy",
+          "review_id": "company:2ac0379e5d8134a9"
+        },
+        {
+          "batch": "U4",
+          "review_id": "U4-009"
+        }
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "fisent.com"
+        ],
+        [
+          "name",
+          "fisent technologies"
+        ],
+        [
+          "product_description",
+          "bizai automates mission critical processes across a variety of business functions and industries"
+        ],
+        [
+          "product_description",
+          "bizai processes unstructured content to automate enterprise workflows its insurance examples include policy endorsement requests invoice compliance and complaint intake"
+        ],
+        [
+          "title",
+          "fisent technologies raises 4 3 million usd to help enterprises automate ai use betakit com"
+        ],
+        [
+          "url",
+          "https://fisent.com"
+        ],
+        [
+          "url",
+          "https://fisent.com/use-cases-insurance"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa0U4REthN3I1eWd6aktUc0hObmdVc1dybWo1aTVvY1B6Q1FMQXFobkJCOEtQWE1hbHRESnN5ZTBLM0JTNXlqLTF5MDd2dXgzMFZxVUpneXYwQjRDdFJISFhPRU9qd2d4UWxIZDVWUzJyREpZb09RaDVWSHVwOWlSSlExallhaVg1Wm9wUldzSTFaV1pNQVpTLVVMOU43dGZ3?oc=5"
+        ]
+      ]
+    },
+    {
+      "review_id": "D9-004",
+      "prior_group_id": "REUSE-065",
+      "prior_reviews": [
+        {
+          "batch": "legacy",
+          "review_id": "company:5201a4fdca20f53e"
+        }
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "integral.de"
+        ],
+        [
+          "name",
+          "integral"
+        ],
+        [
+          "product_description",
+          "accounting payroll annual financial statements and advisory all from a single source"
+        ],
+        [
+          "title",
+          "integral secures 18m series a for ai accounting n24 com tr"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQTh1WGxCLXBmbTBCendZSV9Sa1ROVmJKUEpJMXVNN2FWY3JSd0VXRWxrb1p2dzl0Q1RaWlh3TzJTZnFXLXFGTkhqSF9XeGZUX0gzdjFULWN0SmxqVmdfazdOZmpBbVpzSXpkMXlsRmo5T0ZCUVkxZXhYUUFaWGpIYWdSR1BVZ0gtVkE0?oc=5"
+        ],
+        [
+          "url",
+          "https://www.integral.de/en"
+        ]
+      ]
+    },
+    {
+      "review_id": "D9-005",
+      "prior_group_id": "REUSE-019",
+      "prior_reviews": [
+        {
+          "batch": "legacy",
+          "review_id": "R2-019"
+        },
+        {
+          "batch": "U4",
+          "review_id": "U4-001"
+        }
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "artificial.io"
+        ],
+        [
+          "name",
+          "artificial labs"
+        ],
+        [
+          "product_description",
+          "builds specialty insurance software for brokers and underwriters including digital placement algorithmic underwriting risk aggregation and reporting"
+        ],
+        [
+          "product_description",
+          "software connects brokers and underwriters structures submission data automates underwriting workflows and supports risk reporting in specialty and commercial insurance"
+        ],
+        [
+          "title",
+          "insurtech artificial labs raises 45m series b rebrands after us and german expansion dealroom"
+        ],
+        [
+          "url",
+          "https://artificial.io"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdFNETnp2aEIwLXJxUDluQ21TU1lHVnlXTHVGdzFHNEMwU3VMUTBvdU1yZGFxc1liUXpfcVJtQnRKQVJWY2F4bUJnaWV5R1l5WFRiMGc0ejAzSUN1eFZxcnpNWUMtSEhSZTNDUjZkaS1Hd2E0X09oa0dOdFduWXE2R1JTMndzcURMSWRUc0c3dng1VnBYYmFINTNtZkdYRDAtaUxFaU1QakNsLVp2Uk14azNBTlJOYU44dWc"
+        ]
+      ]
+    },
+    {
+      "review_id": "D9-006",
+      "prior_group_id": "REUSE-104",
+      "prior_reviews": [
+        {
+          "batch": "D6",
+          "review_id": "D6-004"
+        }
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "palma.ai"
+        ],
+        [
+          "name",
+          "palma ai"
+        ],
+        [
+          "product_description",
+          "palma provides an enterprise governance layer for ai agents tools and reusable skills it checks identity permissions and tool call arguments supports human approval and records decisions and costs across connected enterprise systems"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGFOaFk4aHlxSTFuSWdqdzVvT1VrTFU0UHJvb2xONUhSUlQ1dHMxU180VUdBeGNIS0FnZjJLaldXWTFQdVBwdHFjUmRuNEdXSng3UUZhZEhMa2VzbUtNNlFGdjRvV3JfTHJWWGhVc2owMU1QYURMUUVtLXdMVGU3cUdvQnQ1TThqMHE0WC0yWQ"
+        ],
+        [
+          "url",
+          "https://palma.ai"
+        ]
+      ]
+    },
+    {
+      "review_id": "D9-007",
+      "prior_group_id": "REUSE-038",
+      "prior_reviews": [
+        {
+          "batch": "legacy",
+          "review_id": "R2-038"
+        },
+        {
+          "batch": "U4",
+          "review_id": "U4-005"
+        }
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "outmarket.ai"
+        ],
+        [
+          "name",
+          "outmarket ai"
+        ],
+        [
+          "product_description",
+          "ai software for insurance brokerages that supports policy checks coverage analysis and document workflows"
+        ],
+        [
+          "product_description",
+          "provides ai tools for insurance brokerages including quote comparisons policy checking coverage analysis benefits comparisons and other document workflows"
+        ],
+        [
+          "title",
+          "insurtech outmarket raises 34 5m just months after prior round outmarket ai raises 34 5m in series b round insurance edge outmarket raises 34 5m series b to scale ai insurance workflows unite ai outmarket in california ai raises 34 5m series b claims journal"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1MlYxVlRKX1BFOUNwckVpTGRuUXhiTU9YNGxfWFN1dTVTZG9fQWRLNGJYVmhqSDBUS0tnbUU0RzZSUkt0UWhsXzNkVEFMTGRDQ0lZbXl3c3Bhd2w0S3pCbEVBUUtJSEJQR1puZ3Vvb2h4alE"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMW9zS2xKc1lqdTVNRHVwVnN3TGgyWW94ZjNkMFlvcmViWGlzcy0wUDE1bjhOQk5hWUdNdk5mcXFqSENQVGdYNlV3UDVzSk1RbW85VTR5LUpmMlVRRDZVRjllUk12ODRSM29RTzczWEhkZmhGQUp0QjJjTG1EdnRYZW5oMlRwQWV2Nmc"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHJMU1c3VmFhZzNXMml3YnRSelpneHNfTFBvOHB1bFA0S1RXUmtPRlZPV3VGTFJmU0piRkt0REg1MG1sLWF5YW83ektTUnNCOHJhR0k5eVRmOHRwY29sX1l5SHZ1SjhXdnBKUW9yYlotdlpoNXJidDlaWHV2T3Bfc3IyY3hSODFUMnc"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUVJtcGYwOGYzSEh4c3hzY21EcTdxajNvWXViTFVucmFZUm95VnhMYmFjRDRQaGlwWGVTY3c5b1lCNTM3N2VJUzNMRW9kcWo5TGJtMG9iemFyWDRCS3hWd1VwZTdfR2pIWFVueXhZamMyRGR6MlJlMVBxU1A2ZG01UzhWWVBMSUIyX1FqY2NPaDQtLTcxZU9wbXRpMGxOMms"
+        ],
+        [
+          "url",
+          "https://outmarket.ai"
+        ],
+        [
+          "url",
+          "https://outmarket.ai/blog/outmarket-raises-34.5-million-series-b-four-months-after-our-series-a"
+        ]
+      ]
+    },
+    {
+      "review_id": "D9-008",
+      "prior_group_id": "REUSE-053",
+      "prior_reviews": [
+        {
+          "batch": "legacy",
+          "review_id": "company:1d554ad3bda8e2f4"
+        },
+        {
+          "batch": "U4",
+          "review_id": "U4-010"
+        }
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "panora.co"
+        ],
+        [
+          "name",
+          "french insurtech panora"
+        ],
+        [
+          "name",
+          "panora"
+        ],
+        [
+          "product_description",
+          "ai tools for insurance brokers that organize client files prepare quote requests compare insurer offers and generate client recommendations"
+        ],
+        [
+          "product_description",
+          "panora the ai platform for b2b insurance brokers"
+        ],
+        [
+          "title",
+          "french insurtech panora raises 5 mn for ai insurance broker automation beinsure"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXRTU3BidmdLQ242V3ZUbENsZzhyV3FKTWxPMGdLaGVqQzlQSzdmM0JCSnR0WGx0T0tsMXdIdE9FSXE1cl9lb2JIUFZKUV9WZjNZTDF6T01JQmV4TWQ5VGh2aFpRdDFKYms2Yk5odDlfcWxFdTdUTjVRTGluSDRaaVZwNVcxUQ?oc=5"
+        ],
+        [
+          "url",
+          "https://www.panora.co"
+        ],
+        [
+          "url",
+          "https://www.panora.co/en/news/panora-raises-4-5m-seed-round"
+        ]
+      ]
+    },
+    {
+      "review_id": "D9-009",
+      "prior_group_id": "REUSE-026",
+      "prior_reviews": [
+        {
+          "batch": "legacy",
+          "review_id": "R2-026"
+        }
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "parakeethealth.com"
+        ],
+        [
+          "name",
+          "parakeet health"
+        ],
+        [
+          "product_description",
+          "provides ai software that automates inbound and outbound patient access workflows for healthcare providers"
+        ],
+        [
+          "title",
+          "parakeet health raises 10m in series a funding"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcUJaWjA2TW5fRjBkWjB0VEV2cGRCNzRVNlpvRm5BejJtT1NoZ2QtRTEwLTBLc3lnX1FydHFSb0hSUDFtOHU1d2xtSF9MN0hsejdVdGRTN203X2ItUUtHaUdmSW5xdFZtdVk1UW02eWw1ODM2NXpsY2Y5cEVGWXF3TlFUajkySmpXTk00"
+        ],
+        [
+          "url",
+          "https://parakeethealth.com"
+        ]
+      ]
+    },
+    {
+      "review_id": "D9-010",
+      "prior_group_id": "REUSE-108",
+      "prior_reviews": [
+        {
+          "batch": "D6",
+          "review_id": "D6-008"
+        }
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "orcaadvisor.com"
+        ],
+        [
+          "name",
+          "orca advisor"
+        ],
+        [
+          "product_description",
+          "orca advisor provides ai business advice to small business owners it analyzes financial information and supports decisions about cash pricing growth and business value it also offers its advisory platform through accountants and financial institutions"
+        ],
+        [
+          "sec_cik",
+          "2154952"
+        ],
+        [
+          "url",
+          "https://www.orcaadvisor.com"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2154952/000215495226000001/0002154952-26-000001-index.htm"
+        ]
+      ]
+    },
+    {
+      "review_id": "D9-011",
+      "prior_group_id": "REUSE-102",
+      "prior_reviews": [
+        {
+          "batch": "D6",
+          "review_id": "D6-002"
+        }
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "mezisa.com"
+        ],
+        [
+          "name",
+          "mezisa systems"
+        ],
+        [
+          "product_description",
+          "mezisa combines ai agents with senior advisors to deliver business advisory work it describes governed workflows that replace manual analytical processes and retain source traceability for findings and decisions"
+        ],
+        [
+          "sec_cik",
+          "2156991"
+        ],
+        [
+          "url",
+          "https://mezisa.com"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2156991/000215699126000001/0002156991-26-000001-index.htm"
+        ]
+      ]
+    },
+    {
+      "review_id": "D9-012",
+      "prior_group_id": "REUSE-084",
+      "prior_reviews": [
+        {
+          "batch": "legacy",
+          "review_id": "company:a265af842b594451"
+        },
+        {
+          "batch": "U4",
+          "review_id": "U4-004"
+        }
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "neuralkart.com"
+        ],
+        [
+          "name",
+          "ai insurtech neuralkart"
+        ],
+        [
+          "name",
+          "neuralkart"
+        ],
+        [
+          "product_description",
+          "ai that prevents risk on site and automates insurance off it one ai platform across the risk lifecycle from safety inspection to claims settlement"
+        ],
+        [
+          "product_description",
+          "offers industrial risk monitoring and an insurance automation product covering underwriting claims renewals and audits its site lists health life motor property and commercial lines"
+        ],
+        [
+          "title",
+          "ai insurtech neuralkart raises rs 2 35 cr in seed round led by inflection point ventures local samosa ai insurtech neuralkart raises inr 2 35 cr in seed round led by inflection point ventures smestreet"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhFaHhKMGZtWFVfd1FFSHprMDdHNkxIVHJwSGhlbHJlOFNkVEtyVmJlQThaT3ZfQWhjbnFldkhHc2REd0VhdFNXWEVOUUlBLTF5WDJnOE1SdHdMeTNrZGxRcjJZMGlGVFdYRWRhOWVPT2c1eF9sbmVBNFZWcW1KNndzOF9ZQ3fSAYcBQVVfeXFMTk1IRWh4SjBmbVhVX3dRRUh6azA3RzZMSFRycEhoZWxyZThTZFRLclZiZUE4Wk92X0FoY25xZXZIR3NkRHdFYXRTV1hFTlFJQS0xeVgyZzhNUnR3THkza2RsUXIyWTBpRlRXWEVkYTllT09nNXhfbG5lQTRWVnFtSjZ3czhfWUN3?oc=5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZzMxSks0S05KTDNRTUpkYlNwc21kNUF2QTFNdGE2cUdHbnU2RGVUT0MyMWRaSHZYX2ZKRHduYnpDZ1oxSHJXbXAtWXFfXzdrVzZTWGhncm9YT2J2clZBRjFkNUNZUFVybGI2Nkp3OWkxYmF2NVE3VHJINy00TWFCdGtYS1BYMGtLamNMN2FaRlRBS1BCQlRCQmEwSXJJTnpzVW5rUlNzNUpja2RQYzBOeHlxWENZTUcyV1JOV2NkVUx2LUVn0gHEAUFVX3lxTE9nMzFKSzRLTkpMM1FNSmRiU3BzbWQ1QXZBMU10YTZxR0dudTZEZVRPQzIxZFpIdlhfZkpEd25iekNnWjFIcldtcC1ZcV9fN2tXNlNYaGdyb1hPYnZyVkFGMWQ1Q1lQVXJsYjY2Snc5aTFiYXY1UTdUckg3LTRNYUJ0a1hLUFgwa0tqY0w3YVpGVEFLUEJCVEJCYTBJcklOenNVbmtSU3M1SmNrZFBjME54eXFYQ1lNRzJXUk5XY2RVTHYtRWc?oc=5"
+        ],
+        [
+          "url",
+          "https://www.neuralkart.com"
+        ]
+      ]
+    }
+  ]
+}
