@@ -1,0 +1,92 @@
+{
+  "version": "d9-reuse-review-v1",
+  "packet_sha256": "803db4cb314480c88d080ac2c73de5f5bc817ed3e4d9b372fcf410e7728d72a6",
+  "purpose": "development_relabeling_not_test",
+  "labels_frozen": false,
+  "records": [
+    {
+      "review_id": "D9-001",
+      "company": "Kanu AI",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D9-002",
+      "company": "RiskScout",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D9-003",
+      "company": "Fisent Technologies",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D9-004",
+      "company": "Integral",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D9-005",
+      "company": "Artificial Labs",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D9-006",
+      "company": "Palma.ai",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D9-007",
+      "company": "Outmarket AI",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D9-008",
+      "company": "Panora",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D9-009",
+      "company": "Parakeet Health",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D9-010",
+      "company": "Orca Advisor, Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D9-011",
+      "company": "Mezisa Systems Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D9-012",
+      "company": "NeuralKart",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    }
+  ]
+}
