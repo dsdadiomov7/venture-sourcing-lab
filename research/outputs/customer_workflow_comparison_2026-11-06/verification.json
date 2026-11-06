@@ -1,0 +1,1 @@
+{"status":"passed","prediction_rows":1080,"method_repetitions":30,"text_baseline_scores_reproduced":360,"feature_records_reproduced":36,"metrics_recomputed":["three_class_macro_f1","confusion_matrix","precision_recall_ndcg_at_10_20"],"test_sets_used":false}
