@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "review_id": "D9-011",
+      "company": "Mezisa Systems Inc.",
+      "submitted_label": "Low",
+      "reason": "Review rationale says not US based, but reviewed primary source does not establish headquarters or US-market eligibility. Retain Low unchanged; ask whether it remains Low on product/workflow grounds.",
+      "source_url": "https://mezisa.com/",
+      "source_checked_on": "2026-11-06",
+      "source_reference": "turn249view0"
+    },
+    {
+      "review_id": "D9-012",
+      "company": "NeuralKart",
+      "submitted_label": "Low",
+      "reason": "Review rationale describes P&C-only applicability; company website also lists health and life insurance for InsureMind. Company claims do not prove fit; ask reviewer to confirm or revise Low with this distinction.",
+      "source_url": "https://www.neuralkart.com/",
+      "source_checked_on": "2026-11-06",
+      "source_reference": "turn249view1"
+    }
+  ]
+}
