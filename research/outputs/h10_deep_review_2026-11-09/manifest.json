@@ -1,0 +1,14 @@
+{
+  "script_sha256": "9291bbbc6b2e2afeb41a3d4a6aef99eb7819fa141ae1e5b32e97a9907a71284c",
+  "renderer_sha256": "514d8437b6de96ccf514973a5a17d440bf466607f6579f19cae6ff1b83899270",
+  "files_sha256": {
+    "FINDINGS.md": "3f4e0bb011552df67e9eefd3188c82ade65a3bdbdb88545f2d75e4a287562ea1",
+    "README.md": "d0b457ec39efd18c114f2bcbf588f3427e22a664e3cc4424f68db2e5017af510",
+    "labels-template.json": "3d44f9140dea95cbdcd2bda4fec350a58a66df40f9fca3c28d668b15b3817110",
+    "protocol-amendment.json": "fee2994723d49dddd376ee366242db80b181ed2295dede9ef00ed2a8c766277d",
+    "research-audit.json": "216d172d4b276085b54fbfb886a24948bc7babc7c7068525773fd36cde634146",
+    "review-packet.json": "7dcd605444ecb53e8907d1ff4c2f6e00a75ae1784bce33e2369a97ff821eb8d6",
+    "review.html": "895bd885b8c5044a5120df47591efec0ebebf1231ceb5811dbff9f58be4fa857",
+    "validation.json": "c5193a5c77692aabd66b9cc4573097ee7e02d78a1f402543a467fe88d48f639b"
+  }
+}
