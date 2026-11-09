@@ -1,0 +1,18 @@
+{
+  "selected": 30,
+  "retained": 28,
+  "excluded": 2,
+  "entity_counts": {
+    "operating": 22,
+    "unresolved": 5,
+    "fund": 1
+  },
+  "source_counts": {
+    "news-only": 14,
+    "SEC-containing": 14
+  },
+  "all_labels_blank": true,
+  "protected_identity_matches": 0,
+  "frozen_models_unchanged": true,
+  "predictions_generated": false
+}
