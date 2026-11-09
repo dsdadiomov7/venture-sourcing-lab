@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "baseline_probabilities_match_prior_experiment": true,
+  "manually_recomputed_decision_counts": 80,
+  "prediction_records": 960,
+  "investment_vehicle_training_support": 0
+}
