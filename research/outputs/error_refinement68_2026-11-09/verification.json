@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "classification_groups": 30,
+  "ranking_groups": 120,
+  "company_error_profiles": 204,
+  "probability_rows": 2040,
+  "prior_predictions_unchanged": true,
+  "input_hashes_verified": true
+}
