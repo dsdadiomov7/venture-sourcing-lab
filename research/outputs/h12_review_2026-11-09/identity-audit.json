@@ -1,0 +1,589 @@
+{
+  "exclusions": [
+    {
+      "review_id": "H12-009",
+      "company": "Axle Labs, Inc.",
+      "prior_alias": "Axle",
+      "reason": "Exact legal-name match to prior reviewed Axle",
+      "source": "https://www.axle.insure/legal/end-user-terms"
+    },
+    {
+      "review_id": "H12-021",
+      "company": "Chicago upstart",
+      "prior_alias": "Go.AI",
+      "reason": "Exact archived headline identified in prior reviewed Go.AI newsroom",
+      "source": "https://go.ai/company/newsroom"
+    }
+  ],
+  "retained": [
+    {
+      "review_id": "H12-001",
+      "identity_keys": [
+        [
+          "description_host",
+          "risingtidehq.com"
+        ],
+        [
+          "name",
+          "rising tide"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDlqRHZ3RlNSOFpIaTJ6R3lNUmtNa0ZDVHNyWWhqOEFWMjR6Y0dfbmxoN2pWRjdpMUdYUTZzYTNfWk5JTzNlLVJTQjVSN01TWTlUWC1hSnJLS1RJeGE2MExKd0xOZWhRd1hRR1g3d1VWbkNoU2t6RWs2OWtLTGFobzN3a2RpZTktc29URFR6bGlvYTRnd3FaQnJTdEs3eWVMOE0yLV96TTZTLTcyM2JEZVZxUGNpeHRh0gG-AUFVX3lxTE1hQWdMWDQ1T1NFQTBDcW9qZUJxTVdJanhHQmQ1X3IwSDk3NVlqTDB0aENOemZRQV9hV1NDb1lqU0ItQjF5ZDNFQ2ttYVFwRFNETXZ2M3BDUVZDd3NDdzZpTjlDX3l2VWM5THBqaV9udVBwb2VlM2ctN1dTYUpKYVBySVhGQ0Q4UHBGTC1abVMtODZxTVV0bzdCM1ZDem5NaUZxQURhbVpjd09sZW9kRnFMVVcwRzBrdHc0T21QZmc"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-002",
+      "identity_keys": [
+        [
+          "name",
+          "swift cardiovascular"
+        ],
+        [
+          "sec_cik",
+          "2117135"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2117135/000211713526000001/0002117135-26-000001-index.htm"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-003",
+      "identity_keys": [
+        [
+          "description_host",
+          "suitestudios.io"
+        ],
+        [
+          "name",
+          "suite studios"
+        ],
+        [
+          "sec_cik",
+          "1869145"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1869145/000186914526000002/0001869145-26-000002-index.htm"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-004",
+      "identity_keys": [
+        [
+          "name",
+          "morey mercantile"
+        ],
+        [
+          "sec_cik",
+          "1599488"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1599488/000159948826000003/0001599488-26-000003-index.htm"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-005",
+      "identity_keys": [
+        [
+          "description_host",
+          "pointerusa.com"
+        ],
+        [
+          "name",
+          "pointer usa"
+        ],
+        [
+          "name",
+          "signature premium brands"
+        ],
+        [
+          "name",
+          "signature premium brands llc pointer usa"
+        ],
+        [
+          "sec_cik",
+          "2157586"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2157586/000215758626000001/0002157586-26-000001-index.htm"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-006",
+      "identity_keys": [
+        [
+          "description_host",
+          "moovmyway.com"
+        ],
+        [
+          "name",
+          "moovmyway pte"
+        ],
+        [
+          "sec_cik",
+          "2154960"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2154960/000215496026000001/0002154960-26-000001-index.htm"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-007",
+      "identity_keys": [
+        [
+          "name",
+          "1514 fourth avenue holdings"
+        ],
+        [
+          "sec_cik",
+          "2151097"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2151097/000215109726000001/0002151097-26-000001-index.htm"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-008",
+      "identity_keys": [
+        [
+          "name",
+          "meridies"
+        ],
+        [
+          "sec_cik",
+          "2153817"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2153817/000215381726000001/0002153817-26-000001-index.htm"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-010",
+      "identity_keys": [
+        [
+          "name",
+          "hudson mg"
+        ],
+        [
+          "sec_cik",
+          "2109609"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2109609/000121465926012523/0001214659-26-012523-index.htm"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-011",
+      "identity_keys": [
+        [
+          "name",
+          "mosh technologies"
+        ],
+        [
+          "sec_cik",
+          "2157222"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2157222/000215722226000001/0002157222-26-000001-index.htm"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-012",
+      "identity_keys": [
+        [
+          "name",
+          "highland media entertainment group"
+        ],
+        [
+          "name",
+          "monstero holdings"
+        ],
+        [
+          "name",
+          "ym"
+        ],
+        [
+          "name",
+          "ym athletics"
+        ],
+        [
+          "sec_cik",
+          "1416299"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1416299/000141629926000002/0001416299-26-000002-index.htm"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-013",
+      "identity_keys": [
+        [
+          "linkedin_company",
+          "midcentury-ai"
+        ],
+        [
+          "name",
+          "midcentury"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbC1nX2hWX09PWFJWQmJRNDE0a3hreUtxT1czcFdFQ0htU3FvNFo3WjNwd2JYbHFXalM4WjZEdU00eC1PSkZHQW9QRjNqbFVIYlcwWUx4SlVNZEtJQjFydkdKSWhjSzRYcFZMTDRsYVdTQmxBMUw1ck8yUnAyUmpFSm1hZ0ZrZzJvY0RBTTRGRS01UFQ1"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-014",
+      "identity_keys": [
+        [
+          "description_host",
+          "bvcapitaltx.com"
+        ],
+        [
+          "name",
+          "bv parkway lofts"
+        ],
+        [
+          "sec_cik",
+          "2157330"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2157330/000215733026000001/0002157330-26-000001-index.htm"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-015",
+      "identity_keys": [
+        [
+          "description_host",
+          "zymochem.com"
+        ],
+        [
+          "name",
+          "zymochem"
+        ],
+        [
+          "sec_cik",
+          "2157555"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2157555/000215755526000001/0002157555-26-000001-index.htm"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-016",
+      "identity_keys": [
+        [
+          "description_host",
+          "xrscience.org"
+        ],
+        [
+          "name",
+          "xcelerated recovery"
+        ],
+        [
+          "sec_cik",
+          "2155774"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2155774/000215577426000001/0002155774-26-000001-index.htm"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-017",
+      "identity_keys": [
+        [
+          "description_host",
+          "bird.com"
+        ],
+        [
+          "name",
+          "bird com"
+        ],
+        [
+          "name",
+          "messagebird"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXRubVdvS3RRS2FOQjFFbVhxZHBRT1dkRU8xRlh0YktvRWhIeVVnT2NiRGVDckg5VFM4OUdTNkJXYXZpN1VVSnBrcVUyR29KMjNLMHNPMkdYR2dvRE1sZWFNbkNfang1cWJITGVzV25nMzVQMzhtd3U5RXdHNGMwNWwtM1Z5cUFoMDJTUGtHeWl4OEZWV1BhcFpkZw"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-018",
+      "identity_keys": [
+        [
+          "description_host",
+          "rakuten-med.com"
+        ],
+        [
+          "name",
+          "rakuten medical"
+        ],
+        [
+          "sec_cik",
+          "1595215"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1595215/000159521526000002/0001595215-26-000002-index.htm"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-019",
+      "identity_keys": [
+        [
+          "description_host",
+          "basalt.health"
+        ],
+        [
+          "name",
+          "basalt health"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMie0FVX3lxTE82RVlGNVNzd05qLW5ibEVDOU1PRzF5R0V1V3lrR3FTaVc1UEJYMkVXQkZ6ZkFHVndyalJ5eC02RzQ1RzlISE5UQnd2YlBhYlZFX0Q0TW55SEppQzl5eFhwX3JLcllwSm80b1hFeVV5ajNIa2laSW94MGQ0NNIBgAFBVV95cUxOODJBNk1xeDk0Q1NWaGhFQklMb0dBVno0RERTU28zRkFIejg3LW12d3R2eHlnUlU3Zml2TUJIZ19WbXVqQlhfbGtBR2JiUl9TZWViWVVDVGtxSkNFXzZENlhoRm9kSkhJX0FPeEN2WDgtMFp1b0o2THBwdjlma3lJZw"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-020",
+      "identity_keys": [
+        [
+          "name",
+          "terra balcanica acquires 100 of viogor project in bosnia and"
+        ],
+        [
+          "name",
+          "terra balcanica resources"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZjlLVjIzYVc3ZXlhZ2VtMW5xb0pNeU5OLXZWUFhDN3VxMFdncDVoTy1WU2M5dGl1NmdCbEdRUV9vOWNJT0hyRUN5WEZVbVpNTG1CVWl0N1R2SWFUMWhPX05OVWEtenVMS1dPTHF1TUtlWnRWVnZMSWpUa25QaDZpLVdqQVg0MEZra2o2TGhCWFE5SnhXWDFEbldkcWZmcFpkUXNwZEF3N2JiZXpRN2s0ck1uOS1oV0FJOHNCNkpVXy1VVEozeDJHLXROSG9JUy1yN3Q0UXJsUkl2cThDMHc4MW9QbEMtLWZoUEhrd0M5ZHZpRWFyUmR2aGhvZTlKX01zeE1rbkpHdWQ5Mmx2T0Z3Mg"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-022",
+      "identity_keys": [
+        [
+          "description_host",
+          "osavul.cloud"
+        ],
+        [
+          "name",
+          "osavul"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SR1pIeTdMSWpFNERfa2Jkbzh1UlNXMW1Wek80RHlkX0FOMTdleVZWb1pWUklyUUYxaE9UeU9lUFpONmFHZ1ZnWWg3UldxSzZuU2U5bnNHQmJ5VHBYUWlpM3Z1MXhPeU5CaTNCLS04T1BZZHRGdVRJdnJUUVk0ZDg"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-023",
+      "identity_keys": [
+        [
+          "name",
+          "materia connect"
+        ],
+        [
+          "name",
+          "wayfarer"
+        ],
+        [
+          "name",
+          "wayfarer k k"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdHRiZm1nNWdXZjFrdG1UTUxTemZSNmNGYTAyN1NNWEh6VFhCNjh0bzA4S2JkU1JESGxzYjR6anQwQ1RpU1UxWlczUy1xZDFyQURPQ2s1ZGwwY1JrQVhhNUVQOWNUa3AtbHNudGVna1ZSY0ZtbjVFNnhFUW8wOUp4c1N3N19hQmxuZ2JfR3o3UGYwcmw4dnhNcXh3aUhFRU5sT015bXk1RmZMSjQ"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-024",
+      "identity_keys": [
+        [
+          "description_host",
+          "snorkel.ai"
+        ],
+        [
+          "name",
+          "snorkel ai"
+        ],
+        [
+          "name",
+          "training data provider snorkel ai"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNG9PSWZ2emY2YWJ2STViYzFzNUlubG5UOGh5bFhraklDQ3IzaUhWaC15a1I3dHZPT0d0ZmN1MEN4c1I5OUprTjFGOXlobGY2T0RsSUpyV3hOb1Y0b0VxQXJJODVZT2o0aFI5Rjk5ZDNfQWM5Y0Nsa0JkdU5VNV83bENOc2ZOZG1BTTE1NXNOUmZZMDJMb29xeEgzU043b1FIN1E"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-025",
+      "identity_keys": [
+        [
+          "description_host",
+          "support.anotemusic.com"
+        ],
+        [
+          "name",
+          "anote music"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpYkdPRWl6bmxMblBYeTlvYWhuWGVZUjdiVkZMaENJZ1BYVGRBb3pmMzFIVjJxYlU3TmtWZVZJM3h3SDlqc3dDdjBjckRNOXJxQ1ppbElydk0yY3UwaUFUX0ZsOFFwbVNnM2NhdmRsV0FmVFhoOEdQT2d3"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-026",
+      "identity_keys": [
+        [
+          "description_host",
+          "thri5.com"
+        ],
+        [
+          "name",
+          "canadian retail tech company thri5"
+        ],
+        [
+          "name",
+          "thri5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbTl0bmYyTFowSzduSzlkdFZfamQ2b01EeE0tbGUtYTlzSHBUdWxhUXNwVzdlZndaZ2dqUGRMRV9OMnlleVY5VG1uSEF3eERyakFpbWRSd0dsRUxQb3Z2ZTZBZXdhYS02aG5PWmNYS0hGQ0lNZ0NPLWtUSUE0WERqNXpDa0U2ZnhWZ1dLdjQ1QUxqQ2ZXTTlGWWVkY0czb0lI"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-027",
+      "identity_keys": [
+        [
+          "description_host",
+          "buildcheck.ai"
+        ],
+        [
+          "name",
+          "buildcheck"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYUk4Q2JJc1lhWEtSMFZ5SmdyOGpMOU5oRlRGUlQtNW9nd3lRRmlWVUxKVEQtaG1yTmE0a2tEeENYOXVJNkVwUjBNVlJ0UDAwbTdnQzhoVzRfWkVTRUVUWkJTdnRVaDA0QkZUekdISzROZnRyY25ucU82aUNqVTV0dHJQX0FqdVUtcHBUZEppbUo3WGpWdm1UUzlad1hPcmxGNkp4RTU3RlVQNGV6U2Nsc3YtZUNmQmFfRk1XQS01MFp4azJxc2NSd290Y1dUUQ"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-028",
+      "identity_keys": [
+        [
+          "description_host",
+          "beaglelabs.ai"
+        ],
+        [
+          "name",
+          "beagle labs"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZkhZT1huV29ic2dDLUhiYS1oeEtMOWVweWw1TkY2RnIwWGV6a25nX0kwMms2dThFZko2Wnc4aUp3RnJwd1V3U1JvQUhOM3plNTVZZV9EUklIbGNJOF85a1p4alpCVDZqMnZkaDRObVhDOGJ3UWdlZ19kTjJHVlVuZ1BGdmJGUlljWnczR3F2WVpoLUJsZEV6TDUxRFFGblZua2VjTXAwMjhMc0tkc2RIRDZxQmtwSEVlRnJabVJDOFdyS3RGRzVV"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-029",
+      "identity_keys": [
+        [
+          "description_host",
+          "astrocytepharma.com"
+        ],
+        [
+          "name",
+          "astrocyte pharmaceuticals"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeERpNDM1MlE1YjFwTExDZjg3cnNGUVZxMXpySVpJa0txd1ItQTJOR2hDbDYxdThHODl1R1F4enp0S2p1SGJucE1EUTlpY3NvczJsOHVkdUs1WE5nTVZmQUd1TkY5cEx2SHl3YXpoSl9yVmVmS2FILVc0WEJNbVNaNnd1WTI4VVFpdmEtU1NnVXIzZUhPbVE3SUFB"
+        ]
+      ],
+      "protected_matches": []
+    },
+    {
+      "review_id": "H12-030",
+      "identity_keys": [
+        [
+          "name",
+          "at 19"
+        ],
+        [
+          "name",
+          "ghost"
+        ],
+        [
+          "url",
+          "https://techcrunch.com/2026/10/05/at-19-ghost-founder-raises-11-million-to-build-a-3499-computer-for-your-personal-ai"
+        ]
+      ],
+      "protected_matches": []
+    }
+  ],
+  "no_replacements": true
+}
