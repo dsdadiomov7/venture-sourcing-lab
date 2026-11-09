@@ -1,0 +1,10 @@
+{
+  "files_sha256": {
+    "metrics.json": "123fd56bb1da5a1557b49a09996711b65c08ae874bab75d3089a3f734db236fe",
+    "verification.json": "f8481a50bb059f4f69c53b8a201632f3455b2dac3c8aea8833703961cb210fb2",
+    "protocol.json": "fe25b7aeebe5449b2bc6a205874f96d7c9bb544dbdaed5bad0b5f536f2650f23",
+    "feature_audit.json": "04143a1d5d05560a7fa810cebccc95c729300462a68777b52f259fb7f56ee876",
+    "REPORT.md": "1726dbeb045dac57bf27533d09ed4b1511f177cbd161c25f719e5b7877d37d5f",
+    "predictions.json": "45d78a9ae19d02675be9ccd6aa446af1cfe3638d759379365d35b1a6483a5926"
+  }
+}
