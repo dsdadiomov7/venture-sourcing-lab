@@ -1,0 +1,1670 @@
+{
+  "version": "d11-development-review-v1",
+  "purpose": "Targeted development expansion; not an untouched test or live deal shortlist",
+  "records": [
+    {
+      "company": "Shift Technology",
+      "aliases": [],
+      "source_urls": [
+        "https://www.shift-technology.com/solutions/fraud-risk"
+      ],
+      "description_url": "https://www.shift-technology.com/solutions/fraud-risk",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Insurance fraud and investigation teams.\nProduct: AI fraud detection and investigation support.\nWorkflow: Prioritizes suspicious cases, analyzes claims and documents, and assists investigation planning and routine case tasks.\nMarket: Insurance fraud and risk."
+      },
+      "evidence_fields": {
+        "Customer": "Insurance fraud and investigation teams.",
+        "Product": "AI fraud detection and investigation support.",
+        "Workflow": "Prioritizes suspicious cases, analyzes claims and documents, and assists investigation planning and routine case tasks.",
+        "Market": "Insurance fraud and risk."
+      },
+      "evidence_description": "Customer: Insurance fraud and investigation teams.\nProduct: AI fraud detection and investigation support.\nWorkflow: Prioritizes suspicious cases, analyzes claims and documents, and assists investigation planning and routine case tasks.\nMarket: Insurance fraud and risk.",
+      "evidence_note": "Official solution page reviewed. Exact applicability to a particular life/health workflow still requires assessment.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "insurance",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "shift-technology.com"
+        ],
+        [
+          "name",
+          "shift technology"
+        ],
+        [
+          "product_description",
+          "customer insurance fraud and investigation teams product ai fraud detection and investigation support workflow prioritizes suspicious cases analyzes claims and documents and assists investigation planning and routine case tasks market insurance fraud and risk"
+        ],
+        [
+          "url",
+          "https://www.shift-technology.com/solutions/fraud-risk"
+        ]
+      ],
+      "group_id": "d11:cf389f08facb4703",
+      "review_id": "D11-001"
+    },
+    {
+      "company": "Dealpath",
+      "aliases": [],
+      "source_urls": [
+        "https://www.dealpath.com/faq/"
+      ],
+      "description_url": "https://www.dealpath.com/faq/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Real-estate investment and deal teams.\nProduct: Real-estate deal-management software.\nWorkflow: Centralizes pipeline, deal information, execution tasks, CRM and reporting for acquisitions, dispositions, development and debt.\nMarket: Real-estate investment operations."
+      },
+      "evidence_fields": {
+        "Customer": "Real-estate investment and deal teams.",
+        "Product": "Real-estate deal-management software.",
+        "Workflow": "Centralizes pipeline, deal information, execution tasks, CRM and reporting for acquisitions, dispositions, development and debt.",
+        "Market": "Real-estate investment operations."
+      },
+      "evidence_description": "Customer: Real-estate investment and deal teams.\nProduct: Real-estate deal-management software.\nWorkflow: Centralizes pipeline, deal information, execution tasks, CRM and reporting for acquisitions, dispositions, development and debt.\nMarket: Real-estate investment operations.",
+      "evidence_note": "Operating software provider, not the assets or funds managed by customers. Official FAQ and product descriptions reviewed.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "workflow",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "dealpath.com"
+        ],
+        [
+          "name",
+          "dealpath"
+        ],
+        [
+          "product_description",
+          "customer real estate investment and deal teams product real estate deal management software workflow centralizes pipeline deal information execution tasks crm and reporting for acquisitions dispositions development and debt market real estate investment operations"
+        ],
+        [
+          "url",
+          "https://www.dealpath.com/faq"
+        ]
+      ],
+      "group_id": "d11:469fb54a76586d9d",
+      "review_id": "D11-002"
+    },
+    {
+      "company": "NPU Ventures Fund I, LP",
+      "aliases": [
+        "NPU Ventures Fund I GP"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2144665/000214466526000001/xslFormDX01/primary_doc.xml"
+      ],
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2144665/000214466526000001/xslFormDX01/primary_doc.xml",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Investors in venture-capital funds.\nProduct: Venture-capital pooled investment fund.\nWorkflow: Issues pooled investment interests under a general partner.\nMarket: Venture-capital investment."
+      },
+      "evidence_fields": {
+        "Customer": "Investors in venture-capital funds.",
+        "Product": "Venture-capital pooled investment fund.",
+        "Workflow": "Issues pooled investment interests under a general partner.",
+        "Market": "Venture-capital investment."
+      },
+      "evidence_description": "Customer: Investors in venture-capital funds.\nProduct: Venture-capital pooled investment fund.\nWorkflow: Issues pooled investment interests under a general partner.\nMarket: Venture-capital investment.",
+      "evidence_note": "CIK 2144665. Filing selects Venture Capital Fund and identifies NPU Ventures Fund I GP. No operating product established.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "vehicle",
+      "entity_type": "investment_vehicle",
+      "entity_type_basis": "Analyst classification from cited SEC instrument/structure",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "name",
+          "npu ventures fund i gp"
+        ],
+        [
+          "name",
+          "npu ventures fund i lp"
+        ],
+        [
+          "product_description",
+          "customer investors in venture capital funds product venture capital pooled investment fund workflow issues pooled investment interests under a general partner market venture capital investment"
+        ],
+        [
+          "sec_cik",
+          "2144665"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2144665/000214466526000001/xslFormDX01/primary_doc.xml"
+        ]
+      ],
+      "group_id": "d11:02d93ea69aa4aa2c",
+      "review_id": "D11-003"
+    },
+    {
+      "company": "SE NG (GILBERT), DST",
+      "aliases": [
+        "Syndicated Equities Interests",
+        "Syndicated Equities Holdings"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2150888/000215088826000001/xslFormDX01/primary_doc.xml"
+      ],
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2150888/000215088826000001/xslFormDX01/primary_doc.xml",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Investors in trust interests.\nProduct: Real-estate investment trust offering.\nWorkflow: Offers equity and pooled investment fund interests through a discretionary trustee.\nMarket: Other real estate, as reported by the issuer."
+      },
+      "evidence_fields": {
+        "Customer": "Investors in trust interests.",
+        "Product": "Real-estate investment trust offering.",
+        "Workflow": "Offers equity and pooled investment fund interests through a discretionary trustee.",
+        "Market": "Other real estate, as reported by the issuer."
+      },
+      "evidence_description": "Customer: Investors in trust interests.\nProduct: Real-estate investment trust offering.\nWorkflow: Offers equity and pooled investment fund interests through a discretionary trustee.\nMarket: Other real estate, as reported by the issuer.",
+      "evidence_note": "CIK 2150888. Filing identifies SE NG (GILBERT) DT as discretionary trustee and Syndicated Equities entities in its management chain. Specific property not verified.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "vehicle",
+      "entity_type": "investment_vehicle",
+      "entity_type_basis": "Analyst classification from cited SEC instrument/structure",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "name",
+          "se ng gilbert dst"
+        ],
+        [
+          "name",
+          "syndicated equities holdings"
+        ],
+        [
+          "name",
+          "syndicated equities interests"
+        ],
+        [
+          "product_description",
+          "customer investors in trust interests product real estate investment trust offering workflow offers equity and pooled investment fund interests through a discretionary trustee market other real estate as reported by the issuer"
+        ],
+        [
+          "sec_cik",
+          "2150888"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2150888/000215088826000001/xslFormDX01/primary_doc.xml"
+        ]
+      ],
+      "group_id": "d11:05d61dd6a859b0f9",
+      "review_id": "D11-004"
+    },
+    {
+      "company": "KB Grandview, DST",
+      "aliases": [
+        "Kingsbarn Realty Capital",
+        "Kingsbarn Holdings Company"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2154994/000170940926000026/xslFormDX01/primary_doc.xml"
+      ],
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2154994/000170940926000026/xslFormDX01/primary_doc.xml",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Investors in trust interests.\nProduct: Real-estate investment trust offering.\nWorkflow: Issues beneficial interests in real estate; filing describes property-acquisition and offering expenses.\nMarket: Commercial real estate."
+      },
+      "evidence_fields": {
+        "Customer": "Investors in trust interests.",
+        "Product": "Real-estate investment trust offering.",
+        "Workflow": "Issues beneficial interests in real estate; filing describes property-acquisition and offering expenses.",
+        "Market": "Commercial real estate."
+      },
+      "evidence_description": "Customer: Investors in trust interests.\nProduct: Real-estate investment trust offering.\nWorkflow: Issues beneficial interests in real estate; filing describes property-acquisition and offering expenses.\nMarket: Commercial real estate.",
+      "evidence_note": "Delaware statutory trust, CIK 2154994. Kingsbarn entities are named as sponsor-related parties. Specific property not verified here.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "vehicle",
+      "entity_type": "investment_vehicle",
+      "entity_type_basis": "Analyst classification from cited SEC instrument/structure",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "name",
+          "kb grandview dst"
+        ],
+        [
+          "name",
+          "kingsbarn holdings company"
+        ],
+        [
+          "name",
+          "kingsbarn realty capital"
+        ],
+        [
+          "product_description",
+          "customer investors in trust interests product real estate investment trust offering workflow issues beneficial interests in real estate filing describes property acquisition and offering expenses market commercial real estate"
+        ],
+        [
+          "sec_cik",
+          "2154994"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2154994/000170940926000026/xslFormDX01/primary_doc.xml"
+        ]
+      ],
+      "group_id": "d11:279c71647c842884",
+      "review_id": "D11-005"
+    },
+    {
+      "company": "Vic.ai",
+      "aliases": [
+        "Vic AI"
+      ],
+      "source_urls": [
+        "https://www.vic.ai/frequently-asked-questions"
+      ],
+      "description_url": "https://www.vic.ai/frequently-asked-questions",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Enterprise finance and accounting teams.\nProduct: AI accounts-payable automation.\nWorkflow: Processes and codes invoices, routes approvals and supports posting and payment workflows.\nMarket: Corporate finance operations."
+      },
+      "evidence_fields": {
+        "Customer": "Enterprise finance and accounting teams.",
+        "Product": "AI accounts-payable automation.",
+        "Workflow": "Processes and codes invoices, routes approvals and supports posting and payment workflows.",
+        "Market": "Corporate finance operations."
+      },
+      "evidence_description": "Customer: Enterprise finance and accounting teams.\nProduct: AI accounts-payable automation.\nWorkflow: Processes and codes invoices, routes approvals and supports posting and payment workflows.\nMarket: Corporate finance operations.",
+      "evidence_note": "Official product FAQ reviewed. Accuracy and savings claims are not independently validated.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "workflow",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "vic.ai"
+        ],
+        [
+          "name",
+          "vic ai"
+        ],
+        [
+          "product_description",
+          "customer enterprise finance and accounting teams product ai accounts payable automation workflow processes and codes invoices routes approvals and supports posting and payment workflows market corporate finance operations"
+        ],
+        [
+          "url",
+          "https://www.vic.ai/frequently-asked-questions"
+        ]
+      ],
+      "group_id": "d11:7898a8874a8fc48e",
+      "review_id": "D11-006"
+    },
+    {
+      "company": "Xponential Venture Fund LP",
+      "aliases": [
+        "Xponential Capital Management",
+        "Xponential Venture Fund GP"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2143411/000214341126000001/xslFormDX08/primary_doc.xml"
+      ],
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2143411/000214341126000001/xslFormDX08/primary_doc.xml",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Investors in venture-capital funds.\nProduct: Venture-capital pooled investment fund.\nWorkflow: Issues fund interests with Xponential Venture Fund GP and Xponential Capital Management named as related entities.\nMarket: Venture-capital investment."
+      },
+      "evidence_fields": {
+        "Customer": "Investors in venture-capital funds.",
+        "Product": "Venture-capital pooled investment fund.",
+        "Workflow": "Issues fund interests with Xponential Venture Fund GP and Xponential Capital Management named as related entities.",
+        "Market": "Venture-capital investment."
+      },
+      "evidence_description": "Customer: Investors in venture-capital funds.\nProduct: Venture-capital pooled investment fund.\nWorkflow: Issues fund interests with Xponential Venture Fund GP and Xponential Capital Management named as related entities.\nMarket: Venture-capital investment.",
+      "evidence_note": "CIK 2143411. Filing identifies Paul Kim and classifies the issuer as a venture-capital fund. Investment holdings not verified.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "vehicle",
+      "entity_type": "investment_vehicle",
+      "entity_type_basis": "Analyst classification from cited SEC instrument/structure",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "name",
+          "xponential capital management"
+        ],
+        [
+          "name",
+          "xponential venture fund gp"
+        ],
+        [
+          "name",
+          "xponential venture fund lp"
+        ],
+        [
+          "product_description",
+          "customer investors in venture capital funds product venture capital pooled investment fund workflow issues fund interests with xponential venture fund gp and xponential capital management named as related entities market venture capital investment"
+        ],
+        [
+          "sec_cik",
+          "2143411"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2143411/000214341126000001/xslFormDX08/primary_doc.xml"
+        ]
+      ],
+      "group_id": "d11:fe995a492747c12b",
+      "review_id": "D11-007"
+    },
+    {
+      "company": "Zip",
+      "aliases": [
+        "ZipHQ"
+      ],
+      "source_urls": [
+        "https://zip.com/"
+      ],
+      "description_url": "https://zip.com/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Procurement, finance and cross-functional enterprise teams.\nProduct: Procurement orchestration platform.\nWorkflow: Routes purchasing requests, supplier onboarding, risk and contract reviews, purchase orders and invoice processes.\nMarket: Corporate procurement."
+      },
+      "evidence_fields": {
+        "Customer": "Procurement, finance and cross-functional enterprise teams.",
+        "Product": "Procurement orchestration platform.",
+        "Workflow": "Routes purchasing requests, supplier onboarding, risk and contract reviews, purchase orders and invoice processes.",
+        "Market": "Corporate procurement."
+      },
+      "evidence_description": "Customer: Procurement, finance and cross-functional enterprise teams.\nProduct: Procurement orchestration platform.\nWorkflow: Routes purchasing requests, supplier onboarding, risk and contract reviews, purchase orders and invoice processes.\nMarket: Corporate procurement.",
+      "evidence_note": "Exact procurement company at zip.com, formerly using ziphq.com; not Zip payments/BNPL.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "workflow",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "additional_source_urls": [
+        "https://ziphq.com/"
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "zip.com"
+        ],
+        [
+          "description_host",
+          "ziphq.com"
+        ],
+        [
+          "name",
+          "zip"
+        ],
+        [
+          "name",
+          "ziphq"
+        ],
+        [
+          "product_description",
+          "customer procurement finance and cross functional enterprise teams product procurement orchestration platform workflow routes purchasing requests supplier onboarding risk and contract reviews purchase orders and invoice processes market corporate procurement"
+        ],
+        [
+          "url",
+          "https://zip.com"
+        ]
+      ],
+      "group_id": "d11:7bc88ebb6d01d4dd",
+      "review_id": "D11-008"
+    },
+    {
+      "company": "Five Sigma",
+      "aliases": [],
+      "source_urls": [
+        "https://fivesigma.ai/press/five-sigma-puts-workflow-automation-in-the-hands-of-claims-teams-no-it-required/"
+      ],
+      "description_url": "https://fivesigma.ai/press/five-sigma-puts-workflow-automation-in-the-hands-of-claims-teams-no-it-required/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Insurers, MGAs and third-party administrators.\nProduct: Claims-management platform with workflow automation.\nWorkflow: Allows claims teams to configure automated claims workflows using embedded workflow tools.\nMarket: Property-and-casualty claims, including workers compensation and other lines."
+      },
+      "evidence_fields": {
+        "Customer": "Insurers, MGAs and third-party administrators.",
+        "Product": "Claims-management platform with workflow automation.",
+        "Workflow": "Allows claims teams to configure automated claims workflows using embedded workflow tools.",
+        "Market": "Property-and-casualty claims, including workers compensation and other lines."
+      },
+      "evidence_description": "Customer: Insurers, MGAs and third-party administrators.\nProduct: Claims-management platform with workflow automation.\nWorkflow: Allows claims teams to configure automated claims workflows using embedded workflow tools.\nMarket: Property-and-casualty claims, including workers compensation and other lines.",
+      "evidence_note": "Official March 3, 2026 product release. Product launch is not a funding announcement. Life/disability use is not established by this source.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "insurance",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "fivesigma.ai"
+        ],
+        [
+          "name",
+          "five sigma"
+        ],
+        [
+          "product_description",
+          "customer insurers mgas and third party administrators product claims management platform with workflow automation workflow allows claims teams to configure automated claims workflows using embedded workflow tools market property and casualty claims including workers compensation and other lines"
+        ],
+        [
+          "url",
+          "https://fivesigma.ai/press/five-sigma-puts-workflow-automation-in-the-hands-of-claims-teams-no-it-required"
+        ]
+      ],
+      "group_id": "d11:6c9fdfc5eb4bae98",
+      "review_id": "D11-009"
+    },
+    {
+      "company": "Lev",
+      "aliases": [
+        "Lev Capital"
+      ],
+      "source_urls": [
+        "https://www.lev.com/about"
+      ],
+      "description_url": "https://www.lev.com/about",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Commercial real-estate professionals.\nProduct: Real-estate transaction and relationship-management software.\nWorkflow: Organizes relationships, deal marketing and financing transactions.\nMarket: Commercial real-estate workflows."
+      },
+      "evidence_fields": {
+        "Customer": "Commercial real-estate professionals.",
+        "Product": "Real-estate transaction and relationship-management software.",
+        "Workflow": "Organizes relationships, deal marketing and financing transactions.",
+        "Market": "Commercial real-estate workflows."
+      },
+      "evidence_description": "Customer: Commercial real-estate professionals.\nProduct: Real-estate transaction and relationship-management software.\nWorkflow: Organizes relationships, deal marketing and financing transactions.\nMarket: Commercial real-estate workflows.",
+      "evidence_note": "Official company history says it closed its brokerage in 2023 to focus on software. Do not confuse platform transaction volume with company funding.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "workflow",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "lev.com"
+        ],
+        [
+          "name",
+          "lev"
+        ],
+        [
+          "name",
+          "lev capital"
+        ],
+        [
+          "product_description",
+          "customer commercial real estate professionals product real estate transaction and relationship management software workflow organizes relationships deal marketing and financing transactions market commercial real estate workflows"
+        ],
+        [
+          "url",
+          "https://www.lev.com/about"
+        ]
+      ],
+      "group_id": "d11:55b57c9d6eba0e2c",
+      "review_id": "D11-010"
+    },
+    {
+      "company": "ClaimSorted",
+      "aliases": [],
+      "source_urls": [
+        "https://claimsorted.com/"
+      ],
+      "description_url": "https://claimsorted.com/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Insurers and managing general agents.\nProduct: Technology-enabled outsourced claims service.\nWorkflow: Combines AI-based claims processing with a human claims-handling team.\nMarket: Insurance claims administration."
+      },
+      "evidence_fields": {
+        "Customer": "Insurers and managing general agents.",
+        "Product": "Technology-enabled outsourced claims service.",
+        "Workflow": "Combines AI-based claims processing with a human claims-handling team.",
+        "Market": "Insurance claims administration."
+      },
+      "evidence_description": "Customer: Insurers and managing general agents.\nProduct: Technology-enabled outsourced claims service.\nWorkflow: Combines AI-based claims processing with a human claims-handling team.\nMarket: Insurance claims administration.",
+      "evidence_note": "Official site describes a claims service, rather than solely software licensing. Life/disability-specific deployment not verified.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "insurance",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "claimsorted.com"
+        ],
+        [
+          "name",
+          "claimsorted"
+        ],
+        [
+          "product_description",
+          "customer insurers and managing general agents product technology enabled outsourced claims service workflow combines ai based claims processing with a human claims handling team market insurance claims administration"
+        ],
+        [
+          "url",
+          "https://claimsorted.com"
+        ]
+      ],
+      "group_id": "d11:07e76553e8d135be",
+      "review_id": "D11-011"
+    },
+    {
+      "company": "Rossum",
+      "aliases": [
+        "Coupa"
+      ],
+      "source_urls": [
+        "https://rossum.ai/solutions/accounts-payable/"
+      ],
+      "description_url": "https://rossum.ai/solutions/accounts-payable/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Accounts-payable teams.\nProduct: AI document-processing platform.\nWorkflow: Extracts and validates invoice data and supports matching, coding, approvals and posting into business systems.\nMarket: Corporate accounts payable."
+      },
+      "evidence_fields": {
+        "Customer": "Accounts-payable teams.",
+        "Product": "AI document-processing platform.",
+        "Workflow": "Extracts and validates invoice data and supports matching, coding, approvals and posting into business systems.",
+        "Market": "Corporate accounts payable."
+      },
+      "evidence_description": "Customer: Accounts-payable teams.\nProduct: AI document-processing platform.\nWorkflow: Extracts and validates invoice data and supports matching, coding, approvals and posting into business systems.\nMarket: Corporate accounts payable.",
+      "evidence_note": "Official AP page displays Coupa acquisition notice. Included as a capability example; not represented as an independent recent raise.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "workflow",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "rossum.ai"
+        ],
+        [
+          "name",
+          "coupa"
+        ],
+        [
+          "name",
+          "rossum"
+        ],
+        [
+          "product_description",
+          "customer accounts payable teams product ai document processing platform workflow extracts and validates invoice data and supports matching coding approvals and posting into business systems market corporate accounts payable"
+        ],
+        [
+          "url",
+          "https://rossum.ai/solutions/accounts-payable"
+        ]
+      ],
+      "group_id": "d11:c8c384ef6cd26471",
+      "review_id": "D11-012"
+    },
+    {
+      "company": "Yardsworth Duplex I, LLC",
+      "aliases": [
+        "Yardsworth"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2138265/000213826526000001/xslFormDX08/primary_doc.xml"
+      ],
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2138265/000213826526000001/xslFormDX08/primary_doc.xml",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Investors in preferred LLC interests.\nProduct: Residential real-estate offering entity.\nWorkflow: Issues preferred membership interests; managed through Yardsworth, Inc.\nMarket: Residential real estate."
+      },
+      "evidence_fields": {
+        "Customer": "Investors in preferred LLC interests.",
+        "Product": "Residential real-estate offering entity.",
+        "Workflow": "Issues preferred membership interests; managed through Yardsworth, Inc.",
+        "Market": "Residential real estate."
+      },
+      "evidence_description": "Customer: Investors in preferred LLC interests.\nProduct: Residential real-estate offering entity.\nWorkflow: Issues preferred membership interests; managed through Yardsworth, Inc.\nMarket: Residential real estate.",
+      "evidence_note": "California LLC, CIK 2138265. Filing names Matthew Lucido and Josef Salerno as managers of the managing member. Do not attribute any parent-company software to this issuer.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "vehicle",
+      "entity_type": "investment_vehicle",
+      "entity_type_basis": "Analyst classification from cited SEC instrument/structure",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "name",
+          "yardsworth"
+        ],
+        [
+          "name",
+          "yardsworth duplex i"
+        ],
+        [
+          "product_description",
+          "customer investors in preferred llc interests product residential real estate offering entity workflow issues preferred membership interests managed through yardsworth inc market residential real estate"
+        ],
+        [
+          "sec_cik",
+          "2138265"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2138265/000213826526000001/xslFormDX08/primary_doc.xml"
+        ]
+      ],
+      "group_id": "d11:a9cf5f2d19496550",
+      "review_id": "D11-013"
+    },
+    {
+      "company": "Ironclad",
+      "aliases": [],
+      "source_urls": [
+        "https://ironcladapp.com/product/ai-based-contract-management"
+      ],
+      "description_url": "https://ironcladapp.com/product/ai-based-contract-management",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Legal, procurement and other enterprise teams.\nProduct: Contract lifecycle management software.\nWorkflow: Connects intake, drafting, review, approvals, signature, storage and post-signature analysis.\nMarket: Corporate contracting and legal operations."
+      },
+      "evidence_fields": {
+        "Customer": "Legal, procurement and other enterprise teams.",
+        "Product": "Contract lifecycle management software.",
+        "Workflow": "Connects intake, drafting, review, approvals, signature, storage and post-signature analysis.",
+        "Market": "Corporate contracting and legal operations."
+      },
+      "evidence_description": "Customer: Legal, procurement and other enterprise teams.\nProduct: Contract lifecycle management software.\nWorkflow: Connects intake, drafting, review, approvals, signature, storage and post-signature analysis.\nMarket: Corporate contracting and legal operations.",
+      "evidence_note": "Official product page reviewed. Generic enterprise capability does not by itself establish an insurance-specific deployment.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "workflow",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "ironcladapp.com"
+        ],
+        [
+          "name",
+          "ironclad"
+        ],
+        [
+          "product_description",
+          "customer legal procurement and other enterprise teams product contract lifecycle management software workflow connects intake drafting review approvals signature storage and post signature analysis market corporate contracting and legal operations"
+        ],
+        [
+          "url",
+          "https://ironcladapp.com/product/ai-based-contract-management"
+        ]
+      ],
+      "group_id": "d11:1d5aa3fde75bf929",
+      "review_id": "D11-014"
+    },
+    {
+      "company": "SDP Special Situations LLC - Growth Fund",
+      "aliases": [],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2150073/000090514826003775/xslFormDX01/primary_doc.xml"
+      ],
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2150073/000090514826003775/xslFormDX01/primary_doc.xml",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Investors in pooled fund interests.\nProduct: Private-equity investment fund.\nWorkflow: Pools investment capital through fund interests under a separate manager.\nMarket: Private equity."
+      },
+      "evidence_fields": {
+        "Customer": "Investors in pooled fund interests.",
+        "Product": "Private-equity investment fund.",
+        "Workflow": "Pools investment capital through fund interests under a separate manager.",
+        "Market": "Private equity."
+      },
+      "evidence_description": "Customer: Investors in pooled fund interests.\nProduct: Private-equity investment fund.\nWorkflow: Pools investment capital through fund interests under a separate manager.\nMarket: Private equity.",
+      "evidence_note": "CIK 2150073. Filing selects Pooled Investment Fund / Private Equity Fund. Holdings and a specific investment mandate are not established here.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "vehicle",
+      "entity_type": "investment_vehicle",
+      "entity_type_basis": "Analyst classification from cited SEC instrument/structure",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "name",
+          "sdp special situations llc growth fund"
+        ],
+        [
+          "product_description",
+          "customer investors in pooled fund interests product private equity investment fund workflow pools investment capital through fund interests under a separate manager market private equity"
+        ],
+        [
+          "sec_cik",
+          "2150073"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2150073/000090514826003775/xslFormDX01/primary_doc.xml"
+        ]
+      ],
+      "group_id": "d11:8a5a05fe05cbaa08",
+      "review_id": "D11-015"
+    },
+    {
+      "company": "FinQuery",
+      "aliases": [
+        "LeaseQuery"
+      ],
+      "source_urls": [
+        "https://finquery.com/accounting/"
+      ],
+      "description_url": "https://finquery.com/accounting/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Accounting teams and CPA firms.\nProduct: Accounting software for leases, assets, debt and other obligations.\nWorkflow: Automates accounting schedules, journal entries, reporting and related subledger work with ERP integrations.\nMarket: Corporate accounting."
+      },
+      "evidence_fields": {
+        "Customer": "Accounting teams and CPA firms.",
+        "Product": "Accounting software for leases, assets, debt and other obligations.",
+        "Workflow": "Automates accounting schedules, journal entries, reporting and related subledger work with ERP integrations.",
+        "Market": "Corporate accounting."
+      },
+      "evidence_description": "Customer: Accounting teams and CPA firms.\nProduct: Accounting software for leases, assets, debt and other obligations.\nWorkflow: Automates accounting schedules, journal entries, reporting and related subledger work with ERP integrations.\nMarket: Corporate accounting.",
+      "evidence_note": "Official accounting/product page reviewed. LeaseQuery is a related product/former brand used for identity checking.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "workflow",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "finquery.com"
+        ],
+        [
+          "name",
+          "finquery"
+        ],
+        [
+          "name",
+          "leasequery"
+        ],
+        [
+          "product_description",
+          "customer accounting teams and cpa firms product accounting software for leases assets debt and other obligations workflow automates accounting schedules journal entries reporting and related subledger work with erp integrations market corporate accounting"
+        ],
+        [
+          "url",
+          "https://finquery.com/accounting"
+        ]
+      ],
+      "group_id": "d11:12099977087b53c2",
+      "review_id": "D11-016"
+    },
+    {
+      "company": "Sana Benefits",
+      "aliases": [],
+      "source_urls": [
+        "https://www.sanabenefits.com/employer-faqs/"
+      ],
+      "description_url": "https://www.sanabenefits.com/employer-faqs/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Small-business employers and their employees.\nProduct: Health-benefits plans and administration.\nWorkflow: Provides health plans and an employer dashboard to manage enrolled employees and benefits changes.\nMarket: Employer health benefits."
+      },
+      "evidence_fields": {
+        "Customer": "Small-business employers and their employees.",
+        "Product": "Health-benefits plans and administration.",
+        "Workflow": "Provides health plans and an employer dashboard to manage enrolled employees and benefits changes.",
+        "Market": "Employer health benefits."
+      },
+      "evidence_description": "Customer: Small-business employers and their employees.\nProduct: Health-benefits plans and administration.\nWorkflow: Provides health plans and an employer dashboard to manage enrolled employees and benefits changes.\nMarket: Employer health benefits.",
+      "evidence_note": "Official employer FAQ reviewed. This is a health-plan/benefits business; do not assume it sells standalone AI software.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "insurance",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "sanabenefits.com"
+        ],
+        [
+          "name",
+          "sana benefits"
+        ],
+        [
+          "product_description",
+          "customer small business employers and their employees product health benefits plans and administration workflow provides health plans and an employer dashboard to manage enrolled employees and benefits changes market employer health benefits"
+        ],
+        [
+          "url",
+          "https://www.sanabenefits.com/employer-faqs"
+        ]
+      ],
+      "group_id": "d11:413d49a6318ebd8e",
+      "review_id": "D11-017"
+    },
+    {
+      "company": "Beasley 318 LB LP",
+      "aliases": [
+        "Connor Investment Real Estate"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2133915/000213391526000001/xslFormDX01/primary_doc.xml"
+      ],
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2133915/000213391526000001/xslFormDX01/primary_doc.xml",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Investors in a residential real-estate partnership.\nProduct: Residential real-estate investment partnership.\nWorkflow: Offers equity and pooled investment fund interests through a general-partner structure.\nMarket: Residential real estate."
+      },
+      "evidence_fields": {
+        "Customer": "Investors in a residential real-estate partnership.",
+        "Product": "Residential real-estate investment partnership.",
+        "Workflow": "Offers equity and pooled investment fund interests through a general-partner structure.",
+        "Market": "Residential real estate."
+      },
+      "evidence_description": "Customer: Investors in a residential real-estate partnership.\nProduct: Residential real-estate investment partnership.\nWorkflow: Offers equity and pooled investment fund interests through a general-partner structure.\nMarket: Residential real estate.",
+      "evidence_note": "Texas LP, CIK 2133915. Filing identifies Connor Investment Real Estate as sole member of the general partner. Specific property and operating capabilities not established.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "vehicle",
+      "entity_type": "investment_vehicle",
+      "entity_type_basis": "Analyst classification from cited SEC instrument/structure",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "name",
+          "beasley 318 lb lp"
+        ],
+        [
+          "name",
+          "connor investment real estate"
+        ],
+        [
+          "product_description",
+          "customer investors in a residential real estate partnership product residential real estate investment partnership workflow offers equity and pooled investment fund interests through a general partner structure market residential real estate"
+        ],
+        [
+          "sec_cik",
+          "2133915"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2133915/000213391526000001/xslFormDX01/primary_doc.xml"
+        ]
+      ],
+      "group_id": "d11:1e5940e12c406d18",
+      "review_id": "D11-018"
+    },
+    {
+      "company": "MGB 2026 Investors LLC",
+      "aliases": [
+        "M3 Ventures Asset Management",
+        "Beliade Fund GP"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2142431/000214243126000001/xslFormDX01/primary_doc.xml"
+      ],
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2142431/000214243126000001/xslFormDX01/primary_doc.xml",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Investors in pooled fund interests.\nProduct: Pooled investment fund.\nWorkflow: Issues fund interests; M3 Ventures Asset Management is identified as investment manager.\nMarket: Private investment funds."
+      },
+      "evidence_fields": {
+        "Customer": "Investors in pooled fund interests.",
+        "Product": "Pooled investment fund.",
+        "Workflow": "Issues fund interests; M3 Ventures Asset Management is identified as investment manager.",
+        "Market": "Private investment funds."
+      },
+      "evidence_description": "Customer: Investors in pooled fund interests.\nProduct: Pooled investment fund.\nWorkflow: Issues fund interests; M3 Ventures Asset Management is identified as investment manager.\nMarket: Private investment funds.",
+      "evidence_note": "CIK 2142431. Beliade Fund GP is managing member. The filing selects Other Investment Fund, not an operating technology industry. Holdings not verified.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "vehicle",
+      "entity_type": "investment_vehicle",
+      "entity_type_basis": "Analyst classification from cited SEC instrument/structure",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "name",
+          "beliade fund gp"
+        ],
+        [
+          "name",
+          "m3 ventures asset management"
+        ],
+        [
+          "name",
+          "mgb 2026 investors"
+        ],
+        [
+          "product_description",
+          "customer investors in pooled fund interests product pooled investment fund workflow issues fund interests m3 ventures asset management is identified as investment manager market private investment funds"
+        ],
+        [
+          "sec_cik",
+          "2142431"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2142431/000214243126000001/xslFormDX01/primary_doc.xml"
+        ]
+      ],
+      "group_id": "d11:715ee6b53252b569",
+      "review_id": "D11-019"
+    },
+    {
+      "company": "Forma",
+      "aliases": [
+        "joinforma"
+      ],
+      "source_urls": [
+        "https://www.joinforma.com/"
+      ],
+      "description_url": "https://www.joinforma.com/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Employers and employees.\nProduct: Flexible employee-benefits platform.\nWorkflow: Administers lifestyle and pre-tax spending accounts, health reimbursement arrangements and claims, using a store and payment card.\nMarket: Employee benefits."
+      },
+      "evidence_fields": {
+        "Customer": "Employers and employees.",
+        "Product": "Flexible employee-benefits platform.",
+        "Workflow": "Administers lifestyle and pre-tax spending accounts, health reimbursement arrangements and claims, using a store and payment card.",
+        "Market": "Employee benefits."
+      },
+      "evidence_description": "Customer: Employers and employees.\nProduct: Flexible employee-benefits platform.\nWorkflow: Administers lifestyle and pre-tax spending accounts, health reimbursement arrangements and claims, using a store and payment card.\nMarket: Employee benefits.",
+      "evidence_note": "Exact joinforma.com company, not another business named Forma. Official site reviewed.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "insurance",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "joinforma.com"
+        ],
+        [
+          "name",
+          "forma"
+        ],
+        [
+          "name",
+          "joinforma"
+        ],
+        [
+          "product_description",
+          "customer employers and employees product flexible employee benefits platform workflow administers lifestyle and pre tax spending accounts health reimbursement arrangements and claims using a store and payment card market employee benefits"
+        ],
+        [
+          "url",
+          "https://www.joinforma.com"
+        ]
+      ],
+      "group_id": "d11:735c9686fc9378a1",
+      "review_id": "D11-020"
+    },
+    {
+      "company": "AppFolio",
+      "aliases": [],
+      "source_urls": [
+        "https://www.appfolio.com/property-management-software"
+      ],
+      "description_url": "https://www.appfolio.com/property-management-software",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Property managers and real-estate businesses.\nProduct: Property-management software.\nWorkflow: Supports property accounting and centralized transaction records, with management of rental-property operations.\nMarket: Property-management operations."
+      },
+      "evidence_fields": {
+        "Customer": "Property managers and real-estate businesses.",
+        "Product": "Property-management software.",
+        "Workflow": "Supports property accounting and centralized transaction records, with management of rental-property operations.",
+        "Market": "Property-management operations."
+      },
+      "evidence_description": "Customer: Property managers and real-estate businesses.\nProduct: Property-management software.\nWorkflow: Supports property accounting and centralized transaction records, with management of rental-property operations.\nMarket: Property-management operations.",
+      "evidence_note": "Official product page and 2025 Form 10-K reviewed. Public-company capability example; not a Series B-or-earlier prospect.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "workflow",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "additional_source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1433195/000143319526000011/appf-20251231.htm"
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "appfolio.com"
+        ],
+        [
+          "name",
+          "appfolio"
+        ],
+        [
+          "product_description",
+          "customer property managers and real estate businesses product property management software workflow supports property accounting and centralized transaction records with management of rental property operations market property management operations"
+        ],
+        [
+          "url",
+          "https://www.appfolio.com/property-management-software"
+        ]
+      ],
+      "group_id": "d11:228133f61f06b126",
+      "review_id": "D11-021"
+    },
+    {
+      "company": "Glean",
+      "aliases": [],
+      "source_urls": [
+        "https://www.glean.com/enterprise-search"
+      ],
+      "description_url": "https://www.glean.com/enterprise-search",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Employees and enterprise knowledge teams.\nProduct: Enterprise search and AI assistant platform.\nWorkflow: Searches connected internal applications and provides permission-aware answers grounded in company content.\nMarket: Corporate knowledge and information workflows."
+      },
+      "evidence_fields": {
+        "Customer": "Employees and enterprise knowledge teams.",
+        "Product": "Enterprise search and AI assistant platform.",
+        "Workflow": "Searches connected internal applications and provides permission-aware answers grounded in company content.",
+        "Market": "Corporate knowledge and information workflows."
+      },
+      "evidence_description": "Customer: Employees and enterprise knowledge teams.\nProduct: Enterprise search and AI assistant platform.\nWorkflow: Searches connected internal applications and provides permission-aware answers grounded in company content.\nMarket: Corporate knowledge and information workflows.",
+      "evidence_note": "Exact enterprise-search company at glean.com, not another company named Glean. Official product and documentation reviewed.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "workflow",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "glean.com"
+        ],
+        [
+          "name",
+          "glean"
+        ],
+        [
+          "product_description",
+          "customer employees and enterprise knowledge teams product enterprise search and ai assistant platform workflow searches connected internal applications and provides permission aware answers grounded in company content market corporate knowledge and information workflows"
+        ],
+        [
+          "url",
+          "https://www.glean.com/enterprise-search"
+        ]
+      ],
+      "group_id": "d11:30b5b45bb2159bf3",
+      "review_id": "D11-022"
+    },
+    {
+      "company": "ARCH Venture Fund XIV, L.P.",
+      "aliases": [
+        "ARCH Venture Partners XIV",
+        "ARCH Venture Management"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2138046/000101297526000844/xslFormDX01/primary_doc.xml"
+      ],
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2138046/000101297526000844/xslFormDX01/primary_doc.xml",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Investors in venture-capital funds.\nProduct: Venture-capital pooled investment fund.\nWorkflow: Raises fund capital under a general-partner structure.\nMarket: Venture-capital investment."
+      },
+      "evidence_fields": {
+        "Customer": "Investors in venture-capital funds.",
+        "Product": "Venture-capital pooled investment fund.",
+        "Workflow": "Raises fund capital under a general-partner structure.",
+        "Market": "Venture-capital investment."
+      },
+      "evidence_description": "Customer: Investors in venture-capital funds.\nProduct: Venture-capital pooled investment fund.\nWorkflow: Raises fund capital under a general-partner structure.\nMarket: Venture-capital investment.",
+      "evidence_note": "CIK 2138046. Exact Fund XIV issuer, not a portfolio company. Filing selects Venture Capital Fund. No portfolio-company capabilities attributed to the fund.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "vehicle",
+      "entity_type": "investment_vehicle",
+      "entity_type_basis": "Analyst classification from cited SEC instrument/structure",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "name",
+          "arch venture fund xiv l p"
+        ],
+        [
+          "name",
+          "arch venture management"
+        ],
+        [
+          "name",
+          "arch venture partners xiv"
+        ],
+        [
+          "product_description",
+          "customer investors in venture capital funds product venture capital pooled investment fund workflow raises fund capital under a general partner structure market venture capital investment"
+        ],
+        [
+          "sec_cik",
+          "2138046"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2138046/000101297526000844/xslFormDX01/primary_doc.xml"
+        ]
+      ],
+      "group_id": "d11:e564b4af969d5a16",
+      "review_id": "D11-023"
+    },
+    {
+      "company": "Juniper Square",
+      "aliases": [],
+      "source_urls": [
+        "https://www.junipersquare.com/gpx"
+      ],
+      "description_url": "https://www.junipersquare.com/gpx",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Private-market investment managers.\nProduct: Fund operations software and administration services.\nWorkflow: Supports investor onboarding, CRM, reporting, capital activity and fund-administration workflows.\nMarket: Private-market back-office operations."
+      },
+      "evidence_fields": {
+        "Customer": "Private-market investment managers.",
+        "Product": "Fund operations software and administration services.",
+        "Workflow": "Supports investor onboarding, CRM, reporting, capital activity and fund-administration workflows.",
+        "Market": "Private-market back-office operations."
+      },
+      "evidence_description": "Customer: Private-market investment managers.\nProduct: Fund operations software and administration services.\nWorkflow: Supports investor onboarding, CRM, reporting, capital activity and fund-administration workflows.\nMarket: Private-market back-office operations.",
+      "evidence_note": "Operating software/services provider serving funds; the company itself is not one of the investment vehicles on its platform.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "workflow",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "junipersquare.com"
+        ],
+        [
+          "name",
+          "juniper square"
+        ],
+        [
+          "product_description",
+          "customer private market investment managers product fund operations software and administration services workflow supports investor onboarding crm reporting capital activity and fund administration workflows market private market back office operations"
+        ],
+        [
+          "url",
+          "https://www.junipersquare.com/gpx"
+        ]
+      ],
+      "group_id": "d11:4e06862384940062",
+      "review_id": "D11-024"
+    },
+    {
+      "company": "Planck",
+      "aliases": [
+        "Planck Data",
+        "Planck Re",
+        "Applied Systems"
+      ],
+      "source_urls": [
+        "https://www.planckdata.com/underwriting-recommendations"
+      ],
+      "description_url": "https://www.planckdata.com/underwriting-recommendations",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Commercial insurance underwriters.\nProduct: Business-risk data and underwriting recommendations.\nWorkflow: Researches businesses from name and address, validates submission information and recommends underwriting actions.\nMarket: Commercial insurance underwriting."
+      },
+      "evidence_fields": {
+        "Customer": "Commercial insurance underwriters.",
+        "Product": "Business-risk data and underwriting recommendations.",
+        "Workflow": "Researches businesses from name and address, validates submission information and recommends underwriting actions.",
+        "Market": "Commercial insurance underwriting."
+      },
+      "evidence_description": "Customer: Commercial insurance underwriters.\nProduct: Business-risk data and underwriting recommendations.\nWorkflow: Researches businesses from name and address, validates submission information and recommends underwriting actions.\nMarket: Commercial insurance underwriting.",
+      "evidence_note": "Official product page and acquisition announcement reviewed. Acquired by Applied Systems; included as a capability example, not a new independent fundraising prospect.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "insurance",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "additional_source_urls": [
+        "https://www.planckdata.com/blog/applied-systems-acquires-planck"
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "planckdata.com"
+        ],
+        [
+          "name",
+          "applied systems"
+        ],
+        [
+          "name",
+          "planck"
+        ],
+        [
+          "name",
+          "planck data"
+        ],
+        [
+          "name",
+          "planck re"
+        ],
+        [
+          "product_description",
+          "customer commercial insurance underwriters product business risk data and underwriting recommendations workflow researches businesses from name and address validates submission information and recommends underwriting actions market commercial insurance underwriting"
+        ],
+        [
+          "url",
+          "https://www.planckdata.com/underwriting-recommendations"
+        ]
+      ],
+      "group_id": "d11:ea617aee713ba8f5",
+      "review_id": "D11-025"
+    },
+    {
+      "company": "BREX Net Lease Data Center I DST",
+      "aliases": [
+        "Brookfield Real Estate Exchange",
+        "BREX Manager"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2147270/000214727026000003/xslFormDX01/primary_doc.xml"
+      ],
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2147270/000214727026000003/xslFormDX01/primary_doc.xml",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Investors in trust equity.\nProduct: Real-estate statutory trust.\nWorkflow: Offers equity through a trust sponsored by Brookfield Real Estate Exchange and managed by BREX Manager.\nMarket: Real estate."
+      },
+      "evidence_fields": {
+        "Customer": "Investors in trust equity.",
+        "Product": "Real-estate statutory trust.",
+        "Workflow": "Offers equity through a trust sponsored by Brookfield Real Estate Exchange and managed by BREX Manager.",
+        "Market": "Real estate."
+      },
+      "evidence_description": "Customer: Investors in trust equity.\nProduct: Real-estate statutory trust.\nWorkflow: Offers equity through a trust sponsored by Brookfield Real Estate Exchange and managed by BREX Manager.\nMarket: Real estate.",
+      "evidence_note": "CIK 2147270. Exact trust, not the similarly named Brex fintech company. Data Center is in its legal name; no data-center software capability is inferred.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "vehicle",
+      "entity_type": "investment_vehicle",
+      "entity_type_basis": "Analyst classification from cited SEC instrument/structure",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "name",
+          "brex manager"
+        ],
+        [
+          "name",
+          "brex net lease data center i dst"
+        ],
+        [
+          "name",
+          "brookfield real estate exchange"
+        ],
+        [
+          "product_description",
+          "customer investors in trust equity product real estate statutory trust workflow offers equity through a trust sponsored by brookfield real estate exchange and managed by brex manager market real estate"
+        ],
+        [
+          "sec_cik",
+          "2147270"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2147270/000214727026000003/xslFormDX01/primary_doc.xml"
+        ]
+      ],
+      "group_id": "d11:ae2628f97172e531",
+      "review_id": "D11-026"
+    },
+    {
+      "company": "mea Platform",
+      "aliases": [
+        "mea"
+      ],
+      "source_urls": [
+        "https://www.meaplatform.com/mea-ingestion/"
+      ],
+      "description_url": "https://www.meaplatform.com/mea-ingestion/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Insurance carriers, reinsurers, MGAs and brokers.\nProduct: Insurance document ingestion and triage platform.\nWorkflow: Extracts and structures submissions, claims documents, loss runs and financial documents, then updates connected systems and applies business rules.\nMarket: Insurance back-office operations."
+      },
+      "evidence_fields": {
+        "Customer": "Insurance carriers, reinsurers, MGAs and brokers.",
+        "Product": "Insurance document ingestion and triage platform.",
+        "Workflow": "Extracts and structures submissions, claims documents, loss runs and financial documents, then updates connected systems and applies business rules.",
+        "Market": "Insurance back-office operations."
+      },
+      "evidence_description": "Customer: Insurance carriers, reinsurers, MGAs and brokers.\nProduct: Insurance document ingestion and triage platform.\nWorkflow: Extracts and structures submissions, claims documents, loss runs and financial documents, then updates connected systems and applies business rules.\nMarket: Insurance back-office operations.",
+      "evidence_note": "Official product page reviewed. Vendor performance claims are not independently validated and are omitted from the description.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "insurance",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "meaplatform.com"
+        ],
+        [
+          "name",
+          "mea"
+        ],
+        [
+          "name",
+          "mea platform"
+        ],
+        [
+          "product_description",
+          "customer insurance carriers reinsurers mgas and brokers product insurance document ingestion and triage platform workflow extracts and structures submissions claims documents loss runs and financial documents then updates connected systems and applies business rules market insurance back office operations"
+        ],
+        [
+          "url",
+          "https://www.meaplatform.com/mea-ingestion"
+        ]
+      ],
+      "group_id": "d11:e3fd9218ac70cf83",
+      "review_id": "D11-027"
+    },
+    {
+      "company": "Federato",
+      "aliases": [],
+      "source_urls": [
+        "https://www.federato.ai/platform/policy-administration"
+      ],
+      "description_url": "https://www.federato.ai/platform/policy-administration",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Insurance carriers and managing general agents.\nProduct: AI-enabled insurance policy and underwriting platform.\nWorkflow: Connects submission intake, underwriting decisions, quotes and portfolio steering with policy administration.\nMarket: Insurance underwriting and policy operations."
+      },
+      "evidence_fields": {
+        "Customer": "Insurance carriers and managing general agents.",
+        "Product": "AI-enabled insurance policy and underwriting platform.",
+        "Workflow": "Connects submission intake, underwriting decisions, quotes and portfolio steering with policy administration.",
+        "Market": "Insurance underwriting and policy operations."
+      },
+      "evidence_description": "Customer: Insurance carriers and managing general agents.\nProduct: AI-enabled insurance policy and underwriting platform.\nWorkflow: Connects submission intake, underwriting decisions, quotes and portfolio steering with policy administration.\nMarket: Insurance underwriting and policy operations.",
+      "evidence_note": "Original submission-to-quote page redirects to policy administration. Official indexed product text and current page were checked.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "insurance",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "federato.ai"
+        ],
+        [
+          "name",
+          "federato"
+        ],
+        [
+          "product_description",
+          "customer insurance carriers and managing general agents product ai enabled insurance policy and underwriting platform workflow connects submission intake underwriting decisions quotes and portfolio steering with policy administration market insurance underwriting and policy operations"
+        ],
+        [
+          "url",
+          "https://www.federato.ai/platform/policy-administration"
+        ]
+      ],
+      "group_id": "d11:8d68c70296ab89ef",
+      "review_id": "D11-028"
+    },
+    {
+      "company": "Benepass",
+      "aliases": [
+        "getbenepass"
+      ],
+      "source_urls": [
+        "https://benepass.com/benefits"
+      ],
+      "description_url": "https://benepass.com/benefits",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Employers, benefits teams and employees.\nProduct: Benefits administration and spending-account platform.\nWorkflow: Manages pre-tax and lifestyle accounts, benefits payments and reimbursements, with HRIS and payroll integrations.\nMarket: Employee benefits."
+      },
+      "evidence_fields": {
+        "Customer": "Employers, benefits teams and employees.",
+        "Product": "Benefits administration and spending-account platform.",
+        "Workflow": "Manages pre-tax and lifestyle accounts, benefits payments and reimbursements, with HRIS and payroll integrations.",
+        "Market": "Employee benefits."
+      },
+      "evidence_description": "Customer: Employers, benefits teams and employees.\nProduct: Benefits administration and spending-account platform.\nWorkflow: Manages pre-tax and lifestyle accounts, benefits payments and reimbursements, with HRIS and payroll integrations.\nMarket: Employee benefits.",
+      "evidence_note": "Official benefits page covers HSA, HRA, FSA, commuter, lifestyle and COBRA products. getbenepass.com is an alternate company domain.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "insurance",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "additional_source_urls": [
+        "https://getbenepass.com/benefits"
+      ],
+      "identity_keys": [
+        [
+          "description_host",
+          "benepass.com"
+        ],
+        [
+          "description_host",
+          "getbenepass.com"
+        ],
+        [
+          "name",
+          "benepass"
+        ],
+        [
+          "name",
+          "getbenepass"
+        ],
+        [
+          "product_description",
+          "customer employers benefits teams and employees product benefits administration and spending account platform workflow manages pre tax and lifestyle accounts benefits payments and reimbursements with hris and payroll integrations market employee benefits"
+        ],
+        [
+          "url",
+          "https://benepass.com/benefits"
+        ]
+      ],
+      "group_id": "d11:10149e16ea3c915d",
+      "review_id": "D11-029"
+    },
+    {
+      "company": "Tinubu",
+      "aliases": [],
+      "source_urls": [
+        "https://www.tinubu.com/"
+      ],
+      "description_url": "https://www.tinubu.com/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Specialty insurance carriers, MGAs and agencies.\nProduct: Specialty-insurance software platforms.\nWorkflow: Supports trade-credit and surety operations and configuration of applications for other specialty insurance lines.\nMarket: Specialty insurance, with accident and health among marketed lines."
+      },
+      "evidence_fields": {
+        "Customer": "Specialty insurance carriers, MGAs and agencies.",
+        "Product": "Specialty-insurance software platforms.",
+        "Workflow": "Supports trade-credit and surety operations and configuration of applications for other specialty insurance lines.",
+        "Market": "Specialty insurance, with accident and health among marketed lines."
+      },
+      "evidence_description": "Customer: Specialty insurance carriers, MGAs and agencies.\nProduct: Specialty-insurance software platforms.\nWorkflow: Supports trade-credit and surety operations and configuration of applications for other specialty insurance lines.\nMarket: Specialty insurance, with accident and health among marketed lines.",
+      "evidence_note": "Official product site distinguishes existing trade-credit/surety operations from configurable specialty applications.",
+      "evidence_checked_on": "2026-11-09",
+      "sampling_lane": "insurance",
+      "entity_type": "operating_business",
+      "entity_type_basis": "Analyst classification from cited company product/service evidence",
+      "funding_stage": "Unknown / not assessed for this capability review",
+      "current_open_raise": null,
+      "recent_early_stage_eligible": null,
+      "public_fit": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "identity_keys": [
+        [
+          "description_host",
+          "tinubu.com"
+        ],
+        [
+          "name",
+          "tinubu"
+        ],
+        [
+          "product_description",
+          "customer specialty insurance carriers mgas and agencies product specialty insurance software platforms workflow supports trade credit and surety operations and configuration of applications for other specialty insurance lines market specialty insurance with accident and health among marketed lines"
+        ],
+        [
+          "url",
+          "https://www.tinubu.com"
+        ]
+      ],
+      "group_id": "d11:7c2a7fd430f4ffa4",
+      "review_id": "D11-030"
+    }
+  ]
+}
