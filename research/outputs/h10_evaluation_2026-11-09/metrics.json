@@ -1,0 +1,657 @@
+{
+  "groups": {
+    "all_scored_judged": {
+      "n": 25,
+      "labels": {
+        "Low": 17,
+        "Medium": 7,
+        "High": 1
+      },
+      "classifier": {
+        "macro_precision": 0.36752136752136755,
+        "macro_recall": 0.38655462184873945,
+        "macro_f1": 0.3625730994152046,
+        "accuracy": 0.56,
+        "confusion_order": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion_matrix": [
+          [
+            10,
+            7,
+            0
+          ],
+          [
+            3,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "per_class": {
+          "Low": {
+            "precision": 0.7692307692307693,
+            "recall": 0.5882352941176471,
+            "f1": 0.6666666666666666,
+            "support": 17
+          },
+          "Medium": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5714285714285714,
+            "f1": 0.42105263157894735,
+            "support": 7
+          },
+          "High": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          }
+        }
+      },
+      "methods": {
+        "classifier": {
+          "binary": {
+            "tp": 5,
+            "fp": 7,
+            "fn": 3,
+            "tn": 10,
+            "precision": 0.4166666666666667,
+            "recall": 0.625,
+            "f1": 0.5
+          },
+          "ranking": {
+            "10": {
+              "k": 10,
+              "expected_relevant_slots": 3.0,
+              "precision": 0.3,
+              "recall": 0.375,
+              "ndcg": 0.19680508059196705
+            },
+            "20": {
+              "k": 20,
+              "expected_relevant_slots": 7.0,
+              "precision": 0.35,
+              "recall": 0.875,
+              "ndcg": 0.436747026612891
+            }
+          }
+        },
+        "keywords": {
+          "binary": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 8,
+            "tn": 17,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ranking": {
+            "10": {
+              "k": 10,
+              "expected_relevant_slots": 3.6363636363636367,
+              "precision": 0.36363636363636365,
+              "recall": 0.4545454545454546,
+              "ndcg": 0.34689956394268945
+            },
+            "20": {
+              "k": 20,
+              "expected_relevant_slots": 7.272727272727273,
+              "precision": 0.36363636363636365,
+              "recall": 0.9090909090909092,
+              "ndcg": 0.5375226446929882
+            }
+          }
+        },
+        "always_review": {
+          "binary": {
+            "tp": 8,
+            "fp": 17,
+            "fn": 0,
+            "tn": 0,
+            "precision": 0.32,
+            "recall": 1.0,
+            "f1": 0.48484848484848486
+          },
+          "ranking": {
+            "10": {
+              "k": 10,
+              "expected_relevant_slots": 3.2,
+              "precision": 0.32,
+              "recall": 0.4,
+              "ndcg": 0.3052716162695668
+            },
+            "20": {
+              "k": 20,
+              "expected_relevant_slots": 6.4,
+              "precision": 0.32,
+              "recall": 0.8,
+              "ndcg": 0.4730199273298296
+            }
+          }
+        }
+      }
+    },
+    "original17": {
+      "n": 17,
+      "labels": {
+        "Low": 10,
+        "Medium": 6,
+        "High": 1
+      },
+      "classifier": {
+        "macro_precision": 0.4259259259259259,
+        "macro_recall": 0.45555555555555555,
+        "macro_f1": 0.4360902255639097,
+        "accuracy": 0.6470588235294118,
+        "confusion_order": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion_matrix": [
+          [
+            7,
+            3,
+            0
+          ],
+          [
+            2,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "per_class": {
+          "Low": {
+            "precision": 0.7777777777777778,
+            "recall": 0.7,
+            "f1": 0.7368421052631579,
+            "support": 10
+          },
+          "Medium": {
+            "precision": 0.5,
+            "recall": 0.6666666666666666,
+            "f1": 0.5714285714285714,
+            "support": 6
+          },
+          "High": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          }
+        }
+      },
+      "methods": {
+        "classifier": {
+          "binary": {
+            "tp": 5,
+            "fp": 3,
+            "fn": 2,
+            "tn": 7,
+            "precision": 0.625,
+            "recall": 0.7142857142857143,
+            "f1": 0.6666666666666666
+          },
+          "ranking": {
+            "10": {
+              "k": 10,
+              "expected_relevant_slots": 4.0,
+              "precision": 0.4,
+              "recall": 0.5714285714285714,
+              "ndcg": 0.36162942058879805
+            }
+          }
+        },
+        "keywords": {
+          "binary": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 7,
+            "tn": 10,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ranking": {
+            "10": {
+              "k": 10,
+              "expected_relevant_slots": 5.0,
+              "precision": 0.5,
+              "recall": 0.7142857142857143,
+              "ndcg": 0.5180666479853239
+            }
+          }
+        },
+        "always_review": {
+          "binary": {
+            "tp": 7,
+            "fp": 10,
+            "fn": 0,
+            "tn": 0,
+            "precision": 0.4117647058823529,
+            "recall": 1.0,
+            "f1": 0.5833333333333334
+          },
+          "ranking": {
+            "10": {
+              "k": 10,
+              "expected_relevant_slots": 4.117647058823529,
+              "precision": 0.4117647058823529,
+              "recall": 0.588235294117647,
+              "ndcg": 0.42664312187026676
+            }
+          }
+        }
+      }
+    },
+    "added8": {
+      "n": 8,
+      "labels": {
+        "Low": 7,
+        "Medium": 1
+      },
+      "classifier": {
+        "macro_precision": 0.25,
+        "macro_recall": 0.14285714285714285,
+        "macro_f1": 0.1818181818181818,
+        "accuracy": 0.375,
+        "confusion_order": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion_matrix": [
+          [
+            3,
+            4,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class": {
+          "Low": {
+            "precision": 0.75,
+            "recall": 0.42857142857142855,
+            "f1": 0.5454545454545454,
+            "support": 7
+          },
+          "Medium": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          },
+          "High": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        }
+      },
+      "methods": {
+        "classifier": {
+          "binary": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 1,
+            "tn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ranking": {}
+        },
+        "keywords": {
+          "binary": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "tn": 7,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ranking": {}
+        },
+        "always_review": {
+          "binary": {
+            "tp": 1,
+            "fp": 7,
+            "fn": 0,
+            "tn": 0,
+            "precision": 0.125,
+            "recall": 1.0,
+            "f1": 0.2222222222222222
+          },
+          "ranking": {}
+        }
+      }
+    },
+    "SEC-containing": {
+      "n": 11,
+      "labels": {
+        "Low": 10,
+        "Medium": 1
+      },
+      "classifier": {
+        "macro_precision": 0.2857142857142857,
+        "macro_recall": 0.19999999999999998,
+        "macro_f1": 0.23529411764705885,
+        "accuracy": 0.5454545454545454,
+        "confusion_order": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion_matrix": [
+          [
+            6,
+            4,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class": {
+          "Low": {
+            "precision": 0.8571428571428571,
+            "recall": 0.6,
+            "f1": 0.7058823529411765,
+            "support": 10
+          },
+          "Medium": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          },
+          "High": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        }
+      },
+      "methods": {
+        "classifier": {
+          "binary": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 1,
+            "tn": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ranking": {
+            "10": {
+              "k": 10,
+              "expected_relevant_slots": 1.0,
+              "precision": 0.1,
+              "recall": 1.0,
+              "ndcg": 0.3154648767857289
+            }
+          }
+        },
+        "keywords": {
+          "binary": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "tn": 10,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ranking": {
+            "10": {
+              "k": 10,
+              "expected_relevant_slots": 0.9090909090909092,
+              "precision": 0.09090909090909091,
+              "recall": 0.9090909090909092,
+              "ndcg": 0.4130508489171223
+            }
+          }
+        },
+        "always_review": {
+          "binary": {
+            "tp": 1,
+            "fp": 10,
+            "fn": 0,
+            "tn": 0,
+            "precision": 0.09090909090909091,
+            "recall": 1.0,
+            "f1": 0.16666666666666666
+          },
+          "ranking": {
+            "10": {
+              "k": 10,
+              "expected_relevant_slots": 0.9090909090909092,
+              "precision": 0.09090909090909091,
+              "recall": 0.9090909090909092,
+              "ndcg": 0.4130508489171223
+            }
+          }
+        }
+      }
+    },
+    "news-only": {
+      "n": 14,
+      "labels": {
+        "Low": 7,
+        "Medium": 6,
+        "High": 1
+      },
+      "classifier": {
+        "macro_precision": 0.38888888888888884,
+        "macro_recall": 0.41269841269841273,
+        "macro_f1": 0.3956043956043956,
+        "accuracy": 0.5714285714285714,
+        "confusion_order": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion_matrix": [
+          [
+            4,
+            3,
+            0
+          ],
+          [
+            2,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "per_class": {
+          "Low": {
+            "precision": 0.6666666666666666,
+            "recall": 0.5714285714285714,
+            "f1": 0.6153846153846154,
+            "support": 7
+          },
+          "Medium": {
+            "precision": 0.5,
+            "recall": 0.6666666666666666,
+            "f1": 0.5714285714285714,
+            "support": 6
+          },
+          "High": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          }
+        }
+      },
+      "methods": {
+        "classifier": {
+          "binary": {
+            "tp": 5,
+            "fp": 3,
+            "fn": 2,
+            "tn": 4,
+            "precision": 0.625,
+            "recall": 0.7142857142857143,
+            "f1": 0.6666666666666666
+          },
+          "ranking": {
+            "10": {
+              "k": 10,
+              "expected_relevant_slots": 5.0,
+              "precision": 0.5,
+              "recall": 0.7142857142857143,
+              "ndcg": 0.4628324532676763
+            }
+          }
+        },
+        "keywords": {
+          "binary": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 7,
+            "tn": 7,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ranking": {
+            "10": {
+              "k": 10,
+              "expected_relevant_slots": 6.363636363636363,
+              "precision": 0.6363636363636364,
+              "recall": 0.9090909090909091,
+              "ndcg": 0.6593575519813214
+            }
+          }
+        },
+        "always_review": {
+          "binary": {
+            "tp": 7,
+            "fp": 7,
+            "fn": 0,
+            "tn": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666
+          },
+          "ranking": {
+            "10": {
+              "k": 10,
+              "expected_relevant_slots": 5.0,
+              "precision": 0.5,
+              "recall": 0.7142857142857143,
+              "ndcg": 0.5180666479853239
+            }
+          }
+        }
+      }
+    }
+  },
+  "coverage": {
+    "all": {
+      "n": 30,
+      "scored": 25,
+      "coverage": 0.8333333333333334,
+      "known_labels": 28,
+      "unknown_labels": 2,
+      "relevant_labels": 8,
+      "relevant_with_input": 8,
+      "relevant_selected": 5,
+      "end_to_end_relevant_capture": 0.625,
+      "always_review_all_known": {
+        "tp": 8,
+        "fp": 20,
+        "fn": 0,
+        "tn": 0,
+        "precision": 0.2857142857142857,
+        "recall": 1.0,
+        "f1": 0.4444444444444444
+      }
+    },
+    "SEC-containing": {
+      "n": 15,
+      "scored": 11,
+      "coverage": 0.7333333333333333,
+      "known_labels": 13,
+      "unknown_labels": 2,
+      "relevant_labels": 1,
+      "relevant_with_input": 1,
+      "relevant_selected": 0,
+      "end_to_end_relevant_capture": 0.0,
+      "always_review_all_known": {
+        "tp": 1,
+        "fp": 12,
+        "fn": 0,
+        "tn": 0,
+        "precision": 0.07692307692307693,
+        "recall": 1.0,
+        "f1": 0.14285714285714285
+      }
+    },
+    "news-only": {
+      "n": 15,
+      "scored": 14,
+      "coverage": 0.9333333333333333,
+      "known_labels": 15,
+      "unknown_labels": 0,
+      "relevant_labels": 7,
+      "relevant_with_input": 7,
+      "relevant_selected": 5,
+      "end_to_end_relevant_capture": 0.7142857142857143,
+      "always_review_all_known": {
+        "tp": 7,
+        "fp": 8,
+        "fn": 0,
+        "tn": 0,
+        "precision": 0.4666666666666667,
+        "recall": 1.0,
+        "f1": 0.6363636363636364
+      }
+    }
+  },
+  "conventions": {
+    "classification": "Fixed three-class macro with undefined per-class precision/recall set to zero. Absent class support is shown; do not compare subgroup macros uncritically.",
+    "binary": "Medium/High relevant. Precision is null when no positives predicted, not an observed zero precision.",
+    "ranking": "Expected credit for ties; scores rounded to 12 decimals; linear gains Low=0 Medium=1 High=3; only k <= scored judged pool size.",
+    "no_population_weighting": true
+  }
+}
