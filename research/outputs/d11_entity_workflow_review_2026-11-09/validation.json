@@ -1,0 +1,16 @@
+{
+  "records": 30,
+  "blank_labels": 30,
+  "unique_ids": 30,
+  "unique_groups": 30,
+  "lanes": {
+    "vehicle": 10,
+    "insurance": 10,
+    "workflow": 10
+  },
+  "prior_identity_overlaps": 0,
+  "within_batch_identity_overlaps": 0,
+  "packet_sha256": "04941f26c1d7bf1b239761f69ce3b22d5b63a7ba7465bd710630c605b87cd08e",
+  "source_links": 34,
+  "predictions_present": false
+}
