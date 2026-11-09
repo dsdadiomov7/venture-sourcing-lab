@@ -1,0 +1,14 @@
+{
+  "files_sha256": {
+    "outputs/error_refinement68_2026-11-09/metrics.json": "dc73c5b0d0a7c2b4b8bde7151f91782e6b486f773f0326833ca0f9009e3dc55f",
+    "outputs/error_refinement68_2026-11-09/PROFESSOR_SUMMARY.md": "0b82a4011b05de68c64ce5db8472a528e49a275fd98a2674864509f00dc7a0eb",
+    "outputs/error_refinement68_2026-11-09/error-audit.json": "6f47196eb6278aba219e07b7da46beff6c406db8d32372a39d97375f766b9066",
+    "outputs/error_refinement68_2026-11-09/verification.json": "e08b7d72d20a7129c41c67f02daebb88d9af16622bd55af4207af6a31997c60c",
+    "outputs/error_refinement68_2026-11-09/protocol.json": "4333396af28915b2b99b26fdd767d71bf86ccc933d3fca18c729353cc145eaf9",
+    "outputs/error_refinement68_2026-11-09/provenance.json": "27ce23dd14219870fff80ac5002e39c3f1c367d1bd06641b7e5c7bd4a80e2c39",
+    "outputs/error_refinement68_2026-11-09/REPORT.md": "c7efc11163b42145e646547818533930001d9273ee73ab8aa1074ad8fdf15e38",
+    "outputs/error_refinement68_2026-11-09/predictions.json": "b97fb6ae926267ec163f190a6beb6e96fda060aa37bbbbaead254d5ba24c553b",
+    "scripts/analyze_refine68.py": "96eb45b0e869f035e74ad67b20cc565b910969ff912487823f58bfa17affa074",
+    "scripts/verify_refinement68.py": "b58f7c588f1ca9c4cc79f27faa340ec99554248f5ec85bcfad560c6e81570264"
+  }
+}
