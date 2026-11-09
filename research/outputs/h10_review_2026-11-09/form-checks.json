@@ -1,0 +1,16 @@
+{
+  "checked_on": "2026-11-09",
+  "checks_passed": [
+    "30 unique review IDs and blank labels",
+    "17 sourced descriptions and 13 empty model inputs",
+    "No prior identity-key or within-packet overlap",
+    "Frozen model, keyword, protocol and selection hashes unchanged",
+    "Packet hash and manifest file hashes matched",
+    "JavaScript syntax check",
+    "Node mock: invalid hash, identifier, count and rating imports rejected",
+    "Node mock: draft serialization/restore and progress calculation"
+  ],
+  "browser_check": "Blocked: Chromium could not start because socket() was not permitted. Visual layout and browser download/import interaction were not verified.",
+  "test_predictions_generated": false,
+  "human_labels_added": false
+}
