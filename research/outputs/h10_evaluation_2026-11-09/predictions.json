@@ -1,0 +1,591 @@
+{
+  "class_order": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "rank_policy": "argmax class probability; ranking score P(Medium)+3*P(High); binary relevance predicted class in Medium/High",
+  "records": [
+    {
+      "review_id": "H10-001",
+      "company": "EMIP 27, LLC",
+      "source_group": "SEC-containing",
+      "evidence_subset": "added8",
+      "human_label": "Low",
+      "input_sha256": "d299336289b155c7902f97ac888a666dc52e91d2c9fe374e7175824b87769446",
+      "scored": true,
+      "probabilities": {
+        "High": 0.27151576538628225,
+        "Low": 0.34613145454016625,
+        "Medium": 0.38235278007355145
+      },
+      "predicted_label": "Medium",
+      "classifier_score": 1.196900076232398,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 4
+    },
+    {
+      "review_id": "H10-002",
+      "company": "Smirta Innovations Inc",
+      "source_group": "SEC-containing",
+      "evidence_subset": "original17",
+      "human_label": "Low",
+      "input_sha256": "f16c6cfd8577a6f2c61cc4184a02e5103f62b52fd9f591f53412d6d3d9226436",
+      "scored": true,
+      "probabilities": {
+        "High": 0.27612465082603793,
+        "Low": 0.40492983091219803,
+        "Medium": 0.31894551826176415
+      },
+      "predicted_label": "Low",
+      "classifier_score": 1.147319470739878,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 17
+    },
+    {
+      "review_id": "H10-003",
+      "company": "Cardinal Club, LLC",
+      "source_group": "SEC-containing",
+      "evidence_subset": "abstention5",
+      "human_label": "Low",
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scored": false,
+      "predicted_label": null,
+      "probabilities": null,
+      "classifier_score": null,
+      "keywords_score": null,
+      "keyword_relevant": null,
+      "abstention_reason": "Insufficient verified entity/capability input"
+    },
+    {
+      "review_id": "H10-004",
+      "company": "Toggle Bio",
+      "source_group": "SEC-containing",
+      "evidence_subset": "abstention5",
+      "human_label": "Unknown",
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scored": false,
+      "predicted_label": null,
+      "probabilities": null,
+      "classifier_score": null,
+      "keywords_score": null,
+      "keyword_relevant": null,
+      "abstention_reason": "Insufficient verified entity/capability input"
+    },
+    {
+      "review_id": "H10-005",
+      "company": "Westfield Fluid Controls, Inc.",
+      "source_group": "SEC-containing",
+      "evidence_subset": "original17",
+      "human_label": "Low",
+      "input_sha256": "48ad35b219358eb06d94d28c002d655ac1d20f17c1088f84ded820c468c6a507",
+      "scored": true,
+      "probabilities": {
+        "High": 0.29029881368589816,
+        "Low": 0.3639907411844863,
+        "Medium": 0.3457104451296156
+      },
+      "predicted_label": "Low",
+      "classifier_score": 1.21660688618731,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 3
+    },
+    {
+      "review_id": "H10-006",
+      "company": "B3R ESTATES LLC",
+      "source_group": "SEC-containing",
+      "evidence_subset": "added8",
+      "human_label": "Low",
+      "input_sha256": "fdb3770f675bc1d38727c8bd494a2342a00e61a0dbbcab69354c10ee4525c2cc",
+      "scored": true,
+      "probabilities": {
+        "High": 0.2709240852753564,
+        "Low": 0.3462589510982307,
+        "Medium": 0.38281696362641293
+      },
+      "predicted_label": "Medium",
+      "classifier_score": 1.195589219452482,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 4
+    },
+    {
+      "review_id": "H10-007",
+      "company": "ROC",
+      "source_group": "news-only",
+      "evidence_subset": "original17",
+      "human_label": "Low",
+      "input_sha256": "f524b5588912d191dc0421b7eb3761c910c5122494b90902cb1975e4c745ac41",
+      "scored": true,
+      "probabilities": {
+        "High": 0.299005246209208,
+        "Low": 0.39480828486153524,
+        "Medium": 0.30618646892925666
+      },
+      "predicted_label": "Low",
+      "classifier_score": 1.2032022075568807,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 17
+    },
+    {
+      "review_id": "H10-008",
+      "company": "Ambitious Bio",
+      "source_group": "news-only",
+      "evidence_subset": "original17",
+      "human_label": "Medium",
+      "input_sha256": "066a4ffd4295f75a0b9b847426a75730e240af15aeeeb5945020939798a60e75",
+      "scored": true,
+      "probabilities": {
+        "High": 0.28594714759742396,
+        "Low": 0.3355903043600853,
+        "Medium": 0.37846254804249074
+      },
+      "predicted_label": "Medium",
+      "classifier_score": 1.2363039908347626,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 14
+    },
+    {
+      "review_id": "H10-009",
+      "company": "mika",
+      "source_group": "news-only",
+      "evidence_subset": "original17",
+      "human_label": "Low",
+      "input_sha256": "dfec22cb476a9bcde521841a540115b52d573fffb43865bc1d344aa4fc11b495",
+      "scored": true,
+      "probabilities": {
+        "High": 0.24096910366448307,
+        "Low": 0.4793388006454393,
+        "Medium": 0.27969209569007775
+      },
+      "predicted_label": "Low",
+      "classifier_score": 1.0025994066835269,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 26
+    },
+    {
+      "review_id": "H10-010",
+      "company": "Outerlimit",
+      "source_group": "news-only",
+      "evidence_subset": "original17",
+      "human_label": "High",
+      "input_sha256": "dee917536fb741d960b4ffbddc9e30c5a0b84008749e499df1bc5aa4aa161a47",
+      "scored": true,
+      "probabilities": {
+        "High": 0.26465678941443743,
+        "Low": 0.34553209686121633,
+        "Medium": 0.3898111137243463
+      },
+      "predicted_label": "Medium",
+      "classifier_score": 1.1837814819676586,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 20
+    },
+    {
+      "review_id": "H10-011",
+      "company": "Raveum-PVC-Texas-D1 LLC",
+      "source_group": "SEC-containing",
+      "evidence_subset": "added8",
+      "human_label": "Low",
+      "input_sha256": "92b8e209224ef3444d6eb74b5a2318df65b48ef8ef9bb11845c726535d65fa9d",
+      "scored": true,
+      "probabilities": {
+        "High": 0.27151576538628225,
+        "Low": 0.34613145454016625,
+        "Medium": 0.38235278007355145
+      },
+      "predicted_label": "Medium",
+      "classifier_score": 1.196900076232398,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 4
+    },
+    {
+      "review_id": "H10-012",
+      "company": "Marital Home Holdings, Inc.",
+      "source_group": "SEC-containing",
+      "evidence_subset": "added8",
+      "human_label": "Medium",
+      "input_sha256": "e61717244a1609c5cc25fcdba104d5673bdef5d50486f59614653a0aaeb541e2",
+      "scored": true,
+      "probabilities": {
+        "High": 0.28405866891742426,
+        "Low": 0.38274034736370754,
+        "Medium": 0.3332009837188682
+      },
+      "predicted_label": "Low",
+      "classifier_score": 1.1853769904711409,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 8
+    },
+    {
+      "review_id": "H10-013",
+      "company": "Capna Intellectual",
+      "source_group": "SEC-containing",
+      "evidence_subset": "original17",
+      "human_label": "Low",
+      "input_sha256": "4ead0d8c4fbb6d6c1d3bf4cc57756a308f0b13af7abb92704b3319dda4033ee4",
+      "scored": true,
+      "probabilities": {
+        "High": 0.30908169831201704,
+        "Low": 0.3545601362586547,
+        "Medium": 0.3363581654293283
+      },
+      "predicted_label": "Low",
+      "classifier_score": 1.2636032603653793,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 5
+    },
+    {
+      "review_id": "H10-014",
+      "company": "Skyline Investors, LLC",
+      "source_group": "SEC-containing",
+      "evidence_subset": "abstention5",
+      "human_label": "Low",
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scored": false,
+      "predicted_label": null,
+      "probabilities": null,
+      "classifier_score": null,
+      "keywords_score": null,
+      "keyword_relevant": null,
+      "abstention_reason": "Insufficient verified entity/capability input"
+    },
+    {
+      "review_id": "H10-015",
+      "company": "DF Marquis, LLC",
+      "source_group": "SEC-containing",
+      "evidence_subset": "added8",
+      "human_label": "Low",
+      "input_sha256": "261590adc99f72fc1de0d11384b348c2d74c05b497bafe62744fb1ba4281a352",
+      "scored": true,
+      "probabilities": {
+        "High": 0.28408678737094706,
+        "Low": 0.3606996043126961,
+        "Medium": 0.3552136083163568
+      },
+      "predicted_label": "Low",
+      "classifier_score": 1.207473970429198,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 5
+    },
+    {
+      "review_id": "H10-016",
+      "company": "Lakeside Landing Investment Group LLC",
+      "source_group": "SEC-containing",
+      "evidence_subset": "added8",
+      "human_label": "Low",
+      "input_sha256": "f6ee1095e7839f87ca4a39cde7265fa2a0959479f8ff9c58cb74acf31e1328d9",
+      "scored": true,
+      "probabilities": {
+        "High": 0.26987436987890645,
+        "Low": 0.35501785021686955,
+        "Medium": 0.37510777990422395
+      },
+      "predicted_label": "Medium",
+      "classifier_score": 1.1847308895409432,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 9
+    },
+    {
+      "review_id": "H10-017",
+      "company": "Creek Two Land LLC",
+      "source_group": "SEC-containing",
+      "evidence_subset": "added8",
+      "human_label": "Low",
+      "input_sha256": "1ad77d0a9ed4f87275564f5ddb9a5a0181902afb240fe1c67ca94bb754360314",
+      "scored": true,
+      "probabilities": {
+        "High": 0.28191952632766953,
+        "Low": 0.3720679953175619,
+        "Medium": 0.34601247835476867
+      },
+      "predicted_label": "Low",
+      "classifier_score": 1.1917710573377773,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 5
+    },
+    {
+      "review_id": "H10-018",
+      "company": "Dextr AI",
+      "source_group": "news-only",
+      "evidence_subset": "original17",
+      "human_label": "Low",
+      "input_sha256": "536ac84f8ed9ae9564c84c9651e0ae194ca4cdb5bf8ccf2413ffc4b4c9359e80",
+      "scored": true,
+      "probabilities": {
+        "High": 0.3086737651284494,
+        "Low": 0.3784082639923446,
+        "Medium": 0.31291797087920603
+      },
+      "predicted_label": "Low",
+      "classifier_score": 1.2389392662645542,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 19
+    },
+    {
+      "review_id": "H10-019",
+      "company": "Trebellar",
+      "source_group": "news-only",
+      "evidence_subset": "original17",
+      "human_label": "Low",
+      "input_sha256": "75d25358132b2be8394dea98182f82246511007a6e07c94b07496ffd45863c16",
+      "scored": true,
+      "probabilities": {
+        "High": 0.26620235765979816,
+        "Low": 0.35238018671598503,
+        "Medium": 0.3814174556242168
+      },
+      "predicted_label": "Medium",
+      "classifier_score": 1.1800245286036113,
+      "keywords_score": -4,
+      "keyword_relevant": false,
+      "keyword_matches": {
+        "space": -4
+      },
+      "nonzero_features": 22
+    },
+    {
+      "review_id": "H10-020",
+      "company": "FC Pompano A Note BH, LLC",
+      "source_group": "SEC-containing",
+      "evidence_subset": "added8",
+      "human_label": "Low",
+      "input_sha256": "2e932a39bba99cd239ec9794909e7ea8fc9ae3256f49750390b26bc16ebf4f76",
+      "scored": true,
+      "probabilities": {
+        "High": 0.26515005179455103,
+        "Low": 0.4183976925403927,
+        "Medium": 0.3164522556650562
+      },
+      "predicted_label": "Low",
+      "classifier_score": 1.1119024110487092,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 5
+    },
+    {
+      "review_id": "H10-021",
+      "company": "Curated Drops LLC",
+      "source_group": "SEC-containing",
+      "evidence_subset": "abstention5",
+      "human_label": "Unknown",
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scored": false,
+      "predicted_label": null,
+      "probabilities": null,
+      "classifier_score": null,
+      "keywords_score": null,
+      "keyword_relevant": null,
+      "abstention_reason": "Insufficient verified entity/capability input"
+    },
+    {
+      "review_id": "H10-022",
+      "company": "Supabase",
+      "source_group": "news-only",
+      "evidence_subset": "original17",
+      "human_label": "Medium",
+      "input_sha256": "90f5b5b0df8ab77afc38f9e64ef9e985ec05f63084fa1f04b03d35050d1410e6",
+      "scored": true,
+      "probabilities": {
+        "High": 0.273040562517724,
+        "Low": 0.33804445685325774,
+        "Medium": 0.38891498062901825
+      },
+      "predicted_label": "Medium",
+      "classifier_score": 1.2080366681821904,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 14
+    },
+    {
+      "review_id": "H10-023",
+      "company": "Bilt.me",
+      "source_group": "news-only",
+      "evidence_subset": "original17",
+      "human_label": "Medium",
+      "input_sha256": "3d10a092d8f34d74ecd752940bf25f848e871472aa172b10cd85477d4cd2e457",
+      "scored": true,
+      "probabilities": {
+        "High": 0.3027584897526113,
+        "Low": 0.3484494314168143,
+        "Medium": 0.34879207883057434
+      },
+      "predicted_label": "Medium",
+      "classifier_score": 1.2570675480884084,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 14
+    },
+    {
+      "review_id": "H10-024",
+      "company": "StandardX",
+      "source_group": "news-only",
+      "evidence_subset": "original17",
+      "human_label": "Low",
+      "input_sha256": "04c81d5957b10894fa280acc7a33d7ae908e9693e82097b5457b89786c721bc1",
+      "scored": true,
+      "probabilities": {
+        "High": 0.3053810350923017,
+        "Low": 0.32909024657316427,
+        "Medium": 0.3655287183345341
+      },
+      "predicted_label": "Medium",
+      "classifier_score": 1.2816718236114393,
+      "keywords_score": -4,
+      "keyword_relevant": false,
+      "keyword_matches": {
+        "hospitals": -4
+      },
+      "nonzero_features": 15
+    },
+    {
+      "review_id": "H10-025",
+      "company": "Rig Security",
+      "source_group": "news-only",
+      "evidence_subset": "original17",
+      "human_label": "Medium",
+      "input_sha256": "e40a8bdb37c56ce8bee34e0ed2cac6fa2ff8e5d1fafcbbc42cf8b1d8a88ff0f2",
+      "scored": true,
+      "probabilities": {
+        "High": 0.2599203206800904,
+        "Low": 0.41001608319847743,
+        "Medium": 0.33006359612143216
+      },
+      "predicted_label": "Low",
+      "classifier_score": 1.1098245581617034,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 25
+    },
+    {
+      "review_id": "H10-026",
+      "company": "New Crypto: AlphaPepe Presale Crosses $2.8M",
+      "source_group": "news-only",
+      "evidence_subset": "abstention5",
+      "human_label": "Low",
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scored": false,
+      "predicted_label": null,
+      "probabilities": null,
+      "classifier_score": null,
+      "keywords_score": null,
+      "keyword_relevant": null,
+      "abstention_reason": "Insufficient verified entity/capability input"
+    },
+    {
+      "review_id": "H10-027",
+      "company": "Foundational",
+      "source_group": "news-only",
+      "evidence_subset": "original17",
+      "human_label": "Low",
+      "input_sha256": "5382d9fef9dd9f0b9831ef58a26225789b0fcf9c9189cd233bc1950bde1167c1",
+      "scored": true,
+      "probabilities": {
+        "High": 0.25109648533098416,
+        "Low": 0.38227356975135157,
+        "Medium": 0.3666299449176643
+      },
+      "predicted_label": "Low",
+      "classifier_score": 1.1199194009106168,
+      "keywords_score": -4,
+      "keyword_relevant": false,
+      "keyword_matches": {
+        "space": -4
+      },
+      "nonzero_features": 15
+    },
+    {
+      "review_id": "H10-028",
+      "company": "Efficient Computer",
+      "source_group": "news-only",
+      "evidence_subset": "original17",
+      "human_label": "Low",
+      "input_sha256": "a3c4ad5a1802c14242c888cd49e34c6b935813ebe353867fda5613451fa5c1db",
+      "scored": true,
+      "probabilities": {
+        "High": 0.29342855697800146,
+        "Low": 0.34698048455061603,
+        "Medium": 0.3595909584713825
+      },
+      "predicted_label": "Medium",
+      "classifier_score": 1.239876629405387,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 11
+    },
+    {
+      "review_id": "H10-029",
+      "company": "Klang",
+      "source_group": "news-only",
+      "evidence_subset": "original17",
+      "human_label": "Medium",
+      "input_sha256": "46bb2b0f35514dbc8fa569c018ec5317835b3c24a871b4599694fd1b8907a7e9",
+      "scored": true,
+      "probabilities": {
+        "High": 0.2635841380854329,
+        "Low": 0.364047895976897,
+        "Medium": 0.37236796593767
+      },
+      "predicted_label": "Medium",
+      "classifier_score": 1.1631203801939687,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 18
+    },
+    {
+      "review_id": "H10-030",
+      "company": "Mal",
+      "source_group": "news-only",
+      "evidence_subset": "original17",
+      "human_label": "Medium",
+      "input_sha256": "f285c76d98cff0e678deaafda54048a11da00b2efa9fbc05949c67dcedb16d9f",
+      "scored": true,
+      "probabilities": {
+        "High": 0.2791616196876209,
+        "Low": 0.40751614440783757,
+        "Medium": 0.3133222359045416
+      },
+      "predicted_label": "Low",
+      "classifier_score": 1.1508070949674043,
+      "keywords_score": 0,
+      "keyword_relevant": false,
+      "keyword_matches": {},
+      "nonzero_features": 20
+    }
+  ]
+}
