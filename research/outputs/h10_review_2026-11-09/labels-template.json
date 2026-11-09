@@ -1,0 +1,217 @@
+{
+  "version": "h10-labels-v1",
+  "packet_sha256": "6640302cf5de2f9a8a89eda8ca04c80573160b7216a6fb48429c0d9e1738b397",
+  "labels_frozen": false,
+  "records": [
+    {
+      "review_id": "H10-001",
+      "company": "EMIP 27, LLC",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-002",
+      "company": "Smirta Innovations Inc",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-003",
+      "company": "Cardinal Club, LLC",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-004",
+      "company": "Toggle Bio",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-005",
+      "company": "Westfield Fluid Controls, Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-006",
+      "company": "B3R ESTATES LLC",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-007",
+      "company": "ROC",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-008",
+      "company": "Ambitious Bio",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-009",
+      "company": "mika",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-010",
+      "company": "Outerlimit",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-011",
+      "company": "Raveum-PVC-Texas-D1 LLC",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-012",
+      "company": "Marital Home Holdings, Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-013",
+      "company": "Capna Intellectual",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-014",
+      "company": "Skyline Investors, LLC",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-015",
+      "company": "DF Marquis, LLC",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-016",
+      "company": "Lakeside Landing Investment Group LLC",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-017",
+      "company": "Creek Two Land LLC",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-018",
+      "company": "Dextr AI",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-019",
+      "company": "Trebellar",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-020",
+      "company": "FC Pompano A Note BH, LLC",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-021",
+      "company": "Curated Drops LLC",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-022",
+      "company": "Supabase",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-023",
+      "company": "Bilt.me",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-024",
+      "company": "StandardX",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-025",
+      "company": "Rig Security",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-026",
+      "company": "New Crypto: AlphaPepe Presale Crosses $2.8M",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-027",
+      "company": "Foundational",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-028",
+      "company": "Efficient Computer",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-029",
+      "company": "Klang",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    },
+    {
+      "review_id": "H10-030",
+      "company": "Mal",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": ""
+    }
+  ]
+}
