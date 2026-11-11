@@ -1,0 +1,506 @@
+{
+  "version": "d13-workflow-development-v1",
+  "created_on": "2026-11-11",
+  "purpose": "Targeted development only; not an unseen or representative test",
+  "labels_frozen": false,
+  "records": [
+    {
+      "review_id": "D13-001",
+      "company": "Cocoon",
+      "aliases": [
+        "Cocoon"
+      ],
+      "source_urls": [
+        "https://www.cocoon.com/product/claims"
+      ],
+      "additional_source_urls": [],
+      "evidence_fields": {
+        "Customer": "Employer HR teams and employees taking leave.",
+        "Product": "Leave-benefit claims software.",
+        "Workflow": "Identifies applicable state and insurance benefits, fills claims information from HR systems and tracks forms, timelines and status.",
+        "Market": "Employee leave and benefits administration."
+      },
+      "checked_on": "2026-11-11",
+      "source_group": "targeted-development",
+      "evidence_note": "Company-advertised capabilities; performance claims not independently verified. Funding stage and current raise are not assessed.",
+      "identity_keys": [
+        [
+          "description_host",
+          "cocoon.com"
+        ],
+        [
+          "name",
+          "cocoon"
+        ],
+        [
+          "url",
+          "https://www.cocoon.com/product/claims"
+        ]
+      ],
+      "evidence_description": "Customer: Employer HR teams and employees taking leave. Product: Leave-benefit claims software. Workflow: Identifies applicable state and insurance benefits, fills claims information from HR systems and tracks forms, timelines and status. Market: Employee leave and benefits administration.",
+      "capability_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "training_eligible": false
+    },
+    {
+      "review_id": "D13-002",
+      "company": "Tractable",
+      "aliases": [
+        "Tractable"
+      ],
+      "source_urls": [
+        "https://tractable.ai/"
+      ],
+      "additional_source_urls": [],
+      "evidence_fields": {
+        "Customer": "Auto insurers and vehicle-repair businesses.",
+        "Product": "AI image-based vehicle damage assessment.",
+        "Workflow": "Analyzes vehicle images to estimate damage and support repair and motor-claims appraisal.",
+        "Market": "Automotive insurance and repairs."
+      },
+      "checked_on": "2026-11-11",
+      "source_group": "targeted-development",
+      "evidence_note": "Company-advertised capabilities; performance claims not independently verified. Funding stage and current raise are not assessed.",
+      "identity_keys": [
+        [
+          "description_host",
+          "tractable.ai"
+        ],
+        [
+          "name",
+          "tractable"
+        ],
+        [
+          "url",
+          "https://tractable.ai"
+        ]
+      ],
+      "evidence_description": "Customer: Auto insurers and vehicle-repair businesses. Product: AI image-based vehicle damage assessment. Workflow: Analyzes vehicle images to estimate damage and support repair and motor-claims appraisal. Market: Automotive insurance and repairs.",
+      "capability_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "training_eligible": false
+    },
+    {
+      "review_id": "D13-003",
+      "company": "Noyo",
+      "aliases": [
+        "Noyo",
+        "ThreeFlow"
+      ],
+      "source_urls": [
+        "https://noyo.com/os"
+      ],
+      "additional_source_urls": [
+        "https://www.threeflow.com/noyo-joins-threeflow"
+      ],
+      "evidence_fields": {
+        "Customer": "Benefits software providers, brokers and insurance carriers.",
+        "Product": "Benefits enrollment and data-reconciliation infrastructure.",
+        "Workflow": "Connects benefits systems to carriers, configures plans, transmits enrollment changes and identifies mismatches.",
+        "Market": "Employee benefits administration."
+      },
+      "checked_on": "2026-11-11",
+      "source_group": "targeted-development",
+      "evidence_note": "Company-advertised capabilities; performance claims not independently verified. Funding stage and current raise are not assessed. Noyo and ThreeFlow announced joining forces; treated as one affiliated example.",
+      "identity_keys": [
+        [
+          "description_host",
+          "noyo.com"
+        ],
+        [
+          "name",
+          "noyo"
+        ],
+        [
+          "name",
+          "threeflow"
+        ],
+        [
+          "url",
+          "https://noyo.com/os"
+        ]
+      ],
+      "evidence_description": "Customer: Benefits software providers, brokers and insurance carriers. Product: Benefits enrollment and data-reconciliation infrastructure. Workflow: Connects benefits systems to carriers, configures plans, transmits enrollment changes and identifies mismatches. Market: Employee benefits administration.",
+      "capability_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "training_eligible": false
+    },
+    {
+      "review_id": "D13-004",
+      "company": "Abridge",
+      "aliases": [
+        "Abridge"
+      ],
+      "source_urls": [
+        "https://www.abridge.com/"
+      ],
+      "additional_source_urls": [],
+      "evidence_fields": {
+        "Customer": "Clinicians, nursing teams and healthcare organizations.",
+        "Product": "AI clinical-documentation software.",
+        "Workflow": "Turns clinical conversations into draft documentation and supports downstream clinical and revenue-cycle work.",
+        "Market": "Healthcare-provider documentation."
+      },
+      "checked_on": "2026-11-11",
+      "source_group": "targeted-development",
+      "evidence_note": "Company-advertised capabilities; performance claims not independently verified. Funding stage and current raise are not assessed.",
+      "identity_keys": [
+        [
+          "description_host",
+          "abridge.com"
+        ],
+        [
+          "name",
+          "abridge"
+        ],
+        [
+          "url",
+          "https://www.abridge.com"
+        ]
+      ],
+      "evidence_description": "Customer: Clinicians, nursing teams and healthcare organizations. Product: AI clinical-documentation software. Workflow: Turns clinical conversations into draft documentation and supports downstream clinical and revenue-cycle work. Market: Healthcare-provider documentation.",
+      "capability_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "training_eligible": false
+    },
+    {
+      "review_id": "D13-005",
+      "company": "EvolutionIQ",
+      "aliases": [
+        "EvolutionIQ",
+        "CCC Intelligent Solutions"
+      ],
+      "source_urls": [
+        "https://www.evolutioniq.com/"
+      ],
+      "additional_source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1818201/000095017025101006/cccs-20250630.htm"
+      ],
+      "evidence_fields": {
+        "Customer": "Insurance claims teams.",
+        "Product": "AI claims guidance and medical-information tools.",
+        "Workflow": "Helps claims staff review medical information and prioritize disability and injury claims work along a claimant’s recovery journey.",
+        "Market": "Disability and injury claims management."
+      },
+      "checked_on": "2026-11-11",
+      "source_group": "targeted-development",
+      "evidence_note": "Company-advertised capabilities; performance claims not independently verified. Funding stage and current raise are not assessed. CCC reported acquiring EvolutionIQ in January 2025. Included as a workflow example, not an independent startup investment prospect.",
+      "identity_keys": [
+        [
+          "description_host",
+          "evolutioniq.com"
+        ],
+        [
+          "name",
+          "ccc intelligent solutions"
+        ],
+        [
+          "name",
+          "evolutioniq"
+        ],
+        [
+          "url",
+          "https://www.evolutioniq.com"
+        ]
+      ],
+      "evidence_description": "Customer: Insurance claims teams. Product: AI claims guidance and medical-information tools. Workflow: Helps claims staff review medical information and prioritize disability and injury claims work along a claimant’s recovery journey. Market: Disability and injury claims management.",
+      "capability_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "training_eligible": false
+    },
+    {
+      "review_id": "D13-006",
+      "company": "Vanta",
+      "aliases": [
+        "Vanta"
+      ],
+      "source_urls": [
+        "https://www.vanta.com/"
+      ],
+      "additional_source_urls": [],
+      "evidence_fields": {
+        "Customer": "Security, compliance and risk teams.",
+        "Product": "Compliance and trust-management software.",
+        "Workflow": "Automates evidence collection, monitors controls and supports security questionnaires, vendor-risk reviews and audits.",
+        "Market": "Cross-industry security and compliance operations."
+      },
+      "checked_on": "2026-11-11",
+      "source_group": "targeted-development",
+      "evidence_note": "Company-advertised capabilities; performance claims not independently verified. Funding stage and current raise are not assessed.",
+      "identity_keys": [
+        [
+          "description_host",
+          "vanta.com"
+        ],
+        [
+          "name",
+          "vanta"
+        ],
+        [
+          "url",
+          "https://www.vanta.com"
+        ]
+      ],
+      "evidence_description": "Customer: Security, compliance and risk teams. Product: Compliance and trust-management software. Workflow: Automates evidence collection, monitors controls and supports security questionnaires, vendor-risk reviews and audits. Market: Cross-industry security and compliance operations.",
+      "capability_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "training_eligible": false
+    },
+    {
+      "review_id": "D13-007",
+      "company": "Tilt",
+      "aliases": [
+        "Tilt"
+      ],
+      "source_urls": [
+        "https://hellotilt.com/platform/"
+      ],
+      "additional_source_urls": [],
+      "evidence_fields": {
+        "Customer": "HR teams managing employee leave.",
+        "Product": "Leave-management software and support.",
+        "Workflow": "Coordinates leave workflows, provides compliance assistance and reports leave trends and case information.",
+        "Market": "Employee leave administration."
+      },
+      "checked_on": "2026-11-11",
+      "source_group": "targeted-development",
+      "evidence_note": "Company-advertised capabilities; performance claims not independently verified. Funding stage and current raise are not assessed.",
+      "identity_keys": [
+        [
+          "description_host",
+          "hellotilt.com"
+        ],
+        [
+          "name",
+          "tilt"
+        ],
+        [
+          "url",
+          "https://hellotilt.com/platform"
+        ]
+      ],
+      "evidence_description": "Customer: HR teams managing employee leave. Product: Leave-management software and support. Workflow: Coordinates leave workflows, provides compliance assistance and reports leave trends and case information. Market: Employee leave administration.",
+      "capability_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "training_eligible": false
+    },
+    {
+      "review_id": "D13-008",
+      "company": "Akur8",
+      "aliases": [
+        "Akur8"
+      ],
+      "source_urls": [
+        "https://www.akur8.com/"
+      ],
+      "additional_source_urls": [],
+      "evidence_fields": {
+        "Customer": "Property and casualty insurance actuaries.",
+        "Product": "Actuarial pricing and reserving software.",
+        "Workflow": "Supports risk modeling, insurance pricing and reserve analysis with transparent models and workflow automation.",
+        "Market": "Property and casualty insurance."
+      },
+      "checked_on": "2026-11-11",
+      "source_group": "targeted-development",
+      "evidence_note": "Company-advertised capabilities; performance claims not independently verified. Funding stage and current raise are not assessed.",
+      "identity_keys": [
+        [
+          "description_host",
+          "akur8.com"
+        ],
+        [
+          "name",
+          "akur8"
+        ],
+        [
+          "url",
+          "https://www.akur8.com"
+        ]
+      ],
+      "evidence_description": "Customer: Property and casualty insurance actuaries. Product: Actuarial pricing and reserving software. Workflow: Supports risk modeling, insurance pricing and reserve analysis with transparent models and workflow automation. Market: Property and casualty insurance.",
+      "capability_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "training_eligible": false
+    },
+    {
+      "review_id": "D13-009",
+      "company": "Anterior",
+      "aliases": [
+        "Anterior"
+      ],
+      "source_urls": [
+        "https://www.anterior.com/"
+      ],
+      "additional_source_urls": [],
+      "evidence_fields": {
+        "Customer": "Health plans and clinical review teams.",
+        "Product": "AI clinical and administrative workflow system.",
+        "Workflow": "Supports prior authorization, case management and payment integrity by assembling evidence from charts, claims and policy criteria for review.",
+        "Market": "Health-plan operations."
+      },
+      "checked_on": "2026-11-11",
+      "source_group": "targeted-development",
+      "evidence_note": "Company-advertised capabilities; performance claims not independently verified. Funding stage and current raise are not assessed.",
+      "identity_keys": [
+        [
+          "description_host",
+          "anterior.com"
+        ],
+        [
+          "name",
+          "anterior"
+        ],
+        [
+          "url",
+          "https://www.anterior.com"
+        ]
+      ],
+      "evidence_description": "Customer: Health plans and clinical review teams. Product: AI clinical and administrative workflow system. Workflow: Supports prior authorization, case management and payment integrity by assembling evidence from charts, claims and policy criteria for review. Market: Health-plan operations.",
+      "capability_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "training_eligible": false
+    },
+    {
+      "review_id": "D13-010",
+      "company": "Ramp",
+      "aliases": [
+        "Ramp"
+      ],
+      "source_urls": [
+        "https://ramp.com/"
+      ],
+      "additional_source_urls": [],
+      "evidence_fields": {
+        "Customer": "Finance and accounting teams.",
+        "Product": "Spend-management, expense and accounts-payable software.",
+        "Workflow": "Coordinates purchasing approvals, receipts, bill payments and accounting workflows.",
+        "Market": "Cross-industry corporate finance operations."
+      },
+      "checked_on": "2026-11-11",
+      "source_group": "targeted-development",
+      "evidence_note": "Company-advertised capabilities; performance claims not independently verified. Funding stage and current raise are not assessed.",
+      "identity_keys": [
+        [
+          "description_host",
+          "ramp.com"
+        ],
+        [
+          "name",
+          "ramp"
+        ],
+        [
+          "url",
+          "https://ramp.com"
+        ]
+      ],
+      "evidence_description": "Customer: Finance and accounting teams. Product: Spend-management, expense and accounts-payable software. Workflow: Coordinates purchasing approvals, receipts, bill payments and accounting workflows. Market: Cross-industry corporate finance operations.",
+      "capability_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "training_eligible": false
+    },
+    {
+      "review_id": "D13-011",
+      "company": "Sparrow",
+      "aliases": [
+        "Sparrow",
+        "TrySparrow"
+      ],
+      "source_urls": [
+        "https://sparrow.com/"
+      ],
+      "additional_source_urls": [],
+      "evidence_fields": {
+        "Customer": "Employers and employees navigating leave.",
+        "Product": "Leave-management technology and service.",
+        "Workflow": "Coordinates leave plans, filings and notices, payroll calculations and employee support.",
+        "Market": "Employee leave and benefits administration."
+      },
+      "checked_on": "2026-11-11",
+      "source_group": "targeted-development",
+      "evidence_note": "Company-advertised capabilities; performance claims not independently verified. Funding stage and current raise are not assessed.",
+      "identity_keys": [
+        [
+          "description_host",
+          "sparrow.com"
+        ],
+        [
+          "name",
+          "sparrow"
+        ],
+        [
+          "name",
+          "trysparrow"
+        ],
+        [
+          "url",
+          "https://sparrow.com"
+        ]
+      ],
+      "evidence_description": "Customer: Employers and employees navigating leave. Product: Leave-management technology and service. Workflow: Coordinates leave plans, filings and notices, payroll calculations and employee support. Market: Employee leave and benefits administration.",
+      "capability_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "training_eligible": false
+    },
+    {
+      "review_id": "D13-012",
+      "company": "Tennr",
+      "aliases": [
+        "Tennr"
+      ],
+      "source_urls": [
+        "https://www.tennr.com/"
+      ],
+      "additional_source_urls": [],
+      "evidence_fields": {
+        "Customer": "Healthcare-provider administrative teams.",
+        "Product": "AI patient-intake and referral workflow software.",
+        "Workflow": "Processes referrals and faxes, gathers records and coordinates eligibility checks and patient or payer communications to move patients into care.",
+        "Market": "Healthcare-provider administration."
+      },
+      "checked_on": "2026-11-11",
+      "source_group": "targeted-development",
+      "evidence_note": "Company-advertised capabilities; performance claims not independently verified. Funding stage and current raise are not assessed.",
+      "identity_keys": [
+        [
+          "description_host",
+          "tennr.com"
+        ],
+        [
+          "name",
+          "tennr"
+        ],
+        [
+          "url",
+          "https://www.tennr.com"
+        ]
+      ],
+      "evidence_description": "Customer: Healthcare-provider administrative teams. Product: AI patient-intake and referral workflow software. Workflow: Processes referrals and faxes, gathers records and coordinates eligibility checks and patient or payer communications to move patients into care. Market: Healthcare-provider administration.",
+      "capability_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "training_eligible": false
+    }
+  ],
+  "model_input_allowlist": [
+    "evidence_description"
+  ],
+  "label_contract": {
+    "capability_fit": "High: clear direct life/disability/benefits or insurance back-office use; Medium: plausible transferable use needing validation; Low: no meaningful workflow fit; Unknown: evidence insufficient.",
+    "strategic_priority": "High: would actively explore for Unum; Medium: worth exploring with reservations; Low: would not prioritize; Unknown: cannot assess. Existing solutions or partnerships may affect this answer.",
+    "notes": "Optional rationale; reviewer hypotheses are not verified product facts and never model input."
+  },
+  "test_boundary": "H12 and all prior tests remain untouched. D13 labels may support later development after validation, never independent performance claims.",
+  "selection": "Twelve purposively selected new identity groups spanning leave, benefits data, claims, health-plan operations and adjacent workflows. No preassigned relevance labels; mixed order. Not a funding-stage-qualified shortlist.",
+  "packet_sha256": "4ec5ecb1afc5b5a0d8077eaebec820114d1405902f82abfb1e813899c30aadea"
+}
