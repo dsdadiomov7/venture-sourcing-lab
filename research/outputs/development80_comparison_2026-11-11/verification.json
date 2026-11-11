@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "predictions": 1200,
+  "fold_method_groups": 60,
+  "classification_groups": 45,
+  "ranking_groups": 60,
+  "fold_disjointness": true,
+  "probabilities": true,
+  "independent_macro_f1": true,
+  "independent_tie_ranking": true,
+  "input_hashes": true
+}
