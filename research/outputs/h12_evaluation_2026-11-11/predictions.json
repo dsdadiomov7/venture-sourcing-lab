@@ -1,0 +1,1006 @@
+{
+  "records": [
+    {
+      "review_id": "H12-001",
+      "company": "Rising Tide",
+      "source_group": "news-only",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.2475340019795608,
+            "Low": 0.5030664476672942,
+            "Medium": 0.249399550353145
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 0.9920015562918274
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.2816359579037596,
+            "Low": 0.46089531231494113,
+            "Medium": 0.2574687297812991
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.102376603492578
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "0629e61e46c51ea8801e428dc8b731c998aeb32c81a8a8a6432f2d278c93a0ee",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-002",
+      "company": "Swift Cardiovascular, Inc.",
+      "source_group": "SEC-containing",
+      "entity_type": "unresolved",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": false,
+      "methods": {},
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "abstention_reason": "Frozen unresolved evidence; no model input"
+    },
+    {
+      "review_id": "H12-003",
+      "company": "Suite Studios Inc.",
+      "source_group": "SEC-containing",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.24528477687736955,
+            "Low": 0.3905855254639644,
+            "Medium": 0.36412969765866604
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.0999840282907747
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.2673470943840103,
+            "Low": 0.3647822428816341,
+            "Medium": 0.3678706627343557
+          },
+          "predicted_label": "Medium",
+          "relevant": true,
+          "score": 1.1699119458863865
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "4ce497b0be5116dc69f99c612cfb6ef535c7ac5fe1076fbd4615e005197af371",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-004",
+      "company": "Morey Mercantile, LLC",
+      "source_group": "SEC-containing",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.19432941379812357,
+            "Low": 0.5770181598308054,
+            "Medium": 0.22865242637107094
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 0.8116406677654417
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.2251583803571143,
+            "Low": 0.5361943914446302,
+            "Medium": 0.2386472281982555
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 0.9141223692695983
+        },
+        "keywords": {
+          "score": -4,
+          "relevant": false,
+          "matches": {
+            "space": -4
+          }
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "7bede7f597d946bcf5b07f412212aa72f1c998bf74bc8b3ff0253603396ad690",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-005",
+      "company": "Signature Premium Brands, LLC (Pointer USA)",
+      "source_group": "SEC-containing",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.2770218982402741,
+            "Low": 0.41453093037929833,
+            "Medium": 0.30844717138042765
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.1395128661012501
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.31546250342138527,
+            "Low": 0.3688895099477005,
+            "Medium": 0.3156479866309142
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.26203549689507
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "971e3ada981a43d17fc177b18fdea3fbec7fe3da1f955a540db073c34941057f",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-006",
+      "company": "MOOVMYWAY PTE LTD",
+      "source_group": "SEC-containing",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.29821072250845776,
+            "Low": 0.3811977194743621,
+            "Medium": 0.3205915580171802
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.2152237255425535
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.3353150105847045,
+            "Low": 0.33844430152320376,
+            "Medium": 0.3262406878920917
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.3321857196462052
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "2529f1b9b7cb29f3950428741756158936b3bc1965baf23a6724dc2989c060f2",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-007",
+      "company": "1514 Fourth Avenue Holdings, LLC",
+      "source_group": "SEC-containing",
+      "entity_type": "unresolved",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": false,
+      "methods": {},
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "abstention_reason": "Frozen unresolved evidence; no model input"
+    },
+    {
+      "review_id": "H12-008",
+      "company": "Meridies Inc.",
+      "source_group": "SEC-containing",
+      "entity_type": "unresolved",
+      "human_label": "Unknown",
+      "fund_interest": null,
+      "scored": false,
+      "methods": {},
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "abstention_reason": "Frozen unresolved evidence; no model input"
+    },
+    {
+      "review_id": "H12-010",
+      "company": "Hudson MG LLC",
+      "source_group": "SEC-containing",
+      "entity_type": "unresolved",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": false,
+      "methods": {},
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "abstention_reason": "Frozen unresolved evidence; no model input"
+    },
+    {
+      "review_id": "H12-011",
+      "company": "Mosh Technologies Inc.",
+      "source_group": "SEC-containing",
+      "entity_type": "unresolved",
+      "human_label": "Unknown",
+      "fund_interest": null,
+      "scored": false,
+      "methods": {},
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "abstention_reason": "Frozen unresolved evidence; no model input"
+    },
+    {
+      "review_id": "H12-012",
+      "company": "YM Corp",
+      "source_group": "SEC-containing",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.27604276062594607,
+            "Low": 0.41270347322888307,
+            "Medium": 0.31125376614517086
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.139382048023009
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.3152891347171799,
+            "Low": 0.3676316728342289,
+            "Medium": 0.3170791924485912
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.262946596600131
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "af121675a8406f9b6b3f3e1343f83102c12ac68025c300c00b85a7b0ff51d7a0",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-013",
+      "company": "Midcentury",
+      "source_group": "news-only",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.26414516385238224,
+            "Low": 0.3247855993415906,
+            "Medium": 0.4110692368060272
+          },
+          "predicted_label": "Medium",
+          "relevant": true,
+          "score": 1.203504728363174
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.29538645933318003,
+            "Low": 0.2858926848060111,
+            "Medium": 0.41872085586080876
+          },
+          "predicted_label": "Medium",
+          "relevant": true,
+          "score": 1.3048802338603487
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "b4a7487ed9a42e8df8d53043394b38b6810c4f2ee76f02e75ae4c6d6ec3c91c2",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-014",
+      "company": "BV Parkway Lofts LLC",
+      "source_group": "SEC-containing",
+      "entity_type": "fund",
+      "human_label": null,
+      "fund_interest": "Low",
+      "scored": false,
+      "methods": {},
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "abstention_reason": "Separate fund-interest track"
+    },
+    {
+      "review_id": "H12-015",
+      "company": "ZymoChem Inc.",
+      "source_group": "SEC-containing",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.27359931512390306,
+            "Low": 0.37380878650973004,
+            "Medium": 0.35259189836636684
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.173389843738076
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.312058575701281,
+            "Low": 0.3298205053950892,
+            "Medium": 0.3581209189036298
+          },
+          "predicted_label": "Medium",
+          "relevant": true,
+          "score": 1.2942966460074727
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "47502fd02e5a7b5d305faba65683c91328716f0a5b1cc94a15d08ddc1d23d978",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-016",
+      "company": "Xcelerated Recovery LLC",
+      "source_group": "SEC-containing",
+      "entity_type": "operating",
+      "human_label": "Medium",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.23364234017804542,
+            "Low": 0.4953526255516146,
+            "Medium": 0.27100503427034
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 0.9719320548044763
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.27109370112043524,
+            "Low": 0.43205397809115914,
+            "Medium": 0.29685232078840557
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.1101334241497112
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "111cd886160d84119cc6745c2299be7437eb24870371fd2ffe60b6bf1afc0713",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-017",
+      "company": "Bird.com",
+      "source_group": "news-only",
+      "entity_type": "operating",
+      "human_label": "Medium",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.2611238659464564,
+            "Low": 0.409668051378704,
+            "Medium": 0.3292080826748396
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.1125796805142087
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.28970396412610444,
+            "Low": 0.38108557401688786,
+            "Medium": 0.32921046185700764
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.198322354235321
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "0a231e75a93e1ec8c31a2fd1d25adb7698247f1a61317cadada9b5023b3366e3",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-018",
+      "company": "Rakuten Medical Inc.",
+      "source_group": "SEC-containing",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.3213113780342717,
+            "Low": 0.36925786929609994,
+            "Medium": 0.3094307526696283
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.2733648867724434
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.3543216655589142,
+            "Low": 0.3394858811576311,
+            "Medium": 0.30619245328345474
+          },
+          "predicted_label": "High",
+          "relevant": true,
+          "score": 1.3691574499601973
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "18cc57ba49269c1ce7b7fe435b795da279b639472b8543d8bff9abfbe5cd937f",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-019",
+      "company": "Basalt Health",
+      "source_group": "news-only",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.24253384025799773,
+            "Low": 0.38040367297087835,
+            "Medium": 0.3770624867711238
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.104664007545117
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.2670630975245887,
+            "Low": 0.35574836823683853,
+            "Medium": 0.37718853423857274
+          },
+          "predicted_label": "Medium",
+          "relevant": true,
+          "score": 1.1783778268123388
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "cec74fca4f4d942db62f367a97cb8b64d3f2a0ebe6afed683a348a6405dd43a2",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-020",
+      "company": "Terra Balcanica Resources Corp.",
+      "source_group": "news-only",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.29321751326390766,
+            "Low": 0.40265803383738624,
+            "Medium": 0.30412445289870615
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.1837769926904291
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.33386520034061856,
+            "Low": 0.35604332931917726,
+            "Medium": 0.3100914703402042
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.3116870713620599
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "031b47ff6d3d44a51c48e71e588834e0cae0664ecb2844b33f25d90f8ef20657",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-022",
+      "company": "Osavul",
+      "source_group": "news-only",
+      "entity_type": "operating",
+      "human_label": "Medium",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.25006172246217795,
+            "Low": 0.4077830986950739,
+            "Medium": 0.34215517884274826
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.0923403462292822
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.2743522164163644,
+            "Low": 0.3825553989273133,
+            "Medium": 0.34309238465632236
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.1661490339054157
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "ad10fd9bf838183aab14b3b7ff637a23c6149a124c7ac5802ce317632af921ca",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-023",
+      "company": "Wayfarer",
+      "source_group": "news-only",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.2839629345012494,
+            "Low": 0.3639430258389707,
+            "Medium": 0.35209403965978003
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.2039828431635282
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.31351678322908394,
+            "Low": 0.3354504935165117,
+            "Medium": 0.3510327232544044
+          },
+          "predicted_label": "Medium",
+          "relevant": true,
+          "score": 1.2915830729416562
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "17fd7b3204c28bd15817eaba7d7a75d7d4566a1e1b4df6892ac90a57f3add000",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-024",
+      "company": "Snorkel AI",
+      "source_group": "news-only",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.2663053021875661,
+            "Low": 0.330447045105857,
+            "Medium": 0.4032476527065768
+          },
+          "predicted_label": "Medium",
+          "relevant": true,
+          "score": 1.202163559269275
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.2978754293041713,
+            "Low": 0.2900297890676893,
+            "Medium": 0.41209478162813934
+          },
+          "predicted_label": "Medium",
+          "relevant": true,
+          "score": 1.3057210695406534
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "865bc3fe10c3c8148e927946a066d1c4384d832d5a9c41bcef459cd30fe2c52f",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-025",
+      "company": "ANote Music",
+      "source_group": "news-only",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.2615448267448518,
+            "Low": 0.423580204828595,
+            "Medium": 0.31487496842655316
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.0995094486611086
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.296828545184042,
+            "Low": 0.3805849847887446,
+            "Medium": 0.3225864700272135
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.2130721055793394
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "116dbc719b6fa94774281f6382c9781bb18526d7408e29314485ea8f266d247a",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-026",
+      "company": "Thri5",
+      "source_group": "news-only",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.28572589243050184,
+            "Low": 0.3864833361619199,
+            "Medium": 0.3277907714075784
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.184968448699084
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.31495587741324477,
+            "Low": 0.35859700635083236,
+            "Medium": 0.32644711623592293
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.2713147484756573
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "070314ac843c02fc14951db686dcaeafd003a2130d172f659948e92c98857b7b",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-027",
+      "company": "Buildcheck",
+      "source_group": "news-only",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.2460310232694684,
+            "Low": 0.4303913084846885,
+            "Medium": 0.32357766824584316
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.0616707380542483
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.27316615299059194,
+            "Low": 0.3999516953966142,
+            "Medium": 0.32688215161279377
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.1463806105845695
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "1ecfada1ef62afd9fc0d7c89473a45edf616def3a4c2adb3cb5e5f7d1f682ea3",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-028",
+      "company": "Beagle Labs",
+      "source_group": "news-only",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.36188392119970514,
+            "Low": 0.3481789933263945,
+            "Medium": 0.28993708547390035
+          },
+          "predicted_label": "High",
+          "relevant": true,
+          "score": 1.3755888490730157
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.3285962102972537,
+            "Low": 0.3755383140864188,
+            "Medium": 0.2958654756163275
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.2816541065080886
+        },
+        "keywords": {
+          "score": -1,
+          "relevant": false,
+          "matches": {
+            "insurance": 2,
+            "underwriting": 1,
+            "commercial insurance": -4
+          }
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "cbb97387b85257b87239c433e904b43bce335306536cb58b1549187a150f11a0",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-029",
+      "company": "Astrocyte Pharmaceuticals",
+      "source_group": "news-only",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.26136843176616475,
+            "Low": 0.4205581833480817,
+            "Medium": 0.31807338488575365
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.102178680184248
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.2969049184081428,
+            "Low": 0.3785100011669283,
+            "Medium": 0.3245850804249289
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.2152998356493574
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "01212c7a3448478b45cb5586a498a57559648a66317ab1b49a54cd378dc497b5",
+      "abstention_reason": null
+    },
+    {
+      "review_id": "H12-030",
+      "company": "Ghost",
+      "source_group": "news-only",
+      "entity_type": "operating",
+      "human_label": "Low",
+      "fund_interest": null,
+      "scored": true,
+      "methods": {
+        "candidate": {
+          "probabilities": {
+            "High": 0.2927071528029187,
+            "Low": 0.38713665310989065,
+            "Medium": 0.32015619408719065
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.1982776524959466
+        },
+        "baseline": {
+          "probabilities": {
+            "High": 0.33321191326451144,
+            "Low": 0.3404023554009667,
+            "Medium": 0.32638573133452187
+          },
+          "predicted_label": "Low",
+          "relevant": false,
+          "score": 1.326021471128056
+        },
+        "keywords": {
+          "score": 0,
+          "relevant": false,
+          "matches": {}
+        },
+        "unranked": {
+          "score": 1.0,
+          "relevant": true
+        }
+      },
+      "input_sha256": "7b1d7dc1b33cd44243ab28f5c408d790987357bb92240a9216671051f6277210",
+      "abstention_reason": null
+    }
+  ]
+}
