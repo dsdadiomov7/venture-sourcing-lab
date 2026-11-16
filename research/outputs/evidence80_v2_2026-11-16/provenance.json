@@ -1,0 +1,16 @@
+{
+  "input_sha256": {
+    "outputs/development68_setup_2026-11-09/operating-dataset.json": "b18629e2ecffc015ab1883306a162a8b4ab599382c81031f699d41d4c015355c",
+    "outputs/d13_workflow_review_2026-11-11/review-packet.json": "2a9a37c4dc7fd33f257644d183e5b43b9e09e632763f563a54116f8dc107b8e9",
+    "outputs/d13_setup_2026-11-11/dataset.json": "63637e69c7d0b9399b1a043c8be1a01bd4be2beda32043b161e177c379458f20",
+    "outputs/development_expansion_labels_2026-10-14_complete/labels.json": "71e791fe68e6281d303d605c13c3d30adaf6f6b4a47109a8a904f92210d2ffd1",
+    "outputs/d8_labels_2026-10-19/labels.json": "92207edb5e2a2779e77d3af21c2f3d4d416e86868bf98b355f91c10625417672",
+    "outputs/d9_labels_2026-11-06_revision2/labels.json": "5e5cc31cbeb52a86fd2c1e224189e1f48b22b9a16392f8d660617913a7258886",
+    "outputs/d11_labels_2026-11-09/frozen-labels.json": "e297bbee62c4c83130fd823d68a58a0bda2bc09e4f7cbbb2bd9c48f0f2a65c70",
+    "outputs/d13_setup_2026-11-11/frozen-labels.json": "73014c64b7c3756944dbcf2564548236f6084903d733d8a7cfa0983efc8b15b1",
+    "scripts/build_evidence80_v2.py": "18e6d8c7159439966e2e1ab758af28fad5c0fac460893fc552f25cc66cf46e5d"
+  },
+  "historical_tests_modified": false,
+  "prior_datasets_modified": false,
+  "live_site_modified": false
+}
