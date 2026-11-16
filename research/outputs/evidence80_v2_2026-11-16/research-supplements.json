@@ -1,0 +1,47 @@
+{
+  "checked_on": "2026-11-16",
+  "selected_after_error_analysis": true,
+  "incorporated_into_model_inputs": false,
+  "records": [
+    {
+      "review_id": "D13-006",
+      "company": "Vanta",
+      "status": "documented_product_feature",
+      "documented_task": "Vendor procurement intake, assessment and pre-approval risk review.",
+      "source_urls": [
+        "https://help.vanta.com/en/articles/13688317-managing-vendor-procurement"
+      ],
+      "unverified_application": "Fit to Unum procurement requirements, integrations and existing tools is unverified."
+    },
+    {
+      "review_id": "D11-012",
+      "company": "Rossum",
+      "status": "vendor_reported_named_customer_case",
+      "documented_task": "Medical-invoice extraction, validation and ERP posting for Trust, an accident-claims coordinator.",
+      "source_urls": [
+        "https://rossum.ai/customer-stories/trust/"
+      ],
+      "unverified_application": "Life/disability claims adjudication and interpretation of medical evidence are not established by this invoice-processing case."
+    },
+    {
+      "review_id": "D13-012",
+      "company": "Tennr",
+      "status": "documented_provider_feature_transfer_unverified",
+      "documented_task": "Provider-side referral processing, records retrieval, eligibility checks and prior authorization.",
+      "source_urls": [
+        "https://www.tennr.com/solutions/health-systems"
+      ],
+      "unverified_application": "Application to a life/disability insurer claims operation remains a hypothesis."
+    },
+    {
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "status": "documented_underwriting_feature_transfer_unverified",
+      "documented_task": "APS review, medical-record summarization and use of medical claims history for underwriting and distribution.",
+      "source_urls": [
+        "https://www.pathwork.com/ai-life-insurance-underwriting"
+      ],
+      "unverified_application": "Claims-evidence processing or benefit determination is not established by underwriting use of claims-history data."
+    }
+  ]
+}
