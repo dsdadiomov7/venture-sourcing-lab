@@ -1,0 +1,21 @@
+{
+  "review_id": "D13-008",
+  "company": "Akur8",
+  "recorded_on": "2026-11-16",
+  "reviewer": "David Dadiomov",
+  "user_response": "hmm change to meduim",
+  "interpretation": "Medium applied to both capability fit and strategic priority, as stated in the assistant acknowledgment.",
+  "previous": {
+    "capability_fit": "Low",
+    "strategic_priority": "Low"
+  },
+  "revised": {
+    "capability_fit": "Medium",
+    "strategic_priority": "Medium"
+  },
+  "context": "Reviewer responded after being shown current life-insurance and pension actuarial modeling evidence.",
+  "evidence_snapshot": "research/outputs/evidence80_v3_2026-11-16/evidence.json",
+  "prior_targets_blob_sha": "19ed9998f56a11bb2265ad7564937a940cdea3d9",
+  "original_labels_preserved": true,
+  "model_retrained": false
+}
