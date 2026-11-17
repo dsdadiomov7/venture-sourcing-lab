@@ -1,0 +1,10 @@
+{
+  "cards": 30,
+  "initial_ratings_blank": true,
+  "change_events": true,
+  "persistence_logic": true,
+  "answer_export_schema": true,
+  "fund_track_separate": true,
+  "predictions_in_form": false,
+  "method": "Node VM with minimal DOM; download click and browser visual rendering not verified"
+}

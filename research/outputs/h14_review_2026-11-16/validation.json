@@ -1,0 +1,19 @@
+{
+  "selection_models_and_protocol_reproduced_structurally": true,
+  "sample_n": 30,
+  "source_counts": {
+    "SEC-containing": 15,
+    "news-only": 15
+  },
+  "entity_counts": {
+    "operating": 21,
+    "fund": 2,
+    "unresolved": 7
+  },
+  "known_identity_overlap": false,
+  "within_sample_identity_overlap": false,
+  "all_ratings_blank": true,
+  "test_predictions_generated": false,
+  "evidence_text_hashes_verified": true,
+  "browser_visual_QA": "Unavailable: local Chromium launch blocked by runtime socket restriction; see form-checks.json for JavaScript functional checks."
+}
