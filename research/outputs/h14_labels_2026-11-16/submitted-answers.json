@@ -1,0 +1,217 @@
+{
+  "version": "h14-answers-v1",
+  "packet_sha256": "e9825553ea88643a2aeaa294b144e0241408a195bc47cb63f66b287505431298",
+  "exported_at": "2026-11-17T03:36:44.016Z",
+  "records": [
+    {
+      "review_id": "H14-001",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": "Eligible",
+      "reviewer_note": "this is around financial advisors and seems to not be US based. Which should not make it eligible "
+    },
+    {
+      "review_id": "H14-002",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": "Unknown",
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H14-003",
+      "capability_fit": "High",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "worth exploring seems interesting"
+    },
+    {
+      "review_id": "H14-004",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "healthcare focused"
+    },
+    {
+      "review_id": "H14-005",
+      "capability_fit": null,
+      "fund_interest": "Low",
+      "funding_eligibility": null,
+      "reviewer_note": "investment holdings company"
+    },
+    {
+      "review_id": "H14-006",
+      "capability_fit": "Medium",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "something for sales in colonial maybe"
+    },
+    {
+      "review_id": "H14-007",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "not relevant for Unum"
+    },
+    {
+      "review_id": "H14-008",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "to medical for Unum"
+    },
+    {
+      "review_id": "H14-009",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "to healthcare focused for medical research"
+    },
+    {
+      "review_id": "H14-010",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "not relevant for Unum"
+    },
+    {
+      "review_id": "H14-011",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "not relevant for Unum"
+    },
+    {
+      "review_id": "H14-012",
+      "capability_fit": null,
+      "fund_interest": "Low",
+      "funding_eligibility": null,
+      "reviewer_note": "real estate not relevant"
+    },
+    {
+      "review_id": "H14-013",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "no idea what but is but not relevant"
+    },
+    {
+      "review_id": "H14-014",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "no relevance to unum"
+    },
+    {
+      "review_id": "H14-015",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "this a ventures firm no relevance"
+    },
+    {
+      "review_id": "H14-016",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "Smash IP Holdings LLC is a Rochester, New York-based company founded in 2018 that operates and franchises the iSmash entertainment bran"
+    },
+    {
+      "review_id": "H14-017",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "its boats no relevance"
+    },
+    {
+      "review_id": "H14-018",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "its a drone company "
+    },
+    {
+      "review_id": "H14-019",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "low relevance to unum"
+    },
+    {
+      "review_id": "H14-020",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "no relevance to unum"
+    },
+    {
+      "review_id": "H14-021",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H14-022",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "no relevance for unum"
+    },
+    {
+      "review_id": "H14-023",
+      "capability_fit": "Medium",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "worth exploring"
+    },
+    {
+      "review_id": "H14-024",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "unum has truagents"
+    },
+    {
+      "review_id": "H14-025",
+      "capability_fit": "Medium",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "worth looking at and exploring"
+    },
+    {
+      "review_id": "H14-026",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "low relevance to unum"
+    },
+    {
+      "review_id": "H14-027",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "nothing for unum"
+    },
+    {
+      "review_id": "H14-028",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "unum does not do crypto"
+    },
+    {
+      "review_id": "H14-029",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "not relevant to unum"
+    },
+    {
+      "review_id": "H14-030",
+      "capability_fit": "Low",
+      "fund_interest": null,
+      "funding_eligibility": null,
+      "reviewer_note": "low relevance for unum"
+    }
+  ]
+}

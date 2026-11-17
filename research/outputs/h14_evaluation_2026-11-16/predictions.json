@@ -1,0 +1,891 @@
+{
+  "class_order": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "records": [
+    {
+      "model": "candidate",
+      "review_id": "H14-001",
+      "company": "Wealthcome",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3858123959980819,
+        0.3179729140343031,
+        0.296214689967615
+      ],
+      "ranking_score": 1.206616983937
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-003",
+      "company": "Island",
+      "source_group": "news-only",
+      "actual": "High",
+      "predicted": "Low",
+      "probabilities": [
+        0.3891813468268341,
+        0.320454750035807,
+        0.2903639031373589
+      ],
+      "ranking_score": 1.191546459448
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-004",
+      "company": "Lindera US, Inc.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4103855132479627,
+        0.30824579803289753,
+        0.2813686887191398
+      ],
+      "ranking_score": 1.15235186419
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-006",
+      "company": "enso",
+      "source_group": "news-only",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.39740130164711335,
+        0.30076428727529453,
+        0.301834411077592
+      ],
+      "ranking_score": 1.206267520508
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-007",
+      "company": "Topsort",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3590027487210937,
+        0.3277835767630993,
+        0.3132136745158069
+      ],
+      "ranking_score": 1.267424600311
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-008",
+      "company": "LISATA THERAPEUTICS, INC.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4329492860858722,
+        0.2809585517262497,
+        0.2860921621878781
+      ],
+      "ranking_score": 1.13923503829
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-009",
+      "company": "Navigator Medicines, Inc.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.42183222696601486,
+        0.2951835353240011,
+        0.2829842377099841
+      ],
+      "ranking_score": 1.144136248454
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-010",
+      "company": "EasyBear Inc.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.41372554639738596,
+        0.2965940118740019,
+        0.2896804417286121
+      ],
+      "ranking_score": 1.16563533706
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-014",
+      "company": "Virtual Incision Corp",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.386753933364397,
+        0.2826576386075718,
+        0.3305884280280312
+      ],
+      "ranking_score": 1.274422922692
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-017",
+      "company": "ZIN BOATS, INC.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4255221401073935,
+        0.28318649612480257,
+        0.29129136376780385
+      ],
+      "ranking_score": 1.157060587428
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-019",
+      "company": "PALACE MARFA LLC",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.46326857553787903,
+        0.26284758083814264,
+        0.27388384362397816
+      ],
+      "ranking_score": 1.08449911171
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-020",
+      "company": "Branksome Hall",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.38996396883835854,
+        0.3028533005135862,
+        0.3071827306480552
+      ],
+      "ranking_score": 1.224401492458
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-021",
+      "company": "Enlivex",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4538919136341028,
+        0.2793709878165217,
+        0.26673709854937555
+      ],
+      "ranking_score": 1.079582283465
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-022",
+      "company": "Basecamp Research",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.39435543075033486,
+        0.29736013676362627,
+        0.3082844324860389
+      ],
+      "ranking_score": 1.222213434222
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-023",
+      "company": "Cyera",
+      "source_group": "news-only",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.28252489280605175,
+        0.42716973028988564,
+        0.29030537690406255
+      ],
+      "ranking_score": 1.298085861002
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-024",
+      "company": "ONAR",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.39646583018466974,
+        0.3075137759121072,
+        0.29602039390322304
+      ],
+      "ranking_score": 1.195574957622
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-025",
+      "company": "Dodge AI",
+      "source_group": "news-only",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.3551702776561688,
+        0.334222880177454,
+        0.3106068421663772
+      ],
+      "ranking_score": 1.266043406677
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-026",
+      "company": "SiMa.ai",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.39783179300272736,
+        0.3106048876768879,
+        0.2915633193203848
+      ],
+      "ranking_score": 1.185294845638
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-027",
+      "company": "MyRx",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4096652363790409,
+        0.32595284515249795,
+        0.2643819184684612
+      ],
+      "ranking_score": 1.119098600558
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-029",
+      "company": "HiringCafe",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3349869196799325,
+        0.3313802804747772,
+        0.33363279984529043
+      ],
+      "ranking_score": 1.332278680011
+    },
+    {
+      "model": "candidate",
+      "review_id": "H14-030",
+      "company": "Nexstrom",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.37078796696077476,
+        0.32870591214571065,
+        0.30050612089351453
+      ],
+      "ranking_score": 1.230224274826
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-001",
+      "company": "Wealthcome",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3920285039565851,
+        0.3054023298805379,
+        0.302569166162877
+      ],
+      "ranking_score": 1.213109828369
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-003",
+      "company": "Island",
+      "source_group": "news-only",
+      "actual": "High",
+      "predicted": "Low",
+      "probabilities": [
+        0.39273008632509254,
+        0.3297811501196454,
+        0.27748876355526214
+      ],
+      "ranking_score": 1.162247440785
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-004",
+      "company": "Lindera US, Inc.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.42511331342954894,
+        0.31005368900033703,
+        0.264832997570114
+      ],
+      "ranking_score": 1.104552681711
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-006",
+      "company": "enso",
+      "source_group": "news-only",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.40463907009706596,
+        0.30478877651977526,
+        0.29057215338315884
+      ],
+      "ranking_score": 1.176505236669
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-007",
+      "company": "Topsort",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.35216175424232005,
+        0.32373483257457275,
+        0.3241034131831071
+      ],
+      "ranking_score": 1.296045072124
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-008",
+      "company": "LISATA THERAPEUTICS, INC.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.44795471243907453,
+        0.27788153456162923,
+        0.2741637529992962
+      ],
+      "ranking_score": 1.10037279356
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-009",
+      "company": "Navigator Medicines, Inc.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4378771952243824,
+        0.2929580578420821,
+        0.2691647469335355
+      ],
+      "ranking_score": 1.100452298643
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-010",
+      "company": "EasyBear Inc.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4277233543274206,
+        0.29447390452900707,
+        0.27780274114357223
+      ],
+      "ranking_score": 1.12788212796
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-014",
+      "company": "Virtual Incision Corp",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.39923771556081344,
+        0.29021264688205833,
+        0.3105496375571282
+      ],
+      "ranking_score": 1.221861559553
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-017",
+      "company": "ZIN BOATS, INC.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4426057088598744,
+        0.2811534097885227,
+        0.2762408813516029
+      ],
+      "ranking_score": 1.109876053843
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-019",
+      "company": "PALACE MARFA LLC",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.5039374759892296,
+        0.25229596150240885,
+        0.24376656250836157
+      ],
+      "ranking_score": 0.983595649027
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-020",
+      "company": "Branksome Hall",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3974861065276732,
+        0.3059865703648976,
+        0.2965273231074293
+      ],
+      "ranking_score": 1.195568539687
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-021",
+      "company": "Enlivex",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.46740602578054663,
+        0.2759054420447637,
+        0.2566885321746896
+      ],
+      "ranking_score": 1.045971038569
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-022",
+      "company": "Basecamp Research",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3968933911980271,
+        0.3029465135766572,
+        0.3001600952253156
+      ],
+      "ranking_score": 1.203426799253
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-023",
+      "company": "Cyera",
+      "source_group": "news-only",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.2756317695128811,
+        0.43874518365295034,
+        0.2856230468341685
+      ],
+      "ranking_score": 1.295614324155
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-024",
+      "company": "ONAR",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.39355051917384826,
+        0.3151779516871108,
+        0.2912715291390408
+      ],
+      "ranking_score": 1.188992539104
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-025",
+      "company": "Dodge AI",
+      "source_group": "news-only",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.3459885815511084,
+        0.3428609379963552,
+        0.31115048045253646
+      ],
+      "ranking_score": 1.276312379354
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-026",
+      "company": "SiMa.ai",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3951815508172153,
+        0.31698819309149495,
+        0.28783025609128976
+      ],
+      "ranking_score": 1.180478961365
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-027",
+      "company": "MyRx",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4008658942678498,
+        0.3312888394194555,
+        0.2678452663126948
+      ],
+      "ranking_score": 1.134824638358
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-029",
+      "company": "HiringCafe",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3398222465646139,
+        0.33674783032615263,
+        0.3234299231092334
+      ],
+      "ranking_score": 1.307037599654
+    },
+    {
+      "model": "before-corrections",
+      "review_id": "H14-030",
+      "company": "Nexstrom",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.36981967359741846,
+        0.3286263207032242,
+        0.3015540056993574
+      ],
+      "ranking_score": 1.233288337801
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-001",
+      "company": "Wealthcome",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3934574480199192,
+        0.3234037486761466,
+        0.28313880330393415
+      ],
+      "ranking_score": 1.172820158588
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-003",
+      "company": "Island",
+      "source_group": "news-only",
+      "actual": "High",
+      "predicted": "Low",
+      "probabilities": [
+        0.35244252606578474,
+        0.34830491683769066,
+        0.29925255709652465
+      ],
+      "ranking_score": 1.246062588127
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-004",
+      "company": "Lindera US, Inc.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.37369688780680776,
+        0.33338036001234805,
+        0.2929227521808442
+      ],
+      "ranking_score": 1.212148616555
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-006",
+      "company": "enso",
+      "source_group": "news-only",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.36101314073003393,
+        0.32627692263989627,
+        0.3127099366300699
+      ],
+      "ranking_score": 1.26440673253
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-007",
+      "company": "Topsort",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3335868660571847,
+        0.34026116602723555,
+        0.3261519679155797
+      ],
+      "ranking_score": 1.318717069774
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-008",
+      "company": "LISATA THERAPEUTICS, INC.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3980299466500998,
+        0.3027613081676441,
+        0.2992087451822562
+      ],
+      "ranking_score": 1.200387543714
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-009",
+      "company": "Navigator Medicines, Inc.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.38693322500280425,
+        0.31816673001406254,
+        0.2949000449831332
+      ],
+      "ranking_score": 1.202866864963
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-010",
+      "company": "EasyBear Inc.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3769152907084043,
+        0.3212493766160393,
+        0.3018353326755565
+      ],
+      "ranking_score": 1.226755374643
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-014",
+      "company": "Virtual Incision Corp",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.34485947764781016,
+        0.30675994622322417,
+        0.34838057612896556
+      ],
+      "ranking_score": 1.35190167461
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-017",
+      "company": "ZIN BOATS, INC.",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.38757642129655506,
+        0.30748016300944603,
+        0.304943415693999
+      ],
+      "ranking_score": 1.222310410091
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-019",
+      "company": "PALACE MARFA LLC",
+      "source_group": "SEC-containing",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.42463362462704546,
+        0.28743990517967055,
+        0.287926470193284
+      ],
+      "ranking_score": 1.15121931576
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-020",
+      "company": "Branksome Hall",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.35477017104254294,
+        0.3256296132537087,
+        0.31960021570374847
+      ],
+      "ranking_score": 1.284430260365
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-021",
+      "company": "Enlivex",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4184821616452837,
+        0.302811936223741,
+        0.2787059021309753
+      ],
+      "ranking_score": 1.138929642617
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-022",
+      "company": "Basecamp Research",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.35743151411472895,
+        0.32265217853264844,
+        0.3199163073526226
+      ],
+      "ranking_score": 1.282401100591
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-023",
+      "company": "Cyera",
+      "source_group": "news-only",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3093463149109502,
+        0.3943263926327391,
+        0.2963272924563107
+      ],
+      "ranking_score": 1.283308270002
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-024",
+      "company": "ONAR",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3708939096090755,
+        0.31871601230913643,
+        0.3103900780817881
+      ],
+      "ranking_score": 1.249886246555
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-025",
+      "company": "Dodge AI",
+      "source_group": "news-only",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3311929282332687,
+        0.3475652867891423,
+        0.3212417849775891
+      ],
+      "ranking_score": 1.311290641722
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-026",
+      "company": "SiMa.ai",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.37502621896037924,
+        0.3208795579851421,
+        0.3040942230544786
+      ],
+      "ranking_score": 1.233162227149
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-027",
+      "company": "MyRx",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.38901336230623823,
+        0.336451250909852,
+        0.2745353867839097
+      ],
+      "ranking_score": 1.160057411262
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-029",
+      "company": "HiringCafe",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.35696189646702353,
+        0.30824143221364564,
+        0.33479667131933083
+      ],
+      "ranking_score": 1.312631446172
+    },
+    {
+      "model": "tfidf-baseline",
+      "review_id": "H14-030",
+      "company": "Nexstrom",
+      "source_group": "news-only",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3461216058466438,
+        0.34053314138604474,
+        0.31334525276731146
+      ],
+      "ranking_score": 1.280568899688
+    }
+  ]
+}

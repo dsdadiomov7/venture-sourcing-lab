@@ -1,0 +1,72 @@
+{
+  "packet_sha256": "e9825553ea88643a2aeaa294b144e0241408a195bc47cb63f66b287505431298",
+  "submitted_sha256": "89eaec9f3c3ddfaa18a8982264a1f66767326061ea09d81d68326e6f58a61cc3",
+  "ratings_preserved_verbatim": true,
+  "complete": true,
+  "counts": {
+    "Low": 24,
+    "High": 1,
+    "Fund Low": 2,
+    "Medium": 3
+  },
+  "primary_ids": [
+    "H14-001",
+    "H14-003",
+    "H14-004",
+    "H14-006",
+    "H14-007",
+    "H14-008",
+    "H14-009",
+    "H14-010",
+    "H14-014",
+    "H14-017",
+    "H14-019",
+    "H14-020",
+    "H14-021",
+    "H14-022",
+    "H14-023",
+    "H14-024",
+    "H14-025",
+    "H14-026",
+    "H14-027",
+    "H14-029",
+    "H14-030"
+  ],
+  "excluded_unresolved": [
+    "H14-002",
+    "H14-011",
+    "H14-013",
+    "H14-015",
+    "H14-016",
+    "H14-018",
+    "H14-028"
+  ],
+  "fund_ids": [
+    "H14-005",
+    "H14-012"
+  ],
+  "unknown_labels": 0,
+  "issues": [
+    {
+      "review_id": "H14-001",
+      "issue": "Funding Eligible contradicts note saying ineligible; preserve raw, unresolved optional field, excluded from capability analysis."
+    },
+    {
+      "review_id": "H14-013",
+      "issue": "Low with insufficient-knowledge note; preserve Low, excluded by frozen unresolved-evidence routing."
+    },
+    {
+      "review_id": "H14-015",
+      "issue": "Reviewer describes ventures firm; preserve note, no post-label routing change; excluded as pre-existing unresolved."
+    },
+    {
+      "review_id": "H14-016",
+      "issue": "Reviewer adds iSmash identity claim; not verified or added to model text; remains excluded as pre-existing unresolved."
+    },
+    {
+      "review_id": "H14-018",
+      "issue": "Reviewer describes drone company; not verified or added to model text; remains excluded as pre-existing unresolved."
+    }
+  ],
+  "decision": "Evaluate unchanged sourced operating subset only; unresolved identities and optional eligibility conflict do not affect primary denominator. No new research, relabeling, rerouting, or model input changes after labels."
+}
