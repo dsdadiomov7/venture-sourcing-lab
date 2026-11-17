@@ -1,0 +1,78 @@
+{
+  "specification": {
+    "status": "specified_not_run",
+    "hypothesis": "Separate buyer/market text representation may improve Medium classification without harming ranking",
+    "dataset": "research/outputs/evidence80_v3_2026-11-16/model-inputs.json",
+    "targets": "research/outputs/evidence80_v3_2026-11-16/targets-revised.json",
+    "folds": "research/outputs/d13_setup_2026-11-11/folds.json",
+    "candidate": {
+      "channels": [
+        [
+          "Customer",
+          "Market"
+        ],
+        [
+          "Product",
+          "Workflow",
+          "Inputs",
+          "Outputs"
+        ]
+      ],
+      "parsing": "Parse exact field prefixes; strip prefixes; preserve field text and missingness; join field values in specified order with newline. Reject unknown/duplicate prefixes.",
+      "vectorizer_each": {
+        "stop_words": "english",
+        "strip_accents": "unicode",
+        "sublinear_tf": true,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "norm": "l2"
+      },
+      "channel_weights": [
+        1,
+        1
+      ],
+      "indicators": "Unchanged compare_operating68.features, applied to original full text at weight 0.25",
+      "classifier": {
+        "C": 1,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "max_iter": 2000,
+        "random_state": 20261021
+      }
+    },
+    "comparator": "refreshed quarter_indicators; verify hashes and saved metrics before reusing",
+    "fit_count": 20,
+    "metrics": "Same compare_refreshed80.measure plus per-seed Medium recall; probabilities ordered Low Medium High",
+    "gate": "Mean macro F1 and NDCG@10 strictly increase; mean Precision@10 and Medium recall do not decrease. No automatic deployment.",
+    "constraints": [
+      "No changes to labels or descriptions",
+      "No historical test reads",
+      "No tuning channel weights or hyperparameters",
+      "Fit each vocabulary/IDF on training folds only",
+      "Preserve first predictions before metric generation",
+      "Repeated folds are dependent; no independent generalization claim",
+      "No candidate training performed in current audit"
+    ]
+  },
+  "specification_sha256": "5f334a71735ec8132aef17ea71c2666e3f537a1a1385f4c77af00fb46ee9fca9",
+  "source_commit": "676ac950959a28109df5d5ef6d5af157b1f939b0",
+  "inputs_sha256": {
+    "research/outputs/evidence80_v3_2026-11-16/model-inputs.json": "8e68e4d45e403a3d3ae685461be98e4d6a483c48ecaa9341b2f66c759cc826da",
+    "research/outputs/evidence80_v3_2026-11-16/targets-revised.json": "588b8adf4c7ee7cb173289b1904f43b23d36cc9ed3d017ddbf3c50c6c827407b",
+    "research/outputs/d13_setup_2026-11-11/folds.json": "24542ca1c0c3214f7290a318add6c55e6f4ff9f5b067d9931f5ffedee7002eb8"
+  },
+  "comparator_predictions_sha256": "a40be037dec59044518d1ad23dc2b2a8d6324894fc20af14d72456be779593d9",
+  "script_sha256": "7a2f6b8ddcb10e7bc2c343b1fa42e86c91a488a73b8d89caf3e2859ef3501d47",
+  "dependencies_sha256": {
+    "compare_operating68.py": "94101377306abb4b08cb46fa21f5d923b7e7b602fa8e6dcc9392481eb968ad21",
+    "compare_refreshed80.py": "692904fc5804b14a77dc56ca653137f41aff5e97300a84a9cb2bf8304ec9ee9e"
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "note": "Equal channel weights retain independent L2 norms; no post-concatenation normalization, so both representation and total feature norm differ from comparator."
+}
