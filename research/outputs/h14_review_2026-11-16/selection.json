@@ -1,0 +1,1086 @@
+{
+  "snapshot_generated_at": "2026-10-09T18:44:31.696Z",
+  "window": [
+    "2026-07-12",
+    "2026-10-09"
+  ],
+  "eligible_counts": {
+    "SEC-containing": 313,
+    "news-only": 87
+  },
+  "records": [
+    {
+      "stable_company_id": "company:a7a44ceb88c13f37",
+      "company": "Wealthcome",
+      "aliases": [
+        "Wealthcome"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNGU3dXc1R3ozUUdlZXhBVng5b1ZWSy1XYXdjdkRKcWVvTUdjQ01lVlFuRHVnd3hPR3JZOEhpcmNSYklPMnFzYW1zcV9XR0stbFh3ODhNYU4yOWV2eS1PQ3h3bC1fdjNzanFjbFZLX0hrZVpraEdubFVoOHVCSTBCQ0tSekVKdw"
+      ],
+      "records": [
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMihgFBVV95cUxQNGU3dXc1R3ozUUdlZXhBVng5b1ZWSy1XYXdjdkRKcWVvTUdjQ01lVlFuRHVnd3hPR3JZOEhpcmNSYklPMnFzYW1zcV9XR0stbFh3ODhNYU4yOWV2eS1PQ3h3bC1fdjNzanFjbFZLX0hrZVpraEdubFVoOHVCSTBCQ0tSekVKdw",
+          "company": "Wealthcome",
+          "companyKey": "news:wealthcome",
+          "date": "2026-09-28",
+          "stage": "Series B",
+          "sector": "Other / unclassified",
+          "summary": "Wealthcome Raises €15M in Series B Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "Wealthcome Raises €15M in Series B Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNGU3dXc1R3ozUUdlZXhBVng5b1ZWSy1XYXdjdkRKcWVvTUdjQ01lVlFuRHVnd3hPR3JZOEhpcmNSYklPMnFzYW1zcV9XR0stbFh3ODhNYU4yOWV2eS1PQ3h3bC1fdjNzanFjbFZLX0hrZVpraEdubFVoOHVCSTBCQ0tSekVKdw",
+          "title": "Wealthcome Raises €15M in Series B Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "a784aff75c9b9bcd559f91af53ec97b79ced5d0c49cd92828b606035cb56a485",
+      "selection_order": "00608416399639a3b291784ab328c188635aa35027f24e5ff91add2623b4918d",
+      "review_id": "H14-001"
+    },
+    {
+      "stable_company_id": "company:376f152cb6caf70d",
+      "company": "Camp Hope, LLC",
+      "aliases": [
+        "Camp Hope, LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157251/000215725126000002/0002157251-26-000002-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002157251-26-000002",
+          "company": "Camp Hope, LLC",
+          "companyKey": "sec:2157251",
+          "date": "2026-09-25",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Other. New Form D notice filed 2026-09-25. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other",
+          "amount_millions": 0.7,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157251/000215725126000002/0002157251-26-000002-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-08-10",
+          "offeringAmount": 700000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "1193d38eb7b25449f4c0bb03aa0026871884d3f822bba20fc158942e458f29be",
+      "selection_order": "00877802ce2805ffceab30362a38d3b463ec65bee8560dbc425989f0e942840c",
+      "review_id": "H14-002"
+    },
+    {
+      "stable_company_id": "company:28cd2c5c15d13978",
+      "company": "Island",
+      "aliases": [
+        "Island"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLUQ1cDJHMDdRUGFwcXAtY3V4dkQzcTI4bE9pQ3lfVTVEdUdwMGdGYncyRm0tcHQ2NXZlNXRiOERIWENaZGZTRU5NQ0FJY0hqUEdKa3h4YlVtaTZJOTFuNkxTMDlFZFcyUDRfMkNYX0x1dHk1QVJ6eXNLSDhodEMyd29QQmdXOXJyVi02Ti1ROC1lVUFvSGJQWkF6cF9uM0ZLQ0E2clU2SVBTZXQ2YkE1Zkt1VzhNRXpLeFZLcVJoeHdCdG9QMHZkVGd3WHdYTVo3NElEMFlWMEg0Mzg"
+      ],
+      "records": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLUQ1cDJHMDdRUGFwcXAtY3V4dkQzcTI4bE9pQ3lfVTVEdUdwMGdGYncyRm0tcHQ2NXZlNXRiOERIWENaZGZTRU5NQ0FJY0hqUEdKa3h4YlVtaTZJOTFuNkxTMDlFZFcyUDRfMkNYX0x1dHk1QVJ6eXNLSDhodEMyd29QQmdXOXJyVi02Ti1ROC1lVUFvSGJQWkF6cF9uM0ZLQ0E2clU2SVBTZXQ2YkE1Zkt1VzhNRXpLeFZLcVJoeHdCdG9QMHZkVGd3WHdYTVo3NElEMFlWMEg0Mzg",
+          "company": "Island",
+          "companyKey": "news:island",
+          "date": "2026-09-24",
+          "stage": "Series F",
+          "sector": "Other / unclassified",
+          "summary": "Island Announces $400 Million Series F, Bringing Valuation to $6.4 Billion &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "Island Announces $400 Million Series F, Bringing Valuation to $6.4 Billion &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLUQ1cDJHMDdRUGFwcXAtY3V4dkQzcTI4bE9pQ3lfVTVEdUdwMGdGYncyRm0tcHQ2NXZlNXRiOERIWENaZGZTRU5NQ0FJY0hqUEdKa3h4YlVtaTZJOTFuNkxTMDlFZFcyUDRfMkNYX0x1dHk1QVJ6eXNLSDhodEMyd29QQmdXOXJyVi02Ti1ROC1lVUFvSGJQWkF6cF9uM0ZLQ0E2clU2SVBTZXQ2YkE1Zkt1VzhNRXpLeFZLcVJoeHdCdG9QMHZkVGd3WHdYTVo3NElEMFlWMEg0Mzg",
+          "title": "Island Announces $400 Million Series F, Bringing Valuation to $6.4 Billion - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "671c2f8eb93a6289ae4f59c1b297ede839cb8f7bd3a9d9fd060134e8bff58781",
+      "selection_order": "01c87c994936c18688db3f6ac367e790afab65595c331bd43d0e956c8d75bdf5",
+      "review_id": "H14-003"
+    },
+    {
+      "stable_company_id": "company:1362a16f11f0b4fa",
+      "company": "Lindera US, Inc.",
+      "aliases": [
+        "Lindera US, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157512/000215751226000001/0002157512-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002157512-26-000001",
+          "company": "Lindera US, Inc.",
+          "companyKey": "sec:2157512",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 1,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157512/000215751226000001/0002157512-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-22",
+          "offeringAmount": 1000000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "9bdd0b3f3b9905c1651dea2097aa0918e6fcae088b54d5f1d338441ce7788b9f",
+      "selection_order": "01e0b9981c408521678db3ff54aae1ddbe2584445c6f06a9a5aa40be9259dde3",
+      "review_id": "H14-004"
+    },
+    {
+      "stable_company_id": "company:0182d1a665a81336",
+      "company": "CIS Investor Holdings Parent LLC",
+      "aliases": [
+        "CIS Investor Holdings Parent LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2158064/000215806426000001/0002158064-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002158064-26-000001",
+          "company": "CIS Investor Holdings Parent LLC",
+          "companyKey": "sec:2158064",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Investing. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Investing",
+          "amount_millions": 70.25,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2158064/000215806426000001/0002158064-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-15",
+          "offeringAmount": 70250000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "789a1f288ab89edf9431f1965b000149dcb9997b97fa82542b4d6877db505878",
+      "selection_order": "0206250d5097152615081480577fb5797d71beb0f7de9a71cc136cc42ff752b9",
+      "review_id": "H14-005"
+    },
+    {
+      "stable_company_id": "company:10968da004160049",
+      "company": "enso",
+      "aliases": [
+        "RapidAPI co-founder",
+        "enso"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ldzRNdDZxenQ2M2xfQXYwa2FWaVRKeF9mSHhBME9xQlFMNlRtNUU4dGh5RldLVlZBS2JZV1FaNFVDd1VDSUdNeG9PQm5sMnZqb05fSFBaRVpxcmVxcE9MU3BDWTZ6bXZO",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFpUT1U4SGQ2dDQ4dFU5U2U0SFJPclBDT3RMUDFqbHZDUXBGTW5DeVFNZnRURmZJd0RzZXFWNUcyelB5ZllINFVDcTZ6M3IxVGk2ZTZIc2w2YTJtMGF2dlZFWXQzMmJhbE1PbnYxNjZsMGFUY1JEbzFqUUlHU2NBdFFkWUljMDVxSjRxZGc4X0Y"
+      ],
+      "records": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ldzRNdDZxenQ2M2xfQXYwa2FWaVRKeF9mSHhBME9xQlFMNlRtNUU4dGh5RldLVlZBS2JZV1FaNFVDd1VDSUdNeG9PQm5sMnZqb05fSFBaRVpxcmVxcE9MU3BDWTZ6bXZO",
+          "company": "RapidAPI co-founder",
+          "companyKey": "news:rapidapi co founder",
+          "date": "2026-10-01",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "RapidAPI co-founder raises $15 million for AI marketing startup enso &nbsp;&nbsp; calcalistech.com",
+          "capabilityText": "RapidAPI co-founder raises $15 million for AI marketing startup enso &nbsp;&nbsp; calcalistech.com",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ldzRNdDZxenQ2M2xfQXYwa2FWaVRKeF9mSHhBME9xQlFMNlRtNUU4dGh5RldLVlZBS2JZV1FaNFVDd1VDSUdNeG9PQm5sMnZqb05fSFBaRVpxcmVxcE9MU3BDWTZ6bXZO",
+          "title": "RapidAPI co-founder raises $15 million for AI marketing startup enso - calcalistech.com",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        },
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFpUT1U4SGQ2dDQ4dFU5U2U0SFJPclBDT3RMUDFqbHZDUXBGTW5DeVFNZnRURmZJd0RzZXFWNUcyelB5ZllINFVDcTZ6M3IxVGk2ZTZIc2w2YTJtMGF2dlZFWXQzMmJhbE1PbnYxNjZsMGFUY1JEbzFqUUlHU2NBdFFkWUljMDVxSjRxZGc4X0Y",
+          "company": "enso",
+          "companyKey": "news:enso",
+          "date": "2026-10-01",
+          "stage": "Series A",
+          "sector": "Enterprise software",
+          "summary": "enso raises $15M Series A for AI 'growth hacking' agents &nbsp;&nbsp; Dealroom",
+          "capabilityText": "enso raises $15M Series A for AI 'growth hacking' agents &nbsp;&nbsp; Dealroom",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFpUT1U4SGQ2dDQ4dFU5U2U0SFJPclBDT3RMUDFqbHZDUXBGTW5DeVFNZnRURmZJd0RzZXFWNUcyelB5ZllINFVDcTZ6M3IxVGk2ZTZIc2w2YTJtMGF2dlZFWXQzMmJhbE1PbnYxNjZsMGFUY1JEbzFqUUlHU2NBdFFkWUljMDVxSjRxZGc4X0Y",
+          "title": "enso raises $15M Series A for AI 'growth hacking' agents - Dealroom",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "c78dcd76d206d403a59dd85f438f1bbafaaa664c4e684ab74a9ca49e4e06e610",
+      "selection_order": "02b3ab1a7bab21ac429bd52f3cffc483b217473841a701717fc742295103e673",
+      "review_id": "H14-006"
+    },
+    {
+      "stable_company_id": "company:c5133b2d3314dd62",
+      "company": "Topsort",
+      "aliases": [
+        "Topsort"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUDFGaEk4TU5OWkZuYjRtWjJwcFBvSEpYNi1nQzlwT0FGNG1wQXdlb3NRNDk2SDlGMjlQT21TV29zYXpLTktkZk5mQ29jVUk4bUpoVHB0V3h2VU5jdmhQZ2NMSDJuSVRKY2ZiT0w1RUx0S1hfcEE3WVk0cEgzNENZN0RzVEN0MFNsZXc4N3FHZS1PdzBCRDZXdldIdXJvTWF2MTdkRFVUZV9jWjZvN283T2hjZ2hBelJYbmxhd2hLemZXcFBBa0hMaWNqSXg2SmxmS011TUFELUlkRk94R0k0cQ"
+      ],
+      "records": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUDFGaEk4TU5OWkZuYjRtWjJwcFBvSEpYNi1nQzlwT0FGNG1wQXdlb3NRNDk2SDlGMjlQT21TV29zYXpLTktkZk5mQ29jVUk4bUpoVHB0V3h2VU5jdmhQZ2NMSDJuSVRKY2ZiT0w1RUx0S1hfcEE3WVk0cEgzNENZN0RzVEN0MFNsZXc4N3FHZS1PdzBCRDZXdldIdXJvTWF2MTdkRFVUZV9jWjZvN283T2hjZ2hBelJYbmxhd2hLemZXcFBBa0hMaWNqSXg2SmxmS011TUFELUlkRk94R0k0cQ",
+          "company": "Topsort",
+          "companyKey": "news:topsort",
+          "date": "2026-09-29",
+          "stage": "Series A",
+          "sector": "Enterprise software",
+          "summary": "Topsort raises $20M Series A to accelerate Commerce AI &nbsp;&nbsp; SaasRise",
+          "capabilityText": "Topsort raises $20M Series A to accelerate Commerce AI &nbsp;&nbsp; SaasRise",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUDFGaEk4TU5OWkZuYjRtWjJwcFBvSEpYNi1nQzlwT0FGNG1wQXdlb3NRNDk2SDlGMjlQT21TV29zYXpLTktkZk5mQ29jVUk4bUpoVHB0V3h2VU5jdmhQZ2NMSDJuSVRKY2ZiT0w1RUx0S1hfcEE3WVk0cEgzNENZN0RzVEN0MFNsZXc4N3FHZS1PdzBCRDZXdldIdXJvTWF2MTdkRFVUZV9jWjZvN283T2hjZ2hBelJYbmxhd2hLemZXcFBBa0hMaWNqSXg2SmxmS011TUFELUlkRk94R0k0cQ",
+          "title": "Topsort raises $20M Series A to accelerate Commerce AI - SaasRise",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "224b5c2f73ecdf9cef30faf6b5e64e0aad365554d3fe6d399cb64706a0329bf9",
+      "selection_order": "03c64c046fb42a42190b8d04f37955a2a6338ed480bab28c93f6faed42a537c1",
+      "review_id": "H14-007"
+    },
+    {
+      "stable_company_id": "company:83d231730b55b40a",
+      "company": "LISATA THERAPEUTICS, INC.",
+      "aliases": [
+        "LISATA THERAPEUTICS, INC."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/320017/000032001726000039/0000320017-26-000039-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0000320017-26-000039",
+          "company": "LISATA THERAPEUTICS, INC.",
+          "companyKey": "sec:320017",
+          "date": "2026-10-02",
+          "stage": "Unspecified",
+          "sector": "Healthcare",
+          "summary": "Issuer-reported industry: Biotechnology. New Form D notice filed 2026-10-02. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Biotechnology",
+          "amount_millions": 351.903103,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/320017/000032001726000039/0000320017-26-000039-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-17",
+          "offeringAmount": 351903103,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "8300988999bbe6b41fa79cbf5be778186b7d0d4aadcbe4cc75862c22437ca2ff",
+      "selection_order": "03dbf4ba0cc00f64d86084f93ac81ffb9251f47c7731183cc308340a4a314baa",
+      "review_id": "H14-008"
+    },
+    {
+      "stable_company_id": "company:fd9af4bb4a224704",
+      "company": "Navigator Medicines, Inc.",
+      "aliases": [
+        "Navigator Medicines, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2035715/000203571526000005/0002035715-26-000005-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002035715-26-000005",
+          "company": "Navigator Medicines, Inc.",
+          "companyKey": "sec:2035715",
+          "date": "2026-09-25",
+          "stage": "Unspecified",
+          "sector": "Healthcare",
+          "summary": "Issuer-reported industry: Biotechnology. New Form D notice filed 2026-09-25. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Biotechnology",
+          "amount_millions": 10,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2035715/000203571526000005/0002035715-26-000005-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-18",
+          "offeringAmount": 40000000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "81c5a98455b3a3d1ce22a04a52ed205f5b09dc3065a05050d5ff54dcd5112bc2",
+      "selection_order": "042db0a6ae7cdf8ecf6eee209d8c551659c25e5c319cd1f16ee1537d67be3e0f",
+      "review_id": "H14-009"
+    },
+    {
+      "stable_company_id": "company:b0a767c0edd7fa44",
+      "company": "EasyBear Inc.",
+      "aliases": [
+        "EasyBear Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2156157/000215615726000001/0002156157-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002156157-26-000001",
+          "company": "EasyBear Inc.",
+          "companyKey": "sec:2156157",
+          "date": "2026-09-25",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-25. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 0,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2156157/000215615726000001/0002156157-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": null,
+          "offeringAmount": 500000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "7488669ee50fa09c3496f8f627176ef9cd9e7b5b5f96f8dc5cd6c340dda8d50d",
+      "selection_order": "055555f5e62c4945573f70e334b01c69561dcb5197347bda338d2b71ea0452eb",
+      "review_id": "H14-010"
+    },
+    {
+      "stable_company_id": "company:6022289a126f1956",
+      "company": "2026 LRF Yearling Package LLC",
+      "aliases": [
+        "2026 LRF Yearling Package LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2156817/000215681726000001/0002156817-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002156817-26-000001",
+          "company": "2026 LRF Yearling Package LLC",
+          "companyKey": "sec:2156817",
+          "date": "2026-10-02",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Business Services. New Form D notice filed 2026-10-02. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Business Services",
+          "amount_millions": 0,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2156817/000215681726000001/0002156817-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": null,
+          "offeringAmount": 367500,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "2d764e4cdfdb2afea2a704dabe07c3409e7ccb9d9ae25f14918858418da80bbf",
+      "selection_order": "055c7a4183866cc2e4460d99bc4f080a6323095248b918b49134d4d4b235fd67",
+      "review_id": "H14-011"
+    },
+    {
+      "stable_company_id": "company:e6e383f6c162fffb",
+      "company": "One Marina REIT (DE) LLC",
+      "aliases": [
+        "One Marina REIT (DE) LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157501/000215750126000001/0002157501-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002157501-26-000001",
+          "company": "One Marina REIT (DE) LLC",
+          "companyKey": "sec:2157501",
+          "date": "2026-10-01",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: REITS and Finance. New Form D notice filed 2026-10-01. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "REITS and Finance",
+          "amount_millions": 0.125,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157501/000215750126000001/0002157501-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-10-01",
+          "offeringAmount": 125000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "f09f8fbcf5a8def3d50a24ec8ffe065c21d1a7a2347df5d89329026448aae65c",
+      "selection_order": "062699cd2667347a3fe547a19edbfb977057d9e2dd9c692d32865f6f5f01c592",
+      "review_id": "H14-012"
+    },
+    {
+      "stable_company_id": "company:99b4d1b4c2bdd39b",
+      "company": "Vesta Hearth Inc.",
+      "aliases": [
+        "Vesta Hearth Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2153161/000215316126000002/0002153161-26-000002-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002153161-26-000002",
+          "company": "Vesta Hearth Inc.",
+          "companyKey": "sec:2153161",
+          "date": "2026-09-25",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-25. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 0.0435,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2153161/000215316126000002/0002153161-26-000002-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-04",
+          "offeringAmount": 600000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "1905421ecf6ebecd3b9484b48a87c1de0bc84c819229727d52509517218c33e6",
+      "selection_order": "06d7817ea96067e9a54203a12a9fa9cf3ba2482c787c37d163fc62feb8636e49",
+      "review_id": "H14-013"
+    },
+    {
+      "stable_company_id": "company:bd0ccfc946a51aa2",
+      "company": "Virtual Incision Corp",
+      "aliases": [
+        "Virtual Incision Corp"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1380771/000138077126000002/0001380771-26-000002-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0001380771-26-000002",
+          "company": "Virtual Incision Corp",
+          "companyKey": "sec:1380771",
+          "date": "2026-10-05",
+          "stage": "Unspecified",
+          "sector": "Healthcare",
+          "summary": "Issuer-reported industry: Biotechnology. New Form D notice filed 2026-10-05. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Biotechnology",
+          "amount_millions": 35.14006,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1380771/000138077126000002/0001380771-26-000002-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-18",
+          "offeringAmount": 80140041,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "2fe68cf76769776262a4f64ed26c48926a62c8ce0f52c0eb083462087d95b67d",
+      "selection_order": "06dfb4bfbdf794fae7c25aea8d37921d997a0b62177a57bd3a6bc8a7f15b671c",
+      "review_id": "H14-014"
+    },
+    {
+      "stable_company_id": "company:b853381257057899",
+      "company": "Middleton Ventures, LLC",
+      "aliases": [
+        "Middleton Ventures, LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2154797/000215479726000001/0002154797-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002154797-26-000001",
+          "company": "Middleton Ventures, LLC",
+          "companyKey": "sec:2154797",
+          "date": "2026-10-01",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Investing. New Form D notice filed 2026-10-01. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Investing",
+          "amount_millions": 30,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2154797/000215479726000001/0002154797-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-08-25",
+          "offeringAmount": 30000000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "bc0e6cf74abe9f8344c396c44a01f9d24aafdefd48a90f9f932f1096f791ecd6",
+      "selection_order": "0848b9c4602c53f6e8f93e151e5b0ad0ebf13c1948e1a32f1f3666287bce4aec",
+      "review_id": "H14-015"
+    },
+    {
+      "stable_company_id": "company:181577468a0238f8",
+      "company": "Smash IP Holdings LLC",
+      "aliases": [
+        "Smash IP Holdings LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157937/000215793726000001/0002157937-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002157937-26-000001",
+          "company": "Smash IP Holdings LLC",
+          "companyKey": "sec:2157937",
+          "date": "2026-10-01",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Other. New Form D notice filed 2026-10-01. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other",
+          "amount_millions": 2.7e-05,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157937/000215793726000001/0002157937-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-09",
+          "offeringAmount": 27,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "61f78a87f1e206e080a522f964ec34562fa6e09278b54ca362e0d8818fc11a18",
+      "selection_order": "085b91c1d766d8eab69b8bce692481c702eb531bea59801aa04ecd65f63bf7ca",
+      "review_id": "H14-016"
+    },
+    {
+      "stable_company_id": "company:37ce65c151aa296e",
+      "company": "ZIN BOATS, INC.",
+      "aliases": [
+        "ZIN BOATS, INC."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1781317/000178131726000003/0001781317-26-000003-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0001781317-26-000003",
+          "company": "ZIN BOATS, INC.",
+          "companyKey": "sec:1781317",
+          "date": "2026-09-28",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Other. New Form D notice filed 2026-09-28. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other",
+          "amount_millions": 0,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1781317/000178131726000003/0001781317-26-000003-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": null,
+          "offeringAmount": 5000000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "8522d93c0a2d2f9fee23631e4d202d08dfbdf162c62287b33eb79dc394d9ae2c",
+      "selection_order": "086e5483d5edda6733fc5c9824261ad5b76ef437db94695722fb5ee594143f3b",
+      "review_id": "H14-017"
+    },
+    {
+      "stable_company_id": "company:1cdf774b564f7045",
+      "company": "Myotis Inc.",
+      "aliases": [
+        "Myotis Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157422/000215742226000001/0002157422-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002157422-26-000001",
+          "company": "Myotis Inc.",
+          "companyKey": "sec:2157422",
+          "date": "2026-09-28",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-28. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 0,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157422/000215742226000001/0002157422-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": null,
+          "offeringAmount": 500000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "79127cd9dc4df9ec756e9c86daa74e0492c42c6e21ae5fb0b5aa9c7d86fb8164",
+      "selection_order": "08b53f5d2f55477a6f67862c9191cee541b6c9f1674d02c44c9319b32675c804",
+      "review_id": "H14-018"
+    },
+    {
+      "stable_company_id": "company:359310226e4a85d5",
+      "company": "PALACE MARFA LLC",
+      "aliases": [
+        "PALACE MARFA LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2158211/000215821126000001/0002158211-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002158211-26-000001",
+          "company": "PALACE MARFA LLC",
+          "companyKey": "sec:2158211",
+          "date": "2026-10-06",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Commercial. New Form D notice filed 2026-10-06. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Commercial",
+          "amount_millions": 0.43,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2158211/000215821126000001/0002158211-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-06-15",
+          "offeringAmount": 1180000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "dd6695d750ab4ef2937929d6a01af2e21b830376c898c0988318f7480874f8f7",
+      "selection_order": "092b4ab356060ddcfee9be76bcabcf037742596fac966a6fe11f4ddc25c50c69",
+      "review_id": "H14-019"
+    },
+    {
+      "stable_company_id": "company:b1ecdcad46453ef8",
+      "company": "Branksome Hall",
+      "aliases": [
+        "Branksome Hall"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONEdjNXlFRlk2elNMUnJpUUEySTVGWTZLLXJGVmtTTDlWajJFUldSTEFadGxGYWVnNFI2RlVvcHNvRlVQVHhGWWFLZ3JueDdzWkMtNHhGcWlqcGUzV1d3WGt0VGJJLXVvVlkxdF9QMmdSVGozbDlJd3NIRURDSW9Hb0tNRndhQWNlM3dSTkxUcGRCZnBvNDFqWjItQnpKTDVpMUVkNzdqQ2Z1dWdjc0l6VFNwTWhIQUprYWNDUzRDQ003X2lxZFBrOGpnQmZiYTJQNlhPNUhGdGdERE1EWjB3bV9EWndlbUhRU0dudm9JdXUyUWhjcXIzRUhZVQ"
+      ],
+      "records": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMi-wFBVV95cUxONEdjNXlFRlk2elNMUnJpUUEySTVGWTZLLXJGVmtTTDlWajJFUldSTEFadGxGYWVnNFI2RlVvcHNvRlVQVHhGWWFLZ3JueDdzWkMtNHhGcWlqcGUzV1d3WGt0VGJJLXVvVlkxdF9QMmdSVGozbDlJd3NIRURDSW9Hb0tNRndhQWNlM3dSTkxUcGRCZnBvNDFqWjItQnpKTDVpMUVkNzdqQ2Z1dWdjc0l6VFNwTWhIQUprYWNDUzRDQ003X2lxZFBrOGpnQmZiYTJQNlhPNUhGdGdERE1EWjB3bV9EWndlbUhRU0dudm9JdXUyUWhjcXIzRUhZVQ",
+          "company": "Branksome Hall",
+          "companyKey": "news:branksome hall",
+          "date": "2026-09-21",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Branksome Hall Raises $46.1 Million to Address Gender Gaps in STEM, Entrepreneurship and the Arts &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "Branksome Hall Raises $46.1 Million to Address Gender Gaps in STEM, Entrepreneurship and the Arts &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONEdjNXlFRlk2elNMUnJpUUEySTVGWTZLLXJGVmtTTDlWajJFUldSTEFadGxGYWVnNFI2RlVvcHNvRlVQVHhGWWFLZ3JueDdzWkMtNHhGcWlqcGUzV1d3WGt0VGJJLXVvVlkxdF9QMmdSVGozbDlJd3NIRURDSW9Hb0tNRndhQWNlM3dSTkxUcGRCZnBvNDFqWjItQnpKTDVpMUVkNzdqQ2Z1dWdjc0l6VFNwTWhIQUprYWNDUzRDQ003X2lxZFBrOGpnQmZiYTJQNlhPNUhGdGdERE1EWjB3bV9EWndlbUhRU0dudm9JdXUyUWhjcXIzRUhZVQ",
+          "title": "Branksome Hall Raises $46.1 Million to Address Gender Gaps in STEM, Entrepreneurship and the Arts - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "a5f51036f687df8ee695d6417b03f1927ff0a2f8a1550e84f2ac462919bda1c5",
+      "selection_order": "0b4399c28ec4a6f8ee298d6b2feb8e621cb4962af76864ee4a730dbb69b22431",
+      "review_id": "H14-020"
+    },
+    {
+      "stable_company_id": "company:617439a54d236cb8",
+      "company": "Enlivex",
+      "aliases": [
+        "Enlivex"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNFROWHFVeXpuWlVBNjEyeV95X2xyb25BUFIyLTRvQzR0c25URlNOdjk4dlJaeTJPN0N2VFFXQnhuRnUzN0tlOEU5N1RlQWFBZlloVUZUVVhpU0NOMEJ2ajVlb0VhLVB4b0w4XzlNbGt0U3N2UzFkOWtsdEhOYkkxT3R0bGtaZ3dVMG5WY0hXU05yQm45MkF5SGFfTVpnZ2lGUzA0Qkk0WHc5by1XNjE5M1U3SFdJLU5JeDVvUzdZU0hkUGJtY09oNnotYm1yRlU0OGZkOHJMNVduSkVBZU5xaGRnMGg1MjYyZUg3ejAyYw"
+      ],
+      "records": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNFROWHFVeXpuWlVBNjEyeV95X2xyb25BUFIyLTRvQzR0c25URlNOdjk4dlJaeTJPN0N2VFFXQnhuRnUzN0tlOEU5N1RlQWFBZlloVUZUVVhpU0NOMEJ2ajVlb0VhLVB4b0w4XzlNbGt0U3N2UzFkOWtsdEhOYkkxT3R0bGtaZ3dVMG5WY0hXU05yQm45MkF5SGFfTVpnZ2lGUzA0Qkk0WHc5by1XNjE5M1U3SFdJLU5JeDVvUzdZU0hkUGJtY09oNnotYm1yRlU0OGZkOHJMNVduSkVBZU5xaGRnMGg1MjYyZUg3ejAyYw",
+          "company": "Enlivex",
+          "companyKey": "news:enlivex",
+          "date": "2026-09-22",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Enlivex Announces Termination of Previously-Announced Financing Payable in RAIN Tokens &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "Enlivex Announces Termination of Previously-Announced Financing Payable in RAIN Tokens &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNFROWHFVeXpuWlVBNjEyeV95X2xyb25BUFIyLTRvQzR0c25URlNOdjk4dlJaeTJPN0N2VFFXQnhuRnUzN0tlOEU5N1RlQWFBZlloVUZUVVhpU0NOMEJ2ajVlb0VhLVB4b0w4XzlNbGt0U3N2UzFkOWtsdEhOYkkxT3R0bGtaZ3dVMG5WY0hXU05yQm45MkF5SGFfTVpnZ2lGUzA0Qkk0WHc5by1XNjE5M1U3SFdJLU5JeDVvUzdZU0hkUGJtY09oNnotYm1yRlU0OGZkOHJMNVduSkVBZU5xaGRnMGg1MjYyZUg3ejAyYw",
+          "title": "Enlivex Announces Termination of Previously-Announced Financing Payable in RAIN Tokens - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "a5d9168e55c2612c907bec81f454a61ac78f8da95f79a44a7b661cd8fd3e0712",
+      "selection_order": "0bd40d972d6eeaf8ac85c54ff1d342e3b9e79a8bb0b7864a527a5b3d9bc822b6",
+      "review_id": "H14-021"
+    },
+    {
+      "stable_company_id": "company:6ecf7f43c6c5a2b0",
+      "company": "Basecamp Research",
+      "aliases": [
+        "Basecamp Research"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNXNnUERQWVRjdVBicllVUmRKLTNDcXdVMUtlWTh6OUhNbV9OVU1Vd19QMDByckFuZF94RXF5bVdKeGV4RUhZRVRzaHVYemlEaTV4ZXk5aEJBOU5XTWEyWHhwNG1pN2xMRFNjUG1NeDZjTWJ4OTR3UDNyZERYOUNCZm5OQVZ4NmpLOFowWXphQXlhQ0NsMENJUmlZMlM"
+      ],
+      "records": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMinAFBVV95cUxPNXNnUERQWVRjdVBicllVUmRKLTNDcXdVMUtlWTh6OUhNbV9OVU1Vd19QMDByckFuZF94RXF5bVdKeGV4RUhZRVRzaHVYemlEaTV4ZXk5aEJBOU5XTWEyWHhwNG1pN2xMRFNjUG1NeDZjTWJ4OTR3UDNyZERYOUNCZm5OQVZ4NmpLOFowWXphQXlhQ0NsMENJUmlZMlM",
+          "company": "Basecamp Research",
+          "companyKey": "news:basecamp research",
+          "date": "2026-09-25",
+          "stage": "Series C",
+          "sector": "Other / unclassified",
+          "summary": "Basecamp Research secures 140 million dollars in Series C funding &nbsp;&nbsp; Vietnam Investment Review - VIR",
+          "capabilityText": "Basecamp Research secures 140 million dollars in Series C funding &nbsp;&nbsp; Vietnam Investment Review - VIR",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNXNnUERQWVRjdVBicllVUmRKLTNDcXdVMUtlWTh6OUhNbV9OVU1Vd19QMDByckFuZF94RXF5bVdKeGV4RUhZRVRzaHVYemlEaTV4ZXk5aEJBOU5XTWEyWHhwNG1pN2xMRFNjUG1NeDZjTWJ4OTR3UDNyZERYOUNCZm5OQVZ4NmpLOFowWXphQXlhQ0NsMENJUmlZMlM",
+          "title": "Basecamp Research secures 140 million dollars in Series C funding - Vietnam Investment Review - VIR",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "9703c24207234439bae0bd76cfece5329ca3014797d27305dfd53c852c4d646e",
+      "selection_order": "0c9e8b98b810b2b6e40ec32b16b8e490378368146db72d349d42ba4bcaf2600b",
+      "review_id": "H14-022"
+    },
+    {
+      "stable_company_id": "company:620dbdac812df1f5",
+      "company": "Cyera",
+      "aliases": [
+        "Cyera"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5peVlRUkVkNUJRRlBYLVV6Qi0wOXNMZ3pXZnlhRUppTkMwQmtZSEZPd3hXRkU3dEJoaG90Z3EtcWFZRWNEQVlTazhqU216NjZTbWl4Y1d5ZjZDby1YWnVidmx4c3dldFk"
+      ],
+      "records": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5peVlRUkVkNUJRRlBYLVV6Qi0wOXNMZ3pXZnlhRUppTkMwQmtZSEZPd3hXRkU3dEJoaG90Z3EtcWFZRWNEQVlTazhqU216NjZTbWl4Y1d5ZjZDby1YWnVidmx4c3dldFk",
+          "company": "Cyera",
+          "companyKey": "news:cyera",
+          "date": "2026-09-22",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Cyera raises $400 million from Goldman Sachs, bringing 2026 funding to $1.4 billion &nbsp;&nbsp; calcalistech.com",
+          "capabilityText": "Cyera raises $400 million from Goldman Sachs, bringing 2026 funding to $1.4 billion &nbsp;&nbsp; calcalistech.com",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5peVlRUkVkNUJRRlBYLVV6Qi0wOXNMZ3pXZnlhRUppTkMwQmtZSEZPd3hXRkU3dEJoaG90Z3EtcWFZRWNEQVlTazhqU216NjZTbWl4Y1d5ZjZDby1YWnVidmx4c3dldFk",
+          "title": "Cyera raises $400 million from Goldman Sachs, bringing 2026 funding to $1.4 billion - calcalistech.com",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "bc5deeb0e3b3ed52b3874e3cf376301fadef771ba5b7302584e02e052811380d",
+      "selection_order": "10037e336d67aa81fe33093be1855f4b35a0c21caa9a79a543520a04b0585247",
+      "review_id": "H14-023"
+    },
+    {
+      "stable_company_id": "company:49a3229e9ced61a1",
+      "company": "ONAR",
+      "aliases": [
+        "ONAR"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNRWhWZmxRdzNGTDZWeHk3b2o0Wkkwc2NtM2NJUlltTk1faEhia091Xy1rT0paN2dGUmpoU2c0eVk5b0lhWE1jdWd1SGlXR21feTJRdUM5ZHV6c1VSRTdlVFA2VU1rQTVTY2NjMDZZS2ZEdGQweXRFcnE1MkRpbkxack5mN1RBbVpXQ25uYzdXc3hzN3I4S2tnSzI1ZHNqXzFPX0lnTV9KRzJMY2ZWS0ROMlRsN2hFRlNGUzlQN2t6TUlaWGNCV0xPU3BzMlhHSjl1bUhtQlRmcWFGOHE1TVVYVi1PLXdweU9neDlMR3ZqbWpLckpsejNQMUEtTWRGeVg5VU1rODYtd3FmZ3BQS2Y1M0xlTW4wU29fY04tU1M5Zzl6N1RGUVVJQndnX0dLaGtvTmVzeWJOOEo"
+      ],
+      "records": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMiuAJBVV95cUxNRWhWZmxRdzNGTDZWeHk3b2o0Wkkwc2NtM2NJUlltTk1faEhia091Xy1rT0paN2dGUmpoU2c0eVk5b0lhWE1jdWd1SGlXR21feTJRdUM5ZHV6c1VSRTdlVFA2VU1rQTVTY2NjMDZZS2ZEdGQweXRFcnE1MkRpbkxack5mN1RBbVpXQ25uYzdXc3hzN3I4S2tnSzI1ZHNqXzFPX0lnTV9KRzJMY2ZWS0ROMlRsN2hFRlNGUzlQN2t6TUlaWGNCV0xPU3BzMlhHSjl1bUhtQlRmcWFGOHE1TVVYVi1PLXdweU9neDlMR3ZqbWpLckpsejNQMUEtTWRGeVg5VU1rODYtd3FmZ3BQS2Y1M0xlTW4wU29fY04tU1M5Zzl6N1RGUVVJQndnX0dLaGtvTmVzeWJOOEo",
+          "company": "ONAR",
+          "companyKey": "news:onar",
+          "date": "2026-09-29",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "ONAR Announces Initial Closing of $15 Million Financing at &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "ONAR Announces Initial Closing of $15 Million Financing at &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNRWhWZmxRdzNGTDZWeHk3b2o0Wkkwc2NtM2NJUlltTk1faEhia091Xy1rT0paN2dGUmpoU2c0eVk5b0lhWE1jdWd1SGlXR21feTJRdUM5ZHV6c1VSRTdlVFA2VU1rQTVTY2NjMDZZS2ZEdGQweXRFcnE1MkRpbkxack5mN1RBbVpXQ25uYzdXc3hzN3I4S2tnSzI1ZHNqXzFPX0lnTV9KRzJMY2ZWS0ROMlRsN2hFRlNGUzlQN2t6TUlaWGNCV0xPU3BzMlhHSjl1bUhtQlRmcWFGOHE1TVVYVi1PLXdweU9neDlMR3ZqbWpLckpsejNQMUEtTWRGeVg5VU1rODYtd3FmZ3BQS2Y1M0xlTW4wU29fY04tU1M5Zzl6N1RGUVVJQndnX0dLaGtvTmVzeWJOOEo",
+          "title": "ONAR Announces Initial Closing of $15 Million Financing at - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "c92ead2e6ed903937b9a2cb142435fec7e43e841a0f6ffca039b8f39dae660ed",
+      "selection_order": "10436c7f4a2a1af9a36cdb762e7dcfa01188ca93eec19c751df76d95a2343781",
+      "review_id": "H14-024"
+    },
+    {
+      "stable_company_id": "company:a89df13c958d37ea",
+      "company": "Dodge AI",
+      "aliases": [
+        "Dodge AI"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5akF0RTVjWjlidk40S1BiY3dSTl9pRFl3cFpxa1hfV2l3QVNGNjUtM19FZHVFMGN3MWhQLVZXcW5HSm80Y2p1NzB5ODRZVUVVR1JEYlQ4UzB5eU4wNE11al9FdUdzYWI0dHJaNWFRdlZMVDI2YVdOMg"
+      ],
+      "records": [
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMieEFVX3lxTFA5akF0RTVjWjlidk40S1BiY3dSTl9pRFl3cFpxa1hfV2l3QVNGNjUtM19FZHVFMGN3MWhQLVZXcW5HSm80Y2p1NzB5ODRZVUVVR1JEYlQ4UzB5eU4wNE11al9FdUdzYWI0dHJaNWFRdlZMVDI2YVdOMg",
+          "company": "Dodge AI",
+          "companyKey": "news:dodge ai",
+          "date": "2026-09-29",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Dodge AI Raises $2.65M in Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "Dodge AI Raises $2.65M in Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5akF0RTVjWjlidk40S1BiY3dSTl9pRFl3cFpxa1hfV2l3QVNGNjUtM19FZHVFMGN3MWhQLVZXcW5HSm80Y2p1NzB5ODRZVUVVR1JEYlQ4UzB5eU4wNE11al9FdUdzYWI0dHJaNWFRdlZMVDI2YVdOMg",
+          "title": "Dodge AI Raises $2.65M in Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "5336eec0995392bb8e80b2873f92143c26e8208b9de6bd58a3eaa127febf4eeb",
+      "selection_order": "1eaca36b02c39798c0bd752a7be7d710efbb75125457df7551633ff4c7057513",
+      "review_id": "H14-025"
+    },
+    {
+      "stable_company_id": "company:1b24400c96aa585e",
+      "company": "SiMa.ai",
+      "aliases": [
+        "Fidelity and Amplify back SiMa.ai's $150M",
+        "SiMa.ai"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2ZJMHdlS19hdE9YRWxYMWljT2RoeE9OTUJlNUxRQ3R0X3cxRl9zMEFzU2hQTTJiTXBKSjNtbDROYnZ3NHhnMVBPNC1RRVd6VWxWbnZwaG85QmRnY1VjWW5KR2FPLS1oSjZNWEhjV2ZvNzc2OXNTNWVrejNRTU1mQjh6UVg0aUNuekRLaS1lQW8yc25UdjVV",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM1Z3ZmZWcWNpWkZjQXp6dzdHbDV2TGtYNl90bEdfMUhNbHotNm9tamVTQlp0dWY5Qm5qTm9ZcDFzdlYtdjZsUWJKc3UwZDhyN1h0T0FyejRDSmR3eU5tT2R3Q2lRdTlYaVVfOGdTOUVoNjI4eXhycGlpcURNVGtiYTZlakdxWjBPblB3bTVsYWliaVNMQnRHeDlQeFdnMUZuaEtMQnctY3JNdWtxb1NXMnhZWmJVak9kQ3pQTmlEczEydw"
+      ],
+      "records": [
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2ZJMHdlS19hdE9YRWxYMWljT2RoeE9OTUJlNUxRQ3R0X3cxRl9zMEFzU2hQTTJiTXBKSjNtbDROYnZ3NHhnMVBPNC1RRVd6VWxWbnZwaG85QmRnY1VjWW5KR2FPLS1oSjZNWEhjV2ZvNzc2OXNTNWVrejNRTU1mQjh6UVg0aUNuekRLaS1lQW8yc25UdjVV",
+          "company": "SiMa.ai",
+          "companyKey": "news:sima ai",
+          "date": "2026-09-28",
+          "stage": "Series C",
+          "sector": "Enterprise software",
+          "summary": "SiMa.ai Raises 150M in Series C; Reaches $1.45B Valuation &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "SiMa.ai Raises 150M in Series C; Reaches $1.45B Valuation &nbsp;&nbsp; FinSMEs",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2ZJMHdlS19hdE9YRWxYMWljT2RoeE9OTUJlNUxRQ3R0X3cxRl9zMEFzU2hQTTJiTXBKSjNtbDROYnZ3NHhnMVBPNC1RRVd6VWxWbnZwaG85QmRnY1VjWW5KR2FPLS1oSjZNWEhjV2ZvNzc2OXNTNWVrejNRTU1mQjh6UVg0aUNuekRLaS1lQW8yc25UdjVV",
+          "title": "SiMa.ai Raises 150M in Series C; Reaches $1.45B Valuation",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        },
+        {
+          "id": "techfundingnews-indexed:https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM1Z3ZmZWcWNpWkZjQXp6dzdHbDV2TGtYNl90bEdfMUhNbHotNm9tamVTQlp0dWY5Qm5qTm9ZcDFzdlYtdjZsUWJKc3UwZDhyN1h0T0FyejRDSmR3eU5tT2R3Q2lRdTlYaVVfOGdTOUVoNjI4eXhycGlpcURNVGtiYTZlakdxWjBPblB3bTVsYWliaVNMQnRHeDlQeFdnMUZuaEtMQnctY3JNdWtxb1NXMnhZWmJVak9kQ3pQTmlEczEydw",
+          "company": "Fidelity and Amplify back SiMa.ai's $150M",
+          "companyKey": "news:fidelity and amplify back sima ai s 150m",
+          "date": "2026-09-29",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Fidelity and Amplify back SiMa.ai's $150M raise to power humanoids, drones, and cars without Nvidia &nbsp;&nbsp; Tech Funding News",
+          "capabilityText": "Fidelity and Amplify back SiMa.ai's $150M raise to power humanoids, drones, and cars without Nvidia &nbsp;&nbsp; Tech Funding News",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM1Z3ZmZWcWNpWkZjQXp6dzdHbDV2TGtYNl90bEdfMUhNbHotNm9tamVTQlp0dWY5Qm5qTm9ZcDFzdlYtdjZsUWJKc3UwZDhyN1h0T0FyejRDSmR3eU5tT2R3Q2lRdTlYaVVfOGdTOUVoNjI4eXhycGlpcURNVGtiYTZlakdxWjBPblB3bTVsYWliaVNMQnRHeDlQeFdnMUZuaEtMQnctY3JNdWtxb1NXMnhZWmJVak9kQ3pQTmlEczEydw",
+          "title": "Fidelity and Amplify back SiMa.ai's $150M raise to power humanoids, drones, and cars without Nvidia",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of Tech Funding News; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "dc09a67e51bd36fdbc467edfe96b36216798084ab55997f606044b0db6a27375",
+      "selection_order": "1ff19fbe1ea3bc6073c5608c1fb9bbbb552a05649e0e9127b412950d4129575e",
+      "review_id": "H14-026"
+    },
+    {
+      "stable_company_id": "company:4aa0d6a836d38784",
+      "company": "MyRx",
+      "aliases": [
+        "MyRx"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE84UTA4S00tRi1yNG1BRC0xT2xkT205aWcwLVRNYXNlQkFnaThsQW4zaDJCM2l1eDFNcWlJU2pxcUY5b1o1VzhVMlpWTVltVjZodk5aOUZ1b0FqZzQ4QnJybkVYNEl4VURqOU5va0ZR"
+      ],
+      "records": [
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMibkFVX3lxTE84UTA4S00tRi1yNG1BRC0xT2xkT205aWcwLVRNYXNlQkFnaThsQW4zaDJCM2l1eDFNcWlJU2pxcUY5b1o1VzhVMlpWTVltVjZodk5aOUZ1b0FqZzQ4QnJybkVYNEl4VURqOU5va0ZR",
+          "company": "MyRx",
+          "companyKey": "news:myrx",
+          "date": "2026-09-25",
+          "stage": "Seed",
+          "sector": "Other / unclassified",
+          "summary": "MyRx Raises Seed Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "MyRx Raises Seed Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84UTA4S00tRi1yNG1BRC0xT2xkT205aWcwLVRNYXNlQkFnaThsQW4zaDJCM2l1eDFNcWlJU2pxcUY5b1o1VzhVMlpWTVltVjZodk5aOUZ1b0FqZzQ4QnJybkVYNEl4VURqOU5va0ZR",
+          "title": "MyRx Raises Seed Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "8498980d689759b8addbc3184fd4a38c352a9b923c48670d631e30d23f13d0b6",
+      "selection_order": "210661af6853d9a0a8e5ebb8b75fc5bcb958504a43ed42c3816feb19cc959a8a",
+      "review_id": "H14-027"
+    },
+    {
+      "stable_company_id": "company:0c7a32b98d0acd54",
+      "company": "New Crypto: Pepeto",
+      "aliases": [
+        "New Crypto: Pepeto"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOHljUmYtdHIxczZpcHpyemMyRXhpWUo0bkdQSFRiRk5DOGJzTkhyRmFmQllwSjQzQkJEOHlCRmh5M2hERWMyUklwWFFKYkJhMUNoV0Z3VThSRlBBdF9KN1hGUU0yakU1ZGRCVWc3dFUtbFF6czRoZVVILXI3R293Y2pRdjB4dmpDa0dzenJ2UnJhTTRQeHdZRnotYkF6YzBieVpYZzRZZksweEJnXzRVN1VuTE1jdUU4MVBwRExocEJ3MEJCUnRXRUVXZjBMS2NjRWFqZnQ2T2Y2LWx0d1lPQzdINDlPQTBidExrWVktVXRmQl9mN21nN3Z6U2N4RGV5OFo5bklIaUxwQQ"
+      ],
+      "records": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMiigJBVV95cUxPOHljUmYtdHIxczZpcHpyemMyRXhpWUo0bkdQSFRiRk5DOGJzTkhyRmFmQllwSjQzQkJEOHlCRmh5M2hERWMyUklwWFFKYkJhMUNoV0Z3VThSRlBBdF9KN1hGUU0yakU1ZGRCVWc3dFUtbFF6czRoZVVILXI3R293Y2pRdjB4dmpDa0dzenJ2UnJhTTRQeHdZRnotYkF6YzBieVpYZzRZZksweEJnXzRVN1VuTE1jdUU4MVBwRExocEJ3MEJCUnRXRUVXZjBMS2NjRWFqZnQ2T2Y2LWx0d1lPQzdINDlPQTBidExrWVktVXRmQl9mN21nN3Z6U2N4RGV5OFo5bklIaUxwQQ",
+          "company": "New Crypto: Pepeto",
+          "companyKey": "news:new crypto pepeto",
+          "date": "2026-09-23",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "New Crypto: Pepeto Announces $11.08M Raised in Record Time While the Ethereum Price Prediction Targets $6,000 &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "New Crypto: Pepeto Announces $11.08M Raised in Record Time While the Ethereum Price Prediction Targets $6,000 &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOHljUmYtdHIxczZpcHpyemMyRXhpWUo0bkdQSFRiRk5DOGJzTkhyRmFmQllwSjQzQkJEOHlCRmh5M2hERWMyUklwWFFKYkJhMUNoV0Z3VThSRlBBdF9KN1hGUU0yakU1ZGRCVWc3dFUtbFF6czRoZVVILXI3R293Y2pRdjB4dmpDa0dzenJ2UnJhTTRQeHdZRnotYkF6YzBieVpYZzRZZksweEJnXzRVN1VuTE1jdUU4MVBwRExocEJ3MEJCUnRXRUVXZjBMS2NjRWFqZnQ2T2Y2LWx0d1lPQzdINDlPQTBidExrWVktVXRmQl9mN21nN3Z6U2N4RGV5OFo5bklIaUxwQQ",
+          "title": "New Crypto: Pepeto Announces $11.08M Raised in Record Time While the Ethereum Price Prediction Targets $6,000 - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "acb91bda2d8c1ead0cb85b80771ffd2f02f5220b9df95e86349b213a512b55eb",
+      "selection_order": "218ebd2f03a95ae8851b4ac5b9cd415e2637522e5de52ae7eb8ab8e46f6e1e2d",
+      "review_id": "H14-028"
+    },
+    {
+      "stable_company_id": "company:102dd7346c7e29b0",
+      "company": "HiringCafe",
+      "aliases": [
+        "HiringCafe"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXJzZEhPM3o3UGRMZ0JQRm55c09naWhMZ3ltdG90ZTBLTURrOFQ2V2QxSEgwUjZsWnhTYkFVWTVDNnVzSXJtVXpjcDZ4cXpIS0RnZ3cyeDJOZ21KY05fMVVhLUI4T1FDMWNsTk9rNGRsOGk4Q0NIN3FNTjd5X0IxeG9BT1lFUQ"
+      ],
+      "records": [
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXJzZEhPM3o3UGRMZ0JQRm55c09naWhMZ3ltdG90ZTBLTURrOFQ2V2QxSEgwUjZsWnhTYkFVWTVDNnVzSXJtVXpjcDZ4cXpIS0RnZ3cyeDJOZ21KY05fMVVhLUI4T1FDMWNsTk9rNGRsOGk4Q0NIN3FNTjd5X0IxeG9BT1lFUQ",
+          "company": "HiringCafe",
+          "companyKey": "news:hiringcafe",
+          "date": "2026-09-28",
+          "stage": "Pre-seed",
+          "sector": "Other / unclassified",
+          "summary": "HiringCafe Raises $6.8M in Pre-Seed Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "HiringCafe Raises $6.8M in Pre-Seed Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXJzZEhPM3o3UGRMZ0JQRm55c09naWhMZ3ltdG90ZTBLTURrOFQ2V2QxSEgwUjZsWnhTYkFVWTVDNnVzSXJtVXpjcDZ4cXpIS0RnZ3cyeDJOZ21KY05fMVVhLUI4T1FDMWNsTk9rNGRsOGk4Q0NIN3FNTjd5X0IxeG9BT1lFUQ",
+          "title": "HiringCafe Raises $6.8M in Pre-Seed Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "ba71ec91c0c2363b3e14ccf0a44a2e35d0eed7524750e6ba6b37961d6b6e8a95",
+      "selection_order": "23f6e643d1a1aaec892b247655ab9c8b19266f145046f193706d5b5a8140ec61",
+      "review_id": "H14-029"
+    },
+    {
+      "stable_company_id": "company:9b714ccbb679af4c",
+      "company": "Nexstrom",
+      "aliases": [
+        "Nexstrom"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE56YmhtWFRDVmpSLUF1ZDQ3VFJNMjA4dGFkWXp2SnFJdnVad2RyYUc1OFJSTlVwUXRlOFZGS1RLWERkaGhNSG1aWlN3MzBQUXJBb2V3MGNFaUVPTUZLUXVDS3NKN0NLVFFSUTlB0gFwQVVfeXFMT1I1dDVteFNmLUtLeWJXTUExZzAwZzdWWmt3cEpwUGFEcXAwU1ZjQ1hmQ2NaMDZ5WFdCaWpIcnc2NlVZZ2dqTFptNExHa0trU3V2azFWem1sVHhFU1ZHWngtOFBjeWN6OTl1QVd0WWRqRg"
+      ],
+      "records": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMia0FVX3lxTE56YmhtWFRDVmpSLUF1ZDQ3VFJNMjA4dGFkWXp2SnFJdnVad2RyYUc1OFJSTlVwUXRlOFZGS1RLWERkaGhNSG1aWlN3MzBQUXJBb2V3MGNFaUVPTUZLUXVDS3NKN0NLVFFSUTlB0gFwQVVfeXFMT1I1dDVteFNmLUtLeWJXTUExZzAwZzdWWmt3cEpwUGFEcXAwU1ZjQ1hmQ2NaMDZ5WFdCaWpIcnc2NlVZZ2dqTFptNExHa0trU3V2azFWem1sVHhFU1ZHWngtOFBjeWN6OTl1QVd0WWRqRg",
+          "company": "Nexstrom",
+          "companyKey": "news:nexstrom",
+          "date": "2026-09-22",
+          "stage": "Seed",
+          "sector": "Enterprise software",
+          "summary": "Nexstrom Raises $12 Million Seed Funding To Commercialize 12-Inch 2D Semiconductor Wafers For AI Chips &nbsp;&nbsp; Pulse 2.0",
+          "capabilityText": "Nexstrom Raises $12 Million Seed Funding To Commercialize 12-Inch 2D Semiconductor Wafers For AI Chips &nbsp;&nbsp; Pulse 2.0",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56YmhtWFRDVmpSLUF1ZDQ3VFJNMjA4dGFkWXp2SnFJdnVad2RyYUc1OFJSTlVwUXRlOFZGS1RLWERkaGhNSG1aWlN3MzBQUXJBb2V3MGNFaUVPTUZLUXVDS3NKN0NLVFFSUTlB0gFwQVVfeXFMT1I1dDVteFNmLUtLeWJXTUExZzAwZzdWWmt3cEpwUGFEcXAwU1ZjQ1hmQ2NaMDZ5WFdCaWpIcnc2NlVZZ2dqTFptNExHa0trU3V2azFWem1sVHhFU1ZHWngtOFBjeWN6OTl1QVd0WWRqRg",
+          "title": "Nexstrom Raises $12 Million Seed Funding To Commercialize 12-Inch 2D Semiconductor Wafers For AI Chips - Pulse 2.0",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "be57eb1f7394e3ea4b4f240ca8dc30850b4887da623313ec1535bd7322030df6",
+      "selection_order": "26a449d9ce875aa98f6b98ce49e11e78ab8c3d56edbe150a3983802d00345ba0",
+      "review_id": "H14-030"
+    }
+  ]
+}
