@@ -1,0 +1,566 @@
+{
+  "version": "evidence80-v3-targets-revision1",
+  "parent": "research/outputs/evidence80_v2_2026-11-16/targets.json",
+  "records": [
+    {
+      "review_id": "D7-001",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-002",
+      "capability_fit": "Medium",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-003",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-004",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-005",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-006",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-007",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-008",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-009",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-010",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-011",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-012",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-013",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-014",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-015",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-016",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-017",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-018",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-019",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-020",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-021",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-022",
+      "capability_fit": "Low",
+      "strategic_priority": "Unknown",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-023",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D7-024",
+      "capability_fit": "Low",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/development_expansion_labels_2026-10-14_complete/labels.json"
+    },
+    {
+      "review_id": "D8-001",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d8_labels_2026-10-19/labels.json"
+    },
+    {
+      "review_id": "D8-002",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d8_labels_2026-10-19/labels.json"
+    },
+    {
+      "review_id": "D8-003",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d8_labels_2026-10-19/labels.json"
+    },
+    {
+      "review_id": "D8-004",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d8_labels_2026-10-19/labels.json"
+    },
+    {
+      "review_id": "D8-005",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d8_labels_2026-10-19/labels.json"
+    },
+    {
+      "review_id": "D8-006",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d8_labels_2026-10-19/labels.json"
+    },
+    {
+      "review_id": "D8-007",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d8_labels_2026-10-19/labels.json"
+    },
+    {
+      "review_id": "D8-008",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d8_labels_2026-10-19/labels.json"
+    },
+    {
+      "review_id": "D8-009",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d8_labels_2026-10-19/labels.json"
+    },
+    {
+      "review_id": "D8-010",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d8_labels_2026-10-19/labels.json"
+    },
+    {
+      "review_id": "D8-011",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d8_labels_2026-10-19/labels.json"
+    },
+    {
+      "review_id": "D8-012",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d8_labels_2026-10-19/labels.json"
+    },
+    {
+      "review_id": "D9-001",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d9_labels_2026-11-06_revision2/labels.json"
+    },
+    {
+      "review_id": "D9-002",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d9_labels_2026-11-06_revision2/labels.json"
+    },
+    {
+      "review_id": "D9-003",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d9_labels_2026-11-06_revision2/labels.json"
+    },
+    {
+      "review_id": "D9-004",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d9_labels_2026-11-06_revision2/labels.json"
+    },
+    {
+      "review_id": "D9-005",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d9_labels_2026-11-06_revision2/labels.json"
+    },
+    {
+      "review_id": "D9-006",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d9_labels_2026-11-06_revision2/labels.json"
+    },
+    {
+      "review_id": "D9-007",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d9_labels_2026-11-06_revision2/labels.json"
+    },
+    {
+      "review_id": "D9-008",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d9_labels_2026-11-06_revision2/labels.json"
+    },
+    {
+      "review_id": "D9-009",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d9_labels_2026-11-06_revision2/labels.json"
+    },
+    {
+      "review_id": "D9-010",
+      "capability_fit": "Low",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d9_labels_2026-11-06_revision2/labels.json"
+    },
+    {
+      "review_id": "D9-011",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d9_labels_2026-11-06_revision2/labels.json"
+    },
+    {
+      "review_id": "D9-012",
+      "capability_fit": "Medium",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d9_labels_2026-11-06_revision2/labels.json"
+    },
+    {
+      "review_id": "D11-001",
+      "capability_fit": "High",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-002",
+      "capability_fit": "Low",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-006",
+      "capability_fit": "Medium",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-008",
+      "capability_fit": "Medium",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-009",
+      "capability_fit": "High",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-010",
+      "capability_fit": "Low",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-011",
+      "capability_fit": "High",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-012",
+      "capability_fit": "High",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-014",
+      "capability_fit": "Medium",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-016",
+      "capability_fit": "Medium",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-017",
+      "capability_fit": "High",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-020",
+      "capability_fit": "High",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-021",
+      "capability_fit": "Low",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-022",
+      "capability_fit": "High",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-024",
+      "capability_fit": "Low",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-025",
+      "capability_fit": "Low",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-027",
+      "capability_fit": "High",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-028",
+      "capability_fit": "High",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-029",
+      "capability_fit": "High",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D11-030",
+      "capability_fit": "High",
+      "strategic_priority": null,
+      "priority_status": "not_collected_do_not_impute",
+      "source": "outputs/d11_labels_2026-11-09/frozen-labels.json"
+    },
+    {
+      "review_id": "D13-001",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d13_setup_2026-11-11/frozen-labels.json"
+    },
+    {
+      "review_id": "D13-002",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d13_setup_2026-11-11/frozen-labels.json"
+    },
+    {
+      "review_id": "D13-003",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d13_setup_2026-11-11/frozen-labels.json"
+    },
+    {
+      "review_id": "D13-004",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d13_setup_2026-11-11/frozen-labels.json"
+    },
+    {
+      "review_id": "D13-005",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d13_setup_2026-11-11/frozen-labels.json"
+    },
+    {
+      "review_id": "D13-006",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d13_setup_2026-11-11/frozen-labels.json"
+    },
+    {
+      "review_id": "D13-007",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d13_setup_2026-11-11/frozen-labels.json"
+    },
+    {
+      "review_id": "D13-008",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/evidence80_v3_2026-11-16/akur8-rating-revision.json"
+    },
+    {
+      "review_id": "D13-009",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d13_setup_2026-11-11/frozen-labels.json"
+    },
+    {
+      "review_id": "D13-010",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d13_setup_2026-11-11/frozen-labels.json"
+    },
+    {
+      "review_id": "D13-011",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d13_setup_2026-11-11/frozen-labels.json"
+    },
+    {
+      "review_id": "D13-012",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "priority_status": "explicit_submitted_rating",
+      "source": "outputs/d13_setup_2026-11-11/frozen-labels.json"
+    }
+  ]
+}
