@@ -1,0 +1,3266 @@
+{
+  "predictions_sha256": "a40be037dec59044518d1ad23dc2b2a8d6324894fc20af14d72456be779593d9",
+  "evidence_sha256": "8a410882bc4054d9f85b259028e4618bb2f24e3cca8c85cb612ab1b74ad1c92f",
+  "confusion_matrices": [
+    {
+      "method": "baseline",
+      "version": "old",
+      "rows_actual_columns_predicted": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "matrix": [
+        [
+          72,
+          41,
+          27
+        ],
+        [
+          43,
+          53,
+          24
+        ],
+        [
+          12,
+          22,
+          106
+        ]
+      ],
+      "note": "400 repeated predictions on 80 companies, not 400 independent observations"
+    },
+    {
+      "method": "baseline",
+      "version": "refreshed",
+      "rows_actual_columns_predicted": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "matrix": [
+        [
+          80,
+          34,
+          26
+        ],
+        [
+          40,
+          39,
+          41
+        ],
+        [
+          5,
+          24,
+          111
+        ]
+      ],
+      "note": "400 repeated predictions on 80 companies, not 400 independent observations"
+    },
+    {
+      "method": "quarter_indicators",
+      "version": "old",
+      "rows_actual_columns_predicted": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "matrix": [
+        [
+          84,
+          30,
+          26
+        ],
+        [
+          40,
+          53,
+          27
+        ],
+        [
+          7,
+          22,
+          111
+        ]
+      ],
+      "note": "400 repeated predictions on 80 companies, not 400 independent observations"
+    },
+    {
+      "method": "quarter_indicators",
+      "version": "refreshed",
+      "rows_actual_columns_predicted": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "matrix": [
+        [
+          86,
+          31,
+          23
+        ],
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          3,
+          26,
+          111
+        ]
+      ],
+      "note": "400 repeated predictions on 80 companies, not 400 independent observations"
+    }
+  ],
+  "companies": [
+    {
+      "review_id": "D9-003",
+      "company": "Fisent Technologies",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": -5
+    },
+    {
+      "review_id": "D11-006",
+      "company": "Vic.ai",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 4,
+        "predictions": {
+          "Medium": 4,
+          "Low": 1
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 1,
+          "Low": 4
+        }
+      },
+      "correct_change": -4
+    },
+    {
+      "review_id": "D7-003",
+      "company": "Heron",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 4,
+        "predictions": {
+          "Low": 4,
+          "High": 1
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 1,
+          "High": 4
+        }
+      },
+      "correct_change": -4
+    },
+    {
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 1,
+        "predictions": {
+          "High": 4,
+          "Medium": 1
+        }
+      },
+      "correct_change": -4
+    },
+    {
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 4,
+        "predictions": {
+          "Medium": 4,
+          "High": 1
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 4,
+          "Low": 1
+        }
+      },
+      "correct_change": -4
+    },
+    {
+      "review_id": "D9-006",
+      "company": "Palma.ai",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 1,
+        "predictions": {
+          "Low": 4,
+          "Medium": 1
+        }
+      },
+      "correct_change": -4
+    },
+    {
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 2,
+        "predictions": {
+          "High": 2,
+          "Medium": 3
+        }
+      },
+      "correct_change": -3
+    },
+    {
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 4,
+        "predictions": {
+          "Low": 4,
+          "Medium": 1
+        }
+      },
+      "refreshed": {
+        "correct": 1,
+        "predictions": {
+          "Medium": 1,
+          "High": 3,
+          "Low": 1
+        }
+      },
+      "correct_change": -3
+    },
+    {
+      "review_id": "D8-006",
+      "company": "Axle",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 3,
+        "predictions": {
+          "Medium": 2,
+          "Low": 3
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": -3
+    },
+    {
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 2,
+        "predictions": {
+          "High": 3,
+          "Medium": 2
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": -2
+    },
+    {
+      "review_id": "D8-005",
+      "company": "Penelope Health",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 4,
+        "predictions": {
+          "Medium": 4,
+          "Low": 1
+        }
+      },
+      "refreshed": {
+        "correct": 2,
+        "predictions": {
+          "Low": 3,
+          "Medium": 2
+        }
+      },
+      "correct_change": -2
+    },
+    {
+      "review_id": "D8-008",
+      "company": "Consint.AI",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 3,
+        "predictions": {
+          "High": 3,
+          "Low": 2
+        }
+      },
+      "refreshed": {
+        "correct": 1,
+        "predictions": {
+          "High": 1,
+          "Medium": 4
+        }
+      },
+      "correct_change": -2
+    },
+    {
+      "review_id": "D11-002",
+      "company": "Dealpath",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 4,
+        "predictions": {
+          "Low": 4,
+          "High": 1
+        }
+      },
+      "correct_change": -1
+    },
+    {
+      "review_id": "D13-002",
+      "company": "Tractable",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 1,
+        "predictions": {
+          "High": 4,
+          "Low": 1
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": -1
+    },
+    {
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 1,
+        "predictions": {
+          "Low": 4,
+          "Medium": 1
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": -1
+    },
+    {
+      "review_id": "D8-009",
+      "company": "EliseAI",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 4,
+        "predictions": {
+          "Low": 4,
+          "Medium": 1
+        }
+      },
+      "refreshed": {
+        "correct": 3,
+        "predictions": {
+          "Low": 3,
+          "Medium": 2
+        }
+      },
+      "correct_change": -1
+    },
+    {
+      "review_id": "D8-012",
+      "company": "Chamelio",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 4,
+        "predictions": {
+          "Low": 1,
+          "Medium": 4
+        }
+      },
+      "correct_change": -1
+    },
+    {
+      "review_id": "D9-009",
+      "company": "Parakeet Health",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 4,
+        "predictions": {
+          "Low": 4,
+          "Medium": 1
+        }
+      },
+      "refreshed": {
+        "correct": 3,
+        "predictions": {
+          "Low": 3,
+          "Medium": 2
+        }
+      },
+      "correct_change": -1
+    },
+    {
+      "review_id": "D11-008",
+      "company": "Zip",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-009",
+      "company": "Five Sigma",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-010",
+      "company": "Lev",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-011",
+      "company": "ClaimSorted",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-012",
+      "company": "Rossum",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-014",
+      "company": "Ironclad",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-017",
+      "company": "Sana Benefits",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-020",
+      "company": "Forma",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-021",
+      "company": "AppFolio",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-022",
+      "company": "Glean",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-024",
+      "company": "Juniper Square",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-027",
+      "company": "mea Platform",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-029",
+      "company": "Benepass",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-001",
+      "company": "Cocoon",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-003",
+      "company": "Noyo",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-004",
+      "company": "Abridge",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 2,
+        "predictions": {
+          "Low": 2,
+          "Medium": 3
+        }
+      },
+      "refreshed": {
+        "correct": 2,
+        "predictions": {
+          "Low": 2,
+          "Medium": 3
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-005",
+      "company": "EvolutionIQ",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-007",
+      "company": "Tilt",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-008",
+      "company": "Akur8",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-009",
+      "company": "Anterior",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-011",
+      "company": "Sparrow",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-012",
+      "company": "Tennr",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-004",
+      "company": "Pace",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 3,
+          "Medium": 2
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 4,
+          "High": 1
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 4,
+          "Low": 1
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 2,
+          "Low": 3
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-024",
+      "company": "Ando",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 3,
+          "High": 2
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D8-001",
+      "company": "Sherpa",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 3,
+          "Low": 2
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 3,
+          "Low": 2
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D8-002",
+      "company": "Tundr",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D8-003",
+      "company": "Baselayer",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 4,
+        "predictions": {
+          "Low": 4,
+          "Medium": 1
+        }
+      },
+      "refreshed": {
+        "correct": 4,
+        "predictions": {
+          "Low": 4,
+          "Medium": 1
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D8-004",
+      "company": "Healia",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D8-007",
+      "company": "Miter",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D8-010",
+      "company": "Corridor",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D9-002",
+      "company": "RiskScout",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D9-004",
+      "company": "Integral",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D9-005",
+      "company": "Artificial Labs",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 4,
+          "High": 1
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D9-007",
+      "company": "Outmarket AI",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D9-008",
+      "company": "Panora",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 2,
+          "Low": 3
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D9-011",
+      "company": "Mezisa Systems Inc.",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D9-012",
+      "company": "NeuralKart",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-025",
+      "company": "Planck",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 4,
+        "predictions": {
+          "Low": 4,
+          "High": 1
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 1
+    },
+    {
+      "review_id": "D11-030",
+      "company": "Tinubu",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 1,
+        "predictions": {
+          "High": 1,
+          "Medium": 4
+        }
+      },
+      "refreshed": {
+        "correct": 2,
+        "predictions": {
+          "High": 2,
+          "Medium": 3
+        }
+      },
+      "correct_change": 1
+    },
+    {
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 1,
+        "predictions": {
+          "Medium": 4,
+          "Low": 1
+        }
+      },
+      "correct_change": 1
+    },
+    {
+      "review_id": "D11-001",
+      "company": "Shift Technology",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 3,
+        "predictions": {
+          "Medium": 2,
+          "High": 3
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 2
+    },
+    {
+      "review_id": "D11-028",
+      "company": "Federato",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 2,
+        "predictions": {
+          "High": 2,
+          "Low": 3
+        }
+      },
+      "refreshed": {
+        "correct": 4,
+        "predictions": {
+          "Medium": 1,
+          "High": 4
+        }
+      },
+      "correct_change": 2
+    },
+    {
+      "review_id": "D13-010",
+      "company": "Ramp",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 2,
+        "predictions": {
+          "Low": 2,
+          "Medium": 3
+        }
+      },
+      "correct_change": 2
+    },
+    {
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 3,
+        "predictions": {
+          "Low": 2,
+          "Medium": 3
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 2
+    },
+    {
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 3,
+        "predictions": {
+          "Low": 3,
+          "Medium": 2
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 2
+    },
+    {
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 2,
+        "predictions": {
+          "High": 3,
+          "Medium": 2
+        }
+      },
+      "correct_change": 2
+    },
+    {
+      "review_id": "D8-011",
+      "company": "Siftwell Analytics, Inc.",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 2,
+        "predictions": {
+          "High": 2,
+          "Low": 3
+        }
+      },
+      "correct_change": 2
+    },
+    {
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 2,
+        "predictions": {
+          "Low": 2,
+          "Medium": 3
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 3
+    },
+    {
+      "review_id": "D9-001",
+      "company": "Kanu AI",
+      "method": "baseline",
+      "actual": "High",
+      "old": {
+        "correct": 2,
+        "predictions": {
+          "Medium": 3,
+          "High": 2
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 3
+    },
+    {
+      "review_id": "D9-010",
+      "company": "Orca Advisor, Inc.",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 2,
+        "predictions": {
+          "Low": 2,
+          "Medium": 2,
+          "High": 1
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 3
+    },
+    {
+      "review_id": "D11-016",
+      "company": "FinQuery",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 4,
+        "predictions": {
+          "Medium": 4,
+          "Low": 1
+        }
+      },
+      "correct_change": 4
+    },
+    {
+      "review_id": "D13-006",
+      "company": "Vanta",
+      "method": "baseline",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 5
+    },
+    {
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 2,
+          "Medium": 3
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 5
+    },
+    {
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "method": "baseline",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 5
+    },
+    {
+      "review_id": "D9-003",
+      "company": "Fisent Technologies",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": -5
+    },
+    {
+      "review_id": "D11-006",
+      "company": "Vic.ai",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 4,
+        "predictions": {
+          "Medium": 4,
+          "Low": 1
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 1,
+          "Low": 4
+        }
+      },
+      "correct_change": -4
+    },
+    {
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 1,
+        "predictions": {
+          "Medium": 4,
+          "High": 1
+        }
+      },
+      "correct_change": -4
+    },
+    {
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 4,
+        "predictions": {
+          "Medium": 4,
+          "High": 1
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 3,
+          "Low": 2
+        }
+      },
+      "correct_change": -4
+    },
+    {
+      "review_id": "D8-008",
+      "company": "Consint.AI",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 1,
+        "predictions": {
+          "High": 1,
+          "Medium": 4
+        }
+      },
+      "correct_change": -4
+    },
+    {
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 2,
+        "predictions": {
+          "Medium": 2,
+          "High": 3
+        }
+      },
+      "correct_change": -3
+    },
+    {
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 3,
+        "predictions": {
+          "Medium": 3,
+          "Low": 2
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": -3
+    },
+    {
+      "review_id": "D8-006",
+      "company": "Axle",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 3,
+        "predictions": {
+          "Medium": 2,
+          "Low": 3
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": -3
+    },
+    {
+      "review_id": "D8-003",
+      "company": "Baselayer",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 3,
+        "predictions": {
+          "Medium": 2,
+          "Low": 3
+        }
+      },
+      "refreshed": {
+        "correct": 1,
+        "predictions": {
+          "Medium": 4,
+          "Low": 1
+        }
+      },
+      "correct_change": -2
+    },
+    {
+      "review_id": "D8-005",
+      "company": "Penelope Health",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 3,
+        "predictions": {
+          "Low": 2,
+          "Medium": 3
+        }
+      },
+      "refreshed": {
+        "correct": 1,
+        "predictions": {
+          "Low": 4,
+          "Medium": 1
+        }
+      },
+      "correct_change": -2
+    },
+    {
+      "review_id": "D8-009",
+      "company": "EliseAI",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 3,
+        "predictions": {
+          "Low": 3,
+          "Medium": 2
+        }
+      },
+      "correct_change": -2
+    },
+    {
+      "review_id": "D9-006",
+      "company": "Palma.ai",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 3,
+        "predictions": {
+          "Low": 2,
+          "Medium": 3
+        }
+      },
+      "correct_change": -2
+    },
+    {
+      "review_id": "D11-002",
+      "company": "Dealpath",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 4,
+        "predictions": {
+          "Low": 4,
+          "High": 1
+        }
+      },
+      "correct_change": -1
+    },
+    {
+      "review_id": "D11-027",
+      "company": "mea Platform",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 4,
+        "predictions": {
+          "High": 4,
+          "Medium": 1
+        }
+      },
+      "correct_change": -1
+    },
+    {
+      "review_id": "D11-028",
+      "company": "Federato",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 4,
+        "predictions": {
+          "Low": 1,
+          "High": 4
+        }
+      },
+      "correct_change": -1
+    },
+    {
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 1,
+        "predictions": {
+          "High": 4,
+          "Medium": 1
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": -1
+    },
+    {
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 4,
+        "predictions": {
+          "Low": 1,
+          "Medium": 4
+        }
+      },
+      "correct_change": -1
+    },
+    {
+      "review_id": "D9-004",
+      "company": "Integral",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 4,
+        "predictions": {
+          "Low": 4,
+          "Medium": 1
+        }
+      },
+      "correct_change": -1
+    },
+    {
+      "review_id": "D11-008",
+      "company": "Zip",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-009",
+      "company": "Five Sigma",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-010",
+      "company": "Lev",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-011",
+      "company": "ClaimSorted",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-012",
+      "company": "Rossum",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 4,
+          "Low": 1
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-014",
+      "company": "Ironclad",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-017",
+      "company": "Sana Benefits",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-020",
+      "company": "Forma",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-021",
+      "company": "AppFolio",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-022",
+      "company": "Glean",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-024",
+      "company": "Juniper Square",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-025",
+      "company": "Planck",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-029",
+      "company": "Benepass",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D11-030",
+      "company": "Tinubu",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 2,
+        "predictions": {
+          "High": 2,
+          "Medium": 3
+        }
+      },
+      "refreshed": {
+        "correct": 2,
+        "predictions": {
+          "High": 2,
+          "Medium": 3
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-001",
+      "company": "Cocoon",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-002",
+      "company": "Tractable",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-003",
+      "company": "Noyo",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-007",
+      "company": "Tilt",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-008",
+      "company": "Akur8",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 1,
+          "Low": 4
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-009",
+      "company": "Anterior",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-011",
+      "company": "Sparrow",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-012",
+      "company": "Tennr",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-003",
+      "company": "Heron",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 1,
+          "High": 4
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-004",
+      "company": "Pace",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 2,
+          "Low": 3
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D8-001",
+      "company": "Sherpa",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 3,
+          "Low": 2
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D8-002",
+      "company": "Tundr",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D8-004",
+      "company": "Healia",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D8-007",
+      "company": "Miter",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D8-010",
+      "company": "Corridor",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D8-012",
+      "company": "Chamelio",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D9-002",
+      "company": "RiskScout",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Low": 4,
+          "High": 1
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D9-005",
+      "company": "Artificial Labs",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 3,
+          "High": 2
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D9-007",
+      "company": "Outmarket AI",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D9-008",
+      "company": "Panora",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "Low": 4,
+          "High": 1
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D9-011",
+      "company": "Mezisa Systems Inc.",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D9-012",
+      "company": "NeuralKart",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 0
+    },
+    {
+      "review_id": "D13-004",
+      "company": "Abridge",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 3,
+        "predictions": {
+          "Low": 3,
+          "Medium": 2
+        }
+      },
+      "refreshed": {
+        "correct": 4,
+        "predictions": {
+          "Low": 4,
+          "Medium": 1
+        }
+      },
+      "correct_change": 1
+    },
+    {
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "refreshed": {
+        "correct": 1,
+        "predictions": {
+          "High": 3,
+          "Low": 1,
+          "Medium": 1
+        }
+      },
+      "correct_change": 1
+    },
+    {
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 3,
+        "predictions": {
+          "Low": 2,
+          "Medium": 3
+        }
+      },
+      "refreshed": {
+        "correct": 4,
+        "predictions": {
+          "Low": 1,
+          "Medium": 4
+        }
+      },
+      "correct_change": 1
+    },
+    {
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 1,
+        "predictions": {
+          "High": 3,
+          "Low": 1,
+          "Medium": 1
+        }
+      },
+      "correct_change": 1
+    },
+    {
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 1,
+        "predictions": {
+          "Medium": 4,
+          "Low": 1
+        }
+      },
+      "correct_change": 1
+    },
+    {
+      "review_id": "D9-009",
+      "company": "Parakeet Health",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 4,
+        "predictions": {
+          "Low": 4,
+          "Medium": 1
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 1
+    },
+    {
+      "review_id": "D9-010",
+      "company": "Orca Advisor, Inc.",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 4,
+        "predictions": {
+          "Low": 4,
+          "Medium": 1
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "correct_change": 1
+    },
+    {
+      "review_id": "D13-005",
+      "company": "EvolutionIQ",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 3,
+        "predictions": {
+          "High": 3,
+          "Low": 2
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 2
+    },
+    {
+      "review_id": "D13-010",
+      "company": "Ramp",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 2,
+        "predictions": {
+          "Low": 2,
+          "Medium": 3
+        }
+      },
+      "correct_change": 2
+    },
+    {
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 2,
+        "predictions": {
+          "Low": 2,
+          "Medium": 2,
+          "High": 1
+        }
+      },
+      "refreshed": {
+        "correct": 4,
+        "predictions": {
+          "Low": 4,
+          "Medium": 1
+        }
+      },
+      "correct_change": 2
+    },
+    {
+      "review_id": "D7-024",
+      "company": "Ando",
+      "method": "quarter_indicators",
+      "actual": "Low",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "refreshed": {
+        "correct": 2,
+        "predictions": {
+          "Low": 2,
+          "Medium": 3
+        }
+      },
+      "correct_change": 2
+    },
+    {
+      "review_id": "D9-001",
+      "company": "Kanu AI",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 3,
+        "predictions": {
+          "Medium": 2,
+          "High": 3
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 2
+    },
+    {
+      "review_id": "D11-001",
+      "company": "Shift Technology",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 2,
+        "predictions": {
+          "Medium": 3,
+          "High": 2
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "High": 5
+        }
+      },
+      "correct_change": 3
+    },
+    {
+      "review_id": "D8-011",
+      "company": "Siftwell Analytics, Inc.",
+      "method": "quarter_indicators",
+      "actual": "High",
+      "old": {
+        "correct": 1,
+        "predictions": {
+          "Low": 3,
+          "Medium": 1,
+          "High": 1
+        }
+      },
+      "refreshed": {
+        "correct": 4,
+        "predictions": {
+          "High": 4,
+          "Low": 1
+        }
+      },
+      "correct_change": 3
+    },
+    {
+      "review_id": "D11-016",
+      "company": "FinQuery",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 5
+    },
+    {
+      "review_id": "D13-006",
+      "company": "Vanta",
+      "method": "quarter_indicators",
+      "actual": "Medium",
+      "old": {
+        "correct": 0,
+        "predictions": {
+          "Low": 5
+        }
+      },
+      "refreshed": {
+        "correct": 5,
+        "predictions": {
+          "Medium": 5
+        }
+      },
+      "correct_change": 5
+    }
+  ]
+}
