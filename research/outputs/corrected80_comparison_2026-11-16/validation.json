@@ -1,0 +1,11 @@
+{
+  "records_per_arm": 400,
+  "unique_companies": 80,
+  "folds_per_arm": 20,
+  "v3_max_absolute_probability_difference": 0.0,
+  "labels_unchanged": true,
+  "group_overlap": false,
+  "changed_descriptions": 6,
+  "independent_test": false,
+  "deployed": false
+}
