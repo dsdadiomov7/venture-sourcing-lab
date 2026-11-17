@@ -1,0 +1,142 @@
+{
+  "checked_on": "2026-11-16",
+  "scope": "Seven regression-audit examples, selected after inspecting development errors; not blinded or a complete re-review of all 80 companies.",
+  "changes": [
+    {
+      "review_id": "D8-006",
+      "fields": {
+        "customer": "Mortgage and auto lenders, vehicle dealerships, rental-car businesses, employers checking driver coverage, and software platforms",
+        "market": "Vehicle and property insurance verification, including home, renters and flood policies"
+      },
+      "sources": [
+        {
+          "url": "https://www.axle.insure/",
+          "ref": "turn373view3",
+          "locator": "Built around how your business actually works; automotive/home/renters statement; latest updates",
+          "supports": [
+            "customer",
+            "market"
+          ]
+        }
+      ],
+      "reason": "Restore explicit customer segments and insurance lines omitted by the generic insurance-verification summary."
+    },
+    {
+      "review_id": "D8-008",
+      "fields": {
+        "customer": "Health insurers and TPAs, general insurers, and organizations in life insurance; separate offerings serve hospitals and banks",
+        "product": "Risk AI for fraud and claims adjudication, DocInsight for document digitization, AutoClaim for claims processing, and CIPHR for hospital patient journeys",
+        "workflow": "Assess insurance fraud and claims; digitize contracts and claims documents; check coverage, clinical information and coding; separately support hospital care coordination",
+        "market": "Health and general insurance operations, with life insurance listed among served industries; distinct hospital and banking applications"
+      },
+      "sources": [
+        {
+          "url": "https://consint.ai/",
+          "ref": "turn373view4",
+          "locator": "Industries navigation and footer; Insurance section; Risk AI, DocInsight, AutoClaim and CIPHR product descriptions",
+          "supports": [
+            "customer",
+            "product",
+            "workflow",
+            "market"
+          ]
+        }
+      ],
+      "reason": "Separate insurer workflows from hospital and banking products; do not treat every clinical offering as provider-only."
+    },
+    {
+      "review_id": "D7-019",
+      "fields": {
+        "customer": "Financial-services and advisory teams preparing deal analyses and client materials",
+        "workflow": "Prepare presentations and financial models; answer diligence requests from documents; screen acquisition targets; assemble investment-committee memos",
+        "market": "Financial research, transaction advisory and investment workflows"
+      },
+      "sources": [
+        {
+          "url": "https://modelml.com/product/workflows",
+          "ref": "turn373view5",
+          "locator": "Illustrative use cases: diligence request analysis, acquisition target screening, IC memo automation, take-private advisory and management presentations",
+          "supports": [
+            "customer",
+            "workflow",
+            "market"
+          ]
+        }
+      ],
+      "reason": "Restore concrete financial workflows obscured by the generic client-deliverables description; customer wording summarizes the listed use cases."
+    },
+    {
+      "review_id": "D11-006",
+      "fields": {
+        "workflow": "Capture and code invoices, match purchase orders, route approvals and exceptions, post accounting entries, and initiate payments through VicPay",
+        "outputs": "Coded invoices, approval audit trails, accounting postings and payments through VicPay"
+      },
+      "sources": [
+        {
+          "url": "https://www.vic.ai/frequently-asked-questions",
+          "ref": "turn373view6",
+          "locator": "Invoice processing; PO matching; Approval flows; Payments / VicPay",
+          "supports": [
+            "workflow",
+            "outputs"
+          ]
+        }
+      ],
+      "reason": "Restore approval and payment functionality omitted by the shortened invoice-ingestion summary."
+    },
+    {
+      "review_id": "D9-003",
+      "fields": {
+        "customer": "Insurance organizations and enterprises in banking, lending and wealth management",
+        "workflow": "Process policy endorsements; apply reimbursement rules to health-provider billing; categorize and route complaints",
+        "market": "Insurance and other regulated financial-services document workflows"
+      },
+      "sources": [
+        {
+          "url": "https://fisent.com/use-cases-insurance/",
+          "ref": "turn373view0",
+          "locator": "Industry use-case tabs and insurance examples: endorsement processing, invoice compliance, complaints intake",
+          "supports": [
+            "customer",
+            "workflow",
+            "market"
+          ]
+        }
+      ],
+      "reason": "Restore cross-industry scope and reimbursement-policy specificity; insurer use cases do not establish exclusive insurance specialization."
+    },
+    {
+      "review_id": "D7-014",
+      "fields": {
+        "workflow": "Source candidates, conduct outreach, review applications, screen candidates, record interview notes and prepare reports, with hiring decisions made by people"
+      },
+      "sources": [
+        {
+          "url": "https://www.metaview.ai/about",
+          "ref": "turn372view5",
+          "locator": "What Metaview does; People decide",
+          "supports": [
+            "workflow"
+          ]
+        }
+      ],
+      "reason": "Restore application-review, interview-note and human-decision details; no special insurance applicability inferred."
+    }
+  ],
+  "reviewed_unchanged": [
+    {
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "url": "https://www.furtherai.com/lob/life-health",
+      "ref": "turn373view1",
+      "reason": "Existing life/health customer, market and workflow scope remains supported. No synonym edits solely to trigger the brittle insurance-buyer regex."
+    }
+  ],
+  "rules": [
+    "Vendor descriptions are capability claims, not independently verified outcomes or deployments.",
+    "No new source claims about Unum deployment, funding eligibility or SEC issuer linkage.",
+    "Sources checked on the stated date; not historical publication dates.",
+    "Only listed fields revised; all other evidence inherited with original check dates.",
+    "Ratings unchanged; no model run on revised descriptions."
+  ]
+}
