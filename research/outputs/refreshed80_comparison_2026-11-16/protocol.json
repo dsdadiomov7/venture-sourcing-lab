@@ -1,0 +1,45 @@
+{
+  "input_sha256": {
+    "old": "9b6c8d7fdd6155e81ee7aed3510f494ea445c46eb3e721a1d0d6f4ec58a1a6b4",
+    "refreshed": "8e68e4d45e403a3d3ae685461be98e4d6a483c48ecaa9341b2f66c759cc826da",
+    "targets": "588b8adf4c7ee7cb173289b1904f43b23d36cc9ed3d017ddbf3c50c6c827407b",
+    "folds": "24542ca1c0c3214f7290a318add6c55e6f4ff9f5b067d9931f5ffedee7002eb8"
+  },
+  "input_paths": {
+    "old": "outputs/evidence80_v2_2026-11-16/model-inputs.json",
+    "refreshed": "outputs/evidence80_v3_2026-11-16/model-inputs.json",
+    "targets": "outputs/evidence80_v3_2026-11-16/targets-revised.json",
+    "folds": "outputs/d13_setup_2026-11-11/folds.json"
+  },
+  "script_sha256": "692904fc5804b14a77dc56ca653137f41aff5e97300a84a9cb2bf8304ec9ee9e",
+  "indicator_script_sha256": "94101377306abb4b08cb46fa21f5d923b7e7b602fa8e6dcc9392481eb968ad21",
+  "classifier": {
+    "C": 1,
+    "class_weight": "balanced",
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 20261021
+  },
+  "vectorizer": {
+    "stop_words": "english",
+    "strip_accents": "unicode",
+    "sublinear_tf": true,
+    "ngram_range": [
+      1,
+      2
+    ]
+  },
+  "indicator_weight": 0.25,
+  "fit_count": 80,
+  "target": "capability_fit; identical revised labels in both arms",
+  "ranking": "Within-fold top 10; expected ties; P(Medium)+3P(High); gains 0,1,3; scores rounded 12 decimals",
+  "limitations": [
+    "Development only; not independent testing",
+    "Descriptions manually refreshed after error analysis; not blinded",
+    "Repeated folds are dependent",
+    "No strategic-priority training",
+    "No historical test inputs read",
+    "No deployment or hyperparameter tuning"
+  ],
+  "decision": "Report paired effects for both fixed models; no automatic promotion"
+}
