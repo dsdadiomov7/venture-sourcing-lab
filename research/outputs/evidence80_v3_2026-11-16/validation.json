@@ -1,0 +1,42 @@
+{
+  "records": 80,
+  "records_with_retrieved_primary_sources": 80,
+  "complete_six_field_records": 76,
+  "missing_fields": {
+    "D7-015": [
+      "inputs",
+      "outputs"
+    ],
+    "D7-018": [
+      "inputs"
+    ],
+    "D8-002": [
+      "inputs"
+    ],
+    "D9-011": [
+      "inputs"
+    ]
+  },
+  "label_scope_review_required": [
+    "D13-008"
+  ],
+  "evidence_sha256": "8a410882bc4054d9f85b259028e4618bb2f24e3cca8c85cb612ab1b74ad1c92f",
+  "feature_fields_allowlist": [
+    "customer",
+    "product",
+    "workflow",
+    "inputs",
+    "outputs",
+    "market"
+  ],
+  "ratings_read_or_modified": false,
+  "reviewer_notes_in_features": false,
+  "company_names_as_feature_fields": false,
+  "unum_hypotheses_in_features": false,
+  "model_trained": false,
+  "historical_tests_modified": false,
+  "independently_blinded_extraction": false,
+  "funding_eligibility_verified": false,
+  "ready_for_planned_model_comparison": false,
+  "reason": "Akur8 current life-insurance capability expands the previous P&C-only description; preserve labels pending focused review. Remaining nulls are explicitly unknown, not negative evidence."
+}
