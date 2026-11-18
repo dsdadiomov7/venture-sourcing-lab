@@ -1,0 +1,56 @@
+{
+  "specification": {
+    "name": "Buyer-aware corporate workflow indicator",
+    "hypothesis": "A business-customer requirement plus broader enterprise tasks may reduce generic recruiting false signals and better cover reusable enterprise workflows.",
+    "scope": "Post-H14 development hypothesis; not an untouched validation. One candidate, no grid or follow-up tuning.",
+    "inputs": {
+      "data": "research/outputs/evidence80_v4_2026-11-16/model-inputs.json",
+      "targets": "research/outputs/evidence80_v3_2026-11-16/targets-revised.json",
+      "folds": "research/outputs/d13_setup_2026-11-11/folds.json"
+    },
+    "input_sha256": {
+      "data": "912e2d52ea1364cc0bfe2ec029004eee540674e709cc7baa8b45ff283e9ff9e8",
+      "targets": "8864e9364cb9b6d39b457e8d85c7cb8d4a9a6befae576ae170deca9128aecbc5",
+      "folds": "d7a82ffcfc90ba86e8e640d7b33a852080153cf5e0208805133631d5193c0d18"
+    },
+    "replacement": {
+      "business_customer": "\\b(enterprise|business|corporate|employers?|human resources|hr|recruiters?|legal teams|finance teams|it teams|security teams|procurement teams|data teams)\\b",
+      "consumer_led_customer": "^customer:\\s*(job seekers?|individuals?|consumers?|patients?|students?)\\b",
+      "enterprise_workflow": "\\b(recruiting|procurement|legal|data migration|workplace collaboration|business verification|identity|documents?|cybersecurity|security|secure|erp|application maintenance|application support|marketing|sales|prospect outreach|campaigns?)\\b"
+    },
+    "unchanged": "Other five indicators, .25 weight, full text, labels, classifier, vectorizer, class decision, ranking and folds.",
+    "gate": "Macro F1 and NDCG@10 strictly improve; P@10 and Medium recall do not decline. Gate is exploratory, no deployment.",
+    "script_sha256": "cc66313bc492142696673c6c0c22f0780f435f31a9addb6bc3ab55cfee843ae2"
+  },
+  "specification_sha256": "f3d5bc7361d48051bd6dfb4fb1d4cba0e806cb686e4908c24032f07878c6a7ed",
+  "script_sha256": "cc66313bc492142696673c6c0c22f0780f435f31a9addb6bc3ab55cfee843ae2",
+  "dependencies": {
+    "compare_operating68.py": "94101377306abb4b08cb46fa21f5d923b7e7b602fa8e6dcc9392481eb968ad21",
+    "train_field_channels80.py": "7a2f6b8ddcb10e7bc2c343b1fa42e86c91a488a73b8d89caf3e2859ef3501d47",
+    "compare_refreshed80.py": "692904fc5804b14a77dc56ca653137f41aff5e97300a84a9cb2bf8304ec9ee9e"
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "classifier": {
+    "C": 1,
+    "class_weight": "balanced",
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 20261021
+  },
+  "vectorizer": {
+    "stop_words": "english",
+    "strip_accents": "unicode",
+    "sublinear_tf": true,
+    "ngram_range": [
+      1,
+      2
+    ]
+  },
+  "indicator_weight": 0.25,
+  "fit_count": 40,
+  "scope": "Post-H14 development analysis only; no H14 scoring or training; same 80 labels and 20 folds."
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "review_id": "D11-001",
+    "label": "High",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Insurance fraud and investigation teams.\nProduct: Fraud and risk AI.\nWorkflow: Prioritize fraud cases, guide investigations and automate case tasks.\nInputs: Claims, policy documents and external data.\nOutputs: Fraud alerts, case insights and investigation plans.\nMarket: Insurance fraud management."
+  },
+  {
+    "review_id": "D11-014",
+    "label": "Medium",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Legal, procurement and sales teams.\nProduct: Contract lifecycle management.\nWorkflow: Create, review, sign, store and analyze agreements.\nInputs: Contracts, deal history and negotiation knowledge.\nOutputs: Managed contracts and contract intelligence.\nMarket: Corporate contracting."
+  },
+  {
+    "review_id": "D11-027",
+    "label": "High",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Insurance carriers, reinsurers, MGAs and brokers.\nProduct: Insurance document ingestion.\nWorkflow: Read unstructured documents, structure fields and update connected systems.\nInputs: Submissions, loss runs, claims documents, correspondence and financial transactions.\nOutputs: Structured fields delivered to insurance systems.\nMarket: Insurance operations."
+  },
+  {
+    "review_id": "D11-030",
+    "label": "High",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Carriers, ECAs, MGAs and brokers.\nProduct: Specialty-insurance platforms.\nWorkflow: Run specialty lines, process documents, route work and support underwriting.\nInputs: Insurance documents.\nOutputs: Routed workflows and decision support.\nMarket: Trade credit, surety and specialty insurance."
+  },
+  {
+    "review_id": "D13-006",
+    "label": "Medium",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Security, risk and compliance teams.\nProduct: Trust-management platform.\nWorkflow: Monitor compliance, assess vendor risk, complete questionnaires and manage procurement assessments.\nInputs: Compliance evidence, questionnaires and vendor-intake requests.\nOutputs: Policies, responses, risk assessments and procurement status.\nMarket: Enterprise compliance."
+  },
+  {
+    "review_id": "D7-001",
+    "label": "High",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Life and health insurance teams.\nProduct: Insurance workflow AI.\nWorkflow: Process applications and medical records, compare policies, check eligibility and structure claims documents.\nInputs: Applications, census files, medical evidence, EOBs and provider notes.\nOutputs: Underwriting packets, policy redlines, eligibility flags and searchable claim records.\nMarket: Life and health insurance."
+  },
+  {
+    "review_id": "D7-002",
+    "label": "Medium",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: P&C carriers, brokers and TPAs.\nProduct: Policy servicing agents.\nWorkflow: Process endorsements, certificates and premium audits.\nInputs: Policy data, change requests and payroll documents.\nOutputs: Draft endorsements, certificates and extracted audit data.\nMarket: P&C insurance operations."
+  },
+  {
+    "review_id": "D7-003",
+    "label": "Low",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Commercial MGAs, carriers, TPAs and wholesalers.\nProduct: Submission intake automation.\nWorkflow: Extract submission data, check appetite and synchronize policy systems.\nInputs: Submission emails, supplemental documents and loss runs.\nOutputs: Underwriter-ready records and policy-system updates.\nMarket: Commercial insurance."
+  },
+  {
+    "review_id": "D7-004",
+    "label": "High",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Insurance carriers, brokers, MGAs and TPAs.\nProduct: AI operations platform.\nWorkflow: Execute procedures, update systems and route exceptions.\nInputs: Operating procedures and workflow documents.\nOutputs: Completed tasks, system updates and exception routing.\nMarket: Insurance operations."
+  },
+  {
+    "review_id": "D7-007",
+    "label": "High",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Employee-benefits enrollees.\nProduct: AI benefits assistant.\nWorkflow: Answer plan-specific enrollment and education questions.\nInputs: Plan documents and enrollee questions.\nOutputs: Benefits answers.\nMarket: Employee benefits."
+  },
+  {
+    "review_id": "D7-011",
+    "label": "Low",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Organizations automating internal work.\nProduct: Local automation applications.\nWorkflow: Read emails, organize documents, summarize intake and notify staff.\nInputs: Emails, PDFs and requests.\nOutputs: Summaries, categorized intake and notifications.\nMarket: General business operations."
+  },
+  {
+    "review_id": "D7-019",
+    "label": "Medium",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Financial-services and advisory teams preparing deal analyses and client materials.\nProduct: Workflow automation.\nWorkflow: Prepare presentations and financial models; answer diligence requests from documents; screen acquisition targets; assemble investment-committee memos.\nInputs: Templates, earnings releases and transcripts.\nOutputs: Documents, decks and financial models.\nMarket: Financial research, transaction advisory and investment workflows."
+  },
+  {
+    "review_id": "D8-001",
+    "label": "High",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Hiring managers and external-workforce teams.\nProduct: Workforce AI agents.\nWorkflow: Classify engagements, source workers, onboard and coordinate payments.\nInputs: Hiring requests, supplier panels, documents and timesheets.\nOutputs: Scopes, shortlists, onboarding actions and payment workflows.\nMarket: External workforce management."
+  },
+  {
+    "review_id": "D8-008",
+    "label": "High",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Health insurers and TPAs, general insurers, and organizations in life insurance; separate offerings serve hospitals and banks.\nProduct: Risk AI for fraud and claims adjudication, DocInsight for document digitization, AutoClaim for claims processing, and CIPHR for hospital patient journeys.\nWorkflow: Assess insurance fraud and claims; digitize contracts and claims documents; check coverage, clinical information and coding; separately support hospital care coordination.\nInputs: Documents and clinical data.\nOutputs: Risk findings and document validation.\nMarket: Health and general insurance operations, with life insurance listed among served industries; distinct hospital and banking applications."
+  },
+  {
+    "review_id": "D9-001",
+    "label": "High",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Insurance operations teams.\nProduct: Insurance workflow AI.\nWorkflow: Support underwriting, policy servicing and claims preparation.\nInputs: Applicant, policy and claim documents.\nOutputs: Quotes, missing-information flags and adjuster recommendations.\nMarket: Insurance operations."
+  },
+  {
+    "review_id": "D9-002",
+    "label": "Medium",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Banks and credit unions.\nProduct: BSA/AML and fraud platform.\nWorkflow: Business verification, monitoring and due diligence.\nInputs: Customer profiles, behavior and transactions.\nOutputs: Risk alerts, investigation reports and regulatory filings.\nMarket: Banking compliance."
+  },
+  {
+    "review_id": "D9-003",
+    "label": "Medium",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Insurance organizations and enterprises in banking, lending and wealth management.\nProduct: Document process automation.\nWorkflow: Process policy endorsements; apply reimbursement rules to health-provider billing; categorize and route complaints.\nInputs: Endorsement requests, billing documents and complaints.\nOutputs: Processed invoices, compliance validation and routed complaints.\nMarket: Insurance and other regulated financial-services document workflows."
+  },
+  {
+    "review_id": "D9-004",
+    "label": "Low",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: German digital businesses.\nProduct: Tax advisory and accounting platform.\nWorkflow: Maintain bookkeeping, payroll and tax filings with human review.\nInputs: Transactions and accounting documents.\nOutputs: Financial statements, payroll and tax returns.\nMarket: German business accounting."
+  },
+  {
+    "review_id": "D9-005",
+    "label": "Medium",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Brokers and underwriters.\nProduct: Insurance risk-trading platform.\nWorkflow: Structure submissions, support underwriting and report portfolio risk.\nInputs: Submission documents and risk data.\nOutputs: Structured risk records and reports.\nMarket: Specialty insurance and reinsurance."
+  },
+  {
+    "review_id": "D9-007",
+    "label": "High",
+    "old": 1,
+    "new": 0,
+    "text": "Customer: Insurance brokerages.\nProduct: Brokerage AI platform.\nWorkflow: Check policies, process documents and update agency records.\nInputs: Policy documents and agency-system data.\nOutputs: Policy checks, notes, tasks and endorsement requests.\nMarket: Commercial, personal and employee-benefits insurance."
+  }
+]

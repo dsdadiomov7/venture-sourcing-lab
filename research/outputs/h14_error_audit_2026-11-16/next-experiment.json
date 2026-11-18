@@ -1,0 +1,23 @@
+{
+  "name": "Buyer-aware corporate workflow indicator",
+  "hypothesis": "A business-customer requirement plus broader enterprise tasks may reduce generic recruiting false signals and better cover reusable enterprise workflows.",
+  "scope": "Post-H14 development hypothesis; not an untouched validation. One candidate, no grid or follow-up tuning.",
+  "inputs": {
+    "data": "research/outputs/evidence80_v4_2026-11-16/model-inputs.json",
+    "targets": "research/outputs/evidence80_v3_2026-11-16/targets-revised.json",
+    "folds": "research/outputs/d13_setup_2026-11-11/folds.json"
+  },
+  "input_sha256": {
+    "data": "912e2d52ea1364cc0bfe2ec029004eee540674e709cc7baa8b45ff283e9ff9e8",
+    "targets": "8864e9364cb9b6d39b457e8d85c7cb8d4a9a6befae576ae170deca9128aecbc5",
+    "folds": "d7a82ffcfc90ba86e8e640d7b33a852080153cf5e0208805133631d5193c0d18"
+  },
+  "replacement": {
+    "business_customer": "\\b(enterprise|business|corporate|employers?|human resources|hr|recruiters?|legal teams|finance teams|it teams|security teams|procurement teams|data teams)\\b",
+    "consumer_led_customer": "^customer:\\s*(job seekers?|individuals?|consumers?|patients?|students?)\\b",
+    "enterprise_workflow": "\\b(recruiting|procurement|legal|data migration|workplace collaboration|business verification|identity|documents?|cybersecurity|security|secure|erp|application maintenance|application support|marketing|sales|prospect outreach|campaigns?)\\b"
+  },
+  "unchanged": "Other five indicators, .25 weight, full text, labels, classifier, vectorizer, class decision, ranking and folds.",
+  "gate": "Macro F1 and NDCG@10 strictly improve; P@10 and Medium recall do not decline. Gate is exploratory, no deployment.",
+  "script_sha256": "cc66313bc492142696673c6c0c22f0780f435f31a9addb6bc3ab55cfee843ae2"
+}

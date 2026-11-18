@@ -4,7 +4,7 @@ Saved November 18, 2026. Decision: retain the existing model; the candidate did 
 
 ## Provenance and recovery status
 
-This report preserves results recorded in the preceding project session. The original local audit scripts, 800 out-of-fold prediction records, per-fold metrics and validation files are currently inaccessible because the execution workspace is unavailable. They are not included in this commit, and this report is not a substitute for a reproducible experiment bundle. No experiment was rerun during this save.
+The original [audit](../h14_error_audit_2026-11-16/) and [development experiment](../buyer_workflow80_2026-11-16/) have been recovered with their scripts and all 800 predictions. The independent verifier passed on the recovered files.
 
 The preserved H14 labels and first evaluation are at commit `113845a13434c37addf5fbb722b06f52f4f58505`, under `research/outputs/h14_labels_2026-11-16/` and `research/outputs/h14_evaluation_2026-11-16/`.
 
@@ -64,10 +64,10 @@ The NDCG difference is tiny and is not evidence of meaningful deterioration; it 
 
 ## Validation recorded in the preceding session
 
-The baseline reproduced the saved corrected-model probabilities exactly (maximum absolute difference 0.0). Independent calculations checked all 800 prediction records, confusion/F1, precision/recall, tie-aware Precision@10 and NDCG, with mean agreement within 1e-12. Audit margins matched saved log-probability ratios. These checks were reported as passing before workspace access was lost; they have not been rerun for this summary.
+The baseline reproduced the saved corrected-model probabilities exactly (maximum absolute difference 0.0). Independent calculations checked all 800 prediction records, confusion/F1, precision/recall, tie-aware Precision@10 and NDCG, with mean agreement within 1e-12. Audit margins matched saved log-probability ratios. The independent verifier passed again on the recovered files.
 
 ## Decision and follow-through
 
 Keep the existing model and preserve H14 as the first frozen test result. Do not promote this mixed candidate or request another labeling batch on the strength of it.
 
-Recover or rerun the exact experiment and save its scripts, full predictions and verification outputs before treating this summary as independently reproducible. Future reviews should retain the familiar format, include company website links beside names, and explain their sampling purpose upfront. A targeted Unum-focused review must be distinguished from the broad archive test; prior reviews and ratings remain part of the project record.
+Future reviews should retain the familiar format, include company website links beside names, and explain their sampling purpose upfront. A targeted Unum-focused review must be distinguished from the broad archive test; prior reviews and ratings remain part of the project record.
