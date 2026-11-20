@@ -1,4 +1,8 @@
-# Current study: early-stage life and health insurance
+# Venture sourcing research
+
+See the [October ranking results](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/final_review_results_2026-10-11/README.md) and the [November buyer and workflow experiments](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/h14_workflow_experiment_summary_2026-11-18/README.md) for the evaluated studies. The notes below describe the September pilot and earlier implementation milestones.
+
+## September 2026 pilot for early-stage life and health insurance
 
 **Start with the [combined company review pilot](docs/company_review_pilot.md).**
 The combined pool has 3,097 source records (2,488 news and 609 SEC). A 50-entry
@@ -10,7 +14,7 @@ The active scope is pre-seed through Series B, announced in the last 90 days by
 default. See [the focused study guide](docs/life_health_study.md) for the dataset,
 review forms, training/evaluation commands and remaining human work.
 
-**Active discovery now combines SEC filings and news.** Use
+**The September pilot combined SEC filings and news.** Use
 `data/life_health/combined_2026-09-27.json` and the
 [combined-source guide](docs/combined_sources.md). SEC-only discoveries are retained;
 possible news matches are linked for review, with no automatic stage/amount copying.
@@ -24,22 +28,16 @@ with a 22-candidate shortfall against the 300-review target. The original 48-rec
 calibration pilot is preserved. Unknown stages and company aliases require review.
 
 TF-IDF/logistic regression code and embedding/LLM comparison adapters are implemented.
-They have **not** been evaluated on human-labeled real data. Training requires verified
+At the September milestone, evaluation on human-labeled real data was still pending. Training requires verified
 original text, adjudicated human labels and a frozen company-separated split.
-
-## Historical implementation and generalized pilot
-
-# Automated Venture Deal Sourcing and Ranking System
-
-This repository is the working implementation for David Dadiomov's Northeastern University asynchronous Master of Data Science project course.
 
 ## Research question
 
 Can an NLP- and machine-learning-based system identify and rank strategically relevant venture opportunities more accurately than traditional keyword-based deal-flow monitoring?
 
-## Current milestone
+## Implementation milestones
 
-### Version 0.3: SEC Form D ingestion and source linkage
+### Version 0.3 — SEC Form D ingestion and source linkage
 
 Official 2025 Q1–Q4 bulk data are joined and checked against the existing pilot.
 The output retains 24 distinct candidate filings for 12 of 48 pilot companies;
@@ -51,7 +49,7 @@ for provenance and diagnostics, and `data/sec/README.md` for reproducible downlo
 and import commands. Amendments, amount sold versus offered, pooled funds,
 missing values and source conflicts are handled explicitly. The website is unchanged.
 
-### Version 0.2: real-source metadata pilot
+### Version 0.2 — real-source metadata pilot
 
 50 individually opened issuer announcements from 2025 represent 48 companies and
 48 round families. The manifest contains source links, factual metadata, explicitly
@@ -79,7 +77,7 @@ Original source text, collection permissions, human labels, final split and the
 three non-baseline model implementations remain outstanding. Do not report pilot
 metadata or software test results as evidence of model performance.
 
-### Version 0.1: synthetic software foundation
+### Version 0.1 — synthetic software foundation
 
 Version 0.1 implements the Week 1–2 foundation:
 
@@ -127,7 +125,7 @@ The pipeline reads `data/raw/sample_announcements.jsonl` and writes:
 
 Any metrics produced from the included synthetic records are smoke-test results only, not academic findings.
 
-## Research sequence
+## Original research plan
 
 1. Freeze the generalized investment thesis and approved source list.
 2. Collect 500–1,000 public announcements while retaining provenance.

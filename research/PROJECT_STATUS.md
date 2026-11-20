@@ -1,4 +1,8 @@
-# Current milestone — Life and health insurance ranking
+# September 2026 research milestones
+
+For subsequent evaluations, see the [project guide](../README.md#project-guide).
+
+## September 27 · Life and health insurance ranking
 
 Updated September 27, 2026. David confirmed recently raised, pre-seed through
 Series B companies in life and health insurance. The initial recency window is
@@ -31,11 +35,11 @@ focused pilot is an additional calibration sample and is excluded from final tes
 
 ---
 
-# Project Status — Company Profile Extension
+## September 25 · Company profile extension
 
 Updated: September 25, 2026.
 
-## Company profiles added
+### Company profiles added
 
 - Added three sourced website profiles: Sprinter Health, Vori Health and Epicore
   Biosystems, with nine founder bios and 21 named investor relationships.
@@ -51,7 +55,7 @@ Updated: September 25, 2026.
 - These product additions do not change the research milestone: original texts,
   human labels and held-out model evaluation remain outstanding.
 
-## SEC extension completed
+### SEC extension completed
 
 - Downloaded all four official 2025 Form D quarterly bulk archives.
 - Joined 56,519 submission rows to issuer/offering data; excluded pooled funds
@@ -68,7 +72,7 @@ Updated: September 25, 2026.
 - GitHub synchronization uses the authorized signed-in browser and the repository's
   existing source-import workflow; website deployment is a separate step.
 
-## Completed in this milestone
+### Completed in this milestone
 
 - Individually opened 50 issuer announcements published in 2025.
 - Preserved source URLs, publication dates, collection date, factual metadata,
@@ -85,7 +89,7 @@ Updated: September 25, 2026.
 - Added tests for provenance, packet completeness, blinding, round updates,
   missing/noncomparable amounts and honest absence of model/label metrics.
 
-## What these data are, and are not
+### What these data are, and are not
 
 This is a search-selected convenience sample for schema testing and rubric
 calibration. It is not the final research corpus, a market census or independent
@@ -99,7 +103,7 @@ are not funding-close dates. Headlines may combine rounds, mix debt and equity o
 describe cumulative totals. The report preserves these limitations. No ROI,
 company-quality or investment-return conclusions follow from the pilot.
 
-## Validation
+### Validation
 
 - Python suite: 33 tests passed, including SEC normalization, joins, provenance,
   amendment chains, candidate boundaries and reproducibility checks.
@@ -112,7 +116,7 @@ company-quality or investment-return conclusions follow from the pilot.
 - Source changes are versioned in Git. GitHub synchronization does not publish
   website changes or confirm the candidate entity/round matches.
 
-## Decisions and human work needed
+### Decisions and human work needed
 
 1. David approves or edits the generalized thesis; it is not frozen.
 2. Identify an independent second reviewer (not a second AI run).
@@ -122,7 +126,7 @@ company-quality or investment-return conclusions follow from the pilot.
 5. Freeze the full sampling frame and company-level train/validation/test manifest.
    Exclude pilot company groups from the final test.
 
-## Next research milestone
+### Next research milestone
 
 Collect permitted original announcement texts and scale toward 500–1,000
 announcements with approximately 300 reviewed company-rounds. Complete the source
