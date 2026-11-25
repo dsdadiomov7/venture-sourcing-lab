@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "method_group_comparisons": 12,
+  "source_and_label_counts_checked": true,
+  "independent_confusion_and_macro_f1": true,
+  "independent_expected_tie_ranking": true,
+  "input_hashes_unchanged": true,
+  "refitting": false
+}

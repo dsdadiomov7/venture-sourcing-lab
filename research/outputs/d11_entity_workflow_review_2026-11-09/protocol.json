@@ -1,0 +1,48 @@
+{
+  "version": "d11-development-review-v1",
+  "packet_sha256": "04941f26c1d7bf1b239761f69ce3b22d5b63a7ba7465bd710630c605b87cd08e",
+  "selection": "Purposive primary-source discovery: 10 investment vehicles, 10 insurance/benefits capability examples, 10 corporate/property/financial workflow businesses. No relevance scores used.",
+  "review": "Single reviewer; blank High/Medium/Low/Unknown organizational applicability labels; optional reason. Rate capability fit separately from funding stage, geography, company maturity, and current procurement preference.",
+  "rubric": {
+    "High": "Clear direct application to life/health insurance back-office automation or employee benefits.",
+    "Medium": "Plausible transferable corporate/insurance workflow; additional use-case validation needed.",
+    "Low": "Evidence is sufficient but no meaningful fit to the target use cases.",
+    "Unknown": "Insufficient information to judge; not a negative label."
+  },
+  "boundaries": "Do not train until labels are returned, validated and frozen. H10, F1, U5 and H8 remain protected. New untouched test required for future generalization claims.",
+  "predictor_allowlist": [
+    "evidence_description"
+  ],
+  "forbidden_predictors": [
+    "public_fit",
+    "reviewer_note",
+    "sampling_lane",
+    "source_urls",
+    "entity_type_basis",
+    "company",
+    "review_id"
+  ],
+  "entity_type": "Analyst evidence annotation only. Not a human relevance label. Any later use as a feature requires explicit validation and a source-independent extraction policy.",
+  "limitations": [
+    "Purposive sample not representative of live feed.",
+    "All investment vehicles use SEC sources; all operating capabilities use websites. Source and entity type are confounded; never use source as a shortcut.",
+    "Some mature, public or acquired companies intentionally serve as capability controls; no confirmed recent-raise or early-stage claim.",
+    "A single reviewer and repeated development iteration limit generalization.",
+    "Company marketing is evidence of advertised capability, not independently proven effectiveness.",
+    "Unknown holdings or specific properties remain unknown.",
+    "Future splits must group related parents/brands; no entity from this review can become a fresh test."
+  ],
+  "identity_check": {
+    "prior_protected_key_count": 1849,
+    "prior_overlap_count": 0,
+    "within_batch_overlap_count": 0,
+    "scope": "Historical protected registry via H10 protocol plus H10 deep packet and evidence48; normalized names, known aliases, domains, URLs and CIKs. Does not guarantee undisclosed affiliations are absent."
+  },
+  "input_sha256": {
+    "outputs/h10_review_2026-11-09/protocol.json": "fd5b8df8d2bd1f172616255b8f2916601a53fdeaafd3e70f433e9fe3ae8d32a9",
+    "outputs/h10_deep_review_2026-11-09/review-packet.json": "7dcd605444ecb53e8907d1ff4c2f6e00a75ae1784bce33e2369a97ff821eb8d6",
+    "outputs/evidence48_2026-11-06/dataset.json": "6623c2fd0105850d0a521b9750f1dbc3b4d9647786f3cd5635d3dcdab1566ab9"
+  },
+  "models_run": false,
+  "deployed": false
+}

@@ -1,0 +1,50 @@
+{
+  "status": "post_label_runtime_amendment_before_test_inference",
+  "files_sha256": {
+    "config/development_2026-10-06.json": "959f0dad46c01f9905ffc6fd3f6075dc3f282767caaeee1beba0b79c1f53da15",
+    "config/life_health_thesis.json": "441ceb722d98b7ae55709df6cea2dc589a90beab889ccd8b4ff1bf83c16f9c9c",
+    "outputs/description_first_2026-10-09/revision-model.json": "2b49148e01cd2f702948b31d231f8f02b1268fdefc68ab817b5de9a321494586",
+    "outputs/development_2026-10-06/llm-requests.jsonl": "a1d0021b658a5ade9c228c68e59554ca8d878b6c6fe63489dc53601a4c5f08a4",
+    "outputs/final_test_boundary_2026-10-06/registry.json": "1d55e252337016ec49664e731e95a238c0ebd6326da52116b7884e9272217109",
+    "outputs/final_test_setup_2026-10-09/minilm-head.json": "c37ea95f846416a56b4213d9403066b6887df360fccdc25166b72d193c9af5d2",
+    "outputs/final_test_setup_2026-10-09/protocol.json": "3a39947e01cfb570e2c668f643e52ae9a6faa48f23f3ecacfeaa0a26b837e5b2",
+    "outputs/local_minilm_2026-10-06/metrics.json": "ecad4f30194339a165279ca9a5eb79cba100f3df13d338e0b63fc37643724c4c",
+    "outputs/local_minilm_2026-10-06/model.json": "3856e609483945a28881542d5f26156f7431c28ea87990c0f135f4a31f9bfc22",
+    "scripts/compare_development.py": "1b459667ad47c8b89d9116d9c089f362c9a5e65735e2b158741c7d59f7ea1863",
+    "scripts/compare_thesis_similarity.py": "ddfe76c603331350450da251b79b11fe6602a7ac073ff8395e48a215ea430068",
+    "scripts/evaluate_description_first.py": "85a3288228f57e779bbf07f10247ccfbe1d113983e5632c2fc66089c8cdc0080",
+    "scripts/evaluate_local_llm.py": "764a8ecc5802f8328c2a2a6d97afb70363fce60a446457f996f9060f11753e6c",
+    "scripts/evaluate_r1_calibration.py": "73e59d671100437e21e1cf1e5a7ee34e372bf0924dde9ec23dbc611945c4443d",
+    "scripts/evaluate_r2_holdout.py": "552bfef948e7497c2f6cb9a894c0f7ca8ed9d2283edb63de1a7d2941dbe4119c",
+    "scripts/freeze_final_test.py": "123013acace72c34cfe635147c7215ab8e007947dc59192019097f817d228aca",
+    "scripts/fresh_test.py": "346c439e58ee358b3469815a4e61af495c069411385b18721d60b46bb3d039f7",
+    "scripts/run_local_llm.py": "b4a32688abd6de45ee599ab8f82ec92be20e209befb5973eb5a9211e74bf2657",
+    "scripts/verify_thesis_similarity.py": "ed44d752a2945c02411160754856f1272afa4f5ca47a5858efe2b27b7fcefced",
+    "src/venture_sourcing/baseline.py": "84530dafd03ba4c5c7637cd1b6c2e0257236feda51ca51c278c3626440cdbe70",
+    "tests/test_fresh_test.py": "637ec06f7e86f6dd68983ebb9153ce2ef2f375f610d339b791b160b11872a821",
+    "scripts/fresh_test_ollama_0402.py": "cbc27c2b0ebe6d52541895f87b26c46b566693a5e0789903c7b3fad8d8a63b00",
+    "scripts/run_fresh_review_mac.py": "10152f14b4a6fb6301ee4cce44f78c3dec80816739a1ec21aba834f041c7118d",
+    "tests/test_fresh_test_ollama_0402.py": "09407c24cca905919bff1b34f0994500ac60d0de5a239592eaec85c8ab5d7120",
+    "outputs/final_test_runtime_2026-10-11/protocol.json": "d19f325ffad25cf3f1911f8146b1618d644ddd5cae6080a76792565dad06e3f4",
+    "outputs/final_test_runtime_2026-10-11/minilm-head.json": "c37ea95f846416a56b4213d9403066b6887df360fccdc25166b72d193c9af5d2"
+  },
+  "source_snapshot_or_test_labels_used_for_training": false,
+  "verification": {
+    "synthetic_tests_passed": 4,
+    "test_file": "tests/test_fresh_test.py",
+    "fresh_company_predictions_generated": false,
+    "independent_encoder_rerun": false,
+    "runtime_profile_tests": {
+      "synthetic_tests_passed": 4,
+      "adapter_diff_verified": true,
+      "model_and_metric_settings_unchanged": true,
+      "fresh_company_predictions_generated": false
+    }
+  },
+  "runtime_amendment": {
+    "parent_readiness_sha256": "5a9a2df77729aea002b6870bfc2bb81d501943c56ef3f9050dde378b90642422",
+    "ollama_from": "0.40.1",
+    "ollama_to": "0.40.2",
+    "new_company_inference_performed": false
+  }
+}

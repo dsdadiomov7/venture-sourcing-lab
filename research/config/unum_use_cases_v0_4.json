@@ -1,0 +1,52 @@
+{
+  "schema": "research_scope_specification_v1",
+  "version": "unum-use-cases-0.4",
+  "status": "scope_defined_implementation_pending",
+  "purpose": "Next development scope; not a replacement configuration for the frozen evaluation or deployed search.",
+  "user_confirmed_scope": [
+    "Back-office automation in insurance",
+    "New related InsurTech companies",
+    "AI companies in employee benefits"
+  ],
+  "operational_interpretation": {
+    "status": "Working examples and labeling guidance derived from the confirmed scope",
+    "lanes": [
+      {
+        "id": "insurance_back_office",
+        "examples": ["Document intake and extraction", "Claims and underwriting operations", "Policy servicing", "Billing and reconciliation", "Compliance and audit workflows", "Internal service operations"],
+        "evidence_rule": "Require a supported insurance workflow or directly applicable capability. Cross-line platforms may qualify even when some customers are property/casualty insurers. Do not invent insurance customers."
+      },
+      {
+        "id": "related_insurtech",
+        "examples": ["Insurance administration platforms", "Broker and distribution technology", "Insurance data and fraud tools", "New insurance products and delivery models relevant to Unum"],
+        "evidence_rule": "Prioritize a concrete connection to Unum's life, health, group insurance or benefits activities. The InsurTech label alone does not establish relevance."
+      },
+      {
+        "id": "employee_benefits_ai",
+        "examples": ["Benefits enrollment and administration", "Benefits navigation and employee support", "Leave and disability management", "Employer and broker benefits workflows"],
+        "evidence_rule": "Explicit AI capability and employee-benefits functionality can establish a direct fit without a named insurer customer."
+      }
+    ],
+    "labels": {
+      "High": "Clear, source-supported fit to at least one core lane with a specific workflow or benefits function.",
+      "Medium": "A documented capability has a plausible, explicitly mapped insurance or benefits application, but direct applicability still needs verification.",
+      "Low": "Adequate information shows no meaningful fit to these lanes. Generic AI language, clinical care or hospital products alone do not establish relevance.",
+      "Unknown": "Evidence is too sparse or ambiguous to judge; queue for enrichment rather than treating missing data as irrelevant."
+    },
+    "evidence_fields": ["company_id", "source_url", "retrieved_at", "supported_capability", "matched_lane", "mapped_workflow", "applicability_verified", "missing_information", "relevance_label", "reviewer_reason"]
+  },
+  "funding_and_discovery": {
+    "separate_from_relevance": true,
+    "existing_funding_preference": {"recency_days": 90, "preferred_stages": ["pre-seed", "seed", "series a", "series b"]},
+    "unknown_stage_policy": "Keep unknown until supported; do not infer stage from Form D amounts.",
+    "new_company_policy": "Allow relevant newly discovered companies in a separate discovery queue when recent funding or stage is unverified. First seen by the collector is not proof of recent founding.",
+    "sec_interpretation": "SEC securities amounts sold are not confirmed round sizes or evidence of a current open raise."
+  },
+  "evaluation_boundary": {
+    "preserve_completed_test": true,
+    "single_reviewer": true,
+    "existing_ratings": "Preserve as submitted; any relabeling under this scope must be separately versioned.",
+    "next_development": "Map company descriptions from company websites or LinkedIn to these lanes, refine on development examples, then freeze the revised method before evaluating on a new reviewed sample.",
+    "claims": "No model training, threshold tuning, search integration, deployment or measured improvement is implied by this scope specification."
+  }
+}

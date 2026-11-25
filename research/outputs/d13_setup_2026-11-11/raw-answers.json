@@ -1,0 +1,91 @@
+{
+  "version": "d13-workflow-development-v1",
+  "packet_sha256": "4ec5ecb1afc5b5a0d8077eaebec820114d1405902f82abfb1e813899c30aadea",
+  "exported_at": "2026-11-11T18:01:52.377Z",
+  "answers": [
+    {
+      "review_id": "D13-001",
+      "company": "Cocoon",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": " know them quite well"
+    },
+    {
+      "review_id": "D13-002",
+      "company": "Tractable",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "unum doesn't do property and casualty"
+    },
+    {
+      "review_id": "D13-003",
+      "company": "Noyo",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "know them quiet well"
+    },
+    {
+      "review_id": "D13-004",
+      "company": "Abridge",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "this is for healthcare providers"
+    },
+    {
+      "review_id": "D13-005",
+      "company": "EvolutionIQ",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "know them quiet well"
+    },
+    {
+      "review_id": "D13-006",
+      "company": "Vanta",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "maybe for our procurement team"
+    },
+    {
+      "review_id": "D13-007",
+      "company": "Tilt",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "know them quiet well"
+    },
+    {
+      "review_id": "D13-008",
+      "company": "Akur8",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "Unum does not do Property and casualty insurance actuaries.\n"
+    },
+    {
+      "review_id": "D13-009",
+      "company": "Anterior",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "seems more for healthcare"
+    },
+    {
+      "review_id": "D13-010",
+      "company": "Ramp",
+      "capability_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "doubt its useful for finance"
+    },
+    {
+      "review_id": "D13-011",
+      "company": "Sparrow",
+      "capability_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "know them quiet well"
+    },
+    {
+      "review_id": "D13-012",
+      "company": "Tennr",
+      "capability_fit": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "maybe for claims"
+    }
+  ]
+}

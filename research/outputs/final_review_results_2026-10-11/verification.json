@@ -1,0 +1,103 @@
+{
+  "status": "verified_with_numeric_tolerance",
+  "absolute_tolerance": 1e-12,
+  "archive_library_file_id": "libfile_e8f981b9e64081918aa7e2e2bbbfebd5",
+  "archive_sha256": "34178b74faf6e0ca35b751df2a9e6c9ae0507c2473dcacda1bfc5cd51787895e",
+  "submitted_metrics_sha256": "f8a8f17bdde8f63b8f79aeabe53df6f4a7ba8e3a1f08b37bcbd272eb31f5995e",
+  "packet_sha256": "44cc9ce9c89737bf11e5c0cdff8a99e05c3a6ee4e70a706ed41cc463cd30be5e",
+  "labels_sha256": "337bbcfc5186f929352720870fd91d35af27865f80612520edc1e5e82a13959c",
+  "predictions_sha256": "24cb93723c1dbe621ac33dad2a12b1f10034c1ec3994132064d89f6a21c3c0c9",
+  "protocol_version": "fresh-company-test-2026-10-11-v3-ollama0402",
+  "ollama_version": "0.40.2",
+  "verified": [
+    "Pinned local model/configuration/code file hashes",
+    "Original frozen packet and human labels",
+    "Every scoring archive hash, request hash and raw-answer parsing",
+    "Linear classifier arithmetic from supplied vectors",
+    "Classification/ranking arithmetic and bootstrap intervals"
+  ],
+  "not_independently_repeated": [
+    "MiniLM embedding generation",
+    "Qwen model inference"
+  ],
+  "numeric_differences": [
+    {
+      "path": "/methods/keywords/ranking/0/ndcg_exponential_gain",
+      "submitted": 0.15110277232905284,
+      "recomputed": 0.1511027723290528,
+      "absolute_difference": 2.7755575615628914e-17
+    },
+    {
+      "path": "/methods/keywords/ranking/1/ndcg_exponential_gain",
+      "submitted": 0.2341345168602556,
+      "recomputed": 0.23413451686025558,
+      "absolute_difference": 2.7755575615628914e-17
+    },
+    {
+      "path": "/methods/tfidf/ranking/0/ndcg_exponential_gain",
+      "submitted": 0.36098020421693505,
+      "recomputed": 0.360980204216935,
+      "absolute_difference": 5.551115123125783e-17
+    },
+    {
+      "path": "/methods/tfidf/ranking/1/ndcg_exponential_gain",
+      "submitted": 0.5405695410955835,
+      "recomputed": 0.5405695410955834,
+      "absolute_difference": 1.1102230246251565e-16
+    },
+    {
+      "path": "/methods/minilm_classifier/ranking/0/ndcg_exponential_gain",
+      "submitted": 0.3562173120595121,
+      "recomputed": 0.35621731205951207,
+      "absolute_difference": 5.551115123125783e-17
+    },
+    {
+      "path": "/methods/minilm_classifier/ranking/1/ndcg_exponential_gain",
+      "submitted": 0.49597407962229095,
+      "recomputed": 0.4959740796222909,
+      "absolute_difference": 5.551115123125783e-17
+    },
+    {
+      "path": "/methods/direct_similarity/ranking/0/ndcg_exponential_gain",
+      "submitted": 0.13551080884758135,
+      "recomputed": 0.13551080884758132,
+      "absolute_difference": 2.7755575615628914e-17
+    },
+    {
+      "path": "/methods/direct_similarity/ranking/1/ndcg_exponential_gain",
+      "submitted": 0.22884110556617604,
+      "recomputed": 0.228841105566176,
+      "absolute_difference": 2.7755575615628914e-17
+    },
+    {
+      "path": "/methods/description_first/ranking/0/ndcg_exponential_gain",
+      "submitted": 0.5537978828756691,
+      "recomputed": 0.553797882875669,
+      "absolute_difference": 1.1102230246251565e-16
+    },
+    {
+      "path": "/methods/qwen_labels/ranking/0/ndcg_exponential_gain",
+      "submitted": 0.21838722183118944,
+      "recomputed": 0.2183872218311894,
+      "absolute_difference": 5.551115123125783e-17
+    },
+    {
+      "path": "/methods/qwen_labels/ranking/1/ndcg_exponential_gain",
+      "submitted": 0.2978706012114861,
+      "recomputed": 0.29787060121148606,
+      "absolute_difference": 5.551115123125783e-17
+    },
+    {
+      "path": "/methods/qwen_evidence_checked/ranking/0/ndcg_exponential_gain",
+      "submitted": 0.3318048282006283,
+      "recomputed": 0.33180482820062823,
+      "absolute_difference": 5.551115123125783e-17
+    },
+    {
+      "path": "/methods/qwen_evidence_checked/ranking/1/ndcg_exponential_gain",
+      "submitted": 0.4175150161038053,
+      "recomputed": 0.41751501610380526,
+      "absolute_difference": 5.551115123125783e-17
+    }
+  ]
+}

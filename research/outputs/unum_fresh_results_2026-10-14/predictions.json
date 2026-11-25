@@ -1,0 +1,2145 @@
+[
+  {
+    "review_id": "U5-001",
+    "source_group": "news-only",
+    "company": "50skills",
+    "methods": {
+      "unum_v041": {
+        "grade": 1,
+        "score": 13.343872525486217
+      },
+      "legacy_description_first": {
+        "grade": 1,
+        "score": 1.3438725254862167
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "Potential transfer",
+      "lanes": [
+        "insurance_back_office"
+      ],
+      "source_url": "https://www.50skills.com/workflow-automation",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 122,
+            "end": 124,
+            "snippet": "ombines rules, business-app integrations and AI agents to process documents, gather information through forms, a"
+          },
+          {
+            "term": "automate",
+            "start": 188,
+            "end": 196,
+            "snippet": "documents, gather information through forms, automate requests and approvals, and track workflow progress and actions."
+          }
+        ],
+        "workflow": [
+          {
+            "term": "documents",
+            "start": 143,
+            "end": 152,
+            "snippet": "ss-app integrations and AI agents to process documents, gather information through forms, automate requests and approva"
+          }
+        ],
+        "general_ops": [
+          {
+            "term": "workflow",
+            "start": 231,
+            "end": 239,
+            "snippet": ", automate requests and approvals, and track workflow progress and actions."
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 122,
+            "end": 124,
+            "snippet": "ombines rules, business-app integrations and AI agents to process documents, gather information through forms, a"
+          },
+          {
+            "term": "agents",
+            "start": 125,
+            "end": 131,
+            "snippet": "ines rules, business-app integrations and AI agents to process documents, gather information through forms, automate"
+          },
+          {
+            "term": "automate",
+            "start": 188,
+            "end": 196,
+            "snippet": "documents, gather information through forms, automate requests and approvals, and track workflow progress and actions."
+          }
+        ]
+      },
+      "limitations": [
+        "Locally negated terms excluded; complex context still needs review.",
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "A benefits or enterprise operations capability is described; direct target application or AI use needs verification."
+    }
+  },
+  {
+    "review_id": "U5-002",
+    "source_group": "news-only",
+    "company": "Flatkey",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.341596047309418
+      },
+      "legacy_description_first": {
+        "grade": 2,
+        "score": 1.3415960473094177
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://flatkey.ai/",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 56,
+            "end": 58,
+            "snippet": "vides a common API and account for accessing AI models and software tools. Developers can route requests to diff"
+          }
+        ],
+        "workflow": [
+          {
+            "term": "billing",
+            "start": 206,
+            "end": 213,
+            "snippet": "a, search and other tasks, with consolidated billing."
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 56,
+            "end": 58,
+            "snippet": "vides a common API and account for accessing AI models and software tools. Developers can route requests to diff"
+          },
+          {
+            "term": "software",
+            "start": 70,
+            "end": 78,
+            "snippet": " API and account for accessing AI models and software tools. Developers can route requests to different models and use"
+          },
+          {
+            "term": "tools",
+            "start": 79,
+            "end": 84,
+            "snippet": "account for accessing AI models and software tools. Developers can route requests to different models and use tools"
+          },
+          {
+            "term": "tools",
+            "start": 144,
+            "end": 149,
+            "snippet": "n route requests to different models and use tools for web data, search and other tasks, with consolidated billing."
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-003",
+    "source_group": "news-only",
+    "company": "KULR",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.281724971460751
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.2817249714607502
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://kulr.ai/company/",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 67,
+            "end": 69,
+            "snippet": "develops high-performance energy systems and AI robotics technology. Its products include batteries and power sy"
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 67,
+            "end": 69,
+            "snippet": "develops high-performance energy systems and AI robotics technology. Its products include batteries and power sy"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-004",
+    "source_group": "SEC-containing",
+    "company": "1860 Capital Partners Inc.",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-005",
+    "source_group": "news-only",
+    "company": "Atos",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.311420436709032
+      },
+      "legacy_description_first": {
+        "grade": 1,
+        "score": 1.311420436709032
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://atos.net/en/who-we-are",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 105,
+            "end": 107,
+            "snippet": "ns, including cloud, cybersecurity, data and AI, application services and digital workplaces. It uses automation"
+          },
+          {
+            "term": "automation",
+            "start": 162,
+            "end": 172,
+            "snippet": "ion services and digital workplaces. It uses automation and AI agents for repetitive, data-intensive tasks and operates "
+          },
+          {
+            "term": "AI",
+            "start": 177,
+            "end": 179,
+            "snippet": "d digital workplaces. It uses automation and AI agents for repetitive, data-intensive tasks and operates complex"
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 105,
+            "end": 107,
+            "snippet": "ns, including cloud, cybersecurity, data and AI, application services and digital workplaces. It uses automation"
+          },
+          {
+            "term": "automation",
+            "start": 162,
+            "end": 172,
+            "snippet": "ion services and digital workplaces. It uses automation and AI agents for repetitive, data-intensive tasks and operates "
+          },
+          {
+            "term": "AI",
+            "start": 177,
+            "end": 179,
+            "snippet": "d digital workplaces. It uses automation and AI agents for repetitive, data-intensive tasks and operates complex"
+          },
+          {
+            "term": "agents",
+            "start": 180,
+            "end": 186,
+            "snippet": "igital workplaces. It uses automation and AI agents for repetitive, data-intensive tasks and operates complex digita"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-006",
+    "source_group": "SEC-containing",
+    "company": "Front Street Plaza, LLC",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-007",
+    "source_group": "SEC-containing",
+    "company": "Homespun Kitchen, LLC",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.309612043012636
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.3096120430126357
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://homespunkitchen.com/about-us/",
+      "evidence": {},
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-008",
+    "source_group": "SEC-containing",
+    "company": "Panlaw Ventures, Inc.",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-009",
+    "source_group": "news-only",
+    "company": "Kratos",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.284448454316809
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.2844484543168093
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://www.kratosdefense.com/",
+      "evidence": {
+        "technology": [
+          {
+            "term": "software",
+            "start": 145,
+            "end": 153,
+            "snippet": "mmunications, virtualized ground systems and software-defined space networks. It supplies products for defense and com"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-010",
+    "source_group": "SEC-containing",
+    "company": "VeriMedic, Inc.",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.300784814141311
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.300784814141311
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://www.getverimedic.com/philosophy",
+      "evidence": {
+        "technology": [
+          {
+            "term": "software",
+            "start": 19,
+            "end": 27,
+            "snippet": "VeriMedic develops software for ambulance services and paramedics. Its platform supports EMS"
+          },
+          {
+            "term": "platform",
+            "start": 71,
+            "end": 79,
+            "snippet": "e for ambulance services and paramedics. Its platform supports EMS documentation, quality assurance, operational data "
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-011",
+    "source_group": "SEC-containing",
+    "company": "Way Biosolutions, Inc.",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 9.285790683867514
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.285790683867515
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "Adjacent market",
+      "lanes": [],
+      "source_url": "https://www.waybio.us/service",
+      "evidence": {
+        "ai": [
+          {
+            "term": "automation",
+            "start": 166,
+            "end": 176,
+            "snippet": "act as an external cloning laboratory, using automation for bacterial transformation, screening, plasmid preparation and"
+          }
+        ],
+        "construction": [
+          {
+            "term": "construction",
+            "start": 46,
+            "end": 58,
+            "snippet": "ayBio provides DNA assembly, variant-library construction and custom vector engineering for biotechnology teams. It can ac"
+          }
+        ],
+        "technology": [
+          {
+            "term": "automation",
+            "start": 166,
+            "end": 176,
+            "snippet": "act as an external cloning laboratory, using automation for bacterial transformation, screening, plasmid preparation and"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "Description emphasizes a construction or provider/clinical workflow; insurer applicability needs separate evidence."
+    }
+  },
+  {
+    "review_id": "U5-012",
+    "source_group": "SEC-containing",
+    "company": "NWA Releaf Acquisition Holdings, LLC",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-013",
+    "source_group": "news-only",
+    "company": "Tryp.com",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.328703537028427
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.3287035370284273
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://www.tryp.com/en/about",
+      "evidence": {
+        "ai": [
+          {
+            "term": "automates",
+            "start": 209,
+            "end": 218,
+            "snippet": "anizes bookings into a single itinerary, and automates flight check-in and delivery of boarding passes."
+          }
+        ],
+        "technology": [
+          {
+            "term": "platform",
+            "start": 48,
+            "end": 56,
+            "snippet": "p.com provides a travel-planning and booking platform. It assembles multi-destination routes and combinations of fligh"
+          },
+          {
+            "term": "automates",
+            "start": 209,
+            "end": 218,
+            "snippet": "anizes bookings into a single itinerary, and automates flight check-in and delivery of boarding passes."
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-014",
+    "source_group": "SEC-containing",
+    "company": "SCMainHotel LLC",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-015",
+    "source_group": "news-only",
+    "company": "AnaCardio",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 9.302173989410765
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.302173989410765
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "Adjacent market",
+      "lanes": [],
+      "source_url": "https://anacardio.com/",
+      "evidence": {
+        "provider": [
+          {
+            "term": "clinical",
+            "start": 23,
+            "end": 31,
+            "snippet": "AnaCardio is a Swedish clinical-stage biopharmaceutical company developing medicines for heart f"
+          }
+        ],
+        "general_ops": [
+          {
+            "term": "contract",
+            "start": 168,
+            "end": 176,
+            "snippet": "s intended to improve the heart's ability to contract."
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "Description emphasizes a construction or provider/clinical workflow; insurer applicability needs separate evidence."
+    }
+  },
+  {
+    "review_id": "U5-016",
+    "source_group": "SEC-containing",
+    "company": "Crystal Pointe LLC",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-017",
+    "source_group": "SEC-containing",
+    "company": "BYTES RESTAURANT TECHNOLOGY, INC.",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-018",
+    "source_group": "SEC-containing",
+    "company": "Banyan Gold Corp.",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.2860931854086
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.2860931854086
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://banyangold.com/",
+      "evidence": {},
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-019",
+    "source_group": "news-only",
+    "company": "EnforceShield",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.319249836728697
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.3192498367286971
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://enforceshield.com/about",
+      "evidence": {
+        "ai": [
+          {
+            "term": "automated",
+            "start": 289,
+            "end": 298,
+            "snippet": "bsites and domains, using legal rules within automated enforcement workflows."
+          }
+        ],
+        "pc": [
+          {
+            "term": "property",
+            "start": 49,
+            "end": 57,
+            "snippet": "rceShield provides software for intellectual-property and brand protection. It detects and validates infringements, ha"
+          }
+        ],
+        "technology": [
+          {
+            "term": "software",
+            "start": 23,
+            "end": 31,
+            "snippet": "EnforceShield provides software for intellectual-property and brand protection. It detects and v"
+          },
+          {
+            "term": "automated",
+            "start": 289,
+            "end": 298,
+            "snippet": "bsites and domains, using legal rules within automated enforcement workflows."
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-020",
+    "source_group": "news-only",
+    "company": "Kyndred",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.340897425523812
+      },
+      "legacy_description_first": {
+        "grade": 2,
+        "score": 1.3408974255238117
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://www.getkyndred.com/",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 16,
+            "end": 18,
+            "snippet": "Kyndred creates AI characters with real-time animation, synthesized voices and pers"
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 16,
+            "end": 18,
+            "snippet": "Kyndred creates AI characters with real-time animation, synthesized voices and pers"
+          },
+          {
+            "term": "tools",
+            "start": 123,
+            "end": 128,
+            "snippet": " persistent memory. Its consumer and creator tools support conversational characters, brand mascots, entertainment "
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-021",
+    "source_group": "news-only",
+    "company": "Consano Bio",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 9.285638161804927
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.2856381618049268
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "Adjacent market",
+      "lanes": [],
+      "source_url": "https://consanobio.com/about-us/",
+      "evidence": {
+        "provider": [
+          {
+            "term": "clinical",
+            "start": 17,
+            "end": 25,
+            "snippet": "Consano Bio is a clinical-stage biotechnology company developing treatments for painful or"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "Description emphasizes a construction or provider/clinical workflow; insurer applicability needs separate evidence."
+    }
+  },
+  {
+    "review_id": "U5-022",
+    "source_group": "SEC-containing",
+    "company": "RCP Vintage 2 LLC",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-023",
+    "source_group": "SEC-containing",
+    "company": "Ephesian Legacy Court Limited Partnership",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-024",
+    "source_group": "SEC-containing",
+    "company": "NRGx, LLC",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-025",
+    "source_group": "SEC-containing",
+    "company": "La Rosa Holdings Corp.",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.318749401055593
+      },
+      "legacy_description_first": {
+        "grade": 1,
+        "score": 1.3187494010555922
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://larosaholdings.com/?trk=public_post-text",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 150,
+            "end": 152,
+            "snippet": "inesses. It also describes an expansion into AI infrastructure and data-center facilities, alongside technology "
+          }
+        ],
+        "workflow": [
+          {
+            "term": "brokerage",
+            "start": 38,
+            "end": 47,
+            "snippet": "La Rosa Holdings operates real-estate brokerage, franchising, agent education and property-management businesses"
+          }
+        ],
+        "pc": [
+          {
+            "term": "property",
+            "start": 82,
+            "end": 90,
+            "snippet": " brokerage, franchising, agent education and property-management businesses. It also describes an expansion into AI in"
+          }
+        ],
+        "technology": [
+          {
+            "term": "agent",
+            "start": 62,
+            "end": 67,
+            "snippet": "operates real-estate brokerage, franchising, agent education and property-management businesses. It also describes "
+          },
+          {
+            "term": "AI",
+            "start": 150,
+            "end": 152,
+            "snippet": "inesses. It also describes an expansion into AI infrastructure and data-center facilities, alongside technology "
+          },
+          {
+            "term": "agents",
+            "start": 241,
+            "end": 247,
+            "snippet": "alongside technology support for real-estate agents and franchise partners."
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-026",
+    "source_group": "SEC-containing",
+    "company": "Waynesboro Solar I, LLC",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-027",
+    "source_group": "SEC-containing",
+    "company": "SSIL Enterprise I, LLC",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-028",
+    "source_group": "SEC-containing",
+    "company": "Acretrader 280 LLC",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-029",
+    "source_group": "SEC-containing",
+    "company": "Confirm Global, Inc.",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.335353101992613
+      },
+      "legacy_description_first": {
+        "grade": 1,
+        "score": 1.3353531019926126
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://confirm.global/",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 17,
+            "end": 19,
+            "snippet": "Confirm provides AI-assisted recruiting software. It posts jobs, contacts and screen"
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 17,
+            "end": 19,
+            "snippet": "Confirm provides AI-assisted recruiting software. It posts jobs, contacts and screen"
+          },
+          {
+            "term": "software",
+            "start": 40,
+            "end": 48,
+            "snippet": "Confirm provides AI-assisted recruiting software. It posts jobs, contacts and screens applicants, schedules inter"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-030",
+    "source_group": "SEC-containing",
+    "company": "Canex Metals Inc.",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.299632736723684
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.299632736723684
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://canexmetals.ca/",
+      "evidence": {},
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-031",
+    "source_group": "SEC-containing",
+    "company": "Larkspire, Inc.",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-032",
+    "source_group": "SEC-containing",
+    "company": "Ordo Sports, Inc.",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-033",
+    "source_group": "news-only",
+    "company": "Amethyst Care",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.3171072852191354
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.3171072852191357
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://www.amethystcare.ie/about.html",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 37,
+            "end": 39,
+            "snippet": "Amethyst Care develops a voice-based AI companion intended to help older adults live independently at ho"
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 37,
+            "end": 39,
+            "snippet": "Amethyst Care develops a voice-based AI companion intended to help older adults live independently at ho"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-034",
+    "source_group": "SEC-containing",
+    "company": "MRESS RT I LLC",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-035",
+    "source_group": "SEC-containing",
+    "company": "Etra Health, Inc.",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 9.29271477607162
+      },
+      "legacy_description_first": {
+        "grade": 1,
+        "score": 1.2927147760716187
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "Adjacent market",
+      "lanes": [],
+      "source_url": "https://www.etrahealth.com/",
+      "evidence": {
+        "workflow": [
+          {
+            "term": "billing",
+            "start": 200,
+            "end": 207,
+            "snippet": "r care teams, and supports documentation and billing workflows for chronic-care, principal-care and remote-patient-mo"
+          }
+        ],
+        "life_health": [
+          {
+            "term": "Health",
+            "start": 5,
+            "end": 11,
+            "snippet": "Etra Health provides software for chronic-care management in medical practic"
+          }
+        ],
+        "provider": [
+          {
+            "term": "patient",
+            "start": 262,
+            "end": 269,
+            "snippet": " for chronic-care, principal-care and remote-patient-monitoring services."
+          }
+        ],
+        "technology": [
+          {
+            "term": "software",
+            "start": 21,
+            "end": 29,
+            "snippet": "Etra Health provides software for chronic-care management in medical practices. It contacts pa"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "Description emphasizes a construction or provider/clinical workflow; insurer applicability needs separate evidence."
+    }
+  },
+  {
+    "review_id": "U5-036",
+    "source_group": "news-only",
+    "company": "NOX Energy",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.317788658362373
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.3177886583623732
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://www.nox.energy/",
+      "evidence": {},
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-037",
+    "source_group": "SEC-containing",
+    "company": "SkyNexus AI Corp.",
+    "methods": {
+      "unum_v041": {
+        "grade": 1,
+        "score": 13.333193940286549
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.3331939402865487
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "Potential transfer",
+      "lanes": [
+        "insurance_back_office"
+      ],
+      "source_url": "https://www.skynexus.ai/about",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 18,
+            "end": 20,
+            "snippet": "SkyNexus connects AI tools with a business's existing software and data systems. It p"
+          }
+        ],
+        "general_ops": [
+          {
+            "term": "workflow",
+            "start": 112,
+            "end": 120,
+            "snippet": "data systems. It provides implementation and workflow services, with controlled access to company context and ongoing "
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 18,
+            "end": 20,
+            "snippet": "SkyNexus connects AI tools with a business's existing software and data systems. It p"
+          },
+          {
+            "term": "tools",
+            "start": 21,
+            "end": 26,
+            "snippet": "SkyNexus connects AI tools with a business's existing software and data systems. It provide"
+          },
+          {
+            "term": "software",
+            "start": 54,
+            "end": 62,
+            "snippet": "connects AI tools with a business's existing software and data systems. It provides implementation and workflow servic"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "A benefits or enterprise operations capability is described; direct target application or AI use needs verification."
+    }
+  },
+  {
+    "review_id": "U5-038",
+    "source_group": "news-only",
+    "company": "Vals",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.371058257580847
+      },
+      "legacy_description_first": {
+        "grade": 2,
+        "score": 1.3710582575808465
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://www.vals.ai/home",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 5,
+            "end": 7,
+            "snippet": "Vals AI develops benchmarks and independently evaluates AI models on pra"
+          },
+          {
+            "term": "AI",
+            "start": 56,
+            "end": 58,
+            "snippet": "elops benchmarks and independently evaluates AI models on practical tasks, including finance, software and risk-"
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 5,
+            "end": 7,
+            "snippet": "Vals AI develops benchmarks and independently evaluates AI models on pra"
+          },
+          {
+            "term": "AI",
+            "start": 56,
+            "end": 58,
+            "snippet": "elops benchmarks and independently evaluates AI models on practical tasks, including finance, software and risk-"
+          },
+          {
+            "term": "software",
+            "start": 105,
+            "end": 113,
+            "snippet": "odels on practical tasks, including finance, software and risk-related applications. It publishes comparisons of model"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-039",
+    "source_group": "news-only",
+    "company": "ORA",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-040",
+    "source_group": "news-only",
+    "company": "Ekai",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.32497172628557
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.3249717262855705
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://ekai.ai/",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 259,
+            "end": 261,
+            "snippet": "fore making them available for analytics and AI applications."
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 259,
+            "end": 261,
+            "snippet": "fore making them available for analytics and AI applications."
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-041",
+    "source_group": "news-only",
+    "company": "Arceus",
+    "methods": {
+      "unum_v041": {
+        "grade": -1,
+        "score": 0
+      },
+      "legacy_description_first": {
+        "grade": -1,
+        "score": -1.0
+      },
+      "keywords_common_input": {
+        "grade": -1,
+        "score": -1000000.0
+      }
+    },
+    "capability": {
+      "status": "Insufficient evidence",
+      "lanes": [],
+      "source_url": null,
+      "evidence": {},
+      "limitations": [],
+      "reason": "No usable sourced company description; enrich before ranking."
+    }
+  },
+  {
+    "review_id": "U5-042",
+    "source_group": "news-only",
+    "company": "Quotr",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 9.327313537629404
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.3273135376294043
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "Adjacent market",
+      "lanes": [],
+      "source_url": "https://quotr.ai/blog/quotr-raises-4m-seed/",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 13,
+            "end": 15,
+            "snippet": "Quotr builds AI software for construction estimating and preconstruction. It rea"
+          }
+        ],
+        "construction": [
+          {
+            "term": "construction",
+            "start": 29,
+            "end": 41,
+            "snippet": "Quotr builds AI software for construction estimating and preconstruction. It reads drawing files, counts q"
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 13,
+            "end": 15,
+            "snippet": "Quotr builds AI software for construction estimating and preconstruction. It rea"
+          },
+          {
+            "term": "software",
+            "start": 16,
+            "end": 24,
+            "snippet": "Quotr builds AI software for construction estimating and preconstruction. It reads drawin"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "Description emphasizes a construction or provider/clinical workflow; insurer applicability needs separate evidence."
+    }
+  },
+  {
+    "review_id": "U5-043",
+    "source_group": "news-only",
+    "company": "Pandektes",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.292521847697471
+      },
+      "legacy_description_first": {
+        "grade": 1,
+        "score": 1.2925218476974711
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://pandektes.com/",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 19,
+            "end": 21,
+            "snippet": "Pandektes provides AI-assisted legal research using case law, legislation and other le"
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 19,
+            "end": 21,
+            "snippet": "Pandektes provides AI-assisted legal research using case law, legislation and other le"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-044",
+    "source_group": "news-only",
+    "company": "Halluminate",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.339158090942235
+      },
+      "legacy_description_first": {
+        "grade": 2,
+        "score": 1.3391580909422351
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://www.halluminate.ai/",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 74,
+            "end": 76,
+            "snippet": " and reinforcement-learning environments for AI systems performing knowledge work. Its initial focus includes fi"
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 74,
+            "end": 76,
+            "snippet": " and reinforcement-learning environments for AI systems performing knowledge work. Its initial focus includes fi"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-045",
+    "source_group": "news-only",
+    "company": "PicoJool",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.317585486399528
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.3175854863995276
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://www.picojool.com/",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 54,
+            "end": 56,
+            "snippet": "develops optical-connectivity components for AI and cloud infrastructure. Its products include high-speed vertic"
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 54,
+            "end": 56,
+            "snippet": "develops optical-connectivity components for AI and cloud infrastructure. Its products include high-speed vertic"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-046",
+    "source_group": "news-only",
+    "company": "Jeeves",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.3178705829746225
+      },
+      "legacy_description_first": {
+        "grade": 1,
+        "score": 1.3178705829746222
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://www.tryjeeves.com/us/about-us",
+      "evidence": {
+        "technology": [
+          {
+            "term": "platform",
+            "start": 88,
+            "end": 96,
+            "snippet": "ent technology for businesses. Its financial platform supports corporate spending and cross-border operations through "
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-047",
+    "source_group": "news-only",
+    "company": "Alive App",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.303634448319803
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.3036344483198028
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://www.iamalive.app/",
+      "evidence": {},
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  },
+  {
+    "review_id": "U5-048",
+    "source_group": "news-only",
+    "company": "Soteris",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 9.326625562060096
+      },
+      "legacy_description_first": {
+        "grade": 1,
+        "score": 1.3266255620600969
+      },
+      "keywords_common_input": {
+        "grade": 1,
+        "score": 4.0
+      }
+    },
+    "capability": {
+      "status": "Adjacent market",
+      "lanes": [
+        "insurance_back_office",
+        "related_insurtech"
+      ],
+      "source_url": "https://soteris.ai/news/product-launch/",
+      "evidence": {
+        "insurance": [
+          {
+            "term": "insurers",
+            "start": 69,
+            "end": 77,
+            "snippet": "-learning software for property-and-casualty insurers and managing general agents. It estimates policy profitability a"
+          },
+          {
+            "term": "insurers",
+            "start": 210,
+            "end": 218,
+            "snippet": " at quoting, endorsement and renewal to help insurers decide which policies to write or adjust."
+          }
+        ],
+        "workflow": [
+          {
+            "term": "policy",
+            "start": 120,
+            "end": 126,
+            "snippet": "rs and managing general agents. It estimates policy profitability and expected loss ratios at quoting, endorsement a"
+          },
+          {
+            "term": "endorsement",
+            "start": 178,
+            "end": 189,
+            "snippet": "ability and expected loss ratios at quoting, endorsement and renewal to help insurers decide which policies to write or a"
+          },
+          {
+            "term": "renewal",
+            "start": 194,
+            "end": 201,
+            "snippet": "cted loss ratios at quoting, endorsement and renewal to help insurers decide which policies to write or adjust."
+          },
+          {
+            "term": "policies",
+            "start": 232,
+            "end": 240,
+            "snippet": "nt and renewal to help insurers decide which policies to write or adjust."
+          }
+        ],
+        "pc": [
+          {
+            "term": "property",
+            "start": 47,
+            "end": 55,
+            "snippet": "teris provides machine-learning software for property-and-casualty insurers and managing general agents. It estimates "
+          },
+          {
+            "term": "casualty",
+            "start": 60,
+            "end": 68,
+            "snippet": "s machine-learning software for property-and-casualty insurers and managing general agents. It estimates policy profit"
+          }
+        ],
+        "technology": [
+          {
+            "term": "software",
+            "start": 34,
+            "end": 42,
+            "snippet": "Soteris provides machine-learning software for property-and-casualty insurers and managing general agents. "
+          },
+          {
+            "term": "agents",
+            "start": 99,
+            "end": 105,
+            "snippet": "y-and-casualty insurers and managing general agents. It estimates policy profitability and expected loss ratios at q"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "Insurance workflow is described, but specialty/P&C or mixed-line applicability needs review."
+    }
+  },
+  {
+    "review_id": "U5-049",
+    "source_group": "news-only",
+    "company": "Breye Therapeutics",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 9.294103015468444
+      },
+      "legacy_description_first": {
+        "grade": 1,
+        "score": 1.2941030154684448
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "Adjacent market",
+      "lanes": [],
+      "source_url": "https://breye.com/breye-therapeutics-raises-e67-5-million-in-over-subscribed-series-a-financing/",
+      "evidence": {
+        "provider": [
+          {
+            "term": "clinical",
+            "start": 24,
+            "end": 32,
+            "snippet": "Breye Therapeutics is a clinical-stage biotechnology company developing oral treatments for retin"
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "Description emphasizes a construction or provider/clinical workflow; insurer applicability needs separate evidence."
+    }
+  },
+  {
+    "review_id": "U5-050",
+    "source_group": "news-only",
+    "company": "Bodhium Labs",
+    "methods": {
+      "unum_v041": {
+        "grade": 0,
+        "score": 5.299356159413079
+      },
+      "legacy_description_first": {
+        "grade": 0,
+        "score": 1.2993561594130785
+      },
+      "keywords_common_input": {
+        "grade": 0,
+        "score": 0
+      }
+    },
+    "capability": {
+      "status": "No supported match",
+      "lanes": [],
+      "source_url": "https://www.bodhiumlabs.com/",
+      "evidence": {
+        "ai": [
+          {
+            "term": "AI",
+            "start": 22,
+            "end": 24,
+            "snippet": "Bodhium Labs develops AI systems for marketing and growth teams. Its first product helps "
+          },
+          {
+            "term": "AI",
+            "start": 140,
+            "end": 142,
+            "snippet": " examine and improve how language models and AI agents discover and represent them, using systems that test and "
+          }
+        ],
+        "technology": [
+          {
+            "term": "AI",
+            "start": 22,
+            "end": 24,
+            "snippet": "Bodhium Labs develops AI systems for marketing and growth teams. Its first product helps "
+          },
+          {
+            "term": "AI",
+            "start": 140,
+            "end": 142,
+            "snippet": " examine and improve how language models and AI agents discover and represent them, using systems that test and "
+          },
+          {
+            "term": "agents",
+            "start": 143,
+            "end": 149,
+            "snippet": "amine and improve how language models and AI agents discover and represent them, using systems that test and refine "
+          }
+        ]
+      },
+      "limitations": [
+        "Screening rules are lexical and may miss synonyms or misunderstand context; no deployment or customer relationship inferred."
+      ],
+      "reason": "No target workflow is established by the available description. This is not a verified absence of capability."
+    }
+  }
+]

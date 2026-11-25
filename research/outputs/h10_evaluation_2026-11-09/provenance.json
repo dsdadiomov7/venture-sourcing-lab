@@ -1,0 +1,21 @@
+{
+  "labels_frozen_commit": "d22e79d7ce5fc6ecf30fc1354e1e1d6353346123",
+  "script_sha256": "0ef55474b80850103e9908c855cb0178b1c3f7675c6b193c00025bdbf52e3738",
+  "input_sha256": {
+    "outputs/h10_review_2026-11-09/model.json": "e2b1867269db35771e501da2d54d3fd0d18369d3ddab54fdfee7f4b9b5611a72",
+    "outputs/h10_review_2026-11-09/keyword-baseline.json": "08f9209366a4d342888448f9af6218521ed5792db7474612477d82f165924b01",
+    "outputs/h10_review_2026-11-09/protocol.json": "fd5b8df8d2bd1f172616255b8f2916601a53fdeaafd3e70f433e9fe3ae8d32a9",
+    "outputs/h10_deep_review_2026-11-09/review-packet.json": "7dcd605444ecb53e8907d1ff4c2f6e00a75ae1784bce33e2369a97ff821eb8d6",
+    "outputs/h10_deep_review_2026-11-09/protocol-amendment.json": "fee2994723d49dddd376ee366242db80b181ed2295dede9ef00ed2a8c766277d",
+    "outputs/h10_labels_2026-11-09/frozen-labels.json": "d9fb0e8b79d3930d6573f5d01658ea517648ed6e431b0826264c810bcb514f5c"
+  },
+  "reviewer_notes_used": false,
+  "company_names_used": false,
+  "fit_calls": 0,
+  "training_labels_reused": false,
+  "parameter_search": false,
+  "deployed": false,
+  "python": "3.12.14",
+  "sklearn": "1.8.0",
+  "seconds": 0.03404851599952963
+}

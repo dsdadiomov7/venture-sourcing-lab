@@ -1,0 +1,185 @@
+{
+  "version": "d7-development-expansion-complete-labels-v1",
+  "purpose": "development_only",
+  "received_on": "2026-10-14",
+  "labels_frozen": true,
+  "full_packet_complete": true,
+  "reviewer_count": 1,
+  "packet_sha256": "ef74d84b70edffca4ef3dc46ee153d7c430978e3a2c0a3f7a61ce545eb1915f5",
+  "packet_commit": "9f21294c753f8439cb24198feb0b73acf553e81b",
+  "source_sha256": "9080015d3b54e8c070f6f63044551e0edcae90fceb27e52b85f872c3ef9923d5",
+  "source_filename": "d7-review-answers (1).json",
+  "prior_labels_sha256": "cc5fd61c72b07858204208a70f64f8cf10d823f988441a13b1482e9e21462d85",
+  "prior_labels_commit": "f41f6b43461c2a50866cb61870bdfd93ab93aaa5",
+  "merge_policy": "Nonblank new fields added; blank fields never overwrite prior answers. Conflicting nonblank revisions require explicit provenance.",
+  "records": [
+    {
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "public_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "because it works directly with insurers"
+    },
+    {
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "public_fit": "Medium",
+      "strategic_priority": "High",
+      "reviewer_note": "need to see if they have done any work with insurers"
+    },
+    {
+      "review_id": "D7-003",
+      "company": "Heron",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "commercial insurance is of no interest"
+    },
+    {
+      "review_id": "D7-004",
+      "company": "Pace",
+      "public_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "have mnet with them before really like what they do and is valid"
+    },
+    {
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "public_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "we are actually investors in nayya "
+    },
+    {
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "public_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "One of my favorite companies and actually brought them in to pilot, passed on investment though"
+    },
+    {
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "public_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "just signed pilot agreement with them few months ago"
+    },
+    {
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "This would only be helpful if we could have this help for proof with claims"
+    },
+    {
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "public_fit": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "more curious if it works in employee benefits space"
+    },
+    {
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "public_fit": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "can this work with legacy systems"
+    },
+    {
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "not to interesting for Unum"
+    },
+    {
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "No relevance for Unum"
+    },
+    {
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "no relevance for Unum"
+    },
+    {
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "public_fit": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "Maybe put in front of our recruiting team?"
+    },
+    {
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "nothing relevant to Unum."
+    },
+    {
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "public_fit": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "maybe put infront of tech teams"
+    },
+    {
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "Unum cant loan "
+    },
+    {
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "space economy no relevance"
+    },
+    {
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "public_fit": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "maybe for M&A?"
+    },
+    {
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "public_fit": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "maybe for claims?"
+    },
+    {
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "public_fit": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "maybe unum UK?"
+    },
+    {
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "public_fit": "Low",
+      "strategic_priority": "Unknown",
+      "reviewer_note": "not relevant"
+    },
+    {
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "this is for hospitals"
+    },
+    {
+      "review_id": "D7-024",
+      "company": "Ando",
+      "public_fit": "Low",
+      "strategic_priority": "Medium",
+      "reviewer_note": "maybe would high level explore"
+    }
+  ]
+}

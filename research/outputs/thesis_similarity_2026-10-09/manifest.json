@@ -1,0 +1,9 @@
+{
+  "files_sha256": {
+    "embeddings.json": "711f70f4dcdc7aac4dd486b0f1acebe668c9f8bd82813d5453d2dbaebf863379",
+    "metrics.json": "cb1be6d5b2b73959f9f2eced65ede216626ca9402aad20fbc8ad565fceb5bb1f",
+    "report.html": "f0aefa4ae8d8270028c945c52200d8ebc73e563d810cd049c9ba27f595a526d5",
+    "scores.json": "4967cf12b0eecbc050f400fba01121a0420b8a03841d7bbb197e1934acfaa072"
+  },
+  "status": "exploratory_development_not_final_test"
+}

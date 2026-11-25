@@ -1,0 +1,2022 @@
+{
+  "version": "h10-deep-review-v2",
+  "created_on": "2026-11-09",
+  "labels_frozen": false,
+  "purpose": "Unscored evidence revision requested by user before labels; frozen candidate unchanged.",
+  "model_input_allowlist": [
+    "evidence_description"
+  ],
+  "description_date_note": "November descriptions applied to an October archive, not a prospective temporal test.",
+  "records": [
+    {
+      "stable_company_id": "company:89179b91cf01fd3f",
+      "company": "EMIP 27, LLC",
+      "aliases": [
+        "EMIP 27, LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2132759/000213275926000001/0002132759-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002132759-26-000001",
+          "company": "EMIP 27, LLC",
+          "companyKey": "sec:2132759",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: REITS and Finance. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "REITS and Finance",
+          "amount_millions": 2.09,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2132759/000213275926000001/0002132759-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-24",
+          "offeringAmount": null,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "592bbec578c7332014d6031cc31144e2c66b7b7f769a2e2f2c9591d1735025a1",
+      "selection_order": "00f127dc5a1437a8a1bd80c5899e0b8de2ef49337bf154e7caf1f60ff2a08837",
+      "review_id": "H10-001",
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "Real-estate investment offering entity.",
+        "Workflow": "",
+        "Market": "Real-estate finance."
+      },
+      "evidence_description": "Product: Real-estate investment offering entity. Market: Real-estate finance.",
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2132759/000213275926000001/primary_doc.xml",
+      "additional_source_urls": [
+        "https://altstreet.investments/deals/emip-27-llc",
+        "https://altstreet.investments/edgar/2132759",
+        "https://equitymultiple.com/team"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Product: Real-estate investment offering entity. Market: Real-estate finance."
+      },
+      "evidence_note": "EMIP 27 is a Delaware LLC based in New York. Its filing identifies EM Manager LLC as managing member and names Charles Clinton, Marious Sjulsen and Michael Stern as officers of that manager. AltStreet explicitly associates this specific issuer with EquityMultiple; EquityMultiple’s team page corroborates the executive names. LIMITS: The EquityMultiple association is supported by a secondary issuer record and matching executives, not a retrieved issuer-specific platform contract. No specific property or operating software product is established.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "SEC reports securities sold of $2,090,000 in an indefinite offering, not a confirmed venture-round size. AltStreet’s offering page calls that figure the offering amount; the filing distinguishes it from total offering size. No current open raise is confirmed.",
+      "evaluation_eligible": true,
+      "original_model_input": "",
+      "evidence_tier": "business_context",
+      "research_sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2132759/000213275926000001/primary_doc.xml",
+          "type": "SEC filing; indexed text",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://altstreet.investments/deals/emip-27-llc",
+          "type": "Secondary exact-issuer record",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://altstreet.investments/edgar/2132759",
+          "type": "Secondary filing transcription",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://equitymultiple.com/team",
+          "type": "Platform team page",
+          "checked_on": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "stable_company_id": "company:0a094c1dd7425c8a",
+      "company": "Smirta Innovations Inc",
+      "aliases": [
+        "Smirta",
+        "Smirta Innovations Inc"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2155043/000215504326000001/0002155043-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002155043-26-000001",
+          "company": "Smirta Innovations Inc",
+          "companyKey": "sec:2155043",
+          "date": "2026-10-02",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-10-02. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 1.999999,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2155043/000215504326000001/0002155043-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-10-01",
+          "offeringAmount": 1999999,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "3565585ab8b7901cd20e874672113dd4fb245e494055ca43b9ee1e2f9714e584",
+      "selection_order": "01eacb9ec3cd1ee523dc5d7d840be9a6e0d19f6d69a875ecc53d38a505c17354",
+      "review_id": "H10-002",
+      "evidence_fields": {
+        "Customer": "Cancer-care practices and oncology operations teams.",
+        "Product": "AI-assisted oncology scheduling and resource-management platform.",
+        "Workflow": "Coordinates infusion scheduling, nurse assignments, physician appointments and lab resources.",
+        "Market": "Cancer-care delivery operations."
+      },
+      "evidence_description": "Customer: Cancer-care practices and oncology operations teams. Product: AI-assisted oncology scheduling and resource-management platform. Workflow: Coordinates infusion scheduling, nurse assignments, physician appointments and lab resources. Market: Cancer-care delivery operations.",
+      "description_url": "https://www.smirta.com/smirta-innovations-seamlessly-transitions-comprehensive-oncology-practice-to-their-oncosmarto-platform",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Cancer-care practices and oncology operations teams. Product: AI-assisted oncology scheduling and resource-management platform. Workflow: Coordinates infusion scheduling, nurse assignments, physician appointments and lab resources. Market: Cancer-care delivery operations."
+      },
+      "evidence_note": "Official release names Smirta Innovations Inc. and describes an Oklahoma oncology practice deployment.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: Cancer-care practices and oncology operations teams. Product: AI-assisted oncology scheduling and resource-management platform. Workflow: Coordinates infusion scheduling, nurse assignments, physician appointments and lab resources. Market: Cancer-care delivery operations."
+    },
+    {
+      "stable_company_id": "company:0fbfa3cb934402ac",
+      "company": "Cardinal Club, LLC",
+      "aliases": [
+        "Cardinal Club, LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2158624/000215862426000001/0002158624-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002158624-26-000001",
+          "company": "Cardinal Club, LLC",
+          "companyKey": "sec:2158624",
+          "date": "2026-10-05",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Other. New Form D notice filed 2026-10-05. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other",
+          "amount_millions": 0,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2158624/000215862426000001/0002158624-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": null,
+          "offeringAmount": 50000000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "5bbe05855140236cea7d8f83e5a2f54fa11a3de6581aacc10b74fae3ce08d7d0",
+      "selection_order": "01ef4d14789e1c0282b0df897a59cda64a473a661ce2e7c8343339423ac6a96a",
+      "review_id": "H10-003",
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2158624/000215862426000001/primary_doc.xml",
+      "additional_source_urls": [
+        "https://specstream.ai/data/form-d/company/cardinal-club-llc-2158624"
+      ],
+      "description_sourced": false,
+      "features": {
+        "product_description": ""
+      },
+      "evidence_note": "The exact South Carolina LLC is identified in its SEC filing. Richard J. Redican is an officer through Pintail Developers LLC, which the filing names as issuer manager. The filing discusses compensation connected with a project. LIMITS: The underlying project and business activity remain unverified. Do not substitute similarly named golf clubs or assume the Greenville Pintail commercial-real-estate website is the same manager.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "",
+      "evidence_tier": "partial",
+      "research_sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2158624/000215862426000001/primary_doc.xml",
+          "type": "SEC filing; indexed text",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://specstream.ai/data/form-d/company/cardinal-club-llc-2158624",
+          "type": "Secondary filing transcription",
+          "checked_on": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "stable_company_id": "company:5c3b498db0cf876e",
+      "company": "Toggle Bio",
+      "aliases": [
+        "Toggle Bio"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2158695/000215869526000001/0002158695-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002158695-26-000001",
+          "company": "Toggle Bio",
+          "companyKey": "sec:2158695",
+          "date": "2026-10-06",
+          "stage": "Unspecified",
+          "sector": "Healthcare",
+          "summary": "Issuer-reported industry: Biotechnology. New Form D notice filed 2026-10-06. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Biotechnology",
+          "amount_millions": 0.2,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2158695/000215869526000001/0002158695-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-05-02",
+          "offeringAmount": 200000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "9847655d5b2755f37245c1675bf45c4f94a7251a5033ae572dacd7ee73d446ed",
+      "selection_order": "02ae5a0538e4ee653b05d05a376a72f94583aa12d26d584e964f823d0bb78cb5",
+      "review_id": "H10-004",
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2158695/000215869526000001/primary_doc.xml",
+      "additional_source_urls": [
+        "https://www.cbinsights.com/company/toggle-bio",
+        "https://www.linkedin.com/in/craiglaboda",
+        "https://www.linkedin.com/in/nick-pinkin"
+      ],
+      "description_sourced": false,
+      "features": {
+        "product_description": ""
+      },
+      "evidence_note": "The Durham biotechnology issuer names Craig LaBoda, Nicholas Pinkin and Sean Burrows in filing records. LinkedIn search results associate LaBoda and Pinkin with Toggle Bio. A company directory identifies togglebio.com and the same Durham address. LIMITS: The candidate website was inaccessible and LinkedIn profiles could not be opened. Biotechnology is a broad classification, not enough to infer a therapeutic, diagnostic or software product.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "",
+      "evidence_tier": "partial",
+      "research_sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2158695/000215869526000001/primary_doc.xml",
+          "type": "SEC filing; indexed text",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.cbinsights.com/company/toggle-bio",
+          "type": "Secondary company directory",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.linkedin.com/in/craiglaboda",
+          "type": "Search-index lead; direct access failed",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.linkedin.com/in/nick-pinkin",
+          "type": "Search-index lead; direct access failed",
+          "checked_on": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "stable_company_id": "company:9a668fe761e38b10",
+      "company": "Westfield Fluid Controls, Inc.",
+      "aliases": [
+        "Westfield Fluid Controls, Inc.",
+        "Westfield Hydraulics"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157770/000215777026000001/0002157770-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002157770-26-000001",
+          "company": "Westfield Fluid Controls, Inc.",
+          "companyKey": "sec:2157770",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Manufacturing. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Manufacturing",
+          "amount_millions": 1,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157770/000215777026000001/0002157770-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-24",
+          "offeringAmount": 1000000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "d4c4ebcb93740ce51e25c7d6b65680336469bc58d79f613831344b44c8ba024f",
+      "selection_order": "02d363eeb58f87aff4e2bcf60b2f6b4415dedc2809d1b5304306f07b83519133",
+      "review_id": "H10-005",
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "Aviation and aerospace component manufacturing facility.",
+        "Workflow": "Manufactures as an affiliate of a hydraulics company.",
+        "Market": "Aviation and aerospace components."
+      },
+      "evidence_description": "Product: Aviation and aerospace component manufacturing facility. Workflow: Manufactures as an affiliate of a hydraulics company. Market: Aviation and aerospace components.",
+      "description_url": "https://www.linkedin.com/showcase/westfield-fluid-controls-inc/",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Product: Aviation and aerospace component manufacturing facility. Workflow: Manufactures as an affiliate of a hydraulics company. Market: Aviation and aerospace components."
+      },
+      "evidence_note": "Exact company-name LinkedIn page identifies Lafayette, Louisiana and affiliation with Westfield Hydraulics. Specific customer and product detail is limited.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Product: Aviation and aerospace component manufacturing facility. Workflow: Manufactures as an affiliate of a hydraulics company. Market: Aviation and aerospace components."
+    },
+    {
+      "stable_company_id": "company:b91f7f4fedae3f33",
+      "company": "B3R ESTATES LLC",
+      "aliases": [
+        "B3R ESTATES LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2057272/000119312526408209/0001193125-26-408209-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0001193125-26-408209",
+          "company": "B3R ESTATES LLC",
+          "companyKey": "sec:2057272",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Other Real Estate. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Real Estate",
+          "amount_millions": 0,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2057272/000119312526408209/0001193125-26-408209-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": null,
+          "offeringAmount": 5000000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "ee6c90daa741a24eaeb61448a3da75c96fe70ec9229023fafcf5ac666dfa6ea8",
+      "selection_order": "031b783d2cd06381e859c007bc671bdd4bbcd7349c18c7544b041b2010c5a083",
+      "review_id": "H10-006",
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "Real-estate entity conducting a private equity offering.",
+        "Workflow": "",
+        "Market": "Real estate; issuer reports Other Real Estate."
+      },
+      "evidence_description": "Product: Real-estate entity conducting a private equity offering. Market: Real estate; issuer reports Other Real Estate.",
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2057272/000119312526408209/primary_doc.xml",
+      "additional_source_urls": [
+        "https://www.formds.com/issuers/b3r-estates-llc"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Product: Real-estate entity conducting a private equity offering. Market: Real estate; issuer reports Other Real Estate."
+      },
+      "evidence_note": "The exact Texas LLC in Prosper reports Other Real Estate in its September 30 SEC filing. Raghu Raj Reddy Buchannagari is named as promoter and signs as manager. This supports a broad real-estate description even without a company website. LIMITS: Specific properties and operating services remain unknown. A related-name B3R Investments/Dakuri record was not treated as proof of this issuer’s assets.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "The September filing reports a $5M offering and zero sold, with first sale yet to occur. It does not establish a completed funding round or current offering availability. No current open raise is confirmed.",
+      "evaluation_eligible": true,
+      "original_model_input": "",
+      "evidence_tier": "business_context",
+      "research_sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2057272/000119312526408209/primary_doc.xml",
+          "type": "SEC filing; indexed text",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.formds.com/issuers/b3r-estates-llc",
+          "type": "Secondary filing transcription",
+          "checked_on": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "stable_company_id": "company:95199d6f9614f0ee",
+      "company": "ROC",
+      "aliases": [
+        "ROC",
+        "Rank One Computing",
+        "Rank One Computing Corporation"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSXhJZkZ6TWR3SldWU1RRNFVyYUtXOU1UT083LWpERllKZWRYZ0FRSjI4UldiNGt5ZlI3SWpyLVdrTkxRLWtSU0RxWWlHU2tMa3Y1eHpWUTYzTTQ0UHRPUWU5Y2hMQ1BEbHVOUmpITENlbmxvc1V5UW5CYTViYThzVjlUWVR2Y2U4NUxrSWk1MDAtZ2ZqdVIwN0pNVkphWkg1VkdjTUhXczY0VHZmTXJqMW8tQXVzeFpuSnlPV2Q5OWlJdHB5TEhJZUlwcmZoNzNCaVpOTXRZRkVZMmN6RWdiT3dsc1lYV3RadGFLUW1XOUxZS3A5cmc"
+      ],
+      "records": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSXhJZkZ6TWR3SldWU1RRNFVyYUtXOU1UT083LWpERllKZWRYZ0FRSjI4UldiNGt5ZlI3SWpyLVdrTkxRLWtSU0RxWWlHU2tMa3Y1eHpWUTYzTTQ0UHRPUWU5Y2hMQ1BEbHVOUmpITENlbmxvc1V5UW5CYTViYThzVjlUWVR2Y2U4NUxrSWk1MDAtZ2ZqdVIwN0pNVkphWkg1VkdjTUhXczY0VHZmTXJqMW8tQXVzeFpuSnlPV2Q5OWlJdHB5TEhJZUlwcmZoNzNCaVpOTXRZRkVZMmN6RWdiT3dsc1lYV3RadGFLUW1XOUxZS3A5cmc",
+          "company": "ROC",
+          "companyKey": "news:roc",
+          "date": "2026-09-28",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "ROC Secures $64.3 Million U.S. Department of Justice Contract for Digital Evidence Technology &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "ROC Secures $64.3 Million U.S. Department of Justice Contract for Digital Evidence Technology &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSXhJZkZ6TWR3SldWU1RRNFVyYUtXOU1UT083LWpERllKZWRYZ0FRSjI4UldiNGt5ZlI3SWpyLVdrTkxRLWtSU0RxWWlHU2tMa3Y1eHpWUTYzTTQ0UHRPUWU5Y2hMQ1BEbHVOUmpITENlbmxvc1V5UW5CYTViYThzVjlUWVR2Y2U4NUxrSWk1MDAtZ2ZqdVIwN0pNVkphWkg1VkdjTUhXczY0VHZmTXJqMW8tQXVzeFpuSnlPV2Q5OWlJdHB5TEhJZUlwcmZoNzNCaVpOTXRZRkVZMmN6RWdiT3dsc1lYV3RadGFLUW1XOUxZS3A5cmc",
+          "title": "ROC Secures $64.3 Million U.S. Department of Justice Contract for Digital Evidence Technology - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "a00f85a4fa522022fddd9b7fc296e8356893a4591bdc7ff879e8f1d42d74838a",
+      "selection_order": "034775f6ee5f684720df6a3c43f61928a0f51932e6fa298a9556edcea40234ef",
+      "review_id": "H10-007",
+      "evidence_fields": {
+        "Customer": "Government agencies and integrator partners.",
+        "Product": "Vision AI, biometrics, video analytics and digital-evidence software.",
+        "Workflow": "Ingests, reviews, analyzes and produces digital evidence, including mobile-phone and social-media data, for federal prosecutions.",
+        "Market": "Public safety, defense and digital commerce."
+      },
+      "evidence_description": "Customer: Government agencies and integrator partners. Product: Vision AI, biometrics, video analytics and digital-evidence software. Workflow: Ingests, reviews, analyzes and produces digital evidence, including mobile-phone and social-media data, for federal prosecutions. Market: Public safety, defense and digital commerce.",
+      "description_url": "https://investors.roc.ai/pr/roc-secures-643-million-us-department-of-justice-contract-for-digital-evidence-technology",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Government agencies and integrator partners. Product: Vision AI, biometrics, video analytics and digital-evidence software. Workflow: Ingests, reviews, analyzes and produces digital evidence, including mobile-phone and social-media data, for federal prosecutions. Market: Public safety, defense and digital commerce."
+      },
+      "evidence_note": "Official investor release names Rank One Computing Corporation d/b/a ROC. The archived event is a contract, not a financing round.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Verified contract announcement, not a venture financing round. The $64.3M figure is a multi-year contract ceiling including options.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: Government agencies and integrator partners. Product: Vision AI, biometrics, video analytics and digital-evidence software. Workflow: Ingests, reviews, analyzes and produces digital evidence, including mobile-phone and social-media data, for federal prosecutions. Market: Public safety, defense and digital commerce."
+    },
+    {
+      "stable_company_id": "company:cdeb6c0dbf9769e7",
+      "company": "Ambitious Bio",
+      "aliases": [
+        "Ambitious Bio"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNmluZENrTVUxYjdhMG1zN3Y0Y251LU92cXVtV3AwcHRSTDVyMGRmNTRjWFlEckVDQVA4OXNsblBkMFJrSHhsVEtjSGQ5dWtIVzROWmhoUDcyNzdkVnE5VzNTbEZtVjdianlPZTdpMHlFa1cwTWd6UHgzVEJibFBHbUEtOUx5aW1GMUVoV2FPT2dlQm1Rb2c"
+      ],
+      "records": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMilgFBVV95cUxNNmluZENrTVUxYjdhMG1zN3Y0Y251LU92cXVtV3AwcHRSTDVyMGRmNTRjWFlEckVDQVA4OXNsblBkMFJrSHhsVEtjSGQ5dWtIVzROWmhoUDcyNzdkVnE5VzNTbEZtVjdianlPZTdpMHlFa1cwTWd6UHgzVEJibFBHbUEtOUx5aW1GMUVoV2FPT2dlQm1Rb2c",
+          "company": "Ambitious Bio",
+          "companyKey": "news:ambitious bio",
+          "date": "2026-09-29",
+          "stage": "Seed",
+          "sector": "Enterprise software",
+          "summary": "Ambitious Bio raises $6M seed to map human proteins for AI &nbsp;&nbsp; Dealroom",
+          "capabilityText": "Ambitious Bio raises $6M seed to map human proteins for AI &nbsp;&nbsp; Dealroom",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNmluZENrTVUxYjdhMG1zN3Y0Y251LU92cXVtV3AwcHRSTDVyMGRmNTRjWFlEckVDQVA4OXNsblBkMFJrSHhsVEtjSGQ5dWtIVzROWmhoUDcyNzdkVnE5VzNTbEZtVjdianlPZTdpMHlFa1cwTWd6UHgzVEJibFBHbUEtOUx5aW1GMUVoV2FPT2dlQm1Rb2c",
+          "title": "Ambitious Bio raises $6M seed to map human proteins for AI - Dealroom",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "28d3552cb84c7033bbea83cdeb73847ff9b1a92468e3adc2a49ca56427d2dd46",
+      "selection_order": "03e41da12e7bdff3d1bffc5b0ec31a54fd1fb450a3e376d1254799c560539aa3",
+      "review_id": "H10-008",
+      "evidence_fields": {
+        "Customer": "Teams training biological AI models.",
+        "Product": "Whole-body biological dataset with tissue-level molecular profiles.",
+        "Workflow": "Generates matched molecular measurements across organs and links them to donor clinical history for model development.",
+        "Market": "Biological AI and life-sciences data infrastructure."
+      },
+      "evidence_description": "Customer: Teams training biological AI models. Product: Whole-body biological dataset with tissue-level molecular profiles. Workflow: Generates matched molecular measurements across organs and links them to donor clinical history for model development. Market: Biological AI and life-sciences data infrastructure.",
+      "description_url": "https://ambitious.bio/about",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Teams training biological AI models. Product: Whole-body biological dataset with tissue-level molecular profiles. Workflow: Generates matched molecular measurements across organs and links them to donor clinical history for model development. Market: Biological AI and life-sciences data infrastructure."
+      },
+      "evidence_note": "Official about page matches the biological-data company in the archived announcement.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: Teams training biological AI models. Product: Whole-body biological dataset with tissue-level molecular profiles. Workflow: Generates matched molecular measurements across organs and links them to donor clinical history for model development. Market: Biological AI and life-sciences data infrastructure."
+    },
+    {
+      "stable_company_id": "company:fad0e157228d6748",
+      "company": "mika",
+      "aliases": [
+        "Exclusive: mika"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXpkMHJ4cFczYTlTa1A4TDZYRnRIeUVlTC12dzMtLWRJSGcwNzEzbGZCaGE1eVY3QW9LaURNZGltQmdGM0Z4STFkSmlpWThzVFJtbmdPVG5xRkE3Q1g3dFNBQUMwcXhPUllaV1g1ZDJGREtKdHEyNlJFUGJkcTg1RjVOX3ZCclMzUUtqcEhfUnMxYVRDbVE1MUF3"
+      ],
+      "records": [
+        {
+          "id": "techfundingnews-indexed:https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXpkMHJ4cFczYTlTa1A4TDZYRnRIeUVlTC12dzMtLWRJSGcwNzEzbGZCaGE1eVY3QW9LaURNZGltQmdGM0Z4STFkSmlpWThzVFJtbmdPVG5xRkE3Q1g3dFNBQUMwcXhPUllaV1g1ZDJGREtKdHEyNlJFUGJkcTg1RjVOX3ZCclMzUUtqcEhfUnMxYVRDbVE1MUF3",
+          "company": "Exclusive: mika",
+          "companyKey": "news:exclusive mika",
+          "date": "2026-09-23",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Exclusive: mika raises €6M to replace Germany's tax adviser with AI. Check out its pitch deck &nbsp;&nbsp; Tech Funding News",
+          "capabilityText": "Exclusive: mika raises €6M to replace Germany's tax adviser with AI. Check out its pitch deck &nbsp;&nbsp; Tech Funding News",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXpkMHJ4cFczYTlTa1A4TDZYRnRIeUVlTC12dzMtLWRJSGcwNzEzbGZCaGE1eVY3QW9LaURNZGltQmdGM0Z4STFkSmlpWThzVFJtbmdPVG5xRkE3Q1g3dFNBQUMwcXhPUllaV1g1ZDJGREtKdHEyNlJFUGJkcTg1RjVOX3ZCclMzUUtqcEhfUnMxYVRDbVE1MUF3",
+          "title": "Exclusive: mika raises €6M to replace Germany's tax adviser with AI. Check out its pitch deck",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of Tech Funding News; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "d0073ed6a1cb1950bd0bf95f10f784fd212b80ff18f744a03e25f60402401a51",
+      "selection_order": "0467cd0b3258c65b6f5c6fa3f88db6d1e05197b9142c2c617ed47039164ce790",
+      "review_id": "H10-009",
+      "evidence_fields": {
+        "Customer": "German small businesses, startups and agencies.",
+        "Product": "AI-assisted bookkeeping and tax-preparation software.",
+        "Workflow": "Validates invoices, assigns accounts, prepares VAT returns and supports financial statements with accountant or tax-adviser involvement.",
+        "Market": "Small-business accounting in Germany."
+      },
+      "evidence_description": "Customer: German small businesses, startups and agencies. Product: AI-assisted bookkeeping and tax-preparation software. Workflow: Validates invoices, assigns accounts, prepares VAT returns and supports financial statements with accountant or tax-adviser involvement. Market: Small-business accounting in Germany.",
+      "description_url": "https://getmika.de/en",
+      "additional_source_urls": [
+        "https://getmika.de/en/press"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: German small businesses, startups and agencies. Product: AI-assisted bookkeeping and tax-preparation software. Workflow: Validates invoices, assigns accounts, prepares VAT returns and supports financial statements with accountant or tax-adviser involvement. Market: Small-business accounting in Germany."
+      },
+      "evidence_note": "Company press page links the same September 2026 funding announcement; English-language product page reviewed.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: German small businesses, startups and agencies. Product: AI-assisted bookkeeping and tax-preparation software. Workflow: Validates invoices, assigns accounts, prepares VAT returns and supports financial statements with accountant or tax-adviser involvement. Market: Small-business accounting in Germany."
+    },
+    {
+      "stable_company_id": "company:f3c0e33f45b403a2",
+      "company": "Outerlimit",
+      "aliases": [
+        "Outerlimit"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwU291aldMTzRTaU5wR3RGWHI4dDhkNDI1SDdSMlFaUGVrcHY3Sks2MnZGY1dHZlZNNG16bzlraEhhak11MHdVNmtPMFRLTUNFcFNUb2Z1SGlTRG5hWk1qUVBGLWdYWi1N0gFuQVVfeXFMUEtIcXdWZktFNGFpdmVUczZyY2VHV0xXZDFBSHBYVHhTMnNFS0JTelpaeEszZVREak94eHNsYk5kSE4weHU2VDRQd3NjaklJUUc2TngyRlpvTVRya21FUU9yZzlCWGNXUFJ1bFVnaVE"
+      ],
+      "records": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwU291aldMTzRTaU5wR3RGWHI4dDhkNDI1SDdSMlFaUGVrcHY3Sks2MnZGY1dHZlZNNG16bzlraEhhak11MHdVNmtPMFRLTUNFcFNUb2Z1SGlTRG5hWk1qUVBGLWdYWi1N0gFuQVVfeXFMUEtIcXdWZktFNGFpdmVUczZyY2VHV0xXZDFBSHBYVHhTMnNFS0JTelpaeEszZVREak94eHNsYk5kSE4weHU2VDRQd3NjaklJUUc2TngyRlpvTVRya21FUU9yZzlCWGNXUFJ1bFVnaVE",
+          "company": "Outerlimit",
+          "companyKey": "news:outerlimit",
+          "date": "2026-09-25",
+          "stage": "Pre-seed",
+          "sector": "Enterprise software",
+          "summary": "Outerlimit Raises $16 Million Pre-Seed To Launch Zero Trust Security Platform For AI Agents &nbsp;&nbsp; Pulse 2.0",
+          "capabilityText": "Outerlimit Raises $16 Million Pre-Seed To Launch Zero Trust Security Platform For AI Agents &nbsp;&nbsp; Pulse 2.0",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwU291aldMTzRTaU5wR3RGWHI4dDhkNDI1SDdSMlFaUGVrcHY3Sks2MnZGY1dHZlZNNG16bzlraEhhak11MHdVNmtPMFRLTUNFcFNUb2Z1SGlTRG5hWk1qUVBGLWdYWi1N0gFuQVVfeXFMUEtIcXdWZktFNGFpdmVUczZyY2VHV0xXZDFBSHBYVHhTMnNFS0JTelpaeEszZVREak94eHNsYk5kSE4weHU2VDRQd3NjaklJUUc2TngyRlpvTVRya21FUU9yZzlCWGNXUFJ1bFVnaVE",
+          "title": "Outerlimit Raises $16 Million Pre-Seed To Launch Zero Trust Security Platform For AI Agents - Pulse 2.0",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "ecb58a99c53218404c4cbb101e68a5652ce1b83f549d56bddec770bd740a3dce",
+      "selection_order": "04d967433a6dcfb377e21fbc947076943160de977b66be4fd8607199ea998a2f",
+      "review_id": "H10-010",
+      "evidence_fields": {
+        "Customer": "Enterprises deploying AI agents.",
+        "Product": "Security and authorization layer for agentic AI.",
+        "Workflow": "Provides controls and observability over agent actions and enforces authorization policies.",
+        "Market": "Enterprise AI security."
+      },
+      "evidence_description": "Customer: Enterprises deploying AI agents. Product: Security and authorization layer for agentic AI. Workflow: Provides controls and observability over agent actions and enforces authorization policies. Market: Enterprise AI security.",
+      "description_url": "https://www.outerlimit.com/",
+      "additional_source_urls": [
+        "https://www.outerlimit.com/company-news/outerlimit-launch"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Enterprises deploying AI agents. Product: Security and authorization layer for agentic AI. Workflow: Provides controls and observability over agent actions and enforces authorization policies. Market: Enterprise AI security."
+      },
+      "evidence_note": "Official launch announcement matches the archived pre-seed story.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: Enterprises deploying AI agents. Product: Security and authorization layer for agentic AI. Workflow: Provides controls and observability over agent actions and enforces authorization policies. Market: Enterprise AI security."
+    },
+    {
+      "stable_company_id": "company:b091c13bf6cd3d6f",
+      "company": "Raveum-PVC-Texas-D1 LLC",
+      "aliases": [
+        "Raveum-PVC-Texas-D1 LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2156945/000215694526000001/0002156945-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002156945-26-000001",
+          "company": "Raveum-PVC-Texas-D1 LLC",
+          "companyKey": "sec:2156945",
+          "date": "2026-09-28",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Other Real Estate. New Form D notice filed 2026-09-28. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Real Estate",
+          "amount_millions": 0.2005,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2156945/000215694526000001/0002156945-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-08-10",
+          "offeringAmount": 525500,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "957f8a351dac75ea248cabc75266e3ca47290492d5effb4fecf6e3d50a7da979",
+      "selection_order": "06610fed9e772f3ddd60508e93332bcabfb510159a40df1aef827862f7dc288a",
+      "review_id": "H10-011",
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "Real-estate investment offering entity.",
+        "Workflow": "",
+        "Market": "Real estate."
+      },
+      "evidence_description": "Product: Real-estate investment offering entity. Market: Real estate.",
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2156945/000215694526000001/primary_doc.xml",
+      "additional_source_urls": [
+        "https://www.formds.com/issuers/raveum-pvc-texas-d1-llc",
+        "https://www.raveum.com/company/about"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Product: Real-estate investment offering entity. Market: Real estate."
+      },
+      "evidence_note": "Raveum-PVC-Texas-D1 is a Delaware LLC with an Austin address, reporting Other Real Estate and naming Kabir Israni as CEO. Raveum’s own page names Israni as founder/CEO and describes cross-border investment in U.S. commercial property. LIMITS: A relationship to Raveum is strongly suggested by the distinctive name, officer and location. The exact ownership relationship and property were not independently established. Raveum platform capabilities are not attributed to the LLC.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "The filing reports $200,500 sold but zero investors. Preserve this inconsistency; neither value is a verified venture-round amount. No current open raise is confirmed.",
+      "evaluation_eligible": true,
+      "original_model_input": "",
+      "evidence_tier": "business_context",
+      "research_sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2156945/000215694526000001/primary_doc.xml",
+          "type": "SEC filing; indexed text",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.formds.com/issuers/raveum-pvc-texas-d1-llc",
+          "type": "Secondary filing transcription",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.raveum.com/company/about",
+          "type": "Related platform page",
+          "checked_on": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "stable_company_id": "company:8f476ebb512e7259",
+      "company": "Marital Home Holdings, Inc.",
+      "aliases": [
+        "Marital Home Holdings, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2155189/000215518926000001/0002155189-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002155189-26-000001",
+          "company": "Marital Home Holdings, Inc.",
+          "companyKey": "sec:2155189",
+          "date": "2026-10-01",
+          "stage": "Unspecified",
+          "sector": "Insurance technology",
+          "summary": "Issuer-reported industry: Insurance. New Form D notice filed 2026-10-01. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Insurance",
+          "amount_millions": 0.01,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2155189/000215518926000001/0002155189-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-29",
+          "offeringAmount": null,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "d06eec4afddf02ffde5cdc020c7e2c2173c41a9864c35d31982641df47d3fec6",
+      "selection_order": "07380791322fcc3d04ebd54f1d6ef12eb406a04bd8bb2259359d5032b2ae61e2",
+      "review_id": "H10-012",
+      "evidence_fields": {
+        "Customer": "People navigating the marital home during divorce.",
+        "Product": "Technology-enabled platform focused on marital-home issues in divorce.",
+        "Workflow": "",
+        "Market": "Divorce-related housing services."
+      },
+      "evidence_description": "Customer: People navigating the marital home during divorce. Product: Technology-enabled platform focused on marital-home issues in divorce. Market: Divorce-related housing services.",
+      "description_url": "https://www.linkedin.com/posts/ellamolonycook_%F0%9D%97%98%F0%9D%97%AE%F0%9D%97%BF%F0%9D%97%B9%F0%9D%98%86-%F0%9D%97%A6%F0%9D%98%81%F0%9D%97%AE%F0%9D%97%B4%F0%9D%97%B2-%F0%9D%97%99%F0%9D%97%B2%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%B9%F0%9D%97%B2-%F0%9D%97%99%F0%9D%97%BC%F0%9D%97%B0%F0%9D%98%82%F0%9D%98%80%F0%9D%97%B2%F0%9D%97%B1-activity-7366494695310438402-2FU2",
+      "additional_source_urls": [
+        "https://www.1752.vc/testimonials-startups",
+        "https://www.sec.gov/Archives/edgar/data/2155189/000215518926000001/primary_doc.xml",
+        "https://hellomonthlyincome.com/about/"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: People navigating the marital home during divorce. Product: Technology-enabled platform focused on marital-home issues in divorce. Market: Divorce-related housing services."
+      },
+      "evidence_note": "Jeffrey A. Landers explicitly describes Marital Home Holdings Inc. in a public LinkedIn comment as a tech-enabled platform focused on the marital home in divorce. The founder name matches the SEC filing and a 1752vc founder testimonial. LIMITS: The founder statement is historical (displayed as 12 months old), not a current detailed product specification. His separate Hello Monthly Income agency offers life/disability insurance, but no verified legal link allows those services to be assigned to this issuer. Actual features and deployment remain uncertain.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "The founder’s historical pre-seed fundraising comment is not confirmation of current stage or an open raise. SEC filing category Insurance does not establish a specific insurance product. No current open raise is confirmed.",
+      "evaluation_eligible": true,
+      "original_model_input": "",
+      "evidence_tier": "business_context",
+      "research_sources": [
+        {
+          "url": "https://www.linkedin.com/posts/ellamolonycook_%F0%9D%97%98%F0%9D%97%AE%F0%9D%97%BF%F0%9D%97%B9%F0%9D%98%86-%F0%9D%97%A6%F0%9D%98%81%F0%9D%97%AE%F0%9D%97%B4%F0%9D%97%B2-%F0%9D%97%99%F0%9D%97%B2%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%B9%F0%9D%97%B2-%F0%9D%97%99%F0%9D%97%BC%F0%9D%97%B0%F0%9D%98%82%F0%9D%98%80%F0%9D%97%B2%F0%9D%97%B1-activity-7366494695310438402-2FU2",
+          "type": "Founder-authored public LinkedIn comment",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.1752.vc/testimonials-startups",
+          "type": "Accelerator founder identification",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2155189/000215518926000001/primary_doc.xml",
+          "type": "SEC filing; indexed text",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://hellomonthlyincome.com/about/",
+          "type": "Separate founder business; contextual lead only",
+          "checked_on": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "stable_company_id": "company:b07326fb2e75d370",
+      "company": "Capna Intellectual",
+      "aliases": [
+        "Bloom",
+        "Bloom Brands",
+        "Capna Intellectual"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2059555/000205955526000003/0002059555-26-000003-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002059555-26-000003",
+          "company": "Capna Intellectual",
+          "companyKey": "sec:2059555",
+          "date": "2026-09-29",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Other. New Form D notice filed 2026-09-29. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other",
+          "amount_millions": 1.5,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2059555/000205955526000003/0002059555-26-000003-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-14",
+          "offeringAmount": null,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "a4e353634cf2dc901f5c6f8757e2bbd844c6e661a533d0b20d61ae55d6180d30",
+      "selection_order": "0740c3ff59aa46a63a21800265cdc98dfae9e928eab7f8b70c9391f5a47627dd",
+      "review_id": "H10-013",
+      "evidence_fields": {
+        "Customer": "Cannabis consumers.",
+        "Product": "Cannabis vape products and pre-roll brand.",
+        "Workflow": "Develops cannabis formulations and consumer vaping products.",
+        "Market": "Cannabis products."
+      },
+      "evidence_description": "Customer: Cannabis consumers. Product: Cannabis vape products and pre-roll brand. Workflow: Develops cannabis formulations and consumer vaping products. Market: Cannabis products.",
+      "description_url": "https://thebloombrands.com/2021/05/04/capna-intellectual-dba-bloom-brands-launches-a-new-brand-treat-to-bring-back-old-school-cannabis-pre-rolls/",
+      "additional_source_urls": [
+        "https://thebloombrands.com/about-us/"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Cannabis consumers. Product: Cannabis vape products and pre-roll brand. Workflow: Develops cannabis formulations and consumer vaping products. Market: Cannabis products."
+      },
+      "evidence_note": "Company-owned historical release explicitly identifies Capna Intellectual as d/b/a Bloom Brands; current about page supplies product context.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: Cannabis consumers. Product: Cannabis vape products and pre-roll brand. Workflow: Develops cannabis formulations and consumer vaping products. Market: Cannabis products."
+    },
+    {
+      "stable_company_id": "company:4772dba3e8df66fe",
+      "company": "Skyline Investors, LLC",
+      "aliases": [
+        "Skyline Investors, LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157173/000215717326000001/0002157173-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002157173-26-000001",
+          "company": "Skyline Investors, LLC",
+          "companyKey": "sec:2157173",
+          "date": "2026-09-25",
+          "stage": "Unspecified",
+          "sector": "Insurance technology",
+          "summary": "Issuer-reported industry: Insurance. New Form D notice filed 2026-09-25. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Insurance",
+          "amount_millions": 0.029,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157173/000215717326000001/0002157173-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-10",
+          "offeringAmount": 100000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "f59e2c9487ffa196156a765bee0c1028a9ef55509aa23dca106a2e0540cd2dd9",
+      "selection_order": "07917e9a2fe4ee0f9ab98d9277a2392677101eee7903fccdb5a8cbc63c3128c6",
+      "review_id": "H10-014",
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2157173/000215717326000001/primary_doc.xml",
+      "additional_source_urls": [
+        "https://www.streetinsider.com/SEC%2BFilings/Form%2B%2BD%2B%2B%2B%2B%2B%2B%2B%2B%2B%2BSkyline%2BInvestors%2C%2BLLC/27106982.html",
+        "https://www.pagodarpm.com/agents/deborah-kessler/"
+      ],
+      "description_sourced": false,
+      "features": {
+        "product_description": ""
+      },
+      "evidence_note": "The Pennsylvania issuer reports Insurance and names Deborah Kessler as president of its manager. Pagoda Realty’s own page identifies a Deborah Kessler as president of Skyline Settlement Services at the same street address, with suite 209 rather than 209A. LIMITS: This is a plausible title/settlement-services connection, not proof that Skyline Investors is the operating business or owns it. Do not attach the unrelated Los Angeles Skyline Investors investment firm. Specific issuer capabilities remain unknown.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "",
+      "evidence_tier": "partial",
+      "research_sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2157173/000215717326000001/primary_doc.xml",
+          "type": "SEC filing identity link",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.streetinsider.com/SEC%2BFilings/Form%2B%2BD%2B%2B%2B%2B%2B%2B%2B%2B%2B%2BSkyline%2BInvestors%2C%2BLLC/27106982.html",
+          "type": "Republished filing",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.pagodarpm.com/agents/deborah-kessler/",
+          "type": "Related-person lead; legal link unconfirmed",
+          "checked_on": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "stable_company_id": "company:a8e724b4387a43ec",
+      "company": "DF Marquis, LLC",
+      "aliases": [
+        "DF Marquis, LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2155049/000215504926000001/0002155049-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002155049-26-000001",
+          "company": "DF Marquis, LLC",
+          "companyKey": "sec:2155049",
+          "date": "2026-10-02",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Commercial. New Form D notice filed 2026-10-02. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Commercial",
+          "amount_millions": 0.505901,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2155049/000215504926000001/0002155049-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-18",
+          "offeringAmount": 505901,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "a2c17a334b425cc3a5d21715e8fc6447a3f7d2590d6bfb9eb22cc0e0de6ca464",
+      "selection_order": "08e206b80a3ec27d67e461c6ceb2f00f13ef772495a412226344132dc9b4b4a3",
+      "review_id": "H10-015",
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "Commercial real-estate offering entity.",
+        "Workflow": "",
+        "Market": "Commercial real estate."
+      },
+      "evidence_description": "Product: Commercial real-estate offering entity. Market: Commercial real estate.",
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2155049/000215504926000001/primary_doc.xml",
+      "additional_source_urls": [
+        "https://specstream.ai/data/form-d/company/df-marquis-llc-2155049",
+        "https://altmountain.com/fund/df-marquis-llc-2155049/"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Product: Commercial real-estate offering entity. Market: Commercial real estate."
+      },
+      "evidence_note": "The exact DF Marquis issuer is in Jeffersonville, Indiana, incorporated in Kentucky. Its Form D reports Commercial within the real-estate classification; filing-based directories identify commercial real estate. Officers include Thomas Floyd and Kacie Allyn Wilkinson. LIMITS: A Marquis Apartments entity shares an officer and address context, but a direct ownership or specific-property link was not established. Do not treat the two issuers as interchangeable.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "",
+      "evidence_tier": "business_context",
+      "research_sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2155049/000215504926000001/primary_doc.xml",
+          "type": "SEC filing; indexed text",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://specstream.ai/data/form-d/company/df-marquis-llc-2155049",
+          "type": "Secondary filing transcription",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://altmountain.com/fund/df-marquis-llc-2155049/",
+          "type": "Secondary fund directory",
+          "checked_on": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "stable_company_id": "company:cb7bf88816bb40d3",
+      "company": "Lakeside Landing Investment Group LLC",
+      "aliases": [
+        "Lakeside Landing Investment Group LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157680/000215768026000001/0002157680-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002157680-26-000001",
+          "company": "Lakeside Landing Investment Group LLC",
+          "companyKey": "sec:2157680",
+          "date": "2026-09-29",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Commercial. New Form D notice filed 2026-09-29. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Commercial",
+          "amount_millions": 0,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157680/000215768026000001/0002157680-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": null,
+          "offeringAmount": 16000000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "430145eef9261205207fe21260a72833327f5d923820b3053e410ff6a67f778a",
+      "selection_order": "08e53a9cfe9f467bf9ca36b46678499478dd987c0d00c985d2ab374a7ebd26ea",
+      "review_id": "H10-016",
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "Property-investment entity.",
+        "Workflow": "Conducts an offering connected with a property purchase.",
+        "Market": "Commercial real estate."
+      },
+      "evidence_description": "Product: Property-investment entity. Workflow: Conducts an offering connected with a property purchase. Market: Commercial real estate.",
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2157680/000215768026000001/primary_doc.xml",
+      "additional_source_urls": [
+        "https://www.formds.com/issuers/lakeside-landing-investment-group-llc",
+        "https://www.indeed.com/cmp/Sns-Management-1"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Product: Property-investment entity. Workflow: Conducts an offering connected with a property purchase. Market: Commercial real estate."
+      },
+      "evidence_note": "The exact Cincinnati issuer reports commercial real estate and names Jered Sturm. Its SEC disclosure explicitly ties payments to a percentage of a property purchase price, providing evidence of property-investment activity beyond the company name. LIMITS: SNS Management has a matching executive and street address in a company-profile source, but no direct legal ownership or exact Lakeside property link was established. No property-management technology is attributed to the issuer.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "",
+      "evidence_tier": "business_context",
+      "research_sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2157680/000215768026000001/primary_doc.xml",
+          "type": "SEC filing; indexed text",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.formds.com/issuers/lakeside-landing-investment-group-llc",
+          "type": "Secondary filing transcription",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.indeed.com/cmp/Sns-Management-1",
+          "type": "Related-company lead only",
+          "checked_on": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "stable_company_id": "company:17ea803c7f77e9a3",
+      "company": "Creek Two Land LLC",
+      "aliases": [
+        "Creek Two Land LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2155058/000215505826000001/0002155058-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002155058-26-000001",
+          "company": "Creek Two Land LLC",
+          "companyKey": "sec:2155058",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Commercial. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Commercial",
+          "amount_millions": 7.003816,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2155058/000215505826000001/0002155058-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-28",
+          "offeringAmount": 7003816,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "eaf36117917ce18d346c93584f7c19b17869c516572d1337b62db678c9753069",
+      "selection_order": "0b2f0ad7f7c2b99692ff8f3d1806997da29b8156ddc05dff6f9cf8faa3627d8e",
+      "review_id": "H10-017",
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "Commercial real-estate entity.",
+        "Workflow": "",
+        "Market": "Commercial property."
+      },
+      "evidence_description": "Product: Commercial real-estate entity. Market: Commercial property.",
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2155058/000215505826000001/primary_doc.xml",
+      "additional_source_urls": [
+        "https://www.formds.com/issuers/creek-two-land-llc",
+        "https://specstream.ai/data/form-d/company/creek-two-land-llc-2155058",
+        "https://www.oakcreekwi.gov/home/showpublisheddocument/18905/638515588736630000"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Product: Commercial real-estate entity. Market: Commercial property."
+      },
+      "evidence_note": "The exact Waukesha issuer is classified as commercial real estate. Filing records name Michael A. Faber and Capstone Development Company, with the latter described as manager. Indexed Oak Creek municipal records name Creek Two Land and Michael Faber in a property-planning matter, with the same Capstone office address. LIMITS: Municipal PDFs returned 404 on direct retrieval, so their indexed text is corroborating context only. A specific property use or tenant is not included in the model description.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "",
+      "evidence_tier": "business_context",
+      "research_sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2155058/000215505826000001/primary_doc.xml",
+          "type": "SEC filing; indexed text",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.formds.com/issuers/creek-two-land-llc",
+          "type": "Secondary filing transcription",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://specstream.ai/data/form-d/company/creek-two-land-llc-2155058",
+          "type": "Secondary filing transcription",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.oakcreekwi.gov/home/showpublisheddocument/18905/638515588736630000",
+          "type": "Municipal agenda search-index evidence; PDF not retrieved",
+          "checked_on": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "stable_company_id": "company:190832408e35096c",
+      "company": "Dextr AI",
+      "aliases": [
+        "Dextr AI",
+        "Exclusive: From Booking Calls To Late Check-Ins"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCOTNlWFE2RFpqZlBldFBaR3VrcEFlSGd6eHFxTG9sNVdHV0VBdFdOVUdLdjNERGNobmZFTXpxdERtVmlWUkdZNC15cXJQQnFZNk01NmI5ZDJuelJzcWRTbEs2YjRSa2lrbW9zeVB3",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM1g3ZnZUa21mQUdzVno4eGtnRVlZWFlzVTY0eWVqd05tRmRsMmdkdldaRWdmbmVuU2hiOFlTU0pfdlBhWTE2Nm5Jb1pSMU9OWnZzTEdxNEFLZXNnZ2dLTnd4cTN3TUpvb3ozOExZc18tR2R0VHpoakhFa3BDLWtSbUsycFlNQ3FrNU9rUA"
+      ],
+      "records": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMijAFBVV95cUxOM1g3ZnZUa21mQUdzVno4eGtnRVlZWFlzVTY0eWVqd05tRmRsMmdkdldaRWdmbmVuU2hiOFlTU0pfdlBhWTE2Nm5Jb1pSMU9OWnZzTEdxNEFLZXNnZ2dLTnd4cTN3TUpvb3ozOExZc18tR2R0VHpoakhFa3BDLWtSbUsycFlNQ3FrNU9rUA",
+          "company": "Exclusive: From Booking Calls To Late Check-Ins",
+          "companyKey": "news:exclusive from booking calls to late check ins",
+          "date": "2026-09-24",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Exclusive: From Booking Calls To Late Check-Ins, Dextr AI Raises $6.7M For Hotel AI Agents &nbsp;&nbsp; Crunchbase News",
+          "capabilityText": "Exclusive: From Booking Calls To Late Check-Ins, Dextr AI Raises $6.7M For Hotel AI Agents &nbsp;&nbsp; Crunchbase News",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM1g3ZnZUa21mQUdzVno4eGtnRVlZWFlzVTY0eWVqd05tRmRsMmdkdldaRWdmbmVuU2hiOFlTU0pfdlBhWTE2Nm5Jb1pSMU9OWnZzTEdxNEFLZXNnZ2dLTnd4cTN3TUpvb3ozOExZc18tR2R0VHpoakhFa3BDLWtSbUsycFlNQ3FrNU9rUA",
+          "title": "Exclusive: From Booking Calls To Late Check-Ins, Dextr AI Raises $6.7M For Hotel AI Agents - Crunchbase News",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        },
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMibkFVX3lxTFBCOTNlWFE2RFpqZlBldFBaR3VrcEFlSGd6eHFxTG9sNVdHV0VBdFdOVUdLdjNERGNobmZFTXpxdERtVmlWUkdZNC15cXJQQnFZNk01NmI5ZDJuelJzcWRTbEs2YjRSa2lrbW9zeVB3",
+          "company": "Dextr AI",
+          "companyKey": "news:dextr ai",
+          "date": "2026-09-29",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Dextr AI secures $6.7M for agentic hospitality platform &nbsp;&nbsp; PhocusWire",
+          "capabilityText": "Dextr AI secures $6.7M for agentic hospitality platform &nbsp;&nbsp; PhocusWire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCOTNlWFE2RFpqZlBldFBaR3VrcEFlSGd6eHFxTG9sNVdHV0VBdFdOVUdLdjNERGNobmZFTXpxdERtVmlWUkdZNC15cXJQQnFZNk01NmI5ZDJuelJzcWRTbEs2YjRSa2lrbW9zeVB3",
+          "title": "Dextr AI secures $6.7M for agentic hospitality platform - PhocusWire",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "e313ef6b774cd6f0251bdfbabef5a5fe59fad404be1e3833d0074c5f6d9c4368",
+      "selection_order": "0b55c03cc1834e6cf1d68d97a60581e43c76b601017855a29cab3aef2f163da4",
+      "review_id": "H10-018",
+      "evidence_fields": {
+        "Customer": "Hotels, resorts and hospitality property managers.",
+        "Product": "AI workforce and guest-service automation.",
+        "Workflow": "Handles reservation conversations, guest requests, check-in and service coordination with hotel systems.",
+        "Market": "Hospitality operations."
+      },
+      "evidence_description": "Customer: Hotels, resorts and hospitality property managers. Product: AI workforce and guest-service automation. Workflow: Handles reservation conversations, guest requests, check-in and service coordination with hotel systems. Market: Hospitality operations.",
+      "description_url": "https://www.dextr.ai/",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Hotels, resorts and hospitality property managers. Product: AI workforce and guest-service automation. Workflow: Handles reservation conversations, guest requests, check-in and service coordination with hotel systems. Market: Hospitality operations."
+      },
+      "evidence_note": "Official homepage identifies hospitality products and the same $6.7M announcement.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: Hotels, resorts and hospitality property managers. Product: AI workforce and guest-service automation. Workflow: Handles reservation conversations, guest requests, check-in and service coordination with hotel systems. Market: Hospitality operations."
+    },
+    {
+      "stable_company_id": "company:fa801c916d56d430",
+      "company": "Trebellar",
+      "aliases": [
+        "Trebellar"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWUxfY2ZxYTNkR2I0ZWI4QVlKMTE1akdwQ18wakV4Q0d4ZnlmdHQ2U3NOTkk4SE1Wb1Z5d0NSNzFHUlJkbWpCZ0g0ejR4YlJQTkU1MFF3ZjFKT2l3WFlWVmIyUTF4WF9Zb2plMklubS04d1hBX1U2VkM1M09Fdm5LczFRVDFWck4yNDlRRE9fVFZlM3R4WGVvUGdoaWYxb1JYYWw2ZVNFc9IBrAFBVV95cUxQV3pUM20tTGFMRzAtRWZ5ck5VLWhwcFV4d1lHR2F3MjZSMEE5ODB2bV9EZHJ2QWRnR0NUSk14RVF5ZXJoeVR4X0FyZmdxVlBjWmFOb3I0aUh1TVZ6S3FoV2VOYW5YOUpldERJSlBHU191WWNNYU1CSDEzM0t3aDR6MFh5ZTRfX3ZVVEVfV1c2aDlfU3FBUTQ0QlFqaHlnYlp1WkN1MHMxY1lPanVk"
+      ],
+      "records": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMipwFBVV95cUxNWUxfY2ZxYTNkR2I0ZWI4QVlKMTE1akdwQ18wakV4Q0d4ZnlmdHQ2U3NOTkk4SE1Wb1Z5d0NSNzFHUlJkbWpCZ0g0ejR4YlJQTkU1MFF3ZjFKT2l3WFlWVmIyUTF4WF9Zb2plMklubS04d1hBX1U2VkM1M09Fdm5LczFRVDFWck4yNDlRRE9fVFZlM3R4WGVvUGdoaWYxb1JYYWw2ZVNFc9IBrAFBVV95cUxQV3pUM20tTGFMRzAtRWZ5ck5VLWhwcFV4d1lHR2F3MjZSMEE5ODB2bV9EZHJ2QWRnR0NUSk14RVF5ZXJoeVR4X0FyZmdxVlBjWmFOb3I0aUh1TVZ6S3FoV2VOYW5YOUpldERJSlBHU191WWNNYU1CSDEzM0t3aDR6MFh5ZTRfX3ZVVEVfV1c2aDlfU3FBUTQ0QlFqaHlnYlp1WkN1MHMxY1lPanVk",
+          "company": "Trebellar",
+          "companyKey": "news:trebellar",
+          "date": "2026-10-05",
+          "stage": "Series A",
+          "sector": "Enterprise software",
+          "summary": "Trebellar Raises $18 Million Series A To Bring AI To Corporate Real Estate Management &nbsp;&nbsp; Pulse 2.0",
+          "capabilityText": "Trebellar Raises $18 Million Series A To Bring AI To Corporate Real Estate Management &nbsp;&nbsp; Pulse 2.0",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWUxfY2ZxYTNkR2I0ZWI4QVlKMTE1akdwQ18wakV4Q0d4ZnlmdHQ2U3NOTkk4SE1Wb1Z5d0NSNzFHUlJkbWpCZ0g0ejR4YlJQTkU1MFF3ZjFKT2l3WFlWVmIyUTF4WF9Zb2plMklubS04d1hBX1U2VkM1M09Fdm5LczFRVDFWck4yNDlRRE9fVFZlM3R4WGVvUGdoaWYxb1JYYWw2ZVNFc9IBrAFBVV95cUxQV3pUM20tTGFMRzAtRWZ5ck5VLWhwcFV4d1lHR2F3MjZSMEE5ODB2bV9EZHJ2QWRnR0NUSk14RVF5ZXJoeVR4X0FyZmdxVlBjWmFOb3I0aUh1TVZ6S3FoV2VOYW5YOUpldERJSlBHU191WWNNYU1CSDEzM0t3aDR6MFh5ZTRfX3ZVVEVfV1c2aDlfU3FBUTQ0QlFqaHlnYlp1WkN1MHMxY1lPanVk",
+          "title": "Trebellar Raises $18 Million Series A To Bring AI To Corporate Real Estate Management - Pulse 2.0",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "e9d9848e30ddbc18e5be11a8face620726be9c104141ba7e4f26a7905aa91bda",
+      "selection_order": "0bd43aeddef55332b8eba33f8bce647c1a3ea072ff5c2f74201a0a327b5938eb",
+      "review_id": "H10-019",
+      "evidence_fields": {
+        "Customer": "Corporate real-estate teams.",
+        "Product": "AI agents and unified real-estate data platform.",
+        "Workflow": "Analyzes portfolios, models space demand, extracts lease information and tracks renewals and expirations.",
+        "Market": "Corporate real-estate planning and operations."
+      },
+      "evidence_description": "Customer: Corporate real-estate teams. Product: AI agents and unified real-estate data platform. Workflow: Analyzes portfolios, models space demand, extracts lease information and tracks renewals and expirations. Market: Corporate real-estate planning and operations.",
+      "description_url": "https://trebellar.com/",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Corporate real-estate teams. Product: AI agents and unified real-estate data platform. Workflow: Analyzes portfolios, models space demand, extracts lease information and tracks renewals and expirations. Market: Corporate real-estate planning and operations."
+      },
+      "evidence_note": "Company product matches archived real-estate AI announcement.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: Corporate real-estate teams. Product: AI agents and unified real-estate data platform. Workflow: Analyzes portfolios, models space demand, extracts lease information and tracks renewals and expirations. Market: Corporate real-estate planning and operations."
+    },
+    {
+      "stable_company_id": "company:2db5d89a5669bd3c",
+      "company": "FC Pompano A Note BH, LLC",
+      "aliases": [
+        "FC Pompano A Note BH, LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2155416/000181455426000203/0001814554-26-000203-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0001814554-26-000203",
+          "company": "FC Pompano A Note BH, LLC",
+          "companyKey": "sec:2155416",
+          "date": "2026-09-24",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Commercial. New Form D notice filed 2026-09-24. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Commercial",
+          "amount_millions": 22.013163,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2155416/000181455426000203/0001814554-26-000203-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-06-30",
+          "offeringAmount": 22013163,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "8adb3f9d1c23c6cd852839200f4dabcfdc27fd609811a133f953d2405ae4ed84",
+      "selection_order": "0bf3a8a6d039146a680174f0aee9d717682ef9618998d0c389189390805a372d",
+      "review_id": "H10-020",
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "Real-estate mortgage-note holding entity.",
+        "Workflow": "Held a mortgage loan and assigned its note and mortgage to another lender.",
+        "Market": "Real-estate finance."
+      },
+      "evidence_description": "Product: Real-estate mortgage-note holding entity. Workflow: Held a mortgage loan and assigned its note and mortgage to another lender. Market: Real-estate finance.",
+      "description_url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000311/ex10_2.htm",
+      "additional_source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2155416/000181455426000203/primary_doc.xml"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Product: Real-estate mortgage-note holding entity. Workflow: Held a mortgage loan and assigned its note and mortgage to another lender. Market: Real-estate finance."
+      },
+      "evidence_note": "An SEC-filed September 23 mortgage agreement explicitly identifies FC Pompano A Note BH LLC as the existing lender in a chain of mortgage assignments for property at 425–475 E. Atlantic Boulevard in Pompano Beach. The agreement documents assignment onward to LoanCore Capital Credit REIT. LIMITS: This supports a mortgage-investment role, not a software platform. The note was assigned onward; do not imply the entity still holds that loan today.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "",
+      "evidence_tier": "business_context",
+      "research_sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000311/ex10_2.htm",
+          "type": "SEC-filed transaction agreement",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2155416/000181455426000203/primary_doc.xml",
+          "type": "Issuer Form D identity link",
+          "checked_on": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "stable_company_id": "company:bb98aed4013e54d5",
+      "company": "Curated Drops LLC",
+      "aliases": [
+        "Curated Drops LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2155609/000215560926000001/0002155609-26-000001-index.htm"
+      ],
+      "records": [
+        {
+          "id": "sec:0002155609-26-000001",
+          "company": "Curated Drops LLC",
+          "companyKey": "sec:2155609",
+          "date": "2026-10-01",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Retailing. New Form D notice filed 2026-10-01. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Retailing",
+          "amount_millions": 0.005,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2155609/000215560926000001/0002155609-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-19",
+          "offeringAmount": 500000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "order": "caa9938d1feaf3dbbfd0ccf7d86c9325babc5b80f9a96106af9652854af9c9bc",
+      "selection_order": "0c2e85225bfae43567744047f6fbb7d9f401fbcb067f58e538593602654aaa5b",
+      "review_id": "H10-021",
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": "https://www.sec.gov/Archives/edgar/data/2155609/000215560926000001/primary_doc.xml",
+      "additional_source_urls": [
+        "https://www.formds.com/issuers/curated-drops-llc",
+        "https://www.curatedrops.com/pages/terms-and-conditions"
+      ],
+      "description_sourced": false,
+      "features": {
+        "product_description": ""
+      },
+      "evidence_note": "The New York-addressed Delaware LLC reports Retailing and names Jay Deepak Rao and Forest Hu. A similarly named fashion website was found, but its legal terms identify Lybirds Limited in England and Wales, not this issuer. LIMITS: The website match is rejected absent evidence linking the entities. The exact issuer’s merchandise, service and business model remain unknown; a retailing classification alone does not establish them.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "",
+      "evidence_tier": "partial",
+      "research_sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2155609/000215560926000001/primary_doc.xml",
+          "type": "SEC filing; indexed text",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.formds.com/issuers/curated-drops-llc",
+          "type": "Secondary filing transcription",
+          "checked_on": "2026-11-09"
+        },
+        {
+          "url": "https://www.curatedrops.com/pages/terms-and-conditions",
+          "type": "Rejected match: different legal entity",
+          "checked_on": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "stable_company_id": "company:4d7594e57f7d03f3",
+      "company": "Supabase",
+      "aliases": [
+        "Supabase"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQVDBCZEtpM3Q5QTBZVjF0LXNGOWVsNE9GZkYzR1YxVE9jQkM5WlBCbkM3NnRmN1dUTGlvaGdvTnV0QzAxREJ3ZmRmb1N1dVk3WlNsYXk1NExjSlc2Z3dVb1pBaktnWHNfYTV5V0IzWkF4Vm54dU1V"
+      ],
+      "records": [
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMid0FVX3lxTFBQVDBCZEtpM3Q5QTBZVjF0LXNGOWVsNE9GZkYzR1YxVE9jQkM5WlBCbkM3NnRmN1dUTGlvaGdvTnV0QzAxREJ3ZmRmb1N1dVk3WlNsYXk1NExjSlc2Z3dVb1pBaktnWHNfYTV5V0IzWkF4Vm54dU1V",
+          "company": "Supabase",
+          "companyKey": "news:supabase",
+          "date": "2026-10-05",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Supabase Raises $150M in Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "Supabase Raises $150M in Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQVDBCZEtpM3Q5QTBZVjF0LXNGOWVsNE9GZkYzR1YxVE9jQkM5WlBCbkM3NnRmN1dUTGlvaGdvTnV0QzAxREJ3ZmRmb1N1dVk3WlNsYXk1NExjSlc2Z3dVb1pBaktnWHNfYTV5V0IzWkF4Vm54dU1V",
+          "title": "Supabase Raises $150M in Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "c404329f0441448d23433c53d707155f0d34323bfaa7e562057238cf9dd5b1ae",
+      "selection_order": "0d4e829d7df88fdc54fc6e30c31816206b1d4af6af66dbff40790e475127bc7c",
+      "review_id": "H10-022",
+      "evidence_fields": {
+        "Customer": "Application developers.",
+        "Product": "Postgres development platform with database, authentication, storage and server-side functions.",
+        "Workflow": "Provides application backends, user management, data storage and real-time event synchronization.",
+        "Market": "Software infrastructure."
+      },
+      "evidence_description": "Customer: Application developers. Product: Postgres development platform with database, authentication, storage and server-side functions. Workflow: Provides application backends, user management, data storage and real-time event synchronization. Market: Software infrastructure.",
+      "description_url": "https://supabase.com/",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Application developers. Product: Postgres development platform with database, authentication, storage and server-side functions. Workflow: Provides application backends, user management, data storage and real-time event synchronization. Market: Software infrastructure."
+      },
+      "evidence_note": "Official domain and product match Supabase. Early-stage eligibility has not been verified.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: Application developers. Product: Postgres development platform with database, authentication, storage and server-side functions. Workflow: Provides application backends, user management, data storage and real-time event synchronization. Market: Software infrastructure."
+    },
+    {
+      "stable_company_id": "company:ff8f5282a5212c61",
+      "company": "Bilt.me",
+      "aliases": [
+        "Bilt",
+        "Bilt.me",
+        "BuildingPP"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4QzZiVmZYNV9VQkhqM3c0Xy1Va0VpWWJDNGk4akwxbFZtMWtCU0ZLV3NOVGo3RWpvdHV2Rko3bGpDbS1TVmNSeGpyalM2eG45al9EaVhaNm8yVlBYZDhWU1lqM0V2NHU4X19mZnln0gFzQVVfeXFMT2QwY2ZLVGlLblJHczRDN3RneG5FUjd6bEgxYlN3RFVlaVVIb3p1OG5OVmhyNnFzRllfZ3ZCbVRkQ2d1Ym1mc2JxNWEtUzg1XzVwR2FDNWpObUkzZ3E1cU9MOUFaMlQyc1ZFaDMyTy05Ykp6Zw"
+      ],
+      "records": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMibkFVX3lxTFB4QzZiVmZYNV9VQkhqM3c0Xy1Va0VpWWJDNGk4akwxbFZtMWtCU0ZLV3NOVGo3RWpvdHV2Rko3bGpDbS1TVmNSeGpyalM2eG45al9EaVhaNm8yVlBYZDhWU1lqM0V2NHU4X19mZnln0gFzQVVfeXFMT2QwY2ZLVGlLblJHczRDN3RneG5FUjd6bEgxYlN3RFVlaVVIb3p1OG5OVmhyNnFzRllfZ3ZCbVRkQ2d1Ym1mc2JxNWEtUzg1XzVwR2FDNWpObUkzZ3E1cU9MOUFaMlQyc1ZFaDMyTy05Ykp6Zw",
+          "company": "Bilt.me",
+          "companyKey": "news:bilt me",
+          "date": "2026-09-28",
+          "stage": "Pre-seed",
+          "sector": "Enterprise software",
+          "summary": "Bilt.me Raises $700,000 In Pre-Seed Funding To Help Entrepreneurs Build And Launch Mobile Apps With AI &nbsp;&nbsp; Pulse 2.0",
+          "capabilityText": "Bilt.me Raises $700,000 In Pre-Seed Funding To Help Entrepreneurs Build And Launch Mobile Apps With AI &nbsp;&nbsp; Pulse 2.0",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4QzZiVmZYNV9VQkhqM3c0Xy1Va0VpWWJDNGk4akwxbFZtMWtCU0ZLV3NOVGo3RWpvdHV2Rko3bGpDbS1TVmNSeGpyalM2eG45al9EaVhaNm8yVlBYZDhWU1lqM0V2NHU4X19mZnln0gFzQVVfeXFMT2QwY2ZLVGlLblJHczRDN3RneG5FUjd6bEgxYlN3RFVlaVVIb3p1OG5OVmhyNnFzRllfZ3ZCbVRkQ2d1Ym1mc2JxNWEtUzg1XzVwR2FDNWpObUkzZ3E1cU9MOUFaMlQyc1ZFaDMyTy05Ykp6Zw",
+          "title": "Bilt.me Raises $700,000 In Pre-Seed Funding To Help Entrepreneurs Build And Launch Mobile Apps With AI - Pulse 2.0",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "af8c9b9ca3ced541f0a5e7d94f27b5915944882b37739090dedc0946d700f214",
+      "selection_order": "0e2e2c64117c278cb86525607f2f707d400b3dc8d2c13b7debf7a5ac0bf8bda9",
+      "review_id": "H10-023",
+      "evidence_fields": {
+        "Customer": "People and teams building mobile applications.",
+        "Product": "AI mobile application builder.",
+        "Workflow": "Generates applications from descriptions or reference materials, supports phone previews and publication to app stores.",
+        "Market": "Mobile software development."
+      },
+      "evidence_description": "Customer: People and teams building mobile applications. Product: AI mobile application builder. Workflow: Generates applications from descriptions or reference materials, supports phone previews and publication to app stores. Market: Mobile software development.",
+      "description_url": "https://bilt.me/",
+      "additional_source_urls": [
+        "https://bilt.me/terms"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: People and teams building mobile applications. Product: AI mobile application builder. Workflow: Generates applications from descriptions or reference materials, supports phone previews and publication to app stores. Market: Mobile software development."
+      },
+      "evidence_note": "Domain matches the archived Bilt.me name; terms identify BuildingPP OU. Not Bilt Rewards.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: People and teams building mobile applications. Product: AI mobile application builder. Workflow: Generates applications from descriptions or reference materials, supports phone previews and publication to app stores. Market: Mobile software development."
+    },
+    {
+      "stable_company_id": "company:a801d68dcfecf572",
+      "company": "StandardX",
+      "aliases": [
+        "StandardX"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1hMQXRLZnkyWTlWdzBvWFJQQzMwcmtYLTJ0ME5hQWVCakR6WFpLalJ5dzFIUFhSU1U3dklvaVpPNW94OHdNRHJuVC1YYzNZUmRBNjJxZ000X3RXYzNnWmladm00YVRxeTUwZTFESGtqRG5VSTF0WURWdXBoRzBqMmNxczM"
+      ],
+      "records": [
+        {
+          "id": "techfundingnews-indexed:https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1hMQXRLZnkyWTlWdzBvWFJQQzMwcmtYLTJ0ME5hQWVCakR6WFpLalJ5dzFIUFhSU1U3dklvaVpPNW94OHdNRHJuVC1YYzNZUmRBNjJxZ000X3RXYzNnWmladm00YVRxeTUwZTFESGtqRG5VSTF0WURWdXBoRzBqMmNxczM",
+          "company": "StandardX",
+          "companyKey": "news:standardx",
+          "date": "2026-09-23",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "StandardX raises £10M to build a UK isotope refinery for cancer care and fusion &nbsp;&nbsp; Tech Funding News",
+          "capabilityText": "StandardX raises £10M to build a UK isotope refinery for cancer care and fusion &nbsp;&nbsp; Tech Funding News",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1hMQXRLZnkyWTlWdzBvWFJQQzMwcmtYLTJ0ME5hQWVCakR6WFpLalJ5dzFIUFhSU1U3dklvaVpPNW94OHdNRHJuVC1YYzNZUmRBNjJxZ000X3RXYzNnWmladm00YVRxeTUwZTFESGtqRG5VSTF0WURWdXBoRzBqMmNxczM",
+          "title": "StandardX raises £10M to build a UK isotope refinery for cancer care and fusion",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of Tech Funding News; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "5f66489ba30260cdc13b9edc69c8053c992b6b262242caa40821f131a4fae9cb",
+      "selection_order": "0f803de0fef8391e3ea2fa412fefaaac4a15ef93c58c58cfd1b95802ee7d7ce9",
+      "review_id": "H10-024",
+      "evidence_fields": {
+        "Customer": "Medical researchers, hospitals, drug developers and industrial users.",
+        "Product": "Particle-accelerator-based isotope production platform under development.",
+        "Workflow": "Plans scalable production of isotopes for cancer diagnosis and therapy, industrial applications and fusion fuel.",
+        "Market": "Medical materials, industry and energy."
+      },
+      "evidence_description": "Customer: Medical researchers, hospitals, drug developers and industrial users. Product: Particle-accelerator-based isotope production platform under development. Workflow: Plans scalable production of isotopes for cancer diagnosis and therapy, industrial applications and fusion fuel. Market: Medical materials, industry and energy.",
+      "description_url": "https://www.standardx.tech/",
+      "additional_source_urls": [
+        "https://www.standardx.tech/news-stories/standardx-launches-with-ps10m-seed-round-to-create-the-rare-isotopes-needed-to-advance-medical-and-fusion-innovation"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Medical researchers, hospitals, drug developers and industrial users. Product: Particle-accelerator-based isotope production platform under development. Workflow: Plans scalable production of isotopes for cancer diagnosis and therapy, industrial applications and fusion fuel. Market: Medical materials, industry and energy."
+      },
+      "evidence_note": "Official launch announcement matches the archived isotope-refinery story. Planned production is not treated as a completed deployment.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: Medical researchers, hospitals, drug developers and industrial users. Product: Particle-accelerator-based isotope production platform under development. Workflow: Plans scalable production of isotopes for cancer diagnosis and therapy, industrial applications and fusion fuel. Market: Medical materials, industry and energy."
+    },
+    {
+      "stable_company_id": "company:3954871e848cb01e",
+      "company": "Rig Security",
+      "aliases": [
+        "Wiz veteran"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aX3ZkcE9kSkhfU0JTTFZsSXhtRENBWXdLeXl3WWp4NXZYQ3h2c0ZaWFFLT1ZEdVJ5Zmc4eWZrMWVOUW5RelBKVGtKTnpOQVBKNzh0R1kxWk9aX1o1dUZpaVBudkRyc1JC"
+      ],
+      "records": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aX3ZkcE9kSkhfU0JTTFZsSXhtRENBWXdLeXl3WWp4NXZYQ3h2c0ZaWFFLT1ZEdVJ5Zmc4eWZrMWVOUW5RelBKVGtKTnpOQVBKNzh0R1kxWk9aX1o1dUZpaVBudkRyc1JC",
+          "company": "Wiz veteran",
+          "companyKey": "news:wiz veteran",
+          "date": "2026-09-29",
+          "stage": "Seed",
+          "sector": "Enterprise software",
+          "summary": "Wiz veteran raises $12 million Seed to secure AI agents at Rig Security &nbsp;&nbsp; calcalistech.com",
+          "capabilityText": "Wiz veteran raises $12 million Seed to secure AI agents at Rig Security &nbsp;&nbsp; calcalistech.com",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aX3ZkcE9kSkhfU0JTTFZsSXhtRENBWXdLeXl3WWp4NXZYQ3h2c0ZaWFFLT1ZEdVJ5Zmc4eWZrMWVOUW5RelBKVGtKTnpOQVBKNzh0R1kxWk9aX1o1dUZpaVBudkRyc1JC",
+          "title": "Wiz veteran raises $12 million Seed to secure AI agents at Rig Security - calcalistech.com",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "95bcec8ea99f7a674a5031febc82ae6fca81d713afa27c0bd9337c1f67bb668e",
+      "selection_order": "1090b6bc32200b1a809805230534d6fd4c98389d9eae9f1fff0a980840bd190f",
+      "review_id": "H10-025",
+      "evidence_fields": {
+        "Customer": "Enterprise security teams.",
+        "Product": "Identity-protection platform for human users, service accounts and AI agents.",
+        "Workflow": "Maps accounts, tokens and agents to their human owners to monitor and enforce access.",
+        "Market": "Cybersecurity and enterprise identity management."
+      },
+      "evidence_description": "Customer: Enterprise security teams. Product: Identity-protection platform for human users, service accounts and AI agents. Workflow: Maps accounts, tokens and agents to their human owners to monitor and enforce access. Market: Cybersecurity and enterprise identity management.",
+      "description_url": "https://www.rig.security/",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Enterprise security teams. Product: Identity-protection platform for human users, service accounts and AI agents. Workflow: Maps accounts, tokens and agents to their human owners to monitor and enforce access. Market: Cybersecurity and enterprise identity management."
+      },
+      "evidence_note": "Official homepage matches name, product and $12M seed announcement.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: Enterprise security teams. Product: Identity-protection platform for human users, service accounts and AI agents. Workflow: Maps accounts, tokens and agents to their human owners to monitor and enforce access. Market: Cybersecurity and enterprise identity management."
+    },
+    {
+      "stable_company_id": "company:d191c7bd2a19fdd6",
+      "company": "New Crypto: AlphaPepe Presale Crosses $2.8M",
+      "aliases": [
+        "New Crypto: AlphaPepe Presale Crosses $2.8M"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWDZxWC12T3Nrall0bWYyVUhkSUtkNjdWRFNkT245ejloNUNXU0NlQ3puaWNYdVFpWUlVNk5UeXJPRDVXWlpKN2R1RkFXcUlXYTR5RTU3dGtHQkhUVzIzM1BoaHlfZzBXV1Q4M3B6ekh1MHRWNDZrQkVfZVphbTJCalJOZ3RuZkp2RDgwb3Jta1kxNU9McFJiYmhXU2cwUEpGUGdka25lczdTdm9lWTZBOHd2cnNlckN4blY3aFJoV21Sd2xPRlpCSTlZWndJMndpMmxHeW1EMVlsRkh6T1RPRVVhQ2ZYeFB1LUtuZEpqWWJQNTh6a1g3NFFBSQ"
+      ],
+      "records": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWDZxWC12T3Nrall0bWYyVUhkSUtkNjdWRFNkT245ejloNUNXU0NlQ3puaWNYdVFpWUlVNk5UeXJPRDVXWlpKN2R1RkFXcUlXYTR5RTU3dGtHQkhUVzIzM1BoaHlfZzBXV1Q4M3B6ekh1MHRWNDZrQkVfZVphbTJCalJOZ3RuZkp2RDgwb3Jta1kxNU9McFJiYmhXU2cwUEpGUGdka25lczdTdm9lWTZBOHd2cnNlckN4blY3aFJoV21Sd2xPRlpCSTlZWndJMndpMmxHeW1EMVlsRkh6T1RPRVVhQ2ZYeFB1LUtuZEpqWWJQNTh6a1g3NFFBSQ",
+          "company": "New Crypto: AlphaPepe Presale Crosses $2.8M",
+          "companyKey": "news:new crypto alphapepe presale crosses 2 8m",
+          "date": "2026-09-26",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "New Crypto: AlphaPepe Presale Crosses $2.8M Raised While Bitcoin Price Prediction Targets $150,000 &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "New Crypto: AlphaPepe Presale Crosses $2.8M Raised While Bitcoin Price Prediction Targets $150,000 &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWDZxWC12T3Nrall0bWYyVUhkSUtkNjdWRFNkT245ejloNUNXU0NlQ3puaWNYdVFpWUlVNk5UeXJPRDVXWlpKN2R1RkFXcUlXYTR5RTU3dGtHQkhUVzIzM1BoaHlfZzBXV1Q4M3B6ekh1MHRWNDZrQkVfZVphbTJCalJOZ3RuZkp2RDgwb3Jta1kxNU9McFJiYmhXU2cwUEpGUGdka25lczdTdm9lWTZBOHd2cnNlckN4blY3aFJoV21Sd2xPRlpCSTlZWndJMndpMmxHeW1EMVlsRkh6T1RPRVVhQ2ZYeFB1LUtuZEpqWWJQNTh6a1g3NFFBSQ",
+          "title": "New Crypto: AlphaPepe Presale Crosses $2.8M Raised While Bitcoin Price Prediction Targets $150,000 - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "fe42c2f02a333edfeaa4f668e3cfedc799d5743a2beae379fb1c9075b059deb5",
+      "selection_order": "13e652d959837cb7b4cc5b5dd215312f5929a00693bec1c5bcf44579338517fc",
+      "review_id": "H10-026",
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": "https://www.alphapepe.io/",
+      "additional_source_urls": [],
+      "description_sourced": false,
+      "features": {
+        "product_description": ""
+      },
+      "evidence_note": "AlphaPepe’s project website describes an ALPE crypto token and an ecosystem marketed around AI-assisted decentralized exchange analysis, token rewards and a marketplace. This supplies project context for the polluted company-name field. LIMITS: The legal operating entity and exact headline-to-issuer match remain unverified. Promotional claims are not independently tested. A token presale is not a confirmed venture-equity financing. Project context is shown to the reviewer but excluded from model input while entity identity is unresolved.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Promotional token-presale headline; not verified as a venture-company financing.",
+      "evaluation_eligible": true,
+      "original_model_input": "",
+      "evidence_tier": "partial",
+      "research_sources": [
+        {
+          "url": "https://www.alphapepe.io/",
+          "type": "Project website; issuer identity unverified",
+          "checked_on": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "stable_company_id": "company:87d29641d5a60b56",
+      "company": "Foundational",
+      "aliases": [
+        "Foundational",
+        "Foundational Limited"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnNiRnl6MWxVaGFQaU12NW5pZ0VQNm5WWUlJYlpWSkZIdkRjWUtSeHNnaGd5VExmdGRpZ1NpcDZkcldwRnNmcmMxVWdJN29LQzNoLXdjbXBFXzdGTTRvc2pJb2pNNXVkaGt0bHc3bGJhbkpCMENpcEZkWkFSY2llcXZjNUtHbEJtVEk1N3J6QzFnNVZEOFl2bg"
+      ],
+      "records": [
+        {
+          "id": "techfundingnews-indexed:https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnNiRnl6MWxVaGFQaU12NW5pZ0VQNm5WWUlJYlpWSkZIdkRjWUtSeHNnaGd5VExmdGRpZ1NpcDZkcldwRnNmcmMxVWdJN29LQzNoLXdjbXBFXzdGTTRvc2pJb2pNNXVkaGt0bHc3bGJhbkpCMENpcEZkWkFSY2llcXZjNUtHbEJtVEk1N3J6QzFnNVZEOFl2bg",
+          "company": "Foundational",
+          "companyKey": "news:foundational",
+          "date": "2026-10-01",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Foundational raises £8.2M for satellite laser ranging network backed by Inflection, Final Frontier &nbsp;&nbsp; Tech Funding News",
+          "capabilityText": "Foundational raises £8.2M for satellite laser ranging network backed by Inflection, Final Frontier &nbsp;&nbsp; Tech Funding News",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnNiRnl6MWxVaGFQaU12NW5pZ0VQNm5WWUlJYlpWSkZIdkRjWUtSeHNnaGd5VExmdGRpZ1NpcDZkcldwRnNmcmMxVWdJN29LQzNoLXdjbXBFXzdGTTRvc2pJb2pNNXVkaGt0bHc3bGJhbkpCMENpcEZkWkFSY2llcXZjNUtHbEJtVEk1N3J6QzFnNVZEOFl2bg",
+          "title": "Foundational raises £8.2M for satellite laser ranging network backed by Inflection, Final Frontier",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of Tech Funding News; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "1cfc6c022e62e8d7266c38334b8ee1ea6957474bc9e3200869536840cb753519",
+      "selection_order": "1462a9ffc3446cd87129f64129b5e32a0363c7629a3a52a8e31600c4ef02b6ea",
+      "review_id": "H10-027",
+      "evidence_fields": {
+        "Customer": "Satellite operators and space-mission teams.",
+        "Product": "Satellite laser-ranging network, retroreflectors and orbital-data platform.",
+        "Workflow": "Runs ground stations, measures satellite position and delivers ranging data for mission operations.",
+        "Market": "Space infrastructure and satellite tracking."
+      },
+      "evidence_description": "Customer: Satellite operators and space-mission teams. Product: Satellite laser-ranging network, retroreflectors and orbital-data platform. Workflow: Runs ground stations, measures satellite position and delivers ranging data for mission operations. Market: Space infrastructure and satellite tracking.",
+      "description_url": "https://foundational.space/",
+      "additional_source_urls": [
+        "https://foundational.space/news/foundational-emerges-from-stealth"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Satellite operators and space-mission teams. Product: Satellite laser-ranging network, retroreflectors and orbital-data platform. Workflow: Runs ground stations, measures satellite position and delivers ranging data for mission operations. Market: Space infrastructure and satellite tracking."
+      },
+      "evidence_note": "Official October 1 launch matches the archived £8.2M story. Not a similarly named enterprise-data company.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: Satellite operators and space-mission teams. Product: Satellite laser-ranging network, retroreflectors and orbital-data platform. Workflow: Runs ground stations, measures satellite position and delivers ranging data for mission operations. Market: Space infrastructure and satellite tracking."
+    },
+    {
+      "stable_company_id": "company:15e420fd3ab3f2ef",
+      "company": "Efficient Computer",
+      "aliases": [
+        "Efficient Computer"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxObzRieG54Z1ZyN3FuWUNNaE9uU0trNjlhTUdWQ29kbklsTmNhTE5Za1BoUXNuNi1BUWhhSWtxaDVLa1pVM0RfMHhiZ2gya25EUnNUSThtYzBtN2Y0WlhjTms5SWVSWFgzUnJ3ODJjN3hnWnc3bkp5WWxUSjFBY2xrN3gwT2hhMHBQTlRRN0F6dWxqSWRPOHlyUHk0Y0pLcHZ5aXhORlpPb2RqSDVERUd3Z2ZCQzlkeVYwQXpjSlk3MTJGc1Fj"
+      ],
+      "records": [
+        {
+          "id": "techfundingnews-indexed:https://news.google.com/rss/articles/CBMixAFBVV95cUxObzRieG54Z1ZyN3FuWUNNaE9uU0trNjlhTUdWQ29kbklsTmNhTE5Za1BoUXNuNi1BUWhhSWtxaDVLa1pVM0RfMHhiZ2gya25EUnNUSThtYzBtN2Y0WlhjTms5SWVSWFgzUnJ3ODJjN3hnWnc3bkp5WWxUSjFBY2xrN3gwT2hhMHBQTlRRN0F6dWxqSWRPOHlyUHk0Y0pLcHZ5aXhORlpPb2RqSDVERUd3Z2ZCQzlkeVYwQXpjSlk3MTJGc1Fj",
+          "company": "Efficient Computer",
+          "companyKey": "news:efficient computer",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Robotics",
+          "summary": "Efficient Computer raises $97M at $650M valuation to cut AI's power bill, from robots to data centres &nbsp;&nbsp; Tech Funding News",
+          "capabilityText": "Efficient Computer raises $97M at $650M valuation to cut AI's power bill, from robots to data centres &nbsp;&nbsp; Tech Funding News",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObzRieG54Z1ZyN3FuWUNNaE9uU0trNjlhTUdWQ29kbklsTmNhTE5Za1BoUXNuNi1BUWhhSWtxaDVLa1pVM0RfMHhiZ2gya25EUnNUSThtYzBtN2Y0WlhjTms5SWVSWFgzUnJ3ODJjN3hnWnc3bkp5WWxUSjFBY2xrN3gwT2hhMHBQTlRRN0F6dWxqSWRPOHlyUHk0Y0pLcHZ5aXhORlpPb2RqSDVERUd3Z2ZCQzlkeVYwQXpjSlk3MTJGc1Fj",
+          "title": "Efficient Computer raises $97M at $650M valuation to cut AI's power bill, from robots to data centres",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of Tech Funding News; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "ef4e0da583fd5dd3ff8fd23277447bd204ffb43eb99311c4f0584aa7077e2e17",
+      "selection_order": "15103c2dcf87ee05cbde0bf21ef0b1257863200704bd5e5dfec2b9e105b67869",
+      "review_id": "H10-028",
+      "evidence_fields": {
+        "Customer": "Developers of embedded and edge-computing applications.",
+        "Product": "Energy-efficient general-purpose processor architecture and compiler.",
+        "Workflow": "Compiles application code onto a distributed hardware architecture to run complete workloads with lower energy use.",
+        "Market": "Semiconductors and computing infrastructure."
+      },
+      "evidence_description": "Customer: Developers of embedded and edge-computing applications. Product: Energy-efficient general-purpose processor architecture and compiler. Workflow: Compiles application code onto a distributed hardware architecture to run complete workloads with lower energy use. Market: Semiconductors and computing infrastructure.",
+      "description_url": "https://www.efficient.computer/",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Developers of embedded and edge-computing applications. Product: Energy-efficient general-purpose processor architecture and compiler. Workflow: Compiles application code onto a distributed hardware architecture to run complete workloads with lower energy use. Market: Semiconductors and computing infrastructure."
+      },
+      "evidence_note": "Official company domain matches the archived processor-company story.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: Developers of embedded and edge-computing applications. Product: Energy-efficient general-purpose processor architecture and compiler. Workflow: Compiles application code onto a distributed hardware architecture to run complete workloads with lower energy use. Market: Semiconductors and computing infrastructure."
+    },
+    {
+      "stable_company_id": "company:25d9ba800ef2cfdd",
+      "company": "Klang",
+      "aliases": [
+        "Klang AI",
+        "Klang AI AB",
+        "Sweden's Klang"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd2VkM2xZQXRiNnJQbTgyUmtJVDJuWFBpQkRyLWJ0T1BwRkkxam5DazFfXzd0M0N0YWxUNDJoa2w3dHpyVkx1X3pSS3NrcFZVc25LOVJBU01YQzYtRE55emNOYjFZdG1JMDlUcE83cEJGTDl2bkdqbzdkbXRjT00zd050dHJOSjIzQUE0c2ppR1pjMU5EZE5BNmJFd0dHVzRUaTZ4REVKbw"
+      ],
+      "records": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMipwFBVV95cUxOd2VkM2xZQXRiNnJQbTgyUmtJVDJuWFBpQkRyLWJ0T1BwRkkxam5DazFfXzd0M0N0YWxUNDJoa2w3dHpyVkx1X3pSS3NrcFZVc25LOVJBU01YQzYtRE55emNOYjFZdG1JMDlUcE83cEJGTDl2bkdqbzdkbXRjT00zd050dHJOSjIzQUE0c2ppR1pjMU5EZE5BNmJFd0dHVzRUaTZ4REVKbw",
+          "company": "Sweden's Klang",
+          "companyKey": "news:sweden s klang",
+          "date": "2026-09-24",
+          "stage": "Seed",
+          "sector": "Enterprise software",
+          "summary": "Sweden's Klang raises ~$1.5M seed to keep AI conversations off US clouds &nbsp;&nbsp; Dealroom",
+          "capabilityText": "Sweden's Klang raises ~$1.5M seed to keep AI conversations off US clouds &nbsp;&nbsp; Dealroom",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd2VkM2xZQXRiNnJQbTgyUmtJVDJuWFBpQkRyLWJ0T1BwRkkxam5DazFfXzd0M0N0YWxUNDJoa2w3dHpyVkx1X3pSS3NrcFZVc25LOVJBU01YQzYtRE55emNOYjFZdG1JMDlUcE83cEJGTDl2bkdqbzdkbXRjT00zd050dHJOSjIzQUE0c2ppR1pjMU5EZE5BNmJFd0dHVzRUaTZ4REVKbw",
+          "title": "Sweden's Klang raises ~$1.5M seed to keep AI conversations off US clouds - Dealroom",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "964932332f94679e9ea03af79ea907a908b994199816a6933c861ef071cf09e0",
+      "selection_order": "1a5e1ecc0a9cb029e849a9d6177bfdda950f68153163b30e39e8fac3b3a546aa",
+      "review_id": "H10-029",
+      "evidence_fields": {
+        "Customer": "Businesses and institutions handling recorded conversations.",
+        "Product": "AI transcription, summarization and conversation-analysis software.",
+        "Workflow": "Makes conversations searchable and produces summaries and insights; offers EU hosting and customized on-premise configurations.",
+        "Market": "Enterprise conversation software."
+      },
+      "evidence_description": "Customer: Businesses and institutions handling recorded conversations. Product: AI transcription, summarization and conversation-analysis software. Workflow: Makes conversations searchable and produces summaries and insights; offers EU hosting and customized on-premise configurations. Market: Enterprise conversation software.",
+      "description_url": "https://klang.ai/",
+      "additional_source_urls": [
+        "https://trust.klang.ai/faq",
+        "https://klang.ai/newsroom/"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Businesses and institutions handling recorded conversations. Product: AI transcription, summarization and conversation-analysis software. Workflow: Makes conversations searchable and produces summaries and insights; offers EU hosting and customized on-premise configurations. Market: Enterprise conversation software."
+      },
+      "evidence_note": "Official newsroom links the exact Dealroom headline. Not Klang Games.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: Businesses and institutions handling recorded conversations. Product: AI transcription, summarization and conversation-analysis software. Workflow: Makes conversations searchable and produces summaries and insights; offers EU hosting and customized on-premise configurations. Market: Enterprise conversation software."
+    },
+    {
+      "stable_company_id": "company:66cf042eb95cec13",
+      "company": "Mal",
+      "aliases": [
+        "Mal"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE41MkMwUlBzcjhreGtVTjJjUUxJOFctbmF0dHlXRG5tNU1ZSEJZSUhyS3MyRkZsZ09UaTd5ZWUxVDg4dW1famFybEtxVlcwdUZudXkxYjZ2eWR1TzlXdjNuSjBGUmt2c1JTTUZmcEV5ejJCMUpiZEVjZ3ZMOA"
+      ],
+      "records": [
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMie0FVX3lxTE41MkMwUlBzcjhreGtVTjJjUUxJOFctbmF0dHlXRG5tNU1ZSEJZSUhyS3MyRkZsZ09UaTd5ZWUxVDg4dW1famFybEtxVlcwdUZudXkxYjZ2eWR1TzlXdjNuSjBGUmt2c1JTTUZmcEV5ejJCMUpiZEVjZ3ZMOA",
+          "company": "Mal",
+          "companyKey": "news:mal",
+          "date": "2026-10-05",
+          "stage": "Seed",
+          "sector": "Other / unclassified",
+          "summary": "Mal Raises USD230M in Seed Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "Mal Raises USD230M in Seed Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": 230,
+          "currency": "USD",
+          "amount_basis": "round",
+          "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41MkMwUlBzcjhreGtVTjJjUUxJOFctbmF0dHlXRG5tNU1ZSEJZSUhyS3MyRkZsZ09UaTd5ZWUxVDg4dW1famFybEtxVlcwdUZudXkxYjZ2eWR1TzlXdjNuSjBGUmt2c1JTTUZmcEV5ejJCMUpiZEVjZ3ZMOA",
+          "title": "Mal Raises USD230M in Seed Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "order": "41360601fcf688f17241259d0c9671651d4576ab24e1e0a705a46f30b7a0bf52",
+      "selection_order": "1ac9a01f4fb47c52af25f5b006aeac2c00fcc04ecd0221c4f85e7a99e06271e6",
+      "review_id": "H10-030",
+      "evidence_fields": {
+        "Customer": "Individuals and businesses.",
+        "Product": "AI-enabled digital financial platform with personal and business offerings.",
+        "Workflow": "Describes money transfers, spending assistance and a business dashboard for payments, payroll and cash flow.",
+        "Market": "Digital financial services."
+      },
+      "evidence_description": "Customer: Individuals and businesses. Product: AI-enabled digital financial platform with personal and business offerings. Workflow: Describes money transfers, spending assistance and a business dashboard for payments, payroll and cash flow. Market: Digital financial services.",
+      "description_url": "https://www.mal.ai/",
+      "additional_source_urls": [
+        "https://www.linkedin.com/company/maldigital/"
+      ],
+      "description_sourced": true,
+      "features": {
+        "product_description": "Customer: Individuals and businesses. Product: AI-enabled digital financial platform with personal and business offerings. Workflow: Describes money transfers, spending assistance and a business dashboard for payments, payroll and cash flow. Market: Digital financial services."
+      },
+      "evidence_note": "Company site and LinkedIn identify Mal. Some features are waitlisted or planned. A secondary financing source dates the $230M event to January, so archived October recency and Seed classification remain unverified.",
+      "evidence_checked_on": "2026-11-09",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": "",
+      "training_eligible": false,
+      "funding_note": "Archived October event may repeat January financing. Recency and Seed stage are not verified.",
+      "evaluation_eligible": true,
+      "original_model_input": "Customer: Individuals and businesses. Product: AI-enabled digital financial platform with personal and business offerings. Workflow: Describes money transfers, spending assistance and a business dashboard for payments, payroll and cash flow. Market: Digital financial services."
+    }
+  ],
+  "supersedes_packet_sha256": "6640302cf5de2f9a8a89eda8ca04c80573160b7216a6fb48429c0d9e1738b397",
+  "source_policy": "Includes filing-derived business categories, issuer disclosures and attributed secondary evidence. Related-company capabilities are not inherited without an entity link."
+}

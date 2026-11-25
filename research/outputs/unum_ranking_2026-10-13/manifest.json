@@ -1,0 +1,19 @@
+{
+  "version": "unum-ranking-development-0.4.1",
+  "inputs_sha256": {
+    "config/unum_ranking_v0_4_1.json": "46b06e91c4acf80aaf9f4c08a949995f1c8bb03f063aea0d10d64091f8339fb1",
+    "outputs/development_2026-10-06/development-dataset.json": "72fbffea876de42c539fbc566e18af4ee490fe61c0623eb060e523005afd2d63",
+    "outputs/unum_calibration_2026-10-13/review-packet.json": "5e3d61f12f6ff6d3ac34be731fa0b4337ea704abaef634a78a222963d8fcbf29",
+    "outputs/unum_calibration_labels_2026-10-13/labels.json": "ef55262d4623f38bb5bf69a052107394e0beeb6da64998d842e7287cf8c4f0cd",
+    "outputs/description_first_2026-10-09/revision-model.json": "2b49148e01cd2f702948b31d231f8f02b1268fdefc68ab817b5de9a321494586",
+    "src/venture_sourcing/unum_ranking.py": "ab28b8598da53fc3e0e695e72b5a29acb9d2241faffb8ba58ca108f4c034b688",
+    "scripts/run_unum_ranking.py": "6c2f8a9e3157f78f84fbdbce27434ebf1443cd886da692942a3252b257394db6"
+  },
+  "outputs_sha256": {
+    "ranking.json": "74b61745c84740162fd6327011f1ec46d73ed02a7f9c637bf77fd906640412df",
+    "report.html": "949f75157ad95661dda64310a38293aa8e4bb59877bcc27a3f23323a8f60e5ca"
+  },
+  "new_label_input_to_public_scoring": false,
+  "new_test_used": false,
+  "network_calls": false
+}

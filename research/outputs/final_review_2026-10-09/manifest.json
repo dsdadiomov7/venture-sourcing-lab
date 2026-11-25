@@ -1,0 +1,15 @@
+{
+  "files_sha256": {
+    "collector-snapshot.json": "4d1ea1a02b88f806ed85e7b61f056520ed053fff215f42b7c2a5fbc36f0ad3a6",
+    "initial-frame.json": "b7fccb20bf02442761c407d8b637dd48e8fbbc1e54542c47e31c098c0fa5e170",
+    "identity-decisions.json": "dad2bb840afa856069d3ac3f3fad7b8ced45c9415c2b24514430baa98168318c",
+    "selection.json": "44bfe9453f7f340e507bfce1f1eb3870d2b807ed01b04c1f426b0538bc469a10",
+    "enrichment.json": "fa9cc8d30863f062004e5a127bda104f49024c79fd1cbd1bc81ec7fd1f5a6669",
+    "review-packet.json": "44cc9ce9c89737bf11e5c0cdff8a99e05c3a6ee4e70a706ed41cc463cd30be5e",
+    "validation.json": "4db9567ba6c022fdedc8724e89958aa1f0a7f70b08ee5bf2622dfe8539e4d1c9"
+  },
+  "scripts_sha256": {
+    "prepare_fresh_review.py": "12b562c27d36cf59018ff27ebb45f791ef0ce6a6659ec94db08ee946fea04be1",
+    "build_fresh_packet.py": "03dffbf59796757456d72cf6d928cc7272bece1f235de74d6721c231bc14f9c9"
+  }
+}

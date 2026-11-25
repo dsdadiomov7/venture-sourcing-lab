@@ -1,0 +1,17 @@
+{
+  "labels_frozen_commit": "b5d8baec9da0a84a99092a748b1fc0325d49910c",
+  "method_commit": "ce10ce07f25e547c99f1f67016f817ab92973730",
+  "no_training_or_tuning": true,
+  "notes_and_strategic_ratings_excluded": true,
+  "previous_artifact_hashes_verified": true,
+  "input_sha256": {
+    "outputs/h8_blind_review_2026-10-14/protocol.json": "4e917cc25d7673cf723ec720a1495a23326eea3552df3b1db80fc3266a2da8ad",
+    "outputs/h8_blind_review_2026-10-14/review-packet.json": "e3d6bfc545df05e5e17d8ff19d05be18793480a459cbe2da154aed55947c771b",
+    "outputs/h8_labels_2026-10-16/labels.json": "9c2226c0d5504c1f9a23f531b4de3f8f7295ebdb8661cb3244d8c845851437c9",
+    "config/unum_applicability_d7_v0_5.json": "07d4b389b626139944936e47dceaedf30558aa16e2798048873170edde9f170b",
+    "config/life_health_thesis.json": "441ceb722d98b7ae55709df6cea2dc589a90beab889ccd8b4ff1bf83c16f9c9c",
+    "outputs/d7_applicability_comparison_2026-10-14/model.json": "498add5188fb4b636c438d25e1f6039bc1aaef686c068ec4a7f71ee51b3310d6",
+    "scripts/compare_d7_applicability.py": "083096c517f4929637796fc8e1689514fb4612704f7b778d21947b1a793671b5"
+  },
+  "python": "3.12.14"
+}

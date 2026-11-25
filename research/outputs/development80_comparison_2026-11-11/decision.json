@@ -1,0 +1,21 @@
+{
+  "advance_to_future_test": false,
+  "rule": "Report all three methods; no parameter search, no threshold tuning, no deployment. Prefer workflow candidate for future independent test only if mean macro F1 AND within-fold NDCG@10 exceed both comparators.",
+  "independent_test": false,
+  "deployed": false,
+  "hyperparameter_search": false,
+  "labels_modified": false,
+  "training_companies": 80,
+  "fit_count": 60,
+  "serialization_recovery": "First predictions were saved; metrics serialization failed on numpy integers. Metrics recovered from those same predictions without refitting.",
+  "setup_commit": "f87c281d592e0292448841c8bd92fd75b5d636b5",
+  "input_sha256": {
+    "outputs/d13_setup_2026-11-11/protocol.json": "e47b9d085f1761f26522eeea18b3ee38c72072f0f8f7c7576d0def47b88ef3f6",
+    "outputs/d13_setup_2026-11-11/dataset.json": "63637e69c7d0b9399b1a043c8be1a01bd4be2beda32043b161e177c379458f20",
+    "outputs/d13_setup_2026-11-11/folds.json": "d7a82ffcfc90ba86e8e640d7b33a852080153cf5e0208805133631d5193c0d18",
+    "scripts/compare_development80.py": "b1c20434d3a61754b65d03cd232e38d4cf089418c4c358be1a7488c1c95a5fa3",
+    "scripts/finalize_development80.py": "492156ec80f62188e1a9c123b7773fda81065ff38242cfffe42b3ee22b945873",
+    "scripts/compare_operating68.py": "94101377306abb4b08cb46fa21f5d923b7e7b602fa8e6dcc9392481eb968ad21",
+    "scripts/evaluate_h10.py": "0ef55474b80850103e9908c855cb0178b1c3f7675c6b193c00025bdbf52e3738"
+  }
+}

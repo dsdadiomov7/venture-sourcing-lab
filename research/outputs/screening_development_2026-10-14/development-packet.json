@@ -1,0 +1,487 @@
+{
+  "version": "unum-development-d6-2026-10-14",
+  "purpose": "development_only_not_holdout",
+  "selection": "Purposeful small development batch selected for insurance/benefits, transferable enterprise workflows and one cross-sector comparison. Not a random sample or performance test.",
+  "records": [
+    {
+      "company_id": "company:02853977557997ed",
+      "company": "Tundr",
+      "aliases": [
+        "Tundr"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZlFrdEs5UVVMSVlCbFN1a2pPTXJKUm1zc0M5dFhQblFJbjdFcUUxZjFhaUJhb3RlZVdHSk1VVGF6MlhoYmktdmhiNzhkLTY1SzdBVzhpa3RNR2xSbl8tblBJdHFTUjlRQWtQLVdRbXhaaGxhbWVMbVlCS0VwbERPTURMaktIclVBU0M3ellwa0Fyc0JyMTVGeUVBTm1IWDM2YkE"
+      ],
+      "original_member_ids": [
+        "company:02853977557997ed"
+      ],
+      "features": {
+        "product_description": "Tundr provides employee-benefits technology through a payment card, a mobile app and an HR management console. Its company announcement describes making that technology available to welfare providers, banks, insurers, employment agencies and payroll businesses."
+      },
+      "description_url": "https://tundr.tech/",
+      "description_sourced": true,
+      "identity_evidence": [
+        {
+          "kind": "primary_announcement",
+          "issuer_name": "Tundr",
+          "url": "https://tundr.tech/notizie-e-approfondimenti/tundr-chiude-un-series-a-da-11-6-milioni",
+          "matches_archived_event": true,
+          "excerpt": "Tundr chiude un Series A da 11,6 milioni"
+        }
+      ],
+      "description_checked_on": "2026-10-14",
+      "identity_status": "supported_match",
+      "limitations": [
+        "English paraphrase of Italian company sources. Both the company announcement and product website support the description."
+      ],
+      "funding": {
+        "stage": "Series A",
+        "status": "company_announced_round",
+        "eligibility": "supported_recent_early_round",
+        "latest_stored_signal_date": "2026-09-29",
+        "current_open_raise": null,
+        "evidence": {
+          "url": "https://tundr.tech/notizie-e-approfondimenti/tundr-chiude-un-series-a-da-11-6-milioni",
+          "stage": "Series A",
+          "announced_on": "2026-09-21",
+          "analyst_checked": true,
+          "note": "Company announcement dated September 21; archived syndicated headline dated September 29. No current-open-raise claim."
+        }
+      },
+      "screened_events": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMiogFBVV95cUxPZlFrdEs5UVVMSVlCbFN1a2pPTXJKUm1zc0M5dFhQblFJbjdFcUUxZjFhaUJhb3RlZVdHSk1VVGF6MlhoYmktdmhiNzhkLTY1SzdBVzhpa3RNR2xSbl8tblBJdHFTUjlRQWtQLVdRbXhaaGxhbWVMbVlCS0VwbERPTURMaktIclVBU0M3ellwa0Fyc0JyMTVGeUVBTm1IWDM2YkE",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZlFrdEs5UVVMSVlCbFN1a2pPTXJKUm1zc0M5dFhQblFJbjdFcUUxZjFhaUJhb3RlZVdHSk1VVGF6MlhoYmktdmhiNzhkLTY1SzdBVzhpa3RNR2xSbl8tblBJdHFTUjlRQWtQLVdRbXhaaGxhbWVMbVlCS0VwbERPTURMaktIclVBU0M3ellwa0Fyc0JyMTVGeUVBTm1IWDM2YkE",
+          "type": "funding_candidate",
+          "flags": [],
+          "matched_text": {},
+          "round_size": null,
+          "current_open_raise": null,
+          "note": "Headline triage only; original evidence retained. No funding fact inferred."
+        }
+      ],
+      "selection_reason": "Benefits administration example; explicit AI capability is not established by these sources.",
+      "review_id": "D6-001"
+    },
+    {
+      "company_id": "company:7de59fc6ece60f75",
+      "company": "Mezisa Systems Inc.",
+      "aliases": [
+        "Mezisa Systems Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2156991/000215699126000001/0002156991-26-000001-index.htm"
+      ],
+      "original_member_ids": [
+        "company:7de59fc6ece60f75"
+      ],
+      "features": {
+        "product_description": "Mezisa combines AI agents with senior advisors to deliver business advisory work. It describes governed workflows that replace manual analytical processes and retain source traceability for findings and decisions."
+      },
+      "description_url": "https://mezisa.com/",
+      "description_sourced": true,
+      "identity_evidence": [
+        {
+          "kind": "legal_name",
+          "issuer_name": "Mezisa Systems Inc.",
+          "url": "https://mezisa.com/",
+          "excerpt": "Mezisa Systems Inc."
+        }
+      ],
+      "description_checked_on": "2026-10-14",
+      "identity_status": "supported_match",
+      "limitations": [
+        "SEC notice comes from the archived collector; filing XML was inaccessible in this research run."
+      ],
+      "funding": {
+        "stage": "Unknown",
+        "status": "unverified",
+        "eligibility": "needs_verification",
+        "latest_stored_signal_date": "2026-09-24",
+        "current_open_raise": null,
+        "evidence": null
+      },
+      "screened_events": [
+        {
+          "id": "sec:0002156991-26-000001",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2156991/000215699126000001/0002156991-26-000001-index.htm",
+          "type": "sec_notice",
+          "flags": [
+            "stage_not_established_by_form_d"
+          ],
+          "round_size": null,
+          "current_open_raise": null,
+          "amount_basis": "sec_amount_sold",
+          "note": "Filing notice only. Securities sold are cumulative, not a confirmed round size."
+        }
+      ],
+      "selection_reason": "Enterprise advisory automation example; insurance applicability requires reviewer judgment.",
+      "review_id": "D6-002"
+    },
+    {
+      "company_id": "company:047431f69921584a",
+      "company": "Baselayer",
+      "aliases": [
+        "Baselayer",
+        "Exclusive: Can You Trust That AI Agent? Baselayer"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qQ2E5ZmYyTDl4LTQxUW1OZVlXODdtaG0tZVlCTDljX1J3ZG1rcmxDMzZrUlZma3ZrTjVQbE9jcGNpSDhEZXc4SGtrMm13OWw2b2tqR3VENTJTdHhQU19oeC13MDhacmdqaHQ1ZHpmWjZ5dGVUZXZkZ3R5aw",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT3N0OVFCaDhJYno1SE9uMnBOOGtVZDhfcXV5LUxrQTJreWlvR1duS01iREpBdG5kbEJvZTB1MGZFc0hYRWY2cld2V2NWUHdtbEZqUmRfM2VSUzRWRGxqQV85TEdiaFpkbjlGVFJUengwT1hwRTI5Qy1aSjZBbTFzOXRJZ29tZ1lY"
+      ],
+      "original_member_ids": [
+        "company:047431f69921584a"
+      ],
+      "features": {
+        "product_description": "Baselayer provides business identity verification, credit-risk information and fraud tools for financial institutions and other organizations. Its products automate business checks and monitoring, while its agent identity tools verify which business an AI agent represents and whether it is authorized to act."
+      },
+      "description_url": "https://baselayer.com/brand-facts/",
+      "description_sourced": true,
+      "identity_evidence": [
+        {
+          "kind": "primary_announcement",
+          "issuer_name": "Baselayer",
+          "url": "https://baselayer.com/resources/baselayer-series-a-agentic-identity-suite/",
+          "matches_archived_event": true,
+          "excerpt": "Baselayer Raises $35M Series A Led by M13, Launches Identity Infrastructure for AI Agents"
+        }
+      ],
+      "description_checked_on": "2026-10-14",
+      "identity_status": "supported_match",
+      "limitations": [],
+      "funding": {
+        "stage": "Series A",
+        "status": "company_announced_round",
+        "eligibility": "supported_recent_early_round",
+        "latest_stored_signal_date": "2026-09-24",
+        "current_open_raise": null,
+        "evidence": {
+          "url": "https://baselayer.com/resources/baselayer-series-a-agentic-identity-suite/",
+          "stage": "Series A",
+          "announced_on": "2026-09-22",
+          "analyst_checked": true,
+          "note": "Announcement body dateline September 22; page header September 28. Both dates preserved; event date uses the dateline. No current-open-raise claim."
+        }
+      },
+      "screened_events": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT3N0OVFCaDhJYno1SE9uMnBOOGtVZDhfcXV5LUxrQTJreWlvR1duS01iREpBdG5kbEJvZTB1MGZFc0hYRWY2cld2V2NWUHdtbEZqUmRfM2VSUzRWRGxqQV85TEdiaFpkbjlGVFJUengwT1hwRTI5Qy1aSjZBbTFzOXRJZ29tZ1lY",
+          "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT3N0OVFCaDhJYno1SE9uMnBOOGtVZDhfcXV5LUxrQTJreWlvR1duS01iREpBdG5kbEJvZTB1MGZFc0hYRWY2cld2V2NWUHdtbEZqUmRfM2VSUzRWRGxqQV85TEdiaFpkbjlGVFJUengwT1hwRTI5Qy1aSjZBbTFzOXRJZ29tZ1lY",
+          "type": "funding_candidate",
+          "flags": [],
+          "matched_text": {},
+          "round_size": null,
+          "current_open_raise": null,
+          "note": "Headline triage only; original evidence retained. No funding fact inferred."
+        },
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMie0FVX3lxTE5qQ2E5ZmYyTDl4LTQxUW1OZVlXODdtaG0tZVlCTDljX1J3ZG1rcmxDMzZrUlZma3ZrTjVQbE9jcGNpSDhEZXc4SGtrMm13OWw2b2tqR3VENTJTdHhQU19oeC13MDhacmdqaHQ1ZHpmWjZ5dGVUZXZkZ3R5aw",
+          "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qQ2E5ZmYyTDl4LTQxUW1OZVlXODdtaG0tZVlCTDljX1J3ZG1rcmxDMzZrUlZma3ZrTjVQbE9jcGNpSDhEZXc4SGtrMm13OWw2b2tqR3VENTJTdHhQU19oeC13MDhacmdqaHQ1ZHpmWjZ5dGVUZXZkZ3R5aw",
+          "type": "funding_candidate",
+          "flags": [],
+          "matched_text": {},
+          "round_size": null,
+          "current_open_raise": null,
+          "note": "Headline triage only; original evidence retained. No funding fact inferred."
+        }
+      ],
+      "selection_reason": "Risk and identity automation example; applicability remains for human judgment.",
+      "review_id": "D6-003"
+    },
+    {
+      "company_id": "company:956a169c8a3a072c",
+      "company": "Palma.ai",
+      "aliases": [
+        "Palma.ai"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGFOaFk4aHlxSTFuSWdqdzVvT1VrTFU0UHJvb2xONUhSUlQ1dHMxU180VUdBeGNIS0FnZjJLaldXWTFQdVBwdHFjUmRuNEdXSng3UUZhZEhMa2VzbUtNNlFGdjRvV3JfTHJWWGhVc2owMU1QYURMUUVtLXdMVGU3cUdvQnQ1TThqMHE0WC0yWQ"
+      ],
+      "original_member_ids": [
+        "company:956a169c8a3a072c"
+      ],
+      "features": {
+        "product_description": "Palma provides an enterprise governance layer for AI agents, tools and reusable skills. It checks identity, permissions and tool-call arguments, supports human approval, and records decisions and costs across connected enterprise systems."
+      },
+      "description_url": "https://palma.ai/",
+      "description_sourced": true,
+      "identity_evidence": [
+        {
+          "kind": "domain_name",
+          "issuer_name": "Palma.ai",
+          "url": "https://palma.ai/",
+          "excerpt": "Enterprise MCP and Skill Governance"
+        }
+      ],
+      "description_checked_on": "2026-10-14",
+      "identity_status": "supported_match",
+      "limitations": [
+        "Collector name is the exact website domain. Funding headline remains unverified; no stage assigned."
+      ],
+      "funding": {
+        "stage": "Unknown",
+        "status": "unverified",
+        "eligibility": "needs_verification",
+        "latest_stored_signal_date": "2026-09-28",
+        "current_open_raise": null,
+        "evidence": null
+      },
+      "screened_events": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGFOaFk4aHlxSTFuSWdqdzVvT1VrTFU0UHJvb2xONUhSUlQ1dHMxU180VUdBeGNIS0FnZjJLaldXWTFQdVBwdHFjUmRuNEdXSng3UUZhZEhMa2VzbUtNNlFGdjRvV3JfTHJWWGhVc2owMU1QYURMUUVtLXdMVGU3cUdvQnQ1TThqMHE0WC0yWQ",
+          "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGFOaFk4aHlxSTFuSWdqdzVvT1VrTFU0UHJvb2xONUhSUlQ1dHMxU180VUdBeGNIS0FnZjJLaldXWTFQdVBwdHFjUmRuNEdXSng3UUZhZEhMa2VzbUtNNlFGdjRvV3JfTHJWWGhVc2owMU1QYURMUUVtLXdMVGU3cUdvQnQ1TThqMHE0WC0yWQ",
+          "type": "funding_candidate",
+          "flags": [],
+          "matched_text": {},
+          "round_size": null,
+          "current_open_raise": null,
+          "note": "Headline triage only; original evidence retained. No funding fact inferred."
+        }
+      ],
+      "selection_reason": "Enterprise AI governance example; no insurance customer inferred.",
+      "review_id": "D6-004"
+    },
+    {
+      "company_id": "dev:69269d6fc48c1d0f",
+      "company": "RiskScout",
+      "aliases": [
+        "RiskScout",
+        "VeriLeaf, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE04Q1pBSEtaS1pzeE1LUUx3S3AyalNieE40ODVsam9FRFp5cmtMcENsOUFDMldyR0Q5R2s2eG92ay11dUNtZHpfNDJ4ZzZtS05sZTNoaDd2ZV9qYkNqVk15MlNVVHNkN0cwN1RtNlBFcTJ4VmtacVE",
+        "https://www.sec.gov/Archives/edgar/data/2157439/000215743926000001/0002157439-26-000001-index.htm"
+      ],
+      "original_member_ids": [
+        "company:557ebc19e7340bc5",
+        "company:2c2bf8c29714351b"
+      ],
+      "features": {
+        "product_description": "RiskScout supplies banks and credit unions with software for anti-money-laundering compliance and fraud operations. Its AI assistants support investigations, regulatory filing preparation, customer onboarding and due-diligence data collection."
+      },
+      "description_url": "https://www.riskscout.com/",
+      "description_sourced": true,
+      "identity_evidence": [
+        {
+          "kind": "company_profile",
+          "issuer_name": "VeriLeaf, Inc.",
+          "url": "https://www.linkedin.com/company/verileaf",
+          "linked_website": "https://www.riskscout.com/",
+          "excerpt": "Verileaf has rebranded to RiskScout! Learn more at www.riskscout.com"
+        }
+      ],
+      "description_checked_on": "2026-10-14",
+      "identity_status": "supported_match",
+      "limitations": [
+        "Company LinkedIn identifies the rebrand; archived SEC issuer has the same legal name. CIK-to-domain linkage was not independently reverified. The unrelated tea importer at verileaf.com was not used."
+      ],
+      "funding": {
+        "stage": "Unknown",
+        "status": "unverified",
+        "eligibility": "needs_verification",
+        "latest_stored_signal_date": "2026-10-02",
+        "current_open_raise": null,
+        "evidence": null
+      },
+      "screened_events": [
+        {
+          "id": "sec:0002157439-26-000001",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157439/000215743926000001/0002157439-26-000001-index.htm",
+          "type": "sec_notice",
+          "flags": [
+            "stage_not_established_by_form_d"
+          ],
+          "round_size": null,
+          "current_open_raise": null,
+          "amount_basis": "sec_amount_sold",
+          "note": "Filing notice only. Securities sold are cumulative, not a confirmed round size."
+        },
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMidkFVX3lxTE04Q1pBSEtaS1pzeE1LUUx3S3AyalNieE40ODVsam9FRFp5cmtMcENsOUFDMldyR0Q5R2s2eG92ay11dUNtZHpfNDJ4ZzZtS05sZTNoaDd2ZV9qYkNqVk15MlNVVHNkN0cwN1RtNlBFcTJ4VmtacVE",
+          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04Q1pBSEtaS1pzeE1LUUx3S3AyalNieE40ODVsam9FRFp5cmtMcENsOUFDMldyR0Q5R2s2eG92ay11dUNtZHpfNDJ4ZzZtS05sZTNoaDd2ZV9qYkNqVk15MlNVVHNkN0cwN1RtNlBFcTJ4VmtacVE",
+          "type": "funding_candidate",
+          "flags": [],
+          "matched_text": {},
+          "round_size": null,
+          "current_open_raise": null,
+          "note": "Headline triage only; original evidence retained. No funding fact inferred."
+        }
+      ],
+      "selection_reason": "Compliance automation example and supported SEC/news alias reconciliation.",
+      "review_id": "D6-005"
+    },
+    {
+      "company_id": "company:beb1f84b9220139d",
+      "company": "Siftwell Analytics, Inc.",
+      "aliases": [
+        "Siftwell Analytics, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1926185/000192618526000004/0001926185-26-000004-index.htm"
+      ],
+      "original_member_ids": [
+        "company:beb1f84b9220139d"
+      ],
+      "features": {
+        "product_description": "Siftwell provides analytics for community health plans. Its platform combines clinical, social and environmental information to identify member risks and recommend targeted interventions. The company describes applications in member acquisition, retention and engagement."
+      },
+      "description_url": "https://siftwell.ai/",
+      "description_sourced": true,
+      "identity_evidence": [
+        {
+          "kind": "legal_name",
+          "issuer_name": "Siftwell Analytics, Inc.",
+          "url": "https://siftwell.ai/",
+          "excerpt": "Siftwell Analytics, Inc."
+        }
+      ],
+      "description_checked_on": "2026-10-14",
+      "identity_status": "supported_match",
+      "limitations": [
+        "SEC notice comes from the archived collector; current filing XML could not be opened by the research tool. Stage remains unknown."
+      ],
+      "funding": {
+        "stage": "Unknown",
+        "status": "unverified",
+        "eligibility": "needs_verification",
+        "latest_stored_signal_date": "2026-10-02",
+        "current_open_raise": null,
+        "evidence": null
+      },
+      "screened_events": [
+        {
+          "id": "sec:0001926185-26-000004",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1926185/000192618526000004/0001926185-26-000004-index.htm",
+          "type": "sec_notice",
+          "flags": [
+            "stage_not_established_by_form_d"
+          ],
+          "round_size": null,
+          "current_open_raise": null,
+          "amount_basis": "sec_amount_sold",
+          "note": "Filing notice only. Securities sold are cumulative, not a confirmed round size."
+        }
+      ],
+      "selection_reason": "Health-plan analytics example; selected for development, relevance unlabeled.",
+      "review_id": "D6-006"
+    },
+    {
+      "company_id": "company:25a9afe1f4002cc3",
+      "company": "Oliver Software, Inc.",
+      "aliases": [
+        "Oliver Software, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1980218/000198021826000003/0001980218-26-000003-index.htm"
+      ],
+      "original_member_ids": [
+        "company:25a9afe1f4002cc3"
+      ],
+      "features": {
+        "product_description": "Oliver supplies veterinary practices with online booking, automated waitlists, customer text messaging, payment collection and digital intake forms. Its website also lists an AI call assistant. These tools serve clinic front desks and client communication."
+      },
+      "description_url": "https://getoliver.com/",
+      "description_sourced": true,
+      "identity_evidence": [
+        {
+          "kind": "legal_name",
+          "issuer_name": "Oliver Software, Inc.",
+          "url": "https://getoliver.com/",
+          "excerpt": "Oliver Software, Inc."
+        }
+      ],
+      "description_checked_on": "2026-10-14",
+      "identity_status": "supported_match",
+      "limitations": [
+        "Exact legal name appears on the veterinary website. Similarly named insurance software was not substituted. SEC filing XML was inaccessible in this research run."
+      ],
+      "funding": {
+        "stage": "Unknown",
+        "status": "unverified",
+        "eligibility": "needs_verification",
+        "latest_stored_signal_date": "2026-10-06",
+        "current_open_raise": null,
+        "evidence": null
+      },
+      "screened_events": [
+        {
+          "id": "sec:0001980218-26-000003",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1980218/000198021826000003/0001980218-26-000003-index.htm",
+          "type": "sec_notice",
+          "flags": [
+            "stage_not_established_by_form_d"
+          ],
+          "round_size": null,
+          "current_open_raise": null,
+          "amount_basis": "sec_amount_sold",
+          "note": "Filing notice only. Securities sold are cumulative, not a confirmed round size."
+        }
+      ],
+      "selection_reason": "Deliberate cross-sector automation comparison, not a presumed relevant company.",
+      "review_id": "D6-007"
+    },
+    {
+      "company_id": "company:b33783cc1da3e438",
+      "company": "Orca Advisor, Inc.",
+      "aliases": [
+        "Orca Advisor, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2154952/000215495226000001/0002154952-26-000001-index.htm"
+      ],
+      "original_member_ids": [
+        "company:b33783cc1da3e438"
+      ],
+      "features": {
+        "product_description": "Orca Advisor provides AI business advice to small-business owners. It analyzes financial information and supports decisions about cash, pricing, growth and business value. It also offers its advisory platform through accountants and financial institutions."
+      },
+      "description_url": "https://www.orcaadvisor.com/",
+      "description_sourced": true,
+      "identity_evidence": [
+        {
+          "kind": "legal_name",
+          "issuer_name": "Orca Advisor, Inc.",
+          "url": "https://www.orcaadvisor.com/terms",
+          "excerpt": "Orca Advisor Inc."
+        }
+      ],
+      "description_checked_on": "2026-10-14",
+      "identity_status": "supported_match",
+      "limitations": [
+        "Matched operating-company terms, not the separately named Orca Advisor investment vehicle. SEC filing XML was inaccessible in this research run."
+      ],
+      "funding": {
+        "stage": "Unknown",
+        "status": "unverified",
+        "eligibility": "needs_verification",
+        "latest_stored_signal_date": "2026-09-29",
+        "current_open_raise": null,
+        "evidence": null
+      },
+      "screened_events": [
+        {
+          "id": "sec:0002154952-26-000001",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2154952/000215495226000001/0002154952-26-000001-index.htm",
+          "type": "sec_notice",
+          "flags": [
+            "stage_not_established_by_form_d"
+          ],
+          "round_size": null,
+          "current_open_raise": null,
+          "amount_basis": "sec_amount_sold",
+          "note": "Filing notice only. Securities sold are cumulative, not a confirmed round size."
+        }
+      ],
+      "selection_reason": "Financial-administration example; no insurer use case asserted.",
+      "review_id": "D6-008"
+    }
+  ]
+}

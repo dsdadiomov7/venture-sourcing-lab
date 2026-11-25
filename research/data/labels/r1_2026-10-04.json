@@ -1,0 +1,2464 @@
+{
+  "schema_version": "1.0",
+  "dataset_role": "initial_calibration",
+  "source_workbook": "Venture-Review-R1-50-Companies.xlsx",
+  "source_library_file_id": "libfile_e745d634ab308191b1143c360af2088a",
+  "source_sha256": "f76fe52284213d286124719f689cf7fa476613aa84becbbf96428b1adf29c254",
+  "submitted_date_pacific": "2026-10-04",
+  "review_date": null,
+  "funding_window": {
+    "start": "2026-06-30",
+    "end": "2026-09-27",
+    "inclusive": true
+  },
+  "reviewer_count": 1,
+  "second_reviewer_required": false,
+  "protocol_change": "User requested one reviewer only. Retain R1 judgments; do not generate R2 labels or inter-rater agreement.",
+  "inter_rater_agreement": {
+    "status": "not_estimable",
+    "reason": "One human reviewer."
+  },
+  "relevance_grade_mapping": {
+    "Highly relevant": 2,
+    "Somewhat relevant": 1,
+    "Not relevant": 0,
+    "Insufficient information": null
+  },
+  "evaluation_policy": [
+    "Use the submitted labels for initial relevance calibration; 47 rows have known relevance grades.",
+    "Keep the three insufficient-information rows unknown, never negative.",
+    "Preserve original judgments; track any later factual adjudication separately.",
+    "Missing rationale and reviewer-selected URLs limit auditability; included source URLs do not prove the reviewer consulted them.",
+    "Resolve stage and funding evidence before scoring combined eligibility.",
+    "If these labels guide model or prompt tuning, use a separate untouched company-level set for final evaluation.",
+    "Single-reviewer bias and small sample size must be reported; no independent reviewer agreement can be measured.",
+    "SEC cumulative securities sold do not confirm venture round size, stage, or an open raise."
+  ],
+  "evidence_encoding": "Original supplied cell values preserved as strings. Numeric date cells in Evidence use Excel 1900 date serials.",
+  "summary": {
+    "strategic_relevance": {
+      "Not relevant": 21,
+      "Highly relevant": 13,
+      "Somewhat relevant": 13,
+      "Insufficient information": 3
+    },
+    "stage_eligibility": {
+      "Series B or earlier": 29,
+      "Later stage": 10,
+      "Unknown": 11
+    },
+    "recent_funding": {
+      "Within the window": 29,
+      "Unclear": 3,
+      "Outside the window": 18
+    }
+  },
+  "records": [
+    {
+      "review_id": "company:60686e4988577923",
+      "company_as_supplied": "Huskeys",
+      "review_worksheet_row": 8,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 2,
+          "values_as_supplied": {
+            "Review ID": "company:60686e4988577923",
+            "Company as reported": "Huskeys",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Huskeys Raises $27 Million Series A Led By Blackstone Innovations Investments - pulse2.com",
+            "Source URL": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWFZpMi1MNlh4Y2RyOHVobk5La042LVFCZXRLZ3FRdFlwMWpQWElEeXFsdWhadXRzYUdxcVMwOE1WMk5tTXdmVDBXR3A0WjktbjJKVFVyTUhENE95SFMxazdHZE5iRTRPRUpKR1NzQVBfellSdmVGa3NJenR0alV5bUhZbWlxVEtyNlJ2NE9Rd3gzN3JHbGtHMXVqQXLSAaIBQVVfeXFMTXBhd3VxN2poTXZuSUg0UFVPUng4aTJrY3pyYlQ1MFBZQ3I0eFZUWDZYUmlhWWNTSUlQTi1RVWNza210NkNSaGFxTlZDSW9mQ1pKcGwwcnVWM1BEUVY3YWtxUE5WeXZRUWxpaV82RWt2TVh2SzVRcUQwOWp6d2tiZ0hVbEsxLURQN3Vzcng4ZmYxbWMtbHRpZndrMS1jdzJLRHFn?oc=5",
+            "Source date": "46267",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series a",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:1e553db2a5315f1e",
+      "company_as_supplied": "Healia",
+      "review_worksheet_row": 9,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Highly relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 2,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 3,
+          "values_as_supplied": {
+            "Review ID": "company:1e553db2a5315f1e",
+            "Company as reported": "Healia",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Healia Raises $18 Million to Help Employers Reduce Healthcare Costs for Dual-Income Families - citybiz",
+            "Source URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZHlZOWZETXVjbGVaWHNfOThsaVZhZm4wZy0ycmtVV2h3WUVBOUdkaFJaVWFTTmFfWUEzanlQRVZnRDBtVlJmMWFhWHJjT3gxV3ZwUlBqMnVrZHhFRjVNa3QxNkRtVmFqRGdWbElPQ1g1Wk04dXpxTldRby1xbDdHVjdjaG9ibUV4TUFTamxYTEFTdGtrQjZqTGdJbWFMcG1Cd0NGa0hXclg5YmhGdV9XdDlqSjJ5UUJKc0xGWDh1SkZxTndUTTlITjlR?oc=5",
+            "Source date": "46231",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:c02fad1a0fc76c5e",
+      "company_as_supplied": "Swift Ride",
+      "review_worksheet_row": 10,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Somewhat relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 1,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 4,
+          "values_as_supplied": {
+            "Review ID": "company:c02fad1a0fc76c5e",
+            "Company as reported": "Swift Ride",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Swift Ride Raises Series A to Expand Vehicle Access for Gig Workers - citybiz",
+            "Source URL": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHY3VVZQc0tJdEV6Rk1telpmcTdUbVBVSDJpV05YeEZZVC14MmFsRTkzOGs2NEhMSEtsclFuX2d6Yk5CMVpYaTNGWGxLTmdIVmNqdEZ6V19oWkRhQjljMGxOY1dweWxxT1hkNkgwQ09tMnJXRnlIVEVHdzhNeWxiSWlYSGxOdlh2czZELUQ0ZVJVYjNFdTlyd0NtZ3RnS2dQa2VrcTJrMmpndw?oc=5",
+            "Source date": "46248",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series a",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:f61cbc325cbcfc48",
+      "company_as_supplied": "REGENT Craft",
+      "review_worksheet_row": 11,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Later stage",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing",
+        "stage_label_conflicts_with_unverified_source_stage"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 5,
+          "values_as_supplied": {
+            "Review ID": "company:f61cbc325cbcfc48",
+            "Company as reported": "REGENT Craft",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "REGENT Craft Raises $240M Series B - Tectonic Defense",
+            "Source URL": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MejFZSXNpbHI2Um1VMzFicXJSR3BhcW9wb1ZXUmoxa1pwLXdqR3FwRDJ3bl9ZTnhYN2xhQWZLTld5eTh6UHZjSGd2bnVESEFqbzl4dzYzRlZpcUdyZTFNRjBHelNFY2ItOUtid19XUGd3U2Y5?oc=5",
+            "Source date": "46261",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series b",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:ed12703cbb5c117e",
+      "company_as_supplied": "Elevationshot Inc",
+      "review_worksheet_row": 12,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Insufficient information",
+        "stage_eligibility": "Unknown",
+        "recent_funding": "Unclear"
+      },
+      "relevance_grade": null,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 6,
+          "values_as_supplied": {
+            "Review ID": "company:ed12703cbb5c117e",
+            "Company as reported": "Elevationshot Inc",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "Elevationshot Inc — SEC Form D filed 2026-09-17",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000005/0002143480-26-000005-index.html",
+            "Source date": "46282",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000005/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources; Includes amendments; do not count as new rounds; One or more original SEC documents not retrieved"
+          }
+        },
+        {
+          "worksheet_row": 7,
+          "values_as_supplied": {
+            "Review ID": "company:ed12703cbb5c117e",
+            "Company as reported": "Elevationshot Inc",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "Elevationshot Inc — SEC Form D filed 2026-08-14",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000004/0002143480-26-000004-index.html",
+            "Source date": "46248",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000004/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources; Includes amendments; do not count as new rounds; One or more original SEC documents not retrieved"
+          }
+        },
+        {
+          "worksheet_row": 8,
+          "values_as_supplied": {
+            "Review ID": "company:ed12703cbb5c117e",
+            "Company as reported": "Elevationshot Inc",
+            "Source type": "SEC Form D/A",
+            "Headline / SEC notice": "Elevationshot Inc — SEC Form D/A filed 2026-07-16",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000003/0002143480-26-000003-index.html",
+            "Source date": "46219",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000003/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources; Includes amendments; do not count as new rounds; One or more original SEC documents not retrieved"
+          }
+        },
+        {
+          "worksheet_row": 9,
+          "values_as_supplied": {
+            "Review ID": "company:ed12703cbb5c117e",
+            "Company as reported": "Elevationshot Inc",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "Elevationshot Inc — SEC Form D filed 2026-07-16",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000002/0002143480-26-000002-index.html",
+            "Source date": "46219",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other Health Care",
+            "SEC first sale": "46213",
+            "SEC offered USD": "450000",
+            "SEC cumulative sold USD": "20000",
+            "SEC remaining USD": "430000",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000002/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources; Includes amendments; do not count as new rounds; One or more original SEC documents not retrieved"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:a265af842b594451",
+      "company_as_supplied": "AI-Insurtech NeuralKart",
+      "review_worksheet_row": 13,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Highly relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 2,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 10,
+          "values_as_supplied": {
+            "Review ID": "company:a265af842b594451",
+            "Company as reported": "AI-Insurtech NeuralKart",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "AI-Insurtech NeuralKart raises INR 2.35 Cr in Seed round led by Inflection Point Ventures - SMEStreet",
+            "Source URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZzMxSks0S05KTDNRTUpkYlNwc21kNUF2QTFNdGE2cUdHbnU2RGVUT0MyMWRaSHZYX2ZKRHduYnpDZ1oxSHJXbXAtWXFfXzdrVzZTWGhncm9YT2J2clZBRjFkNUNZUFVybGI2Nkp3OWkxYmF2NVE3VHJINy00TWFCdGtYS1BYMGtLamNMN2FaRlRBS1BCQlRCQmEwSXJJTnpzVW5rUlNzNUpja2RQYzBOeHlxWENZTUcyV1JOV2NkVUx2LUVn0gHEAUFVX3lxTE9nMzFKSzRLTkpMM1FNSmRiU3BzbWQ1QXZBMU10YTZxR0dudTZEZVRPQzIxZFpIdlhfZkpEd25iekNnWjFIcldtcC1ZcV9fN2tXNlNYaGdyb1hPYnZyVkFGMWQ1Q1lQVXJsYjY2Snc5aTFiYXY1UTdUckg3LTRNYUJ0a1hLUFgwa0tqY0w3YVpGVEFLUEJCVEJCYTBJcklOenNVbmtSU3M1SmNrZFBjME54eXFYQ1lNRzJXUk5XY2RVTHYtRWc?oc=5",
+            "Source date": "46226",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "seed",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        },
+        {
+          "worksheet_row": 11,
+          "values_as_supplied": {
+            "Review ID": "company:a265af842b594451",
+            "Company as reported": "AI-Insurtech NeuralKart",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "AI-Insurtech NeuralKart Raises Rs. 2.35 Cr in Seed Round Led by Inflection Point Ventures - Local Samosa",
+            "Source URL": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhFaHhKMGZtWFVfd1FFSHprMDdHNkxIVHJwSGhlbHJlOFNkVEtyVmJlQThaT3ZfQWhjbnFldkhHc2REd0VhdFNXWEVOUUlBLTF5WDJnOE1SdHdMeTNrZGxRcjJZMGlGVFdYRWRhOWVPT2c1eF9sbmVBNFZWcW1KNndzOF9ZQ3fSAYcBQVVfeXFMTk1IRWh4SjBmbVhVX3dRRUh6azA3RzZMSFRycEhoZWxyZThTZFRLclZiZUE4Wk92X0FoY25xZXZIR3NkRHdFYXRTV1hFTlFJQS0xeVgyZzhNUnR3THkza2RsUXIyWTBpRlRXWEVkYTllT09nNXhfbG5lQTRWVnFtSjZ3czhfWUN3?oc=5",
+            "Source date": "46226",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "seed",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:2df1a8fbcfddb0b3",
+      "company_as_supplied": "Temasek-backed agritech startup Rize",
+      "review_worksheet_row": 14,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 12,
+          "values_as_supplied": {
+            "Review ID": "company:2df1a8fbcfddb0b3",
+            "Company as reported": "Temasek-backed agritech startup Rize",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Temasek-backed agritech startup Rize raises $31 million to fund expansion - The Economic Times",
+            "Source URL": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQWZ6VDg1T1BvdlBOQWtqX05kZmNDNlRqRTdNLXUwdjYwYVk1UU9pdmZ3VG8zbzZnU2ZHZlpfX3VhSWN2VzN4SW1JR0tzTzJva0tyeFdSUDJvbE4zX2pLQnhrVUZoY2k1SGx3R1M1TTZZOVhTUldQbG5fcjBfSWFfUTdQNzBXUDk2cExXUk1kNUFYYk5xdFlLd09GX2tTdGk0VVBhMk5TNWM4TEJOT1NpbktINF9oOF9BWnlKTnFob3JTRVB0ODNHUzZicUY3THVsdTdmcXR30gHbAUFVX3lxTE1ndlBWMHlQUy1meTlsQ0lWNXVpMEVxZGFYNFhRR0hvWkRWWS1pNzFKejBBMjZWMllUWnp0UF9lcW1QZEc0RDdHTGV0MVZKWW5rbFJDZXVEUTVJYVJ1RGR6a3h6OEJ3MzZqVW1zQ2ExZmR5dWVkdjUyR21OOGJSQ05aQTlmTFkxZExfbW05ZGJjbnpyNWZ5Y0I3Q2NZUVZHd1V3OWVTYUF6d0xQbXJZM3FrLWlhdm1aZzhBd3BBdVAxTUVfc0MzdGp2NF9qNUo4RGNpTWdma2dNY0dpTQ?oc=5",
+            "Source date": "46219",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:42035b1daf372833",
+      "company_as_supplied": "Glycotest Inc.",
+      "review_worksheet_row": 15,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Somewhat relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 1,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing",
+        "early_stage_label_requires_evidence_beyond_form_d"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 13,
+          "values_as_supplied": {
+            "Review ID": "company:42035b1daf372833",
+            "Company as reported": "Glycotest Inc.",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "Glycotest Inc. — SEC Form D filed 2026-07-16",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2144866/000214486626000001/0002144866-26-000001-index.html",
+            "Source date": "46219",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other Health Care",
+            "SEC first sale": "46203",
+            "SEC offered USD": "6798345",
+            "SEC cumulative sold USD": "3220105",
+            "SEC remaining USD": "3578240",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2144866/000214486626000001/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:4e88083a7395c120",
+      "company_as_supplied": "DeFi protection layer Firelight",
+      "review_worksheet_row": 16,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 14,
+          "values_as_supplied": {
+            "Review ID": "company:4e88083a7395c120",
+            "Company as reported": "DeFi protection layer Firelight",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "DeFi protection layer Firelight raises $8M seed to expand beyond XRP collateral - CryptoRank",
+            "Source URL": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54cnRwLUl1cTdDQkhvTU92NlNReUlsOTNsLV9ER2NDM3laTTJkdG9LbzZGUmdsRGVrX2tMVjZsUWtIbWw5SmlKbWhrSTMxVGotb0oyZl9ZM2NMYVlER2UtUjBLS1FSODJtcGZVSkpOYw?oc=5",
+            "Source date": "46266",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "seed",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:9c5b9a879cc481e5",
+      "company_as_supplied": "SoundHealth",
+      "review_worksheet_row": 17,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Highly relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 2,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 15,
+          "values_as_supplied": {
+            "Review ID": "company:9c5b9a879cc481e5",
+            "Company as reported": "SoundHealth",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "SoundHealth Raises $12.25M | Assured Raises $19M Series A - Healthcare IT Today",
+            "Source URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQk9yLXN5ZUtmU2ZQcVBqSllVX2hOZTFSQzFqXzhCTndVUkxWS1FCZzhVWXgwWXBuX0FILTVFdUtnMmI5eU91Ul9oa29BMkZLNjJaa2tNVno3QmY5ZjdfSWY1WHhCazBlVUhBUHAtOG5TUm0wTGFvT0xhdmh1aXZMVjZLRnJVeU1DaVM2TmVfaGlGS0FTOENJWHFqbG1sNF9Q?oc=5",
+            "Source date": "46241",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series a",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:66f40998f3bb489b",
+      "company_as_supplied": "Baylor Genetics Holdings, Inc.",
+      "review_worksheet_row": 18,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Somewhat relevant",
+        "stage_eligibility": "Later stage",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 1,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 16,
+          "values_as_supplied": {
+            "Review ID": "company:66f40998f3bb489b",
+            "Company as reported": "Baylor Genetics Holdings, Inc.",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "Baylor Genetics Holdings, Inc. — SEC Form D filed 2026-07-16",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2145246/000123191926000766/0001231919-26-000766-index.html",
+            "Source date": "46219",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other Health Care",
+            "SEC first sale": "46204",
+            "SEC offered USD": "99999993",
+            "SEC cumulative sold USD": "49999986",
+            "SEC remaining USD": "50000007",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2145246/000123191926000766/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:11ba932a0f041897",
+      "company_as_supplied": "410 Medical, Inc.",
+      "review_worksheet_row": 19,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing",
+        "early_stage_label_requires_evidence_beyond_form_d"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 17,
+          "values_as_supplied": {
+            "Review ID": "company:11ba932a0f041897",
+            "Company as reported": "410 Medical, Inc.",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "410 Medical, Inc. — SEC Form D filed 2026-07-15",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/1630050/000163005026000002/0001630050-26-000002-index.html",
+            "Source date": "46218",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other Health Care",
+            "SEC first sale": "46203",
+            "SEC offered USD": "12000000",
+            "SEC cumulative sold USD": "10323798",
+            "SEC remaining USD": "1676202",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/1630050/000163005026000002/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:5cc8c81dc9dcca2f",
+      "company_as_supplied": "EnTrust Global’s Blue Ocean",
+      "review_worksheet_row": 20,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Later stage",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 18,
+          "values_as_supplied": {
+            "Review ID": "company:5cc8c81dc9dcca2f",
+            "Company as reported": "EnTrust Global’s Blue Ocean",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "EnTrust Global’s Blue Ocean Raises $1.3 Billion For Fourth Maritime Finance Fund For U.S. Insurance Investors - Pulse 2.0",
+            "Source URL": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZG5Rck1zUDR4TUxaQlYxVTBqYWxDcnNRak52eDhXaEZobmlESUk2UzdtMEpNVERVUnJnWmN4WlZCUDFmN2ZuWklyZUxzaXhRazdwcm5Zc04wYmYzU1NWV1VjNkwxMy1XbTYtMUFfdFFER3BLNFR0WTNUV1B4NE56SFN3ZThDYnUtUEFKTHJhUmdlQnBnYmIzRS1xUmJfUDRCUy1LZi1FclVXV1YwT25nNzUzeXI2SEFrVk5HYktrV3JXYUpO0gHKAUFVX3lxTFAtZVAtQmhpZXNNdzZjc3ZienJrXzJDOGpZN1RkTUpKM1V0Nm1fdVpkcXpqVWFVVnVKWTBkOW1STG0zdEY1a2ZjdWlWNDFCQzR4aWRWZWxnbF9oUGRCeV83SjRITkFYWTRkdDRRanRwcENQbEFjSXNlcHRqMTZ2R0psVFdBN1d6RVVpUzlKb2hsVU9sWHZqS2RoUG1sdlZJei1NSlVxSTVvMlJUeGFwZnZwc1BvVzZIWmJxdXJkM3FSVjAyMG1VLTN3eFE?oc=5",
+            "Source date": "46285",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:2ac0379e5d8134a9",
+      "company_as_supplied": "Fisent Technologies",
+      "review_worksheet_row": 21,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Highly relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 2,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 19,
+          "values_as_supplied": {
+            "Review ID": "company:2ac0379e5d8134a9",
+            "Company as reported": "Fisent Technologies",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Fisent Technologies raises $4.3 million USD to help enterprises automate AI use - betakit.com",
+            "Source URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa0U4REthN3I1eWd6aktUc0hObmdVc1dybWo1aTVvY1B6Q1FMQXFobkJCOEtQWE1hbHRESnN5ZTBLM0JTNXlqLTF5MDd2dXgzMFZxVUpneXYwQjRDdFJISFhPRU9qd2d4UWxIZDVWUzJyREpZb09RaDVWSHVwOWlSSlExallhaVg1Wm9wUldzSTFaV1pNQVpTLVVMOU43dGZ3?oc=5",
+            "Source date": "46245",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:b85078fd308621bd",
+      "company_as_supplied": "Cherub",
+      "review_worksheet_row": 22,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Somewhat relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 1,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 20,
+          "values_as_supplied": {
+            "Review ID": "company:b85078fd308621bd",
+            "Company as reported": "Cherub",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Cherub raises $4.5M pre-seed to connect founders, investors, and creators - Dealroom",
+            "Source URL": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN2o4ZkYyektLY3pmSVUzXzNUQy03VFF6XzRwVWpXaTdyclFIVWpUWWc3S3pJM3U4VUV4cjdiNTZKM3lqTjZIREJ4SGFTb0R3VGtFVzFZUlBEQm5BOG85b2p4UUhhVElFeGFMa0M1ZzczRnFFNEJSbzFVX1d6d1pJOC1Qdlc5LTgwT3pjcEd2ZzRtOXVTN2JHczl4OGdKbVRjZ19zQWdMaw?oc=5",
+            "Source date": "46276",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "pre-seed",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:6bc95cd1f9801179",
+      "company_as_supplied": "Kontext",
+      "review_worksheet_row": 23,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Somewhat relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 1,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 21,
+          "values_as_supplied": {
+            "Review ID": "company:6bc95cd1f9801179",
+            "Company as reported": "Kontext",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Kontext raises $4 mn for AI agent runtime security - Beinsure",
+            "Source URL": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSmxDeGt1X0lRZ3FFdU8xMlFzWDlyWHVpVXRqa0lQb2xaMXI3NHZDMFZsZWRKeGFCUDFGRzA1TUtxZ0dKSEVxWm5rRUItQkdhSlBRTUQyb3R4OGprU1ZyMW8zbVF4MzlUOXlVbVVRemFkckZhamJyY3JnbUJmcldBb2ZR?oc=5",
+            "Source date": "46289",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        },
+        {
+          "worksheet_row": 22,
+          "values_as_supplied": {
+            "Review ID": "company:6bc95cd1f9801179",
+            "Company as reported": "Kontext",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Kontext Secures $4M to Control AI Agents in Finance - n24.com.tr",
+            "Source URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWkF4UHpldDRDbTFCNnVZUmkzTUZDZ0JZLWQ0T3h5NV8zYVpzNEE4Q3M2b2p4YjBPUm5rTUtOZFI1aHdrSmdGeU5Lc2VydzhodklfWS1Rb0FOaGhybmg3MDhELWd6TEhQUF9TVTl6NG9QNTdTX0lZaWJBejh4NzVSd292bjVzcVRIcS1XTXkza1Q?oc=5",
+            "Source date": "46289",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:52013b05c0cff81a",
+      "company_as_supplied": "CORGI INSURANCE SERVICES, INC.",
+      "review_worksheet_row": 24,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Highly relevant",
+        "stage_eligibility": "Later stage",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 2,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 23,
+          "values_as_supplied": {
+            "Review ID": "company:52013b05c0cff81a",
+            "Company as reported": "CORGI INSURANCE SERVICES, INC.",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "CORGI INSURANCE SERVICES, INC. — SEC Form D filed 2026-09-04",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2074564/000207456426000005/0002074564-26-000005-index.html",
+            "Source date": "46269",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Insurance",
+            "SEC first sale": "46255",
+            "SEC offered USD": "19999979",
+            "SEC cumulative sold USD": "16199417",
+            "SEC remaining USD": "3800562",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2074564/000207456426000005/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        },
+        {
+          "worksheet_row": 24,
+          "values_as_supplied": {
+            "Review ID": "company:52013b05c0cff81a",
+            "Company as reported": "CORGI INSURANCE SERVICES, INC.",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "CORGI INSURANCE SERVICES, INC. — SEC Form D filed 2026-08-24",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2074564/000207456426000004/0002074564-26-000004-index.html",
+            "Source date": "46258",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Insurance",
+            "SEC first sale": "46212",
+            "SEC offered USD": "40678902",
+            "SEC cumulative sold USD": "40678902",
+            "SEC remaining USD": "0",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2074564/000207456426000004/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:eaa448c3887ccca9",
+      "company_as_supplied": "Convex",
+      "review_worksheet_row": 25,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Somewhat relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 1,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 25,
+          "values_as_supplied": {
+            "Review ID": "company:eaa448c3887ccca9",
+            "Company as reported": "Convex",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Convex Raises $57 Million Series B, Bringing Total Funding To $110.5 Million - pulse2.com",
+            "Source URL": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb09SRjlzaTZCcUljZ21VWXRHVnBkcWtscExPRExuVXZ1MEdWTW5wMm9FNk9YSG1ub3lGQk1TODhVNlJfc0NaZVFkUVNiX0I0eVZ5M3lDZXFJZUtYaUFhZXJweV9kU3N4cVVFSU5OVWtsQktIYUFIdHRGU2VfZDMwRFFHS0FwMF9xN3JRZTVmZUhya0hnZFdCetIBngFBVV95cUxOS1BUM1Q3OFh2a1Rfam93YTdQaTNCaWgtM1pRWFJWd2lHT0h6N3JDSDRIcTd0c3pqemsweWRTbnFGWmpqX29PbUk3LVhKWFlJQVZfZm52dGJxTlhsUVpkVWR1UzdJdkxCclNiOEdhU1FKbXg1Z1hTMENyT3V2SmxQTndYNVczWWMxYm9NLVZYdnBPWFZ5Njl1c2hpcWo0QQ?oc=5",
+            "Source date": "46248",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series b",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        },
+        {
+          "worksheet_row": 26,
+          "values_as_supplied": {
+            "Review ID": "company:eaa448c3887ccca9",
+            "Company as reported": "Convex",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Convex Raises $57M Series B to Expand AI Software Infrastructure - citybiz",
+            "Source URL": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeElKZ3I3MzB5ODJvR2tfcEFtYTJVbGExdEtRT1M4TVhUMDBFcmcwWFdLYkJraFZSMVpXWlYwRFVmYzVyNmpLUENZYmpOdmF3V3dDMjAzVFprQzRQNTRMdS1IR1VucTFPYkZsZ1NTa2RFZXVLRHhITExaSl9FVHhtcmQxTXZjZ1hrUHpuTFIxTzJtYnR4RENkc2lfUlFyaVppbkw2MA?oc=5",
+            "Source date": "46240",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series b",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        },
+        {
+          "worksheet_row": 27,
+          "values_as_supplied": {
+            "Review ID": "company:eaa448c3887ccca9",
+            "Company as reported": "Convex",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Convex Raises $57M in Series B Funding - FinSMEs",
+            "Source URL": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WanNxcTV2STRzZWQyeFRLN2pfUWFjbHF1M0VVS0ZYMlVjazg0WEJ6eGxQb1pHOUh2OTZ0eDZQZk41WURUTzRUaW1teFBUeWg0WWRFMzVkamJXemduUXF1RXlKazhnN0J5djU0U1JyM3VMZUk2c1U5cE8xMGQtbVk?oc=5",
+            "Source date": "46239",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series b",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:63b84be5ba04dfa3",
+      "company_as_supplied": "Teal Health",
+      "review_worksheet_row": 26,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 28,
+          "values_as_supplied": {
+            "Review ID": "company:63b84be5ba04dfa3",
+            "Company as reported": "Teal Health",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Teal Health Raises $22 Million Series A To Expand FDA-Authorized At-Home Cervical Cancer Screening - Pulse 2.0",
+            "Source URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXJNWnAxdnJueXNWb2xkY0xMYjU2WDd1Wnh6d1lBc1Q4bnVYUXpsNFpyeDk3SnRDZUhHa0JLZEtkZ0xXLXZrVWtuaUcxZmgtcjNRcE5HMlhRX0NMUEhMOUVCa3lHN2VQQXRUZndZN08yUV95NkxGeTRGbmJLUzU5UTJWd18yWTBmRzdiX2w3NjE5aGt0TW9JTEpTakdIczZaRHprWjRVNzlGWWEyUnJ3bjJhUlF6Q2JL0gG-AUFVX3lxTFBVMjFaS0RIbTNCZkVIS1YxcGZSQnk1ZEpxc3hEUnJTR1JQTnpraWwzWjY3dnhHUHNyY2JTamdBTldZTlMxd1h2aDY5SjgtUVZJMDRicll5c2JlZDNlc0VaSXB0TVlzUm1WLW5IWGI3eV9nOHdpN0pDRXVqR0RWdTZSVWUxYUVLTWVCWGhnb0ZUNXU2MFZjWllTSkVxMFlIQzU5T2x2LUwzLTdUVnpwbjg1SFBCcUFQRUtBVGVTNkE?oc=5",
+            "Source date": "46287",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series a",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Multiple company-name variants; SEC/news name match is provisional; same round not verified; Stage missing in one or more sources"
+          }
+        },
+        {
+          "worksheet_row": 29,
+          "values_as_supplied": {
+            "Review ID": "company:63b84be5ba04dfa3",
+            "Company as reported": "Teal Health",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Teal Health Raises $22 Million Series A to Expand Access to the Most Accurate FDA-Authorized At-Home HPV Cervical Cancer Screening - PR Newswire",
+            "Source URL": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRV81dFcxZnJKdGhkeXYxVko2bXlvQlZuT0h4Sk92WTNKeHFBcXBkOVZ6ZVpScWdEb3dEVFBZWHlmMjk5VlJyaVdYZWZKSUVXZU5MODdIYnFFMDdJelFRblU3anV6dzJaajJvQ0p6blBBRDhGMm9SNndGRVVmNXAwbHVjdnJ0NGR0MzlLSGhyMGJkYkVxaGwzNkcyUlF1S2VieEtPWTJ5eDhocmhKSDZySFNoanp3ampFTVl0Uk9sX3VmS0todnVNeEtTc0YwU1lBTTJkZWI1bGlDNmhKckxPVEgyUFlUSDVjRHBhVTZxd3VOblJIbVZGdmZOLUNzams3LTF6Wk1wckk5cXk3NkZEcHhNUQ?oc=5",
+            "Source date": "46287",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series a",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Multiple company-name variants; SEC/news name match is provisional; same round not verified; Stage missing in one or more sources"
+          }
+        },
+        {
+          "worksheet_row": 30,
+          "values_as_supplied": {
+            "Review ID": "company:63b84be5ba04dfa3",
+            "Company as reported": "Teal Health, Inc.",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "Teal Health, Inc. — SEC Form D filed 2026-08-13",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2046595/000123191926000877/0001231919-26-000877-index.html",
+            "Source date": "46247",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other",
+            "SEC first sale": "46239",
+            "SEC offered USD": "22999984",
+            "SEC cumulative sold USD": "21264213",
+            "SEC remaining USD": "1735771",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2046595/000123191926000877/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Multiple company-name variants; SEC/news name match is provisional; same round not verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:b242b736f634b71e",
+      "company_as_supplied": "5th Medical, Inc.",
+      "review_worksheet_row": 27,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Highly relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 2,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing",
+        "early_stage_label_requires_evidence_beyond_form_d"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 31,
+          "values_as_supplied": {
+            "Review ID": "company:b242b736f634b71e",
+            "Company as reported": "5th Medical, Inc.",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "5th Medical, Inc. — SEC Form D filed 2026-07-20",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2146432/000214643226000001/0002146432-26-000001-index.html",
+            "Source date": "46223",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other Health Care",
+            "SEC first sale": "46209",
+            "SEC offered USD": "8000000",
+            "SEC cumulative sold USD": "6010000",
+            "SEC remaining USD": "1990000",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2146432/000214643226000001/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:62562973904cfaa1",
+      "company_as_supplied": "METROPOLITAN TOWER LIFE INSURANCE CO",
+      "review_worksheet_row": 28,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Highly relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 2,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing",
+        "early_stage_label_requires_evidence_beyond_form_d"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 32,
+          "values_as_supplied": {
+            "Review ID": "company:62562973904cfaa1",
+            "Company as reported": "METROPOLITAN TOWER LIFE INSURANCE CO",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "METROPOLITAN TOWER LIFE INSURANCE CO — SEC Form D filed 2026-07-22",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/728240/000072824026000004/0000728240-26-000004-index.html",
+            "Source date": "46225",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Insurance",
+            "SEC first sale": "46219",
+            "SEC cumulative sold USD": "1239187",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/728240/000072824026000004/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:68668bd77d7692dd",
+      "company_as_supplied": "Sherpa",
+      "review_worksheet_row": 29,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Highly relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 2,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 33,
+          "values_as_supplied": {
+            "Review ID": "company:68668bd77d7692dd",
+            "Company as reported": "Sherpa",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Sherpa, AI Platform For External Workforce Management, Raises $2.2m Pre-seed - HRTech Series",
+            "Source URL": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRTlvSFMxUUNwSW9MaTc3cHE2WXNKS0xMc05fVlR1V0lHWHA1aGlZZ2xOVmFlMEg2Vzljc20wX25mQXF4ZmhlMDFweDJaaE9Ldk9RbTRWVHJyQkU4Z3BrNUYwV3k0TVFjMmpYX1p5dlVOTno2UmpmdkZuUy1fZURvZXBOcmViNzdrU0JsWDdmNzV4QWtEaGNMZVJ2LUgtemtGd21rOTZfU3FuUXlfYXlVd3NhVlowMHZ0WkE?oc=5",
+            "Source date": "46212",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "pre-seed",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        },
+        {
+          "worksheet_row": 34,
+          "values_as_supplied": {
+            "Review ID": "company:68668bd77d7692dd",
+            "Company as reported": "Sherpa",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Sherpa Raises $2.2M in Pre-Seed Funding - FinSMEs",
+            "Source URL": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUmtyQV9lSUNtYTZtQlJYeDVibHRkaHVLTE1ZR1JDVU1fdU5xTDRvUkxnYzVTbUNOMVU3QkR6dVkxenFiNTAtdTl5aFl5MFA1Z3RMNW5DZ0FjamJidXM1aTRNaXJQS1AwOFlva25KZlNlWWs0XzRUTHE2X0F2VHJNQQ?oc=5",
+            "Source date": "46212",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "pre-seed",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:25f6f3cb79bf892b",
+      "company_as_supplied": "Startup Energetics Manufacturer CMG",
+      "review_worksheet_row": 30,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 35,
+          "values_as_supplied": {
+            "Review ID": "company:25f6f3cb79bf892b",
+            "Company as reported": "Startup Energetics Manufacturer CMG",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Startup Energetics Manufacturer CMG Raises $10 Million In Seed Round - Defense Daily",
+            "Source URL": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOEQyTEdqOXNQR3pqaDFfV2s3V1ZjVDNWZ1l1S3ljS2JqRmZtdUNCc1JncVJWY19weTdGeU9nbjkwVFdtcndMS3BoMWE2OG5jSUM5RDdDbEE4bUY1TVRYSmhSWHVkY2I4ZUJjeG5LSDB6TzJLcGFMQ2l2UThxWXVrd190Q0RiYXIxTnVzWmQ1dmRwWXVHNDlOdUpLRmRoNkVYUXlZV1paMi1jOUdRaDJjN1ZMTzBnSEozT3Rxc2xIYVpaQ3NIQWJNSm9NajNGTnM?oc=5",
+            "Source date": "46267",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "seed",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:cdd1939beac47903",
+      "company_as_supplied": "Strucvue Medical, Inc.",
+      "review_worksheet_row": 31,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing",
+        "early_stage_label_requires_evidence_beyond_form_d"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 36,
+          "values_as_supplied": {
+            "Review ID": "company:cdd1939beac47903",
+            "Company as reported": "Strucvue Medical, Inc.",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "Strucvue Medical, Inc. — SEC Form D filed 2026-07-15",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2137785/000213778526000002/0002137785-26-000002-index.html",
+            "Source date": "46218",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other Health Care",
+            "SEC first sale": "46212",
+            "SEC offered USD": "300000",
+            "SEC cumulative sold USD": "80000",
+            "SEC remaining USD": "220000",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2137785/000213778526000002/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:d43d3f857316dc68",
+      "company_as_supplied": "Consint.AI",
+      "review_worksheet_row": 32,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Highly relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 2,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 37,
+          "values_as_supplied": {
+            "Review ID": "company:d43d3f857316dc68",
+            "Company as reported": "Consint.AI",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Consint.AI Secures INR 22 Cr Series A to Scale AI-Led Healthcare Fraud Detection Worldwide - Digital Health News",
+            "Source URL": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUU5QV2JCTUNjcTdITF84T3ZSZVdfWmZ1SFpkc0xRaVN0Z3poYUZpcTJhOHdWR2lKNVAtY2kydzdXRXFMdmtBTXJIa09XUW1iNjg2aUQ1eWxLcGxTbVN1WXZWZTR0dkQzdGIzQkhUMmhRUFJiR1gzcUpHSHM4WVdwRlRpSXlZZFp2Vm1JTkowM0t0VXotVGd6Y0NTSnlCNE1GcV83b2RBZkhyVEEyX256Njl0MTR1WHgxTlRGc2lDOEh0UQ?oc=5",
+            "Source date": "46241",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series a",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        },
+        {
+          "worksheet_row": 38,
+          "values_as_supplied": {
+            "Review ID": "company:d43d3f857316dc68",
+            "Company as reported": "Consint.AI",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Consint.AI Raises ₹22 Crore in Series A Funding to Advance AI-Driven Healthcare and Insurance Risk Management - Indian Startup Times",
+            "Source URL": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbU0tNERxMTFIbXNyS0JKMVBoeEtnRmxLaEJGLTRtTGgtSHhYYkVRa0M4OFpNS0w0bVhwRkx4bzZreEV4OWltM0VYQTRRWkRNOE9lQ2I0UDUwdEVMa1NpMjVTTDVqSGE1RTg0S29QYjhqbkZpZjJrV0h1ZkdmTDZSR3JLRVlCZTJsTnhpTVhCWnk2WlpueVFLTlJxc0ZjcXNwaTRPclNocHdvblhjTk1Nb1EtekdLMUVWMVc2OXJRczBFNGk3SmU1aXNBcS04cDZ2VWRrUHZEaEdIZkR5OUtSWjRfYlR5X0F1ZFRITUE4ZlB0Y2xmeHFv?oc=5",
+            "Source date": "46240",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series a",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        },
+        {
+          "worksheet_row": 39,
+          "values_as_supplied": {
+            "Review ID": "company:d43d3f857316dc68",
+            "Company as reported": "Consint.AI",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Consint.AI Raises Rs 22 Crore to Expand AI Healthcare Platform - Siliconindia",
+            "Source URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeWliOTNzTEE5cjBPX25mU0xNTnh4NnhrLTMxdE13bDE1cEdQdmNfVEtDNVNVOVpvYWRDLWJwSDduQkQ4NmVrYl9RcWVXd2ZscWk0RERZSmtveFRQblFTMjB5MmJzemxuSHdHbFpnVmptZlEtb3M4ZkF6MDRQTzZaUnZSQ2ZKeFRubE42UU9ZUjJOV1Mwb0V1ajlvb3JtTnF6TjUxQUFVLUQwbzNrdWx5ZUhiZ3VMcFF6SlBiZmtXWnV0RlVEYTJmNk5B?oc=5",
+            "Source date": "46240",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        },
+        {
+          "worksheet_row": 40,
+          "values_as_supplied": {
+            "Review ID": "company:d43d3f857316dc68",
+            "Company as reported": "Consint.AI",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Consint.AI raises $2.3M Series A to build fraud-detection AI model - Dealroom",
+            "Source URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYVJKYm1peEFpbGtCOHl2YUR3aUhDWjFuTU1iaUg5bUFmckR6Y2tleU52dnptYlZKYUxzYUlJZ3c0Z2pjamR3RGVMN2JUclByWTR2TkRrTjhaemlJQ2ROaU5ZZm1oa2FPZFRiUkdGeDdhT2hzakhBanZQWHQ5QjhKYXR5XzBEYmtDVmtBbG0yVjFqQzdncmNQLXMtMTAxU0w5?oc=5",
+            "Source date": "46240",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series a",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:4c4f2a5830d4577f",
+      "company_as_supplied": "CollPlant Biotechnologies Ltd",
+      "review_worksheet_row": 33,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Insufficient information",
+        "stage_eligibility": "Later stage",
+        "recent_funding": "Unclear"
+      },
+      "relevance_grade": null,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 41,
+          "values_as_supplied": {
+            "Review ID": "company:4c4f2a5830d4577f",
+            "Company as reported": "CollPlant Biotechnologies Ltd",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "CollPlant Biotechnologies Ltd  (CLGN) — SEC Form D filed 2026-07-20",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/1631487/000121390026079611/0001213900-26-079611-index.html",
+            "Source date": "46223",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other Health Care",
+            "SEC first sale": "46209",
+            "SEC offered USD": "10400000",
+            "SEC cumulative sold USD": "10400000",
+            "SEC remaining USD": "0",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/1631487/000121390026079611/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:251ea77935660473",
+      "company_as_supplied": "PACIFIC LIFE INSURANCE CO",
+      "review_worksheet_row": 34,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Insufficient information",
+        "stage_eligibility": "Later stage",
+        "recent_funding": "Unclear"
+      },
+      "relevance_grade": null,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 42,
+          "values_as_supplied": {
+            "Review ID": "company:251ea77935660473",
+            "Company as reported": "PACIFIC LIFE INSURANCE CO",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "PACIFIC LIFE INSURANCE CO — SEC Form D filed 2026-09-01",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/1080429/000110465926104233/0001104659-26-104233-index.html",
+            "Source date": "46266",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Insurance",
+            "SEC first sale": "46254",
+            "SEC offered USD": "621178563",
+            "SEC cumulative sold USD": "621178563",
+            "SEC remaining USD": "0",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/1080429/000110465926104233/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        },
+        {
+          "worksheet_row": 43,
+          "values_as_supplied": {
+            "Review ID": "company:251ea77935660473",
+            "Company as reported": "PACIFIC LIFE INSURANCE CO",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "PACIFIC LIFE INSURANCE CO — SEC Form D filed 2026-09-01",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/1080429/000110465926104232/0001104659-26-104232-index.html",
+            "Source date": "46266",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Insurance",
+            "SEC first sale": "46254",
+            "SEC offered USD": "622192788",
+            "SEC cumulative sold USD": "622192788",
+            "SEC remaining USD": "0",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/1080429/000110465926104232/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:a8a782e74d449cf5",
+      "company_as_supplied": "TSMC",
+      "review_worksheet_row": 35,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Later stage",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 44,
+          "values_as_supplied": {
+            "Review ID": "company:a8a782e74d449cf5",
+            "Company as reported": "TSMC",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "TSMC secures approval for USD 20 billion Arizona expansion - Awaz The Voice",
+            "Source URL": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLUFpUzBnR3hoODU1VWdRaWRmSHQ5eHZBSWFWRHJuOVV1QnlVMFBteUR4dGpUbVd2dmlfMENNMGh2S0N2TVdnNHRxM0ZDTEhhVDkxQ25jWG5YNlZXQXVMa2hISjFJV25QT0ZRWDlzRzJFUF80ajVFSkM2aFRlTlNXZXBReFB3d0daVkRLT3ZQMnFORFEyZlExb3J3OWVWMml0YWpkYW5nQVF5dEQ4?oc=5",
+            "Source date": "46206",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:65439caf115a301c",
+      "company_as_supplied": "Mycelia Movement, LLC",
+      "review_worksheet_row": 36,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Unknown",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 45,
+          "values_as_supplied": {
+            "Review ID": "company:65439caf115a301c",
+            "Company as reported": "Mycelia Movement, LLC",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "Mycelia Movement, LLC — SEC Form D filed 2026-07-16",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2142709/000214270926000001/0002142709-26-000001-index.html",
+            "Source date": "46219",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other Health Care",
+            "SEC first sale": "46207",
+            "SEC offered USD": "13000000",
+            "SEC cumulative sold USD": "300000",
+            "SEC remaining USD": "12700000",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2142709/000214270926000001/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:ace7a257f84bb539",
+      "company_as_supplied": "Venus Aerospace",
+      "review_worksheet_row": 37,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Later stage",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing",
+        "stage_label_conflicts_with_unverified_source_stage"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 46,
+          "values_as_supplied": {
+            "Review ID": "company:ace7a257f84bb539",
+            "Company as reported": "Venus Aerospace",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Venus Aerospace Raises $91M Series B to Scale RDRE Production - Payload Space",
+            "Source URL": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQmI3RjBQQktfN0hnaG1id2FacjFUNzdEaUtjSGNkeDhrMUl2WmoyY0l1R0ZBbERrbFVkQWdwN2RVSFlqNFJmWVh1R0tyY3VRX2w4ekZfbklYQURjOEotMm9QZ2ZyXzRYMTFrdUZiMVgwUmlwU2t3b1ZucHRRUE02dExXWHFoT0tzTzcyMnFTdw?oc=5",
+            "Source date": "46211",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series b",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:2dd18d9c9a3e6587",
+      "company_as_supplied": "Athene",
+      "review_worksheet_row": 38,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Highly relevant",
+        "stage_eligibility": "Later stage",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 2,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 47,
+          "values_as_supplied": {
+            "Review ID": "company:2dd18d9c9a3e6587",
+            "Company as reported": "Athene",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Athene raises $1bn for insurance growth - Royal Gazette | Bermuda",
+            "Source URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONXJGVV9lNFNnbC0tMHdFaWp0TThObzZfM1E3ZnFGa2o2M0l6d0FvVjFTcFFFZUxHRFBTR2pPN1Q5VnVXTzJJa2ZIaGp6NEtES1Q3RUIwX2p3MURIaUFta0hvTkVZUU81TjF5S256Wk12amVnaE9fVnNPeTlJZS10VWRabDNDOWtaRlM5WVNDVG00U1dQZ3VlR3RadGQ4YkFzYTRTdXY5b1h4dmxCWGJnT2xBaFczcElSWVBPTnlVeXZIOTNZNHloMA?oc=5",
+            "Source date": "46240",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:5b6224b33ded775a",
+      "company_as_supplied": "Cloverleaf Bio",
+      "review_worksheet_row": 39,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Somewhat relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 1,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 48,
+          "values_as_supplied": {
+            "Review ID": "company:5b6224b33ded775a",
+            "Company as reported": "Cloverleaf Bio",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Cloverleaf Bio Raises $33 Million Seed Financing to Advance Novel RNA-Based Cancer Therapeutics - GlobeNewswire",
+            "Source URL": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRXpkbTc4d2F5blJxWkRqblB5bG1tVVBNZjAtNkFtNGxYa1J1Sk9KMkk3bVl6YUxvclMwcDB2b255X2FTX0c1RDNjWktDTUVVcGdnYzd4T2lPbFJEQ2VZVmpaWnJPbDVuYkVkeU1ic1VLLW5pOFVnanp6dkpUUlBGSU5UTC15MmoyVlp5TmE5X2JFYkxQVTJpc1NDZFZudk82SXNJOFVJNTdkQWJGeTdvUkZiWHZwZVM4bHhDSmVLVTJzY0l5bzREM3E3NFpvR1JNMF80OXI2TkVEYTdDbGNob1pyN3hFQWQxTkNFSkRtblFSblFjbFA4Umtn?oc=5",
+            "Source date": "46273",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "seed",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:f2cebbde27735cf0",
+      "company_as_supplied": "Encore AI",
+      "review_worksheet_row": 40,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Somewhat relevant",
+        "stage_eligibility": "Later stage",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 1,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing",
+        "stage_label_conflicts_with_unverified_source_stage"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 49,
+          "values_as_supplied": {
+            "Review ID": "company:f2cebbde27735cf0",
+            "Company as reported": "Encore AI",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Encore AI raises $30M after its bank and insurer customers decided to become investors - Startup Fortune",
+            "Source URL": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTmJkUWQxYnBzY0tCN0tLakxNZUdQMUhFV1dCNHRjT1ZXUDQwZlZTLVlSQ1VYaFRKclRaRnZyTmc3Wm8tem1jY3YxUUlEVlVSQXhTZ2RJN0Rqdm9HMlJUY3lwaTRnVTZUQTBpd3U3c3pFVzFJX2YzbUc3Q0FHMmlPWE8wU2FscWdyckphX25TNTRMNEtNc0k5X2FzNFJ2aDRKLUV4a3F4TXNGOHYyN19PcGVfQQ?oc=5",
+            "Source date": "46233",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        },
+        {
+          "worksheet_row": 50,
+          "values_as_supplied": {
+            "Review ID": "company:f2cebbde27735cf0",
+            "Company as reported": "Encore AI",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Encore AI Raises $30M to Expand Revenue-Focused Enterprise AI Platform - Ventureburn",
+            "Source URL": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NXh1V3JBUG1sdnYtQ0RKZC13Z2NJcnBXa2hPSk5SeWtjQUZreE00YkZLTFpmYnF0SHN6ckxYZS1vdkx5Z0xhTGtXd2RmODY0ZlhOd00wcXBPX09pQlY0MmxZSk1Pd0VnbU5jWDl4WGtiaGpibmdj0gF3QVVfeXFMUDU1eHVXckFQbWx2di1DREpkLXdnY0lycFdraE9KTlJ5a2NBRmt4TTRiRktMWmZicXRIc3pyTFhlLW92THlnTGFMa1d3ZGY4NjRmWE53TTBxcE9fT2lCVjQybFlKTU93RWdtTmNYOXhYa2JoamJuZ2M?oc=5",
+            "Source date": "46232",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        },
+        {
+          "worksheet_row": 51,
+          "values_as_supplied": {
+            "Review ID": "company:f2cebbde27735cf0",
+            "Company as reported": "Encore AI",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Encore AI raises $30 million Series A to teach AI agents how top employees work - calcalistech.com",
+            "Source URL": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16NUNYbFRhT2lSaVU1OVFqbGJiRlRHWEVOM1JnNklfT0V6ZzlXSm9ldm1DMGFSTkRTeUtoRTZuakhQRGtubk1SajhyVkZXR21RZ2J3S2hfZjdncUFtN0dHMDhvYWdDUFBr?oc=5",
+            "Source date": "46232",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series a",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:84106f64d95f9ed1",
+      "company_as_supplied": "Precision Digital Health, Inc.",
+      "review_worksheet_row": 41,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Somewhat relevant",
+        "stage_eligibility": "Unknown",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 1,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 52,
+          "values_as_supplied": {
+            "Review ID": "company:84106f64d95f9ed1",
+            "Company as reported": "Precision Digital Health, Inc.",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "Precision Digital Health, Inc. — SEC Form D filed 2026-07-20",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2144484/000214448426000001/0002144484-26-000001-index.html",
+            "Source date": "46223",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other Technology",
+            "SEC first sale": "46209",
+            "SEC offered USD": "6292026",
+            "SEC cumulative sold USD": "5586503",
+            "SEC remaining USD": "705523",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2144484/000214448426000001/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:d8ef32eeca869738",
+      "company_as_supplied": "TrucksUp",
+      "review_worksheet_row": 42,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Unknown",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 53,
+          "values_as_supplied": {
+            "Review ID": "company:d8ef32eeca869738",
+            "Company as reported": "TrucksUp",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "TrucksUp Raises $8.2 Million As Co-Founders Increase Stake In Growth Round - ascendants.in",
+            "Source URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWFR0eGFfdS0zNnItbmFlbGFta3R4d1BNQklGTmh6MzZVZXllcG5fcGVnRmhuVjhSY3ZsV2pEbm1qb19BSWFOMWNmSDI1dFdjQS1ab3BGd0ZDMC02Qk5jOS1XWnJUOU90eWtCb24yUmowX2N1MTcxaXlkQ2hDX0g3LU1UcVZQU2ZRRXUwZk1zYTZKM1E0ZDNndTQ1RXlrR0FmQ3lydnoyLU5ZLTQ?oc=5",
+            "Source date": "46261",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:7c17e174e9f97779",
+      "company_as_supplied": "Piedmont Stone Center PLLC",
+      "review_worksheet_row": 43,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Unknown",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 54,
+          "values_as_supplied": {
+            "Review ID": "company:7c17e174e9f97779",
+            "Company as reported": "Piedmont Stone Center PLLC",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "Piedmont Stone Center PLLC — SEC Form D filed 2026-07-10",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/1331342/000133134226000004/0001331342-26-000004-index.html",
+            "Source date": "46213",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other Health Care",
+            "SEC first sale": "46204",
+            "SEC offered USD": "79282",
+            "SEC cumulative sold USD": "79282",
+            "SEC remaining USD": "0",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/1331342/000133134226000004/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:ad6b10c3ce3b40fd",
+      "company_as_supplied": "Endoscopy Center of West Central Ohio, LLC",
+      "review_worksheet_row": 44,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Unknown",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 55,
+          "values_as_supplied": {
+            "Review ID": "company:ad6b10c3ce3b40fd",
+            "Company as reported": "Endoscopy Center of West Central Ohio, LLC",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "Endoscopy Center of West Central Ohio, LLC — SEC Form D filed 2026-07-14",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/1796745/000179674526000003/0001796745-26-000003-index.html",
+            "Source date": "46217",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other Health Care",
+            "SEC first sale": "46203",
+            "SEC offered USD": "952000",
+            "SEC cumulative sold USD": "952000",
+            "SEC remaining USD": "0",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/1796745/000179674526000003/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:e94954ddee613aa8",
+      "company_as_supplied": "Handspring",
+      "review_worksheet_row": 45,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Highly relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 2,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 56,
+          "values_as_supplied": {
+            "Review ID": "company:e94954ddee613aa8",
+            "Company as reported": "Handspring",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Handspring Raises $19M Series B to Bring High-Quality Mental Health Care to Children and Families Nationwide - PR Newswire",
+            "Source URL": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZ25TbkdLbUlhYy12OWRldjNNY3NzN2tOMW1NMEoyck9ER3pWQmNmaGZKUW5vQUk3d3JSYlYwNmZxUUQzcmRyU2p3S1BBRXNnNmQ4ZlUxVUFTbDg0cHdYSnR5VXVGZkFxQnFZWXFsUE5EeGxNcVpzV0tQMGh1X2RSQ1ZJei01X3BEMUEzeTVIV0hxNjZmQWgzZXdLbnNob2ZkT0JyMFpJcjBkclVQelNOMm4xeGlMd3kwSGgyWU5rNnU0SlZBX2JxaTlOZ1lzVk11TFljQXFYekZVWWl6TDJuSFZiTlI3b1pyRkhQMzQ4SnVCWFpfX2c?oc=5",
+            "Source date": "46211",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series b",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:ec726e34ec449920",
+      "company_as_supplied": "AAI Management Aggregator LLC",
+      "review_worksheet_row": 46,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Somewhat relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 1,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing",
+        "early_stage_label_requires_evidence_beyond_form_d"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 57,
+          "values_as_supplied": {
+            "Review ID": "company:ec726e34ec449920",
+            "Company as reported": "AAI Management Aggregator LLC",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "AAI Management Aggregator LLC — SEC Form D filed 2026-07-20",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2146211/000214621126000001/0002146211-26-000001-index.html",
+            "Source date": "46223",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Insurance",
+            "SEC first sale": "46205",
+            "SEC cumulative sold USD": "400000",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2146211/000214621126000001/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:171757c9d9566f8f",
+      "company_as_supplied": "Health Professionals Alliance Inc.",
+      "review_worksheet_row": 47,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Somewhat relevant",
+        "stage_eligibility": "Unknown",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 1,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 58,
+          "values_as_supplied": {
+            "Review ID": "company:171757c9d9566f8f",
+            "Company as reported": "Health Professionals Alliance Inc.",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "Health Professionals Alliance Inc. — SEC Form D filed 2026-07-13",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/1789220/000178922026000001/0001789220-26-000001-index.html",
+            "Source date": "46216",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other",
+            "SEC first sale": "46206",
+            "SEC offered USD": "15000000",
+            "SEC cumulative sold USD": "750000",
+            "SEC remaining USD": "14250000",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/1789220/000178922026000001/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:1d554ad3bda8e2f4",
+      "company_as_supplied": "French insurtech Panora",
+      "review_worksheet_row": 48,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 59,
+          "values_as_supplied": {
+            "Review ID": "company:1d554ad3bda8e2f4",
+            "Company as reported": "French insurtech Panora",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "French insurtech Panora raises $5 mn for AI insurance broker automation - Beinsure",
+            "Source URL": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXRTU3BidmdLQ242V3ZUbENsZzhyV3FKTWxPMGdLaGVqQzlQSzdmM0JCSnR0WGx0T0tsMXdIdE9FSXE1cl9lb2JIUFZKUV9WZjNZTDF6T01JQmV4TWQ5VGh2aFpRdDFKYms2Yk5odDlfcWxFdTdUTjVRTGluSDRaaVZwNVcxUQ?oc=5",
+            "Source date": "46290",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:626cd24d731355b7",
+      "company_as_supplied": "KALEIDOSCOPE VENTURES, INC.",
+      "review_worksheet_row": 49,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Unknown",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 60,
+          "values_as_supplied": {
+            "Review ID": "company:626cd24d731355b7",
+            "Company as reported": "KALEIDOSCOPE VENTURES, INC.",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "KALEIDOSCOPE VENTURES, INC. — SEC Form D filed 2026-07-16",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2138436/000213843626000001/0002138436-26-000001-index.html",
+            "Source date": "46219",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other",
+            "SEC first sale": "46206",
+            "SEC offered USD": "4167000",
+            "SEC cumulative sold USD": "367000",
+            "SEC remaining USD": "3800000",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2138436/000213843626000001/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:9afbd023b4a146cd",
+      "company_as_supplied": "Flourish Health",
+      "review_worksheet_row": 50,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Highly relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 2,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 61,
+          "values_as_supplied": {
+            "Review ID": "company:9afbd023b4a146cd",
+            "Company as reported": "Flourish Health",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Flourish Health Raises $26M Series A to Expand High-Acuity Youth Mental Healthcare - hlth.com",
+            "Source URL": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWUlsMVB2djRrZmRueHpuODNBem1XejdkOW1fV0NRSGFNZVpGQk9zQy0wMkZfX3M5T1hrVWRsV2REaFI1OHZQSTUwVHN0M3Q5Z01rTE5yQWw5UW5jcmtRTzY5SGR4TkdEWGFQdXRyZFFINDVzTm5HQVE0a2t3VWdIQ3d2d2RfcC1tTHM5cUFTckxaTFpoRGw0amR2RlJCWGxxLXlhNVRtZE5ocE9aeVNQYWRR?oc=5",
+            "Source date": "46231",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series a",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        },
+        {
+          "worksheet_row": 62,
+          "values_as_supplied": {
+            "Review ID": "company:9afbd023b4a146cd",
+            "Company as reported": "Flourish Health",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Flourish Health raises $46M to bring psychiatrist-led teams into homes as an alternative to psychiatric wards - Startup Fortune",
+            "Source URL": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVmRuaXl1bzlPTVFIRVdIYml3bjBmSXJwZ3BsOTZnWTlLZWVucmwxc1hLRXQwc0YtYlQ4NFVFZTEyU1B0TVhGbEJQZVJMWHR1YnBZdGtLSUxMbFAyOVZURkNyTk90UFhLbXJSSDV6d0hDX0tXcE5HX3Q0OHo3YzNlWTZoclNzQmhfNWdaaUJWd29EVVRlMEREeFVOd09hVlZmNy1UTEVJX3FKb3V5cXlEbTBRbE5ycFY3SGw5cUFSZl9kM2tNVkxiaHlSdmRPcWNWcXc?oc=5",
+            "Source date": "46231",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        },
+        {
+          "worksheet_row": 63,
+          "values_as_supplied": {
+            "Review ID": "company:9afbd023b4a146cd",
+            "Company as reported": "Flourish Health",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Flourish Health Raises $26M Series A to Scale High-Acuity Youth Psychiatric Care - Behavioral Health Business",
+            "Source URL": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkVCS2xJakpNdkNuaDI2d2dzaUZaVFJWcDdVci1kVWZMcER6NXI1ZlR0aXdIN2J5Mm12cjdGREs0bXR1WlZGc0w2aDFXVVpVYWpNNzBNNVE3UFJsYXlpZHlWY3BGZXZ6SFNCamZWY2hBWWlIM01kVFM0X04yM3pQMDRlTDY3R0Zwb2kxM05FUEtsN1pvS2pPMU5Ha1k1UEI3TjZVRElhNjhLTEZOWjVTN19SOWE?oc=5",
+            "Source date": "46230",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series a",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:709cd9b1de72700b",
+      "company_as_supplied": "LYNCH REGENERATIVE MEDICINE, LLC",
+      "review_worksheet_row": 51,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Unknown",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 64,
+          "values_as_supplied": {
+            "Review ID": "company:709cd9b1de72700b",
+            "Company as reported": "LYNCH REGENERATIVE MEDICINE, LLC",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "LYNCH REGENERATIVE MEDICINE, LLC — SEC Form D filed 2026-07-15",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2008439/000200843926000005/0002008439-26-000005-index.html",
+            "Source date": "46218",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other Health Care",
+            "SEC first sale": "46203",
+            "SEC offered USD": "17500004",
+            "SEC cumulative sold USD": "15000004",
+            "SEC remaining USD": "2500000",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2008439/000200843926000005/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:6c8e6f30ca8fe0c0",
+      "company_as_supplied": "Primero",
+      "review_worksheet_row": 52,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Somewhat relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 1,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 65,
+          "values_as_supplied": {
+            "Review ID": "company:6c8e6f30ca8fe0c0",
+            "Company as reported": "Primero",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Primero raises $12M seed round led by Kaszek and General Catalyst - LatamList",
+            "Source URL": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd3d4WVNtU3NLZjZXRTJsVDZwVUxWYkV4OXNCLVNMcGJqNkZ4ZkZhUi1STGdhRm5VRlpmWjJtMFkxSDRaRWdncjdORHViWWNvc0VfaWQ3WDJvem4ySi1kSzdRLXhpaUdyTk5oODVpM05RQ2hoMGFIVE9tV0pteWdxVVBUdUVBVlIyU0p0bTYtRnLSAZYBQVVfeXFMUDRUZzNKSmV1UWJiek4ya2N6b1RxUkllVjRwOUZ2MU5BS2d0aXdPRE5aMUdjczd0RFBIV0poZW13cG9fbXNtUHpIc2xNY3AwaFNvSFFDd2lzbW9NbjFBVlB0ME9OZEY5M0JWNmxkWkJIQ2FXZjVnSHREZzJoczVwOTR4Vk05TWZkcHpXaTk2VXZERUFINDJ3?oc=5",
+            "Source date": "46279",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "seed",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:378603818263c43f",
+      "company_as_supplied": "Fresenius Medical Care North Dallas, LLC",
+      "review_worksheet_row": 53,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Unknown",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 66,
+          "values_as_supplied": {
+            "Review ID": "company:378603818263c43f",
+            "Company as reported": "Fresenius Medical Care North Dallas, LLC",
+            "Source type": "SEC Form D",
+            "Headline / SEC notice": "Fresenius Medical Care North Dallas, LLC — SEC Form D filed 2026-07-06",
+            "Source URL": "https://www.sec.gov/Archives/edgar/data/2143233/000214323326000001/0002143233-26-000001-index.html",
+            "Source date": "46209",
+            "Date meaning": "SEC filing date, not a funding close date",
+            "Reported stage (unverified)": "unknown",
+            "SEC industry": "Other Health Care",
+            "SEC first sale": "46203",
+            "SEC offered USD": "1026675",
+            "SEC cumulative sold USD": "1026675",
+            "SEC remaining USD": "0",
+            "SEC document URL": "https://www.sec.gov/Archives/edgar/data/2143233/000214323326000001/primary_doc.xml",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:f0ec117e0e50f9e8",
+      "company_as_supplied": "Morgan Stanley",
+      "review_worksheet_row": 54,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Unknown",
+        "recent_funding": "Outside the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 67,
+          "values_as_supplied": {
+            "Review ID": "company:f0ec117e0e50f9e8",
+            "Company as reported": "Morgan Stanley",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Morgan Stanley Raises Hartford Insurance Price Target to $145 From $142, Maintains Equal Weight Rating - Moomoo",
+            "Source URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUhYclhISjVrc0lOR2hPakdVWnlQZWFOd0hHMkZsYjUtbVR6S2NTRnBJUFoxOGNkUnFfX3YwclJ1Vy1ZVG5pQ2M3UzFQckVpZm1BRDJkWmVaQ2xUdGFIRXVTOVJVUTFCbThNclM4QUk2SnJpMTB2Mk8xb3lGQVl3YnJBTm9kZG9mbWo2YldWY3hYODRwZGZLNTdmdTJKSkRFSUUzdF9PQlpYczg?oc=5",
+            "Source date": "46231",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:5201a4fdca20f53e",
+      "company_as_supplied": "Integral",
+      "review_worksheet_row": 55,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Not relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 0,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 68,
+          "values_as_supplied": {
+            "Review ID": "company:5201a4fdca20f53e",
+            "Company as reported": "Integral",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Integral Secures €18M Series A for AI Accounting - n24.com.tr",
+            "Source URL": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQTh1WGxCLXBmbTBCendZSV9Sa1ROVmJKUEpJMXVNN2FWY3JSd0VXRWxrb1p2dzl0Q1RaWlh3TzJTZnFXLXFGTkhqSF9XeGZUX0gzdjFULWN0SmxqVmdfazdOZmpBbVpzSXpkMXlsRmo5T0ZCUVkxZXhYUUFaWGpIYWdSR1BVZ0gtVkE0?oc=5",
+            "Source date": "46281",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "series a",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:92c84866da296e91",
+      "company_as_supplied": "Cancer MRD Testing Startup Pairidex",
+      "review_worksheet_row": 56,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Somewhat relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 1,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 69,
+          "values_as_supplied": {
+            "Review ID": "company:92c84866da296e91",
+            "Company as reported": "Cancer MRD Testing Startup Pairidex",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "Cancer MRD Testing Startup Pairidex Raises $4.9M in Seed Financing - GenomeWeb",
+            "Source URL": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHlfQjZTOWNQSDR5eTFzQTBnZFhpRmt2bVdxMzdIeTQ5YUZBTGhJeEgxZnoxLXZlYlZKMVhhYks1dV9ueUhrWFFFX09zMzFVU0FrLXNUdWJ6ODVINHJXc1ptRk5mY3ExaW9ROThlRTdDcUtib3hYajhBTC13TzhzZ0hXNjdZZ1pXS0w2SGRrTW5mTjh4cnhKLTN4dw?oc=5",
+            "Source date": "46230",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "seed",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified"
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "company:74c1e02ed1ff2c34",
+      "company_as_supplied": "AI insurance startup Axle",
+      "review_worksheet_row": 57,
+      "reviewer_id": "R1",
+      "reviewer_identity_basis": "User submitted this workbook as their own review; name field in workbook is blank.",
+      "labels_original": {
+        "strategic_relevance": "Highly relevant",
+        "stage_eligibility": "Series B or earlier",
+        "recent_funding": "Within the window"
+      },
+      "relevance_grade": 2,
+      "rationale": null,
+      "reviewer_selected_evidence_url": null,
+      "reviewed_by_cell": null,
+      "review_date_cell": null,
+      "label_status": "submitted_single_reviewer",
+      "factual_verification_status": "not_independently_verified",
+      "quality_flags": [
+        "rationale_missing",
+        "reviewer_selected_evidence_url_missing",
+        "review_date_missing"
+      ],
+      "evidence": [
+        {
+          "worksheet_row": 70,
+          "values_as_supplied": {
+            "Review ID": "company:74c1e02ed1ff2c34",
+            "Company as reported": "AI insurance startup Axle",
+            "Source type": "News discovery",
+            "Headline / SEC notice": "AI insurance startup Axle raises $17.5M from Base10 Partners to automate policy workflows - Tech Funding News",
+            "Source URL": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMW5jSDZmWHdVZVdkZTNvWnlfZ2g3RV9hNkZtRDh4a1ZSbmFuWElQNmhCVDFtdXE0NTIteldhSWplZmJjeHR3TUc4X0twVW4yT0wxblYzNXZxYklwU1RfNmlaZXJ2NlVMbHBNR1Zockg5NTNRcFJPOFFQOUcyMjdYcGZMRkhNSWRBMDdtTkJtV1lkeWNBZ3RvV0ZjWHNBUlc2QUloblNqc2lGbEtHaGVteTY2Y1NTN1h4?oc=5",
+            "Source date": "46245",
+            "Date meaning": "Indexed publication date, verify original source",
+            "Reported stage (unverified)": "unknown",
+            "Data flags": "Company identity and funding event require human verification; Company website not verified; Business description not independently verified; Stage missing in one or more sources"
+          }
+        }
+      ]
+    }
+  ]
+}

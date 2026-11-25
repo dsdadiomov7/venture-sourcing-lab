@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "portable_predictions_independently_reconstructed": 25,
+  "groups_checked": 5,
+  "ranking_cutoffs_checked": 15,
+  "classification_and_binary_metrics_verified": true,
+  "input_hashes_verified": true,
+  "fit_calls": 0,
+  "reviewer_notes_used": false,
+  "verifier_sha256": "599e7ed059bdc445c7e8e94b8a6007d693e1e05e572c9629ef1aa5a2dcb52cc5"
+}

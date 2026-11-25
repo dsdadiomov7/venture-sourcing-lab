@@ -1,0 +1,368 @@
+{
+  "version": "unum-fresh-labels-2026-10-14-v1",
+  "protocol_version": "unum-fresh-test-2026-10-13-v1",
+  "submitted_date_pacific": "2026-10-14",
+  "labels_frozen": true,
+  "reviewer_count": 1,
+  "packet_sha256": "8aa96d4947f43606fbe7bdbf0b264d662194dbf92790dea080dcd7b124b3f68d",
+  "source_workbook_sha256": "7957347f9b302d137dcf6677b708580c708ebcc0e96b400eb4b67e1a6e7f767d",
+  "source_library_file_id": "libfile_fea23b9e8f2c8191b6dbe8b7ff78e24f",
+  "public_fit_counts": {
+    "Medium": 10,
+    "Low": 39,
+    "Unknown": 1
+  },
+  "policy": "As submitted. Notes and priority are never model inputs. Unknown is not negative. Reviewer factual assertions are not independently verified company facts.",
+  "records": [
+    {
+      "review_id": "U5-001",
+      "company": "50skills",
+      "public_fit": "Medium",
+      "unum_priority": "Medium",
+      "notes_verbatim": "something we could possibly use for unum the employer"
+    },
+    {
+      "review_id": "U5-002",
+      "company": "Flatkey",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "I don’t think there is a place where unum could use this"
+    },
+    {
+      "review_id": "U5-003",
+      "company": "KULR",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "energy has nothing relevant for unum"
+    },
+    {
+      "review_id": "U5-004",
+      "company": "1860 Capital Partners Inc.",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "They are a relestate entity. You should have googled it"
+    },
+    {
+      "review_id": "U5-005",
+      "company": "Atos",
+      "public_fit": "Medium",
+      "unum_priority": "Medium",
+      "notes_verbatim": "Something I woulkd run by our enterprise architecture team"
+    },
+    {
+      "review_id": "U5-006",
+      "company": "Front Street Plaza, LLC",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "They are a relestate entity. You should have googled it"
+    },
+    {
+      "review_id": "U5-007",
+      "company": "Homespun Kitchen, LLC",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "Food has nothing to do with employee benefits"
+    },
+    {
+      "review_id": "U5-008",
+      "company": "Panlaw Ventures, Inc.",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "This is a venture fund"
+    },
+    {
+      "review_id": "U5-009",
+      "company": "Kratos",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "This is defense tech which is not relevant"
+    },
+    {
+      "review_id": "U5-010",
+      "company": "VeriMedic, Inc.",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "Nothing to do with employee benefits"
+    },
+    {
+      "review_id": "U5-011",
+      "company": "Way Biosolutions, Inc.",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "Way to scientific"
+    },
+    {
+      "review_id": "U5-012",
+      "company": "NWA Releaf Acquisition Holdings, LLC",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "I tihnk this is canabis"
+    },
+    {
+      "review_id": "U5-013",
+      "company": "Tryp.com",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "no relevance"
+    },
+    {
+      "review_id": "U5-014",
+      "company": "SCMainHotel LLC",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "Hotel chain"
+    },
+    {
+      "review_id": "U5-015",
+      "company": "AnaCardio",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "to healthcare focused"
+    },
+    {
+      "review_id": "U5-016",
+      "company": "Crystal Pointe LLC",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "relestate focused"
+    },
+    {
+      "review_id": "U5-017",
+      "company": "BYTES RESTAURANT TECHNOLOGY, INC.",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "no relevance"
+    },
+    {
+      "review_id": "U5-018",
+      "company": "Banyan Gold Corp.",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "no relevance"
+    },
+    {
+      "review_id": "U5-019",
+      "company": "EnforceShield",
+      "public_fit": "Medium",
+      "unum_priority": "Medium",
+      "notes_verbatim": "if it does code could be interesting"
+    },
+    {
+      "review_id": "U5-020",
+      "company": "Kyndred",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "no relevance"
+    },
+    {
+      "review_id": "U5-021",
+      "company": "Consano Bio",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "to healthcare focused"
+    },
+    {
+      "review_id": "U5-022",
+      "company": "RCP Vintage 2 LLC",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "COMMERCIAL EQUITIES"
+    },
+    {
+      "review_id": "U5-023",
+      "company": "Ephesian Legacy Court Limited Partnership",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "no idea"
+    },
+    {
+      "review_id": "U5-024",
+      "company": "NRGx, LLC",
+      "public_fit": "Unknown",
+      "unum_priority": "Unknown",
+      "notes_verbatim": null
+    },
+    {
+      "review_id": "U5-025",
+      "company": "La Rosa Holdings Corp.",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "no relevance"
+    },
+    {
+      "review_id": "U5-026",
+      "company": "Waynesboro Solar I, LLC",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "no relevance"
+    },
+    {
+      "review_id": "U5-027",
+      "company": "SSIL Enterprise I, LLC",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "no relevance"
+    },
+    {
+      "review_id": "U5-028",
+      "company": "Acretrader 280 LLC",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "investment firm"
+    },
+    {
+      "review_id": "U5-029",
+      "company": "Confirm Global, Inc.",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "not differentiated"
+    },
+    {
+      "review_id": "U5-030",
+      "company": "Canex Metals Inc.",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "no relevance"
+    },
+    {
+      "review_id": "U5-031",
+      "company": "Larkspire, Inc.",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "investment firm"
+    },
+    {
+      "review_id": "U5-032",
+      "company": "Ordo Sports, Inc.",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "ortho focused"
+    },
+    {
+      "review_id": "U5-033",
+      "company": "Amethyst Care",
+      "public_fit": "Medium",
+      "unum_priority": "Medium",
+      "notes_verbatim": "something for LTC "
+    },
+    {
+      "review_id": "U5-034",
+      "company": "MRESS RT I LLC",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "investment firm"
+    },
+    {
+      "review_id": "U5-035",
+      "company": "Etra Health, Inc.",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "Little to healthcare focused"
+    },
+    {
+      "review_id": "U5-036",
+      "company": "NOX Energy",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "nothing to do with insurance"
+    },
+    {
+      "review_id": "U5-037",
+      "company": "SkyNexus AI Corp.",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "not something useful for insurance "
+    },
+    {
+      "review_id": "U5-038",
+      "company": "Vals",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "not something useful for insurance "
+    },
+    {
+      "review_id": "U5-039",
+      "company": "ORA",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "no relevance"
+    },
+    {
+      "review_id": "U5-040",
+      "company": "Ekai",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "Do not think unum can use this"
+    },
+    {
+      "review_id": "U5-041",
+      "company": "Arceus",
+      "public_fit": "Medium",
+      "unum_priority": "Medium",
+      "notes_verbatim": "Arceus is an AI-native legal tech company and modern law firm based in San Francisco, California,"
+    },
+    {
+      "review_id": "U5-042",
+      "company": "Quotr",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "this is construction, not relevant"
+    },
+    {
+      "review_id": "U5-043",
+      "company": "Pandektes",
+      "public_fit": "Medium",
+      "unum_priority": "Medium",
+      "notes_verbatim": "something to put infront of legal?"
+    },
+    {
+      "review_id": "U5-044",
+      "company": "Halluminate",
+      "public_fit": "Medium",
+      "unum_priority": "Medium",
+      "notes_verbatim": "maybe for internal tech teams?"
+    },
+    {
+      "review_id": "U5-045",
+      "company": "PicoJool",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "no this is infrastructure"
+    },
+    {
+      "review_id": "U5-046",
+      "company": "Jeeves",
+      "public_fit": "Medium",
+      "unum_priority": "Medium",
+      "notes_verbatim": "Myabe something to offer to SMB through colonial life?"
+    },
+    {
+      "review_id": "U5-047",
+      "company": "Alive App",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "nothing to do with insurance"
+    },
+    {
+      "review_id": "U5-048",
+      "company": "Soteris",
+      "public_fit": "Medium",
+      "unum_priority": "Medium",
+      "notes_verbatim": "Could be interesting if they shift out of property and casuality"
+    },
+    {
+      "review_id": "U5-049",
+      "company": "Breye Therapeutics",
+      "public_fit": "Low",
+      "unum_priority": "Low",
+      "notes_verbatim": "To scientific focused"
+    },
+    {
+      "review_id": "U5-050",
+      "company": "Bodhium Labs",
+      "public_fit": "Medium",
+      "unum_priority": "Medium",
+      "notes_verbatim": "Could be interesting for Unum technology team"
+    }
+  ]
+}

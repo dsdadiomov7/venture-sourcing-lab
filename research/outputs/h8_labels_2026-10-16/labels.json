@@ -1,0 +1,221 @@
+{
+  "version": "h8-blind-applicability-v1",
+  "packet_sha256": "e3d6bfc545df05e5e17d8ff19d05be18793480a459cbe2da154aed55947c771b",
+  "purpose": "blind_test_not_training",
+  "labels_frozen": true,
+  "records": [
+    {
+      "review_id": "H8-001",
+      "company": "Lateral Care Inc.",
+      "applicability": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "LateralCare (Lateral Care Inc.) is a healthcare technology startup that develops AI-driven revenue cycle management (RCM) solutions"
+    },
+    {
+      "review_id": "H8-002",
+      "company": "Steward Holdings (US), Inc.",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "this is for agriculture which has no relevance"
+    },
+    {
+      "review_id": "H8-003",
+      "company": "VPP WHS LLC",
+      "applicability": "Unknown",
+      "strategic_priority": "Unknown",
+      "reviewer_note": "Still in stealth"
+    },
+    {
+      "review_id": "H8-004",
+      "company": "Superhuman Platform Inc.",
+      "applicability": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "Would explore to see if its different or better than what we have internally today"
+    },
+    {
+      "review_id": "H8-005",
+      "company": "Notes Frequencies, Inc.",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "for musicians"
+    },
+    {
+      "review_id": "H8-006",
+      "company": "Fortem Technologies",
+      "applicability": "Low",
+      "strategic_priority": "Unknown",
+      "reviewer_note": "This is military"
+    },
+    {
+      "review_id": "H8-007",
+      "company": "NDD on State Street LLC",
+      "applicability": "Unknown",
+      "strategic_priority": "Unknown",
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-008",
+      "company": "Maase Inc.",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "Do not know how this is relevant"
+    },
+    {
+      "review_id": "H8-009",
+      "company": "Jellicle Cast Album Ltd Liability Co",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "this is a musical cast"
+    },
+    {
+      "review_id": "H8-010",
+      "company": "VBG XLIII GLOBAL REIT LLC",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "not relevant Primary Investment Vehicle: The fund primarily pools its capital into a massive, commingled fund that invests directly in Real Estate Investment Trusts (REITs) and real estate management and development companies both inside and outside the United States."
+    },
+    {
+      "review_id": "H8-011",
+      "company": "Swarm Defense Technologies, Inc.",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "This is drones and military"
+    },
+    {
+      "review_id": "H8-012",
+      "company": "Erad",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "Middle east has no relevance"
+    },
+    {
+      "review_id": "H8-013",
+      "company": "Evolution Metals & Technologies Corp.",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "supply chain has no relevance"
+    },
+    {
+      "review_id": "H8-014",
+      "company": "Varda Space Industries",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "This is for space"
+    },
+    {
+      "review_id": "H8-015",
+      "company": "Mangoceuticals",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "Low relevance around medicine does not relate for insurance like Unum employers "
+    },
+    {
+      "review_id": "H8-016",
+      "company": "Apogee Semiconductor, Inc.",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "This is semiconductors"
+    },
+    {
+      "review_id": "H8-017",
+      "company": "Pictura Bio US, Inc.",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "pharma low relevancy "
+    },
+    {
+      "review_id": "H8-018",
+      "company": "UNLOKD, INC",
+      "applicability": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "meduim because is a public consumer-health, wellness, and human optimization platform company"
+    },
+    {
+      "review_id": "H8-019",
+      "company": "South Pacific Metals Corp.",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "metals company"
+    },
+    {
+      "review_id": "H8-020",
+      "company": "Series 96-1 a series of StartEngine Private LLC",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "Investment vehicle, which has no relevance "
+    },
+    {
+      "review_id": "H8-021",
+      "company": "Serco",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "public services"
+    },
+    {
+      "review_id": "H8-022",
+      "company": "Relay",
+      "applicability": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "maybe for colonial?"
+    },
+    {
+      "review_id": "H8-023",
+      "company": "Nscale",
+      "applicability": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "Maybe for technology side of company to explore"
+    },
+    {
+      "review_id": "H8-024",
+      "company": "Global Uranium Corp.",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "precious metals "
+    },
+    {
+      "review_id": "H8-025",
+      "company": "EUCLYD",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "semiconductor space so low relevance"
+    },
+    {
+      "review_id": "H8-026",
+      "company": "newcleo",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "nuclear, has no relevance"
+    },
+    {
+      "review_id": "H8-027",
+      "company": "Voltaback",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "electric vechicles"
+    },
+    {
+      "review_id": "H8-028",
+      "company": "SafeSpace Global",
+      "applicability": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "maybe LTC?"
+    },
+    {
+      "review_id": "H8-029",
+      "company": "Xirang Kaiwu",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "Chinese model which we would never use"
+    },
+    {
+      "review_id": "H8-030",
+      "company": "Dialybrid",
+      "applicability": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "Low value"
+    }
+  ],
+  "frozen_on": "2026-10-16",
+  "uploaded_file_sha256": "815dd525f2834aa791eba755b6ab9054adec966a72d013688dd78fdf2a5d116a",
+  "note": "User ratings preserved exactly; notes are not verified product evidence and are excluded from scoring."
+}

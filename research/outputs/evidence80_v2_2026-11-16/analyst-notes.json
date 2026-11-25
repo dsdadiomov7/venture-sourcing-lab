@@ -1,0 +1,485 @@
+{
+  "training_input_allowed": false,
+  "records": [
+    {
+      "review_id": "D7-001",
+      "reviewer_note": "because it works directly with insurers",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-002",
+      "reviewer_note": "need to see if they have done any work with insurers",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-003",
+      "reviewer_note": "commercial insurance is of no interest",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-004",
+      "reviewer_note": "have mnet with them before really like what they do and is valid",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-005",
+      "reviewer_note": "we are actually investors in nayya ",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-006",
+      "reviewer_note": "One of my favorite companies and actually brought them in to pilot, passed on investment though",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-007",
+      "reviewer_note": "just signed pilot agreement with them few months ago",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-008",
+      "reviewer_note": "This would only be helpful if we could have this help for proof with claims",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-009",
+      "reviewer_note": "more curious if it works in employee benefits space",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-010",
+      "reviewer_note": "can this work with legacy systems",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-011",
+      "reviewer_note": "not to interesting for Unum",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-012",
+      "reviewer_note": "No relevance for Unum",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-013",
+      "reviewer_note": "no relevance for Unum",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-014",
+      "reviewer_note": "Maybe put in front of our recruiting team?",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-015",
+      "reviewer_note": "nothing relevant to Unum.",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-016",
+      "reviewer_note": "maybe put infront of tech teams",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-017",
+      "reviewer_note": "Unum cant loan ",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-018",
+      "reviewer_note": "space economy no relevance",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-019",
+      "reviewer_note": "maybe for M&A?",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-020",
+      "reviewer_note": "maybe for claims?",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-021",
+      "reviewer_note": "maybe unum UK?",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-022",
+      "reviewer_note": "not relevant",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-023",
+      "reviewer_note": "this is for hospitals",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D7-024",
+      "reviewer_note": "maybe would high level explore",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D8-001",
+      "reviewer_note": "this could be good for colonial life",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D8-002",
+      "reviewer_note": "worth exploring",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D8-003",
+      "reviewer_note": "nothing for Unum",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D8-004",
+      "reviewer_note": "We have explored this but there is some legality around it",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D8-005",
+      "reviewer_note": "hmm maybe for claims portal?",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D8-006",
+      "reviewer_note": "seems focused on auto",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D8-007",
+      "reviewer_note": "focused on construction",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D8-008",
+      "reviewer_note": "Worth exploring",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D8-009",
+      "reviewer_note": "seems to healthcare focused",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D8-010",
+      "reviewer_note": "yes super relevant",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D8-011",
+      "reviewer_note": "explore for underwriting",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D8-012",
+      "reviewer_note": "show to legal team",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D9-001",
+      "reviewer_note": "claims and underwriting",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D9-002",
+      "reviewer_note": "info security would probably atleast takea look at it",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D9-003",
+      "reviewer_note": "put this in front our AI organization",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D9-004",
+      "reviewer_note": "not US based",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D9-005",
+      "reviewer_note": "not sure but worth exploring",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D9-006",
+      "reviewer_note": "in front of governance seems interesting",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D9-007",
+      "reviewer_note": "something to offer to brokers",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D9-008",
+      "reviewer_note": "needs to be US based but worth monitoring",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D9-009",
+      "reviewer_note": "seems hospital or healthcare provider focused",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D9-010",
+      "reviewer_note": "Maybe something we could try to sell in colonial life but unlikely",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D9-011",
+      "reviewer_note": "not US based",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D9-012",
+      "reviewer_note": "this is made for property and causality insurance",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-001",
+      "reviewer_note": "super relevant",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-002",
+      "reviewer_note": "not interested in real-estate",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-006",
+      "reviewer_note": "maybe something for procurement",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-008",
+      "reviewer_note": "maybe something for procurement",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-009",
+      "reviewer_note": "explore for workers comp maybe",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-010",
+      "reviewer_note": "no interested in commercial real estate",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-011",
+      "reviewer_note": "super relevant for claims ",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-012",
+      "reviewer_note": "something for claims",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-014",
+      "reviewer_note": "something for legal",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-016",
+      "reviewer_note": "maybe for finance?",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-017",
+      "reviewer_note": "Super relevant for colonial and small case",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-020",
+      "reviewer_note": "something to possibly sell unum products on",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-021",
+      "reviewer_note": "don't care about real estate",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-022",
+      "reviewer_note": "something for internal knowledgement",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-024",
+      "reviewer_note": "no value or use",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-025",
+      "reviewer_note": "Unum doesn't do this type of insurance",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-027",
+      "reviewer_note": "something for claims maybe",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-028",
+      "reviewer_note": "like everything about the product",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-029",
+      "reviewer_note": "something unum could be apart of",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D11-030",
+      "reviewer_note": "maybe for unum where to have our products",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D13-001",
+      "reviewer_note": " know them quite well",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D13-002",
+      "reviewer_note": "unum doesn't do property and casualty",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D13-003",
+      "reviewer_note": "know them quiet well",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D13-004",
+      "reviewer_note": "this is for healthcare providers",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D13-005",
+      "reviewer_note": "know them quiet well",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D13-006",
+      "reviewer_note": "maybe for our procurement team",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D13-007",
+      "reviewer_note": "know them quiet well",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D13-008",
+      "reviewer_note": "Unum does not do Property and casualty insurance actuaries.\n",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D13-009",
+      "reviewer_note": "seems more for healthcare",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D13-010",
+      "reviewer_note": "doubt its useful for finance",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D13-011",
+      "reviewer_note": "know them quiet well",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    },
+    {
+      "review_id": "D13-012",
+      "reviewer_note": "maybe for claims",
+      "status": "reviewer_judgment_not_vendor_fact",
+      "permitted_use": "Qualitative review only; excluded from model input and automatic evidence extraction"
+    }
+  ]
+}

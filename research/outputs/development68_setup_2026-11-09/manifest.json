@@ -1,0 +1,8 @@
+{
+  "files_sha256": {
+    "decision.json": "c97595b035f1665d437663defc0a18fd43f0d7c03fd5bec272244683cb22c831",
+    "operating-dataset.json": "b18629e2ecffc015ab1883306a162a8b4ab599382c81031f699d41d4c015355c",
+    "folds.json": "9222f61dfb903e13e1c045c63125ec83c03ef124e49eaef77a5f08465a3917b1",
+    "fund-dataset.json": "189ebc418fa56605e6fd26f1902f8e8d1beaa7d3bed5d9c07d3ca0cccfcaa88b"
+  }
+}

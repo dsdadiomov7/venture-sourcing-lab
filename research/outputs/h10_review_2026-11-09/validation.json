@@ -1,0 +1,23 @@
+{
+  "records": 30,
+  "source_counts": {
+    "SEC-containing": 15,
+    "news-only": 15
+  },
+  "description_coverage": {
+    "SEC-containing": 3,
+    "news-only": 14
+  },
+  "sourced": 17,
+  "unsourced": 13,
+  "overlap_exclusions": [],
+  "within_packet_overlap_count": 0,
+  "labels_filled": 0,
+  "test_predictions_generated": false,
+  "input_sha256": {
+    "protocol.json": "fd5b8df8d2bd1f172616255b8f2916601a53fdeaafd3e70f433e9fe3ae8d32a9",
+    "selection.json": "464b96673a943e916f4dbf38495a7ec587ff68635dd8c0708f8769247f8bc157",
+    "model.json": "e2b1867269db35771e501da2d54d3fd0d18369d3ddab54fdfee7f4b9b5611a72",
+    "keyword-baseline.json": "08f9209366a4d342888448f9af6218521ed5792db7474612477d82f165924b01"
+  }
+}

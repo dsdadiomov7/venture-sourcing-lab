@@ -4,6 +4,63 @@ See the [October ranking results](https://github.com/dsdadiomov7/venture-sourcin
 
 ## September 2026 pilot for early-stage life and health insurance
 
+## Error analysis and one focused revision — October 9, 2026
+
+The [description-first experiment](outputs/description_first_2026-10-09/README.md) is complete, with a visual report, all source-linked disagreements and reproducible code. Original TF-IDF predictions reproduced before testing the one input-policy change; labels and company-grouped nested folds are unchanged.
+
+Three-class macro F1 increased **46.5% → 49.9%**, and Medium correct increased **2/22 → 4/22**. However, broad recall fell **61.9% → 50.0%**, broad F1 **66.7% → 56.8%**, and mean Precision@10 **73.3% → 66.7%**. Exact accuracy stayed 60.0%: 10 errors fixed, 10 introduced. This is a classification-versus-sourcing tradeoff, not an overall improvement or final-test winner. Preserve both experiments and retain the original operational reference; live search is unchanged.
+
+Four artifact/feature checks passed. The revision used existing development data and no paid API or Mac run. No fresh companies were selected. Final protocol revision, classifier/scoring artifact gates and blind fresh-company evaluation remain ahead.
+
+## Direct thesis-similarity comparison — verified October 9, 2026
+
+The local Mac run is complete. Start with the [verified results and interpretation](outputs/thesis_similarity_2026-10-09/README.md) and the offline visual report `outputs/thesis_similarity_2026-10-09/report.html`. All 100 cosine scores and every ranking metric were recomputed against the saved vectors and frozen evaluation pools. There are 95 known labels and five Unknowns; this remains exploratory development evidence.
+
+Mean Precision@10: direct similarity **66.7%**, keywords **52.9%**, TF-IDF and MiniLM classifiers **73.3%** each. Direct similarity NDCG@10 was **0.635**, nearly identical to MiniLM + classifier (**0.633**); this small difference is not a superiority claim. At K=20 the trained embedding classifier had higher NDCG. Similarity has no class thresholds, so classification F1 is not applicable. Existing model results are preserved.
+
+The [Mac guide](docs/thesis_similarity_mac.md) describes reproducing inference. The [offline verifier](scripts/verify_thesis_similarity.py) checks the archived results without model weights. No live-site ranking or final-test result is claimed. Before including similarity in the final test, freeze a prospective protocol revision; the October 8 protocol remains intact.
+
+## Verified local Qwen comparison — October 8, 2026
+
+The user's Mac completed the local Qwen run. Start with the [raw-answer audit and diagnostic](outputs/local_qwen_diagnostic_2026-10-08/README.md), the unchanged [original evaluation](outputs/local_qwen_2026-10-08/report.md), and the [fresh-company test protocol](docs/final_test_protocol_2026-10-08.md).
+
+All 100 raw answers were verified and the original evaluation reproduced. Evidence-checked Qwen broad precision/recall/F1 are 78.3%/42.9%/55.4%. A separately marked post-hoc labels-only diagnostic gives 80.0%/57.1%/66.7%; three-class macro F1 is 44.2%, versus 46.5% for the TF-IDF selection procedure. Qwen correctly classified none of the 22 Medium labels. All 16 evidence failures are documented; original answers and scores are preserved.
+
+The fresh-test rules separate classification from evidence compliance and retain a single blinded human reviewer. No fresh companies have been selected. Before sampling, the frozen MiniLM training procedure still needs its final classifier artifact, and a separate fresh-test adapter must be saved and verified. The target is 50 unseen companies (25 SEC-containing, 25 news-only), subject to available records and identity checks. No final-test performance or deployment is claimed.
+
+The [Mac guide](docs/local_llm_mac.md) remains available for reproducing the local inference workflow. To reproduce the offline audit:
+
+```bash
+python research/scripts/audit_local_llm.py --output research/outputs/local-llm-audit-recheck
+```
+
+## October 6, 2026: combined development comparison
+
+Start with the [verified local MiniLM comparison](outputs/local_minilm_2026-10-06/README.md). The [original development comparison](outputs/development_2026-10-06/report.md) and [experiment handoff](docs/development_handoff_2026-10-06.md) remain available.
+
+The local embeddings run completed on the user's Mac. MiniLM + logistic regression reached 61.4% broad precision, 64.3% recall and 41.7% three-class macro F1, versus 72.2%, 61.9% and 46.5% for the existing TF-IDF model-selection procedure. Both averaged 73.3% Precision@10 across the three separate folds; MiniLM had higher mean graded NDCG@10 (0.633 versus 0.586). These are development tradeoffs, not a final-test winner or a significance result. Uploaded files, full checks and reproduction gaps are documented in the linked local-run summary.
+
+- One reviewer has reviewed 100 company rows across R1 and R2. There are 95 known relevance labels and five unknowns; Numerant is Medium.
+- R1 and R2 are now development data. The original [R2 evaluation](outputs/r2_holdout_2026-10-06/report.md) and [Numerant correction](outputs/r2_numerant_correction_2026-10-06/report.md) remain preserved.
+- The nested model-selection procedure reached 72.2% broad precision, 61.9% broad recall and 46.5% three-class macro F1 on outer development folds. On the same sample, frozen keywords reached 85.7%, 14.3% and 29.2%, respectively. These are exploratory development results, not a new final test.
+- Word-only, word-plus-character, frozen MiniLM embedding classifiers and local Qwen have run. The October 8 Qwen results and limitations are linked above. No paid inference API was used in these local workflows.
+- The [final-test exclusion registry](outputs/final_test_boundary_2026-10-06/registry.json) includes both reviewed batches and historical pilots. No fresh final-test sample has been selected. Check aliases and SEC issuers before freezing one.
+- Six focused checks pass, including exact metric recomputation and fold/label-leakage safeguards. The trained model is a research candidate; live search has not changed.
+
+Reproduce from the repository root with Python 3.12.14:
+
+```bash
+python -m pip install -r research/requirements-development.txt
+python research/scripts/compare_development.py --output research/outputs/development-rerun
+python -m unittest discover -s research/tests -p test_development.py
+```
+
+The user chose a single-reviewer study. Earlier two-reviewer and full-original-text guidance below describes the historical protocol, not the current headline/industry/company-description experiment. Financing eligibility remains separate from relevance; SEC amounts sold do not prove round size or an open raise.
+
+## Archived September 27 status
+
+The following is retained for provenance. Statements about pending labels/model evaluation and reviewer requirements reflect that earlier stage.
+
 **Start with the [combined company review pilot](docs/company_review_pilot.md).**
 The combined pool has 3,097 source records (2,488 news and 609 SEC). A 50-entry
 review packet and a separate 15-entry independent subset are ready, with source

@@ -1,0 +1,22 @@
+{
+  "reason": "Reviewer requested deeper research after finding useful EMIP 27 information omitted by the official-product-site-only approach.",
+  "timing": "Before test predictions and before any H10 ratings submitted in this conversation.",
+  "amendment": "Broaden evidence beyond official product websites/LinkedIn to exact-issuer filing context and clearly attributed corroborating sources. Add narrow business summaries for 8 cases; retain empty model inputs for 5 unresolved cases. All 13 receive research notes.",
+  "analyst_exposure": "Reviewer highlighted EMIP 27 real-estate evidence. No numerical relevance labels were supplied, but this is reviewer-prompted enrichment, not fully reviewer-independent evidence collection.",
+  "evaluation": "Use the same frozen candidate and keyword rules; no training. Report results on original 17 sourced records separately from 8 newly contextualized cases and 5 abstentions. Do not attribute coverage gains to model training. Keep valid-cutoff and unknown-label policies from original protocol.",
+  "unchanged": [
+    "30 selected IDs and order",
+    "17 earlier evidence descriptions",
+    "model coefficients and vocabulary",
+    "keyword baseline",
+    "label rubric",
+    "no predictions before frozen labels"
+  ],
+  "original_sha256": {
+    "protocol.json": "fd5b8df8d2bd1f172616255b8f2916601a53fdeaafd3e70f433e9fe3ae8d32a9",
+    "selection.json": "464b96673a943e916f4dbf38495a7ec587ff68635dd8c0708f8769247f8bc157",
+    "model.json": "e2b1867269db35771e501da2d54d3fd0d18369d3ddab54fdfee7f4b9b5611a72",
+    "keyword-baseline.json": "08f9209366a4d342888448f9af6218521ed5792db7474612477d82f165924b01",
+    "review-packet.json": "6640302cf5de2f9a8a89eda8ca04c80573160b7216a6fb48429c0d9e1738b397"
+  }
+}

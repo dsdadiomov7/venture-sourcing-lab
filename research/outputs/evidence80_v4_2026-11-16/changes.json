@@ -1,0 +1,157 @@
+{
+  "records": [
+    {
+      "review_id": "D8-006",
+      "company": "Axle",
+      "before": {
+        "customer": "Organizations verifying user insurance",
+        "market": "Insurance verification"
+      },
+      "after": {
+        "customer": "Mortgage and auto lenders, vehicle dealerships, rental-car businesses, employers checking driver coverage, and software platforms",
+        "market": "Vehicle and property insurance verification, including home, renters and flood policies"
+      },
+      "reason": "Restore explicit customer segments and insurance lines omitted by the generic insurance-verification summary.",
+      "sources": [
+        {
+          "url": "https://www.axle.insure/",
+          "ref": "turn373view3",
+          "locator": "Built around how your business actually works; automotive/home/renters statement; latest updates",
+          "supports": [
+            "customer",
+            "market"
+          ]
+        }
+      ]
+    },
+    {
+      "review_id": "D8-008",
+      "company": "Consint.AI",
+      "before": {
+        "customer": "Insurers, TPAs, hospitals and banks",
+        "product": "Risk and fraud intelligence",
+        "workflow": "Process claims, digitize documents and identify fraud or clinical inconsistencies",
+        "market": "Insurance, healthcare and banking"
+      },
+      "after": {
+        "customer": "Health insurers and TPAs, general insurers, and organizations in life insurance; separate offerings serve hospitals and banks",
+        "product": "Risk AI for fraud and claims adjudication, DocInsight for document digitization, AutoClaim for claims processing, and CIPHR for hospital patient journeys",
+        "workflow": "Assess insurance fraud and claims; digitize contracts and claims documents; check coverage, clinical information and coding; separately support hospital care coordination",
+        "market": "Health and general insurance operations, with life insurance listed among served industries; distinct hospital and banking applications"
+      },
+      "reason": "Separate insurer workflows from hospital and banking products; do not treat every clinical offering as provider-only.",
+      "sources": [
+        {
+          "url": "https://consint.ai/",
+          "ref": "turn373view4",
+          "locator": "Industries navigation and footer; Insurance section; Risk AI, DocInsight, AutoClaim and CIPHR product descriptions",
+          "supports": [
+            "customer",
+            "product",
+            "workflow",
+            "market"
+          ]
+        }
+      ]
+    },
+    {
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "before": {
+        "customer": "Firms producing financial work products",
+        "workflow": "Generate client deliverables using firm templates",
+        "market": "Financial workflows"
+      },
+      "after": {
+        "customer": "Financial-services and advisory teams preparing deal analyses and client materials",
+        "workflow": "Prepare presentations and financial models; answer diligence requests from documents; screen acquisition targets; assemble investment-committee memos",
+        "market": "Financial research, transaction advisory and investment workflows"
+      },
+      "reason": "Restore concrete financial workflows obscured by the generic client-deliverables description; customer wording summarizes the listed use cases.",
+      "sources": [
+        {
+          "url": "https://modelml.com/product/workflows",
+          "ref": "turn373view5",
+          "locator": "Illustrative use cases: diligence request analysis, acquisition target screening, IC memo automation, take-private advisory and management presentations",
+          "supports": [
+            "customer",
+            "workflow",
+            "market"
+          ]
+        }
+      ]
+    },
+    {
+      "review_id": "D11-006",
+      "company": "Vic.ai",
+      "before": {
+        "workflow": "Ingest, code and post invoices",
+        "outputs": "Coded invoices and accounting postings"
+      },
+      "after": {
+        "workflow": "Capture and code invoices, match purchase orders, route approvals and exceptions, post accounting entries, and initiate payments through VicPay",
+        "outputs": "Coded invoices, approval audit trails, accounting postings and payments through VicPay"
+      },
+      "reason": "Restore approval and payment functionality omitted by the shortened invoice-ingestion summary.",
+      "sources": [
+        {
+          "url": "https://www.vic.ai/frequently-asked-questions",
+          "ref": "turn373view6",
+          "locator": "Invoice processing; PO matching; Approval flows; Payments / VicPay",
+          "supports": [
+            "workflow",
+            "outputs"
+          ]
+        }
+      ]
+    },
+    {
+      "review_id": "D9-003",
+      "company": "Fisent Technologies",
+      "before": {
+        "customer": "Insurance organizations",
+        "workflow": "Process insurance endorsements, health-provider invoices and complaint intake",
+        "market": "Insurance operations"
+      },
+      "after": {
+        "customer": "Insurance organizations and enterprises in banking, lending and wealth management",
+        "workflow": "Process policy endorsements; apply reimbursement rules to health-provider billing; categorize and route complaints",
+        "market": "Insurance and other regulated financial-services document workflows"
+      },
+      "reason": "Restore cross-industry scope and reimbursement-policy specificity; insurer use cases do not establish exclusive insurance specialization.",
+      "sources": [
+        {
+          "url": "https://fisent.com/use-cases-insurance/",
+          "ref": "turn373view0",
+          "locator": "Industry use-case tabs and insurance examples: endorsement processing, invoice compliance, complaints intake",
+          "supports": [
+            "customer",
+            "workflow",
+            "market"
+          ]
+        }
+      ]
+    },
+    {
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "before": {
+        "workflow": "Source, contact and screen candidates; prepare notes and reports"
+      },
+      "after": {
+        "workflow": "Source candidates, conduct outreach, review applications, screen candidates, record interview notes and prepare reports, with hiring decisions made by people"
+      },
+      "reason": "Restore application-review, interview-note and human-decision details; no special insurance applicability inferred.",
+      "sources": [
+        {
+          "url": "https://www.metaview.ai/about",
+          "ref": "turn372view5",
+          "locator": "What Metaview does; People decide",
+          "supports": [
+            "workflow"
+          ]
+        }
+      ]
+    }
+  ]
+}

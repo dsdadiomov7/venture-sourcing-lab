@@ -1,0 +1,9 @@
+{
+  "records": 12,
+  "protected_identity_matches": 0,
+  "within_batch_identity_matches": 0,
+  "labels_blank": true,
+  "predictions_generated": false,
+  "training_performed": false,
+  "h12_modified": false
+}

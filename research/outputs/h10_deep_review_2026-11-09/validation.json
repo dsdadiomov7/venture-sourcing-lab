@@ -1,0 +1,13 @@
+{
+  "sample_count": 30,
+  "rechecked": 13,
+  "new_business_context": 8,
+  "remaining_partial": 5,
+  "total_model_inputs": 25,
+  "original_descriptions_unchanged": true,
+  "overlap_exclusions": [],
+  "labels_added": 0,
+  "test_predictions_generated": false,
+  "model_retrained": false,
+  "identity_check_note": "Original identity keys plus named related-group checks. Generic SEC/directory domains and uncertain brand connections are not treated as exact issuer identities."
+}

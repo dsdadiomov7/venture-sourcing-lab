@@ -1,0 +1,1790 @@
+{
+  "version": "r2-recovered-v2-2026-10-06",
+  "status": "unlabeled; no predictions run",
+  "provenance": {
+    "library_file_id": "libfile_712eda105ecc819196bb03ef37af9ad8",
+    "file_id": "file_00000000b43081f4a339eb2d13ef554d",
+    "workbook_modified_at": "2026-10-06T02:34:24.646321Z",
+    "extract_sha256": "e48d0b61340630cb7dea0db6dc1fad0c1c9c2b4ca9229321c29dd167ff13bd0a",
+    "r1_labels_sha256": "d0b9f1ccc6e1e68be3568e7487ff27d3809a20b4f08605f6d18090be1d3b0f53",
+    "recovery": "Review, Evidence and Guide cell text recovered from persistent workbook extraction. Binary download returned HTTP 502 twice.",
+    "unrecoverable": "Original full collector snapshot, complete sampling frame, candidate hashes and byte-identical original feature manifest.",
+    "feature_change": "SEC titles use workbook display names; original issuer spelling in the lost feature manifest may differ. This v2 feature definition is frozen before any R2 labels or model predictions."
+  },
+  "counts": {
+    "companies": 50,
+    "evidence_rows": 105,
+    "source_records": 55,
+    "sec_containing": 21,
+    "sourced_descriptions": 40
+  },
+  "guide": {
+    "How to review": "",
+    "Goal": "Find companies relevant to life and health insurance, then separately assess Series B-or-earlier stage and recent financing.",
+    "Progress": "0 of 50 complete",
+    "Your task": "Fill E–I on Review: relevance, stage, financing evidence, recent financing, and a short reason. Use the dropdown choices. All five fields are required for a complete row.",
+    "Sources": "Filter Evidence by Review ID. Copy the Source URL into your browser to read the website/LinkedIn page and funding source. If you add outside evidence, paste its URL into your reason.",
+    "Relevance rubric": "Judge the business use case independently of company age, funding stage, financing date and investment attractiveness.",
+    "High": "Documented direct life/health insurance, health-plan, benefits, payer or insurance-distribution use case. Name the product and buyer/workflow in the reason.",
+    "Medium": "Documented adjacent healthcare operations, care delivery or enabling technology with a concrete pathway to life/health insurance use. State that pathway and what evidence is missing.",
+    "Low": "Enough evidence to establish an unrelated business, property/casualty-only product, or standalone therapeutic/device/wellness business without a documented insurer/benefits use case.",
+    "Insufficient information": "Business or identity cannot be resolved from the evidence. Missing description alone does not require this label if other evidence is sufficient.",
+    "Funding stage": "Choose Pre-seed, Seed, Series A, Series B, Later stage, Public / established, or Unknown. Use an explicit source. A Form D notice alone does not identify a venture round stage.",
+    "Financing evidence": "Venture round = explicit startup funding round. Other financing = debt, public offering or another financing. SEC notice only = notice without corroborated round details. Not financing = event such as a price target, contract or insurance coverage change. Unclear = evidence cannot resolve the event.",
+    "Recent financing": "Yes = supported financing event dated July 8–October 5, 2026 inclusive. No = outside that window or not financing. Unknown = financing date or event cannot be established. Use the event date, not just a new article or filing date.",
+    "Your reason": "Write 1–2 sentences naming the product, buyer or workflow behind your relevance choice, plus any stage/date uncertainty. An honest “insufficient information” is useful.",
+    "Example reason": "“The product supports health-plan claims review, so I selected High. The article says Series A and gives a financing date inside the window.” This is an illustrative example, not a label for any company in the packet.",
+    "Missing descriptions": "40 companies have website or LinkedIn descriptions. For 10, no confident description was found or the identity match was ambiguous. Other source evidence may still support a label.",
+    "SEC evidence": "21 companies have SEC evidence, including one with both SEC and news records. Amount sold is not automatically a round size; a filing does not establish that a company is raising now.",
+    "Keep the test independent": "No model answers are in this workbook. Do not use model-generated relevance labels to fill it. One reviewer is sufficient for this project’s current protocol.",
+    "When finished": "Return the workbook. We will validate the entries and compare the already-frozen trained model and keyword baseline once on these new labels.",
+    "Precision": "Among companies the model calls relevant, what fraction did you label Medium or High? Higher precision means fewer irrelevant recommendations.",
+    "Recall": "Among companies you labeled Medium or High in this test, what fraction did the model find? This does not measure every relevant company in the market.",
+    "F1 and confusion matrix": "F1 balances precision and recall. Macro F1 gives Low, Medium and High equal weight. A confusion matrix shows which classes get confused.",
+    "Ranking quality": "Precision@10 and @20 measure the relevance of the highest-ranked results. NDCG measures how well the ranking places stronger matches near the top.",
+    "Limits": "This is a small, deliberately mixed sample with one reviewer. Unknown labels are reported separately. The clarified rubric means R1-to-R2 score changes are not proof of model improvement.",
+    "Packet date": "Evidence descriptions checked October 6, 2026. Financing window is fixed through October 5, 2026. This is current research, not a historical backtest."
+  },
+  "records": [
+    {
+      "review_id": "R2-001",
+      "company": "Miter",
+      "description": "Software for construction contractors that combines payroll, human resources, expenses and field operations, including construction-specific payroll compliance.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.miter.com/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-30",
+          "title": "Exclusive: Construction tech startup Miter raises $40M - axios.com",
+          "summary": "Exclusive: Construction tech startup Miter raises $40M &nbsp;&nbsp; axios.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPelpERElacmhvYk5hMl9pRUFQaE5WN0tJb0RZQjcxcDhHYzB5eXF6a1NXMnVLeHRuUFIxa3ZaNi1uTGhrc0x3anhvMU5oWTBKRGJXOEdaRk1YZlhLRW53MU83S2k5X1RhcVVWdVhvT0xrVEZoTmozbmlvenB1UTBvNGxieVJYZmRteVZEZHFWN0xGMkVYbGJvWmNTLVJ5czE4eXdWZ2Z3",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Exclusive: Construction tech startup Miter raises $40M - axios.com",
+        "industry": "",
+        "product_description": "Software for construction contractors that combines payroll, human resources, expenses and field operations, including construction-specific payroll compliance.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Exclusive: Construction tech startup Miter raises $40M - axios.com\n\nSoftware for construction contractors that combines payroll, human resources, expenses and field operations, including construction-specific payroll compliance.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-002",
+      "company": "McAllen Digestive Surgery Center, LLC",
+      "description": "",
+      "description_status": "missing_or_ambiguous",
+      "description_source_url": "",
+      "description_source_type": "Missing",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "No company website or LinkedIn description confidently matched to the exact SEC issuer; similarly named clinics are not substituted.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-30",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Health Care. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2157689/000215768926000001/0002157689-26-000001-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "McAllen Digestive Surgery Center, LLC — SEC Form D filed 2026-09-30",
+        "industry": "Other Health Care",
+        "product_description": "",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "McAllen Digestive Surgery Center, LLC — SEC Form D filed 2026-09-30\nOther Health Care\n",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-003",
+      "company": "STARTRADER",
+      "description": "Trading brokerage offering access to forex, shares, commodities and other financial instruments through online trading platforms.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.startrader.com/global/company/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-29",
+          "title": "STARTRADER Raises Lloyd's of London Client Fund Insurance to USD 30 Million in Aggregate",
+          "summary": "STARTRADER Raises Lloyd's of London Client Fund Insurance to USD 30 Million in Aggregate &nbsp;&nbsp; FinSMEs",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWhpeGYxdm5icDZDb2dqeDZhVzBKd05Qa0hZTWpsdW51UVVUVWRZYU02dmxzM2xNVXVVNHQtX2Npd1J0WWMxZWY5TWo1VFdIWDdENV8xXzFBT0wycjB4UUJjaUtOdzlPcGRmRmlNcEV4MmY1Y0tNMzhCU1RLQzFkZTlhRnZaMGZTTW1lbGNmNjF2ck15MEVNQ0w1MzduYW9mbl9fZS1xRG82bXlDLWEtTjU5dHVVbkloWWkyeXR0N1JVZw",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "STARTRADER Raises Lloyd's of London Client Fund Insurance to USD 30 Million in Aggregate",
+        "industry": "",
+        "product_description": "Trading brokerage offering access to forex, shares, commodities and other financial instruments through online trading platforms.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "STARTRADER Raises Lloyd's of London Client Fund Insurance to USD 30 Million in Aggregate\n\nTrading brokerage offering access to forex, shares, commodities and other financial instruments through online trading platforms.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-004",
+      "company": "Sunflower Labs",
+      "description": "Builds autonomous drone security systems for commercial and industrial properties, combining patrol hardware with monitoring and incident reporting software.",
+      "description_status": "sourced",
+      "description_source_url": "https://sunflower-labs.com/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-28",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-28. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1876339/000187633926000003/0001876339-26-000003-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Sunflower Labs — SEC Form D filed 2026-09-28",
+        "industry": "Other Technology",
+        "product_description": "Builds autonomous drone security systems for commercial and industrial properties, combining patrol hardware with monitoring and incident reporting software.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Sunflower Labs — SEC Form D filed 2026-09-28\nOther Technology\nBuilds autonomous drone security systems for commercial and industrial properties, combining patrol hardware with monitoring and incident reporting software.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-005",
+      "company": "Endovia Health Sciences",
+      "description": "Develops a cannabinoid health sciences business through pharmaceutical development, commercial partnerships and health and wellness products.",
+      "description_status": "sourced",
+      "description_source_url": "https://endoviasciences.com/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-22",
+          "title": "Endovia Health Sciences Closes Initial Funding to - GlobeNewswire",
+          "summary": "Endovia Health Sciences Closes Initial Funding to &nbsp;&nbsp; GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPQXVkOE5tMXJOMjg4ekM3Qzd0TUwzVnBsZ2RST2R2RVdPRVFCbk9XNnltb2ZvX0doblB6YjdmMXM3WXRXMm54czlOY0E0ekk1aml3b0Y5RUM4dWI5VkgxY2RfWHhrOVA3MUdnRW5HREdka0dZb2ZibGNSWVZIUnd2bFNFMVV2RzhDanpNM2JFTDBpQnZITTYwOGtrLU1DZjFKOHVDeWgwdTlGbEhFd284ZGJNZVFJSGlUWklXUjJacWsxVTVORTZGZkg3UGhqRVNGZWw1WWx6ZlBLNWtXd2VsZDNYa3NxYlBRcVVsR3dVczY0WVI2MnI3N1k0bGtyUmRLM1F5MzRSNU5wVzQ0VU9Dd3AxazZUOG8xVFg4UTFJZDIxejl5d0Rwa3dkRVB5TUpEYzRCYnAta04",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Endovia Health Sciences Closes Initial Funding to - GlobeNewswire",
+        "industry": "",
+        "product_description": "Develops a cannabinoid health sciences business through pharmaceutical development, commercial partnerships and health and wellness products.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Endovia Health Sciences Closes Initial Funding to - GlobeNewswire\n\nDevelops a cannabinoid health sciences business through pharmaceutical development, commercial partnerships and health and wellness products.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-006",
+      "company": "ARTBnk / ARTDAI",
+      "description": "Provides art and collectibles auction data, market indexes and valuation analytics. ARTDAI's subscription terms identify the operator as ARTBnk Inc.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.artd.ai/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Legal identity: https://www.artd.ai/terms",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-30",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1924727/000192472726000003/0001924727-26-000003-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "ARTBnk / ARTDAI — SEC Form D filed 2026-09-30",
+        "industry": "Other Technology",
+        "product_description": "Provides art and collectibles auction data, market indexes and valuation analytics. ARTDAI's subscription terms identify the operator as ARTBnk Inc.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "ARTBnk / ARTDAI — SEC Form D filed 2026-09-30\nOther Technology\nProvides art and collectibles auction data, market indexes and valuation analytics. ARTDAI's subscription terms identify the operator as ARTBnk Inc.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-007",
+      "company": "Upstream Metabolics, Inc.",
+      "description": "",
+      "description_status": "missing_or_ambiguous",
+      "description_source_url": "",
+      "description_source_type": "Missing",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "No verified company website or company LinkedIn description found. Retain SEC industry as limited evidence.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-29",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Health Care. New Form D notice filed 2026-09-29. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2151718/000215171826000001/0002151718-26-000001-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Upstream Metabolics, Inc. — SEC Form D filed 2026-09-29",
+        "industry": "Other Health Care",
+        "product_description": "",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Upstream Metabolics, Inc. — SEC Form D filed 2026-09-29\nOther Health Care\n",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-008",
+      "company": "Frequency Exchange",
+      "description": "Commercializes the NIKKI wearable wellness device through its FREmedica business. This description records the company's product positioning, not verified health benefits.",
+      "description_status": "sourced",
+      "description_source_url": "https://frequencyexchangecorp.com/investor-deck/press-releases/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-28",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Health Care. New Form D notice filed 2026-09-28. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1816133/000181613326000001/0001816133-26-000001-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Frequency Exchange — SEC Form D filed 2026-09-28",
+        "industry": "Other Health Care",
+        "product_description": "Commercializes the NIKKI wearable wellness device through its FREmedica business. This description records the company's product positioning, not verified health benefits.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Frequency Exchange — SEC Form D filed 2026-09-28\nOther Health Care\nCommercializes the NIKKI wearable wellness device through its FREmedica business. This description records the company's product positioning, not verified health benefits.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-009",
+      "company": "Celaid Therapeutics",
+      "description": "Develops cell therapies using technology for expanding hematopoietic stem cells, with applications in blood disorders, regenerative medicine and gene therapy.",
+      "description_status": "sourced",
+      "description_source_url": "https://celaidtx.com/en/business/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-10-05",
+          "title": "Celaid Therapeutics Raises Approx. USD 2.6M in Second Close Series B Funding",
+          "summary": "Celaid Therapeutics Raises Approx. USD 2.6M in Second Close Series B Funding &nbsp;&nbsp; FinSMEs",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVI0MzVWbnhITWt3UlZjWGZxTnoweUdlZUhqMUI3MlJMWFZ6eUZ0Sk1wTEtNcjJKSHZoYVBHM0dLSlZabkJJbk9saW1zUVMzRVJiVWFOZDRNa3pjT1Vyai1sbFF3WVh1Uks2cWZKbmkycWl1ZFpfUXBLNTI2Qi1pbXlmdlpFMXZCUVVyWlhqWENucU15NlpEM295eUk0SEs0WkxNMGJNcVJSWXktcXBnQ0NB",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Celaid Therapeutics Raises Approx. USD 2.6M in Second Close Series B Funding",
+        "industry": "",
+        "product_description": "Develops cell therapies using technology for expanding hematopoietic stem cells, with applications in blood disorders, regenerative medicine and gene therapy.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Celaid Therapeutics Raises Approx. USD 2.6M in Second Close Series B Funding\n\nDevelops cell therapies using technology for expanding hematopoietic stem cells, with applications in blood disorders, regenerative medicine and gene therapy.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-010",
+      "company": "Advantage Insurance",
+      "description": "Offers private placement life insurance and annuities, alongside captive insurance management services for business owners and high-net-worth clients.",
+      "description_status": "sourced",
+      "description_source_url": "https://advantagelife.com/about/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Exact corporate-name match; current SEC index could not be reopened during enrichment.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-10-01",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Insurance. New Form D notice filed 2026-10-01. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1714763/000171476326000003/0001714763-26-000003-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Advantage Insurance — SEC Form D filed 2026-10-01",
+        "industry": "Insurance",
+        "product_description": "Offers private placement life insurance and annuities, alongside captive insurance management services for business owners and high-net-worth clients.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Advantage Insurance — SEC Form D filed 2026-10-01\nInsurance\nOffers private placement life insurance and annuities, alongside captive insurance management services for business owners and high-net-worth clients.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-011",
+      "company": "Longtail Insurance Holdings Ltd.",
+      "description": "",
+      "description_status": "missing_or_ambiguous",
+      "description_source_url": "",
+      "description_source_type": "Missing",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "SEC issuer CIK 2005033 has the same name as an older issuer CIK 1786714. No verified website-to-current-issuer match; descriptions are not transferred between them.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-30",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Insurance. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2005033/000200503326000003/0002005033-26-000003-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Longtail Insurance Holdings Ltd. — SEC Form D filed 2026-09-30",
+        "industry": "Insurance",
+        "product_description": "",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Longtail Insurance Holdings Ltd. — SEC Form D filed 2026-09-30\nInsurance\n",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-012",
+      "company": "Numerant, Inc.",
+      "description": "",
+      "description_status": "missing_or_ambiguous",
+      "description_source_url": "",
+      "description_source_type": "Missing",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Possible website numerant.ai describes financial due diligence, but its legal identity was not conclusively matched to this SEC issuer; description withheld.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-10-01",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-10-01. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2158005/000215800526000001/0002158005-26-000001-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Numerant, Inc. — SEC Form D filed 2026-10-01",
+        "industry": "Other Technology",
+        "product_description": "",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Numerant, Inc. — SEC Form D filed 2026-10-01\nOther Technology\n",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-013",
+      "company": "Westport Fuel Systems",
+      "description": "Supplies alternative-fuel components and systems for the transportation industry, including technology intended to reduce vehicle emissions.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.westport.com/about-us/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-29",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-29. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1370416/000137041626000022/0001370416-26-000022-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Westport Fuel Systems — SEC Form D filed 2026-09-29",
+        "industry": "Other Technology",
+        "product_description": "Supplies alternative-fuel components and systems for the transportation industry, including technology intended to reduce vehicle emissions.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Westport Fuel Systems — SEC Form D filed 2026-09-29\nOther Technology\nSupplies alternative-fuel components and systems for the transportation industry, including technology intended to reduce vehicle emissions.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-014",
+      "company": "Serán Bioscience",
+      "description": "Provides drug formulation, development and clinical manufacturing services to pharmaceutical and biotechnology companies.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.seranbio.com/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-10-05",
+          "title": "Serán Bioscience Closes Funding",
+          "summary": "Serán Bioscience Closes Funding &nbsp;&nbsp; FinSMEs",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yZWVMNHM1NHc0YXRNUEI1amg3Y3RJUXNyTTE3d29KNEhSUlVORkZjSWFtTVdfZkx1UHdrQTg1aS1GRWhvMmtKc3MwMUkybWRBZjVJMFBZNzY2TGtobVhTX1pOd09TWG1MMjVaTko4eUlybWxsUzhn",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Serán Bioscience Closes Funding",
+        "industry": "",
+        "product_description": "Provides drug formulation, development and clinical manufacturing services to pharmaceutical and biotechnology companies.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Serán Bioscience Closes Funding\n\nProvides drug formulation, development and clinical manufacturing services to pharmaceutical and biotechnology companies.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-015",
+      "company": "Tiny Health",
+      "description": "Offers at-home gut and vaginal microbiome testing and related health guidance for consumers across different life stages.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.tinyhealth.com/about",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-29",
+          "title": "Tiny Health Raises $33M in Series B Funding",
+          "summary": "Tiny Health Raises $33M in Series B Funding &nbsp;&nbsp; FinSMEs",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXk0cUxPUnM0c21ZdkJjR1pVUnpBZENXNnBvNExEZkxUQ1ZPa2JkM2lQeWJBMVpsRzRXT0RjSDlkOUVTUE9FY2lMaDl5RVJfNzhvNHRYYnliWVNMVmt2ZFkwQ3cxbVdVSnNGRC1Ic2thUnhmZG9RU29sdjdsQ2lQRzJEM3I3UQ",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Tiny Health Raises $33M in Series B Funding",
+        "industry": "",
+        "product_description": "Offers at-home gut and vaginal microbiome testing and related health guidance for consumers across different life stages.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Tiny Health Raises $33M in Series B Funding\n\nOffers at-home gut and vaginal microbiome testing and related health guidance for consumers across different life stages.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-016",
+      "company": "Sironin",
+      "description": "",
+      "description_status": "missing_or_ambiguous",
+      "description_source_url": "",
+      "description_source_type": "Missing",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Funding coverage found, but no verified company website or company LinkedIn description found.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-22",
+          "title": "Sironin raises ~$150,000 seed for AI mental-health pill box - Dealroom",
+          "summary": "Sironin raises ~$150,000 seed for AI mental-health pill box &nbsp;&nbsp; Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1VfY2tjX1VRQTVkdDVxQjFhMHVhajF6WmFnQ21MU1dBeU1CSk9zWTNkcm9PYlpNaTNnZXN4YVhaQU5nWlFkQWJQbFNVUnJBQm16bjRvTWQtb3dGT0FybTQyQUJBR1U2SHFqOW95MktmcG4yem9Ma2o3R19vVS14TlZrM3JFWmstMHd4eUF3OFBraVA5X3c",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Sironin raises ~$150,000 seed for AI mental-health pill box - Dealroom",
+        "industry": "",
+        "product_description": "",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Sironin raises ~$150,000 seed for AI mental-health pill box - Dealroom\n\n",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-017",
+      "company": "Precision Neuroscience",
+      "description": "Develops brain-computer interface technology that records neural signals from the brain's surface. Its website describes the interface as investigational.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.precisionneuro.io/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-28",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Health Care. New Form D notice filed 2026-09-28. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1858288/000112329226001327/0001123292-26-001327-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        },
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-25",
+          "title": "Neuralink alum’s Precision Neuroscience raises $250M to advance brain-computer interfaces",
+          "summary": "Neuralink alum’s Precision Neuroscience raises $250M to advance brain-computer interfaces &nbsp;&nbsp; Tech Funding News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHVPQ0F2WmxHX0RYbWF3Wktva0NldUZVWnJjWDVzNXQtN2lyMmgyQUVTRDBTVFdabEpXLXFubGJta1h1c005anljZ2htOHFNUXVHU1ZHb1Vnek9FcTg3ZnBPR3VRYlBxSTZwWU0wQ05xV2RfNEZwYk40S2tFd2NoRFZYMXpmbU03aWJLTWJFbUEtX1hHb1pLQmFBTk92SjVfZ29TOGFBY0RIMUlodWJzQl9zRUh4Rmc",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        },
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-24",
+          "title": "Precision Neuroscience Closes Oversubscribed $250M Series D - GlobeNewswire",
+          "summary": "Precision Neuroscience Closes Oversubscribed $250M Series D &nbsp;&nbsp; GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPenZkOW5VZjF2TXR2WjJKOF9mNzRLZnV1WUtRVHVqeThxUWVrRTlGRnNSOFB2cXVFRnlVUkNqal9kVTk4S0hLYWxtZUx5V0tNU0ZXcDl6Wlp6UUhySE5IRWpwSmphVXhKZDBUOTEzcUZTSDIwUm5GY293VEQwQTIxcXpTeWRiSUFzOHNYYTl3SjFJRHdCZ19TQzd6MXNnVmI1Z2hoYlllWWwyVWtOcGZOYjNLb2lxZHFJVUNkS2IwSWR1QVZJd1ZHX25uZ0xJNURZUEhORFh6a2R2aTVNTk1ZbWQzcGtwdU1neEU0SzVIbVYtV2dGUk54eUowSDBaU0kwNDFrV2VfbnpvMHZWNldlcG1jcE9yWllWdm9CQkRMZWpzczVaSlB3OWVoTzRhYVhqUlhjSlJ0VkRRTXpyekM4QmhZTERSYlFfOWJVWQ",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Neuralink alum’s Precision Neuroscience raises $250M to advance brain-computer interfaces\nPrecision Neuroscience Closes Oversubscribed $250M Series D - GlobeNewswire\nPrecision Neuroscience — SEC Form D filed 2026-09-28",
+        "industry": "Other Health Care",
+        "product_description": "Develops brain-computer interface technology that records neural signals from the brain's surface. Its website describes the interface as investigational.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Neuralink alum’s Precision Neuroscience raises $250M to advance brain-computer interfaces\nPrecision Neuroscience Closes Oversubscribed $250M Series D - GlobeNewswire\nPrecision Neuroscience — SEC Form D filed 2026-09-28\nOther Health Care\nDevelops brain-computer interface technology that records neural signals from the brain's surface. Its website describes the interface as investigational.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-018",
+      "company": "mutex",
+      "description": "Develops Reze, software that uses AI to support medical insurance claim preparation, checking and correction for Japanese healthcare institutions.",
+      "description_status": "sourced",
+      "description_source_url": "https://recruit.mutex-inc.dev/reze/",
+      "description_source_type": "Company website; English paraphrase of Japanese text",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-10-01",
+          "title": "mutex Raises ¥2.8 Billion in Series A for AI Receipt Processing Support “Reze” for Medical Institutions - BRIDGE（ブリッジ）",
+          "summary": "mutex Raises ¥2.8 Billion in Series A for AI Receipt Processing Support “Reze” for Medical Institutions &nbsp;&nbsp; BRIDGE（ブリッジ）",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRmF2VEtjWUplRHhpaFU4dUFkM1ZhaExnbHdtYWhoNTBCaEE2TDVxcElXRE1KM2FIRHFuaERZWE93eU9peHBlVEx2Ynl1ODVWakN2NTc3R3dRLVVzZFFNcFBSV3BXTWxYb3huZTJ0eHNLWFdzd2FIbFpRR3V0NThxc2gwNEU4LVpMdkM5UXJwdGVHUmE3SXAya2xKTjM2azJOaWpHOGo5cGJIN3JnM2pmY2NsMDBzNlVPa1FEZkZMZmNuNWRUVEotNzByMDNFUkZJRWJ3cQ",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "mutex Raises ¥2.8 Billion in Series A for AI Receipt Processing Support “Reze” for Medical Institutions - BRIDGE（ブリッジ）",
+        "industry": "",
+        "product_description": "Develops Reze, software that uses AI to support medical insurance claim preparation, checking and correction for Japanese healthcare institutions.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "mutex Raises ¥2.8 Billion in Series A for AI Receipt Processing Support “Reze” for Medical Institutions - BRIDGE（ブリッジ）\n\nDevelops Reze, software that uses AI to support medical insurance claim preparation, checking and correction for Japanese healthcare institutions.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-019",
+      "company": "Artificial Labs",
+      "description": "Builds specialty insurance software for brokers and underwriters, including digital placement, algorithmic underwriting, risk aggregation and reporting.",
+      "description_status": "sourced",
+      "description_source_url": "https://artificial.io/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-28",
+          "title": "Insurtech Artificial Labs raises $45M Series B, rebrands after US and German expansion - Dealroom",
+          "summary": "Insurtech Artificial Labs raises $45M Series B, rebrands after US and German expansion &nbsp;&nbsp; Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdFNETnp2aEIwLXJxUDluQ21TU1lHVnlXTHVGdzFHNEMwU3VMUTBvdU1yZGFxc1liUXpfcVJtQnRKQVJWY2F4bUJnaWV5R1l5WFRiMGc0ejAzSUN1eFZxcnpNWUMtSEhSZTNDUjZkaS1Hd2E0X09oa0dOdFduWXE2R1JTMndzcURMSWRUc0c3dng1VnBYYmFINTNtZkdYRDAtaUxFaU1QakNsLVp2Uk14azNBTlJOYU44dWc",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Insurtech Artificial Labs raises $45M Series B, rebrands after US and German expansion - Dealroom",
+        "industry": "",
+        "product_description": "Builds specialty insurance software for brokers and underwriters, including digital placement, algorithmic underwriting, risk aggregation and reporting.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Insurtech Artificial Labs raises $45M Series B, rebrands after US and German expansion - Dealroom\n\nBuilds specialty insurance software for brokers and underwriters, including digital placement, algorithmic underwriting, risk aggregation and reporting.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-020",
+      "company": "Zenflow",
+      "description": "Develops the Spring implant, a device intended to relieve urinary symptoms associated with benign prostatic hyperplasia.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.zenflow.com/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-10-05",
+          "title": "Zenflow Secures $52M Series D Financing and Announces Exclusive U.S. Distribution Partnership with Cook Medical - GlobeNewswire",
+          "summary": "Zenflow Secures $52M Series D Financing and Announces Exclusive U.S. Distribution Partnership with Cook Medical &nbsp;&nbsp; GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbndsRm1ObG41Zk5kV3FfRDlRM192dzVOUmZGblpWdVE2Q05IbkhRVEhwUjNvUnp2SmZVTTBKa3BDTmlXelFZVEhWbC05aG9vMzNkNlpEY1I1YzktS0R1N1VXeTZDOWh3NlgyLWlyLU5ncDloWUdTMlhES2tJNnVuZmNPSUxRZU5LR3h0bDdrYk9BbjhiOU1ZVE40SElmQUVpYTl0SVcxSzc1ckxaRTNfNS1XMWFNdGR1SUc3MUotV180bXlIOVh4SmUyQzZaMVZKTlJET1JyXzVsTDNUcjdfVlF5RDRnOEF2c1VLSTdSMXZKNFYzZmxmZk54cHVNaGpWTUh0MDNTU2Zod0dDaVE",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Zenflow Secures $52M Series D Financing and Announces Exclusive U.S. Distribution Partnership with Cook Medical - GlobeNewswire",
+        "industry": "",
+        "product_description": "Develops the Spring implant, a device intended to relieve urinary symptoms associated with benign prostatic hyperplasia.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Zenflow Secures $52M Series D Financing and Announces Exclusive U.S. Distribution Partnership with Cook Medical - GlobeNewswire\n\nDevelops the Spring implant, a device intended to relieve urinary symptoms associated with benign prostatic hyperplasia.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-021",
+      "company": "Circlz Labs, Inc.",
+      "description": "",
+      "description_status": "missing_or_ambiguous",
+      "description_source_url": "",
+      "description_source_type": "Missing",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "No verified company website or company LinkedIn description found.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-28",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-28. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2157485/000215748526000001/0002157485-26-000001-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Circlz Labs, Inc. — SEC Form D filed 2026-09-28",
+        "industry": "Other Technology",
+        "product_description": "",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Circlz Labs, Inc. — SEC Form D filed 2026-09-28\nOther Technology\n",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-022",
+      "company": "First Atlantic Nickel & Cobalt",
+      "description": "Mineral exploration company developing a nickel-cobalt alloy discovery at the Pipestone XL project in Newfoundland.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.firstatlanticnickel.com/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-28",
+          "title": "First Atlantic Nickel & Cobalt Raises Total of $9.9 Million - GlobeNewswire",
+          "summary": "First Atlantic Nickel & Cobalt Raises Total of $9.9 Million &nbsp;&nbsp; GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPaS1EOUVvNG8tZjBWNElPS1lJQVRnYnZyczdIV0lmcXJ4a09DdFhtWkVpWlAzaWoxc1NrODNOTzJZWkVTbnd6dkNDc2dqdVk5dkI0ZGo5d0M3dFloN0tYb2J4SDluTkVUN2QxMEZiQjZJenV5MEwxbm9WaUNuS1lLdXRmVDJMQlVoLXUwT2NUNlMzVXlrRG4teHl5TXNJbVVJV2hUMFpmSHNUc3B1cWlsSk9ibTFheVNCWW45TGsySGhILUtjTG5Vb0VxQ3pGMVBLVW1NUVNxNVd3RXJrUDI3Sm9EeGlzTXVOR1VYd2o3cW9HNWc5M2ZpZ2hpV0NlaU14YWF4cEoxRkhYdE1ITUhlWjRJYWh3bExuajBCUGNpYUhxbDlVOWZvSXVWTmw5eFZzcTd6U2x3cjBLVENiU3R6UnFlUmhwMFNKbmdjTlFHOG9mYkxDdWxhVVdnd0NfWE5NVDA2RWwwX1Utdng0",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "First Atlantic Nickel & Cobalt Raises Total of $9.9 Million - GlobeNewswire",
+        "industry": "",
+        "product_description": "Mineral exploration company developing a nickel-cobalt alloy discovery at the Pipestone XL project in Newfoundland.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "First Atlantic Nickel & Cobalt Raises Total of $9.9 Million - GlobeNewswire\n\nMineral exploration company developing a nickel-cobalt alloy discovery at the Pipestone XL project in Newfoundland.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-023",
+      "company": "EliseAI",
+      "description": "Provides conversational AI for housing and healthcare operations; healthcare products automate patient scheduling, reminders, follow-up calls and billing questions.",
+      "description_status": "sourced",
+      "description_source_url": "https://health.eliseai.com/voiceai",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-30",
+          "title": "EliseAI raises $350M at $4B valuation from a16z and Bessemer to automate housing and healthcare",
+          "summary": "EliseAI raises $350M at $4B valuation from a16z and Bessemer to automate housing and healthcare &nbsp;&nbsp; Tech Funding News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbUtUWi02YXJsYjJSTE5DbDBwbkpyMVlleHI4ejhtTTVLRWRON0ZaVFphZllTbE5hZ0NqWlFqLVdVUFEwZ2d1TTFGaC1CMWZ3cER3R0p3aGUzTGh0ZUdmY3Zmams5THBQZTdadHdoeXFMS0V5T0s3WWY0QzczZDZicHlRZEQ5UWw5NmR1UjZmVzFTNDQxZ1g2NmRyN1ZvUnVNbXJXNWpOeUlaYnZjVFBtZk1LTTc0Qy1BOEFBV0VPVQ",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "EliseAI raises $350M at $4B valuation from a16z and Bessemer to automate housing and healthcare",
+        "industry": "",
+        "product_description": "Provides conversational AI for housing and healthcare operations; healthcare products automate patient scheduling, reminders, follow-up calls and billing questions.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "EliseAI raises $350M at $4B valuation from a16z and Bessemer to automate housing and healthcare\n\nProvides conversational AI for housing and healthcare operations; healthcare products automate patient scheduling, reminders, follow-up calls and billing questions.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-024",
+      "company": "Aptadir Therapeutics",
+      "description": "Develops RNA therapeutics designed to reprogram DNA methylation in disease, using modified RNA oligonucleotides.",
+      "description_status": "sourced",
+      "description_source_url": "https://aptadir.com/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-29",
+          "title": "Aptadir Therapeutics Closes €40M in Seed Funding",
+          "summary": "Aptadir Therapeutics Closes €40M in Seed Funding &nbsp;&nbsp; FinSMEs",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXhacWNGT1AzMG5NUjZWY2pOSjhmWkpWN2pqYXM5MXlHS3U0U1NJcjBhTTJwYTZPUEtsVmNOQlFTbWxpcWZ1eE91ME5ZSXhLWmVfTllnXzJCR29GQUFIazllTS16ZFFGMWtMd0M2ZXFQc3BWNnhjWnBZM2d6clR0SVVlM29WY1dNeGYtZ25n",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Aptadir Therapeutics Closes €40M in Seed Funding",
+        "industry": "",
+        "product_description": "Develops RNA therapeutics designed to reprogram DNA methylation in disease, using modified RNA oligonucleotides.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Aptadir Therapeutics Closes €40M in Seed Funding\n\nDevelops RNA therapeutics designed to reprogram DNA methylation in disease, using modified RNA oligonucleotides.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-025",
+      "company": "PFARADIGM Health, Inc.",
+      "description": "",
+      "description_status": "missing_or_ambiguous",
+      "description_source_url": "",
+      "description_source_type": "Missing",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "No verified company website or company LinkedIn description found; secondary matches conflict and are not used.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-28",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Health Care. New Form D notice filed 2026-09-28. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2156162/000123191926001228/0001231919-26-001228-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "PFARADIGM Health, Inc. — SEC Form D filed 2026-09-28",
+        "industry": "Other Health Care",
+        "product_description": "",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "PFARADIGM Health, Inc. — SEC Form D filed 2026-09-28\nOther Health Care\n",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-026",
+      "company": "Parakeet Health",
+      "description": "Provides AI software that automates inbound and outbound patient access workflows for healthcare providers.",
+      "description_status": "sourced",
+      "description_source_url": "https://parakeethealth.com/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-10-02",
+          "title": "Parakeet Health Raises $10M in Series A Funding",
+          "summary": "Parakeet Health Raises $10M in Series A Funding &nbsp;&nbsp; FinSMEs",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcUJaWjA2TW5fRjBkWjB0VEV2cGRCNzRVNlpvRm5BejJtT1NoZ2QtRTEwLTBLc3lnX1FydHFSb0hSUDFtOHU1d2xtSF9MN0hsejdVdGRTN203X2ItUUtHaUdmSW5xdFZtdVk1UW02eWw1ODM2NXpsY2Y5cEVGWXF3TlFUajkySmpXTk00",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Parakeet Health Raises $10M in Series A Funding",
+        "industry": "",
+        "product_description": "Provides AI software that automates inbound and outbound patient access workflows for healthcare providers.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Parakeet Health Raises $10M in Series A Funding\n\nProvides AI software that automates inbound and outbound patient access workflows for healthcare providers.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-027",
+      "company": "Usawa Care",
+      "description": "Provides families with ongoing access to dedicated doctors and remote healthcare guidance, including pediatric care.",
+      "description_status": "sourced",
+      "description_source_url": "https://usawacare.com/about",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-22",
+          "title": "Portugal's Usawa raises $3M seed to bring its AI health platform to the US - Dealroom",
+          "summary": "Portugal's Usawa raises $3M seed to bring its AI health platform to the US &nbsp;&nbsp; Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTFyRDlObnBpcGhhSl93cGgwbFRCSWtacmFnMDhpcXZwLUVDaThLN1R6U20zMVVWakRoMlN6WXdIdTA5ZzdIaHBVWVNsdnQ0cEFLTWs1eGdXeXc2cWUyc3k1YVYyb19DdUszLVkwOE8wS2dpTlpyNWswY1ktUUJHaEJpOXhxM25qVml1SE1YbzQtdDJ2ZTN0emNSemhqbmtROWI1UzlBc0JBUUU",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Portugal's Usawa raises $3M seed to bring its AI health platform to the US - Dealroom",
+        "industry": "",
+        "product_description": "Provides families with ongoing access to dedicated doctors and remote healthcare guidance, including pediatric care.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Portugal's Usawa raises $3M seed to bring its AI health platform to the US - Dealroom\n\nProvides families with ongoing access to dedicated doctors and remote healthcare guidance, including pediatric care.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-028",
+      "company": "OptoVista Holdings, LLC",
+      "description": "",
+      "description_status": "missing_or_ambiguous",
+      "description_source_url": "",
+      "description_source_type": "Missing",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "No verified company website or company LinkedIn description found.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-25",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Biotechnology. New Form D notice filed 2026-09-25. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2036372/000203637226000003/0002036372-26-000003-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "OptoVista Holdings, LLC — SEC Form D filed 2026-09-25",
+        "industry": "Biotechnology",
+        "product_description": "",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "OptoVista Holdings, LLC — SEC Form D filed 2026-09-25\nBiotechnology\n",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-029",
+      "company": "Cargo Produce",
+      "description": "Provides software and services for importers and exporters to coordinate international supply chains, monitor disruptions and arrange trade financing.",
+      "description_status": "sourced",
+      "description_source_url": "https://cargoproduce.com/en/international-supply-chain-management-platform-cargo-produce/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-28",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-28. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2154106/000215410626000002/0002154106-26-000002-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Cargo Produce — SEC Form D filed 2026-09-28",
+        "industry": "Other Technology",
+        "product_description": "Provides software and services for importers and exporters to coordinate international supply chains, monitor disruptions and arrange trade financing.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Cargo Produce — SEC Form D filed 2026-09-28\nOther Technology\nProvides software and services for importers and exporters to coordinate international supply chains, monitor disruptions and arrange trade financing.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-030",
+      "company": "Tandem Health",
+      "description": "Provides an AI medical assistant for European clinicians, supporting visit preparation, clinical documentation, follow-up and source-linked clinical answers.",
+      "description_status": "sourced",
+      "description_source_url": "https://tandemhealth.ai/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Collector's generic Swedish-company headline resolved using https://www.bebeez.eu/2026/09/22/swedish-company-secures-100-million-to-scale-ai-across-european-healthcare/",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-22",
+          "title": "Swedish company secures $100 million to scale AI across European healthcare - ArcticStartup - ArcticStartup",
+          "summary": "Swedish company secures $100 million to scale AI across European healthcare - ArcticStartup &nbsp;&nbsp; ArcticStartup",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxZFZjdXQtQ09nWXZTV2dTYVhYT2dUczJiS0F4QTZQal9LRmRCSDJNUkRsUDB5bFhJZloxOTg0WmltZE9uZXVXZmJSM0gxOXJiOFlleTI3OXdyS292TEZJTUJR0gFiQVVfeXFMUHFkVmN1dC1DT2dZdlNXZ1NhWFhPZ1RzMmJLQXhBNlBqX0tGZEJIMk1SRGxQMHlsWElmWjE5ODRaaW1kT25ldVdmYlIzSDE5cmI4WWV5Mjc5d3JLb3ZMRklNQlE",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Swedish company secures $100 million to scale AI across European healthcare - ArcticStartup - ArcticStartup",
+        "industry": "",
+        "product_description": "Provides an AI medical assistant for European clinicians, supporting visit preparation, clinical documentation, follow-up and source-linked clinical answers.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Swedish company secures $100 million to scale AI across European healthcare - ArcticStartup - ArcticStartup\n\nProvides an AI medical assistant for European clinicians, supporting visit preparation, clinical documentation, follow-up and source-linked clinical answers.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-031",
+      "company": "Pocket Bard",
+      "description": "Creates an audio application with music, ambient sound and effects that adapt to tabletop role-playing game sessions.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.pocketbard.app/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-29",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-29. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2140854/000109690626001473/0001096906-26-001473-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Pocket Bard — SEC Form D filed 2026-09-29",
+        "industry": "Other Technology",
+        "product_description": "Creates an audio application with music, ambient sound and effects that adapt to tabletop role-playing game sessions.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Pocket Bard — SEC Form D filed 2026-09-29\nOther Technology\nCreates an audio application with music, ambient sound and effects that adapt to tabletop role-playing game sessions.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-032",
+      "company": "Kasvu Therapeutics",
+      "description": "Develops medicines for brain disorders using research on neuroplasticity originating at the University of Helsinki.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.kasvutx.com/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-24",
+          "title": "Kasvu Therapeutics Raises €30 Million Series A Financing - GlobeNewswire",
+          "summary": "Kasvu Therapeutics Raises €30 Million Series A Financing &nbsp;&nbsp; GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOSHNLWVp3RGNyS3RhYmlMMTQxTi14N0VuQ3VXVVNqMC0yZDR0R0hrYWpoX0lHbnN4dW5fUWV3OEVHZGRQQmpXYXFiRV82dVdiM1IzUVFwOXN1OE5oU3k0bGZZQ3JOaE5ma1ZvOTRZeVpOQmlTWmUwU3BtUmJUdFF1dERLRlctLTlTZm4xdndqSlJhVXJXQzBSdnN6R1l4dWxGUFlzbUM2dG5jREVDXy1DNTBMOVQxUnNEWHBFcXFhdUtvUWpXenhJbEpLR3ZWanV1S0d2MXhURFRVbTlnQV90dW1WaFdnaHJuREhxU1ppU3A0UE5kZDFOSXV4b0c5M0VVUmczRGpvNHRfNHp2SnkydTRvTTFDRlNvYUIxUkotRW0zZXJFVXpzYXhTUXNXS3NVeDdjVC1hVDhKM1p3eVpNSkhWQTh6cU1mVTFXRzhXemdsRVlGZ3ZWQWFCRHVhNEhKYkxucGVNOFJSallN",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Kasvu Therapeutics Raises €30 Million Series A Financing - GlobeNewswire",
+        "industry": "",
+        "product_description": "Develops medicines for brain disorders using research on neuroplasticity originating at the University of Helsinki.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Kasvu Therapeutics Raises €30 Million Series A Financing - GlobeNewswire\n\nDevelops medicines for brain disorders using research on neuroplasticity originating at the University of Helsinki.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-033",
+      "company": "Yerk, Inc.",
+      "description": "",
+      "description_status": "missing_or_ambiguous",
+      "description_source_url": "",
+      "description_source_type": "Missing",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "No verified company website or company LinkedIn description found.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-29",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-29. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2157609/000215760926000001/0002157609-26-000001-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Yerk, Inc. — SEC Form D filed 2026-09-29",
+        "industry": "Other Technology",
+        "product_description": "",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Yerk, Inc. — SEC Form D filed 2026-09-29\nOther Technology\n",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-034",
+      "company": "ALTHEA TECHNOLOGIES PBC",
+      "description": "",
+      "description_status": "missing_or_ambiguous",
+      "description_source_url": "",
+      "description_source_type": "Missing",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "No verified company website or company LinkedIn description matched to this issuer; similarly named biotechnology businesses are not substituted.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-24",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-24. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2032434/000203243426000001/0002032434-26-000001-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "ALTHEA TECHNOLOGIES PBC — SEC Form D filed 2026-09-24",
+        "industry": "Other Technology",
+        "product_description": "",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "ALTHEA TECHNOLOGIES PBC — SEC Form D filed 2026-09-24\nOther Technology\n",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-035",
+      "company": "Xisiid Intelligence",
+      "description": "Develops brain-inspired AI models, memory systems and digital assistants, drawing on computational neuroscience for enterprise and personal applications.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.linkedin.com/company/xisiidintelligence/",
+      "description_source_type": "Company LinkedIn",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-23",
+          "title": "Brain-Inspired AI Neo-lab Xisiid Intelligence Raises Seed Funding - Yahoo Finance Singapore",
+          "summary": "Brain-Inspired AI Neo-lab Xisiid Intelligence Raises Seed Funding &nbsp;&nbsp; Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QbVdibHUyalN1UVBqQ2xCeWY0ajRaSUdNUE1kNDhYY0tNRGxCejdzYVJHLUVWT0RPZTdxYkM3VDMwZnpHQkNPcm11VDUzWlRmbnRhSTdQQWlrRVNkUXh5OXB1U0NrUzZOLU1pUmVXT215LWNHVFZrWEtpYlN4MW8",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Brain-Inspired AI Neo-lab Xisiid Intelligence Raises Seed Funding - Yahoo Finance Singapore",
+        "industry": "",
+        "product_description": "Develops brain-inspired AI models, memory systems and digital assistants, drawing on computational neuroscience for enterprise and personal applications.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Brain-Inspired AI Neo-lab Xisiid Intelligence Raises Seed Funding - Yahoo Finance Singapore\n\nDevelops brain-inspired AI models, memory systems and digital assistants, drawing on computational neuroscience for enterprise and personal applications.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-036",
+      "company": "Chamelio",
+      "description": "Provides an AI platform for in-house legal teams to organize contract knowledge and automate intake, review, redlining and other legal workflows.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.chamelio.ai/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-22",
+          "title": "Israel-Based Legal AI Co. Chamelio Raises $26M Series A - Law360",
+          "summary": "Israel-Based Legal AI Co. Chamelio Raises $26M Series A &nbsp;&nbsp; Law360",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZy1mT09RMVJrbVNFU3E5Q2hNTkVBSnEyQW9ROTVsOUJuUlJfR3Z2a3F3aGRVYjBMWFBZclVJd1ppV3FMNU1sR0ZwT2dmQTZSTTh2RFlmbUlQRW13aUNfU2M0WFNHZTU5Ym5xY2k2SDIySUg0ejN6anRtSllyQUR1d01hY2JjTmEweDNWS0xGdXQxWGNVOVBaRllxVzhjYVhP0gFeQVVfeXFMT2pMNXBQZUsxR0l4WU9naGY4WDV3clJvZ0N2bEs1M09fVDY3dzhJZG5YbTE5VXZtUDd3cUs2dEFMcFBYUlhwZG0wZFM4dG1kV3ZRdERuSVJqRWc1Ym04QQ",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Israel-Based Legal AI Co. Chamelio Raises $26M Series A - Law360",
+        "industry": "",
+        "product_description": "Provides an AI platform for in-house legal teams to organize contract knowledge and automate intake, review, redlining and other legal workflows.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Israel-Based Legal AI Co. Chamelio Raises $26M Series A - Law360\n\nProvides an AI platform for in-house legal teams to organize contract knowledge and automate intake, review, redlining and other legal workflows.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-037",
+      "company": "p°Motion",
+      "description": "Develops a movement intelligence platform for athletes, applying movement science to sports performance and youth sports.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.linkedin.com/company/pmotiontech",
+      "description_source_type": "Company LinkedIn",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-25",
+          "title": "p°Motion Raises Series A To Expand AI-Powered Predictive Movement Health Platform - Pulse 2.0",
+          "summary": "p°Motion Raises Series A To Expand AI-Powered Predictive Movement Health Platform &nbsp;&nbsp; Pulse 2.0",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdXhqNkNMb2xHamhlTDFFRVJGWVlEallsVzhJUWNfay1ybWRQWDZ4dFpQcGFmMVU5aUh5OXZQd1dKNDBpWl9HMjdXV3lsLXpQUzZmSENIWFlJSWtIaWhHRVNkZnhIQzVINW56WWwwQkhzc3Z5SGhJTTktM04wOHViN0RVUV9xZXVqbXdPSWpaTGR1X203QjhHNmZ1MDEyY0JzNEHSAacBQVVfeXFMTUxwNVVtQTM1XzhObGd2V0hvU3lzdUpxUDktaG9pZFh4Q1Z1MHJCRy1kM0Y5dWc5X1FHZGtsZXhHWDl4ak5FVFBlendoN25qaGZXV0tBaVYzUGRMOFplaURkeHFFU29PcnQtVHVVejM5eHJ6aUV2NjJ2STBEbTZGTXlJWjlNSUE5SkNLNllnenRteHkxTlVNUjZMdGNnbDVMakRmTVB1TW8",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "p°Motion Raises Series A To Expand AI-Powered Predictive Movement Health Platform - Pulse 2.0",
+        "industry": "",
+        "product_description": "Develops a movement intelligence platform for athletes, applying movement science to sports performance and youth sports.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "p°Motion Raises Series A To Expand AI-Powered Predictive Movement Health Platform - Pulse 2.0\n\nDevelops a movement intelligence platform for athletes, applying movement science to sports performance and youth sports.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-038",
+      "company": "Outmarket AI",
+      "description": "Provides AI tools for insurance brokerages, including quote comparisons, policy checking, coverage analysis, benefits comparisons and other document workflows.",
+      "description_status": "sourced",
+      "description_source_url": "https://outmarket.ai/blog/outmarket-raises-34.5-million-series-b-four-months-after-our-series-a",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-10-01",
+          "title": "Outmarket in California AI Raises $34.5M Series B - Claims Journal",
+          "summary": "Outmarket in California AI Raises $34.5M Series B &nbsp;&nbsp; Claims Journal",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1MlYxVlRKX1BFOUNwckVpTGRuUXhiTU9YNGxfWFN1dTVTZG9fQWRLNGJYVmhqSDBUS0tnbUU0RzZSUkt0UWhsXzNkVEFMTGRDQ0lZbXl3c3Bhd2w0S3pCbEVBUUtJSEJQR1puZ3Vvb2h4alE",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        },
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-30",
+          "title": "Outmarket AI Raises $34.5m in Series B Round - - Insurance Edge",
+          "summary": "Outmarket AI Raises $34.5m in Series B Round - &nbsp;&nbsp; Insurance Edge",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMW9zS2xKc1lqdTVNRHVwVnN3TGgyWW94ZjNkMFlvcmViWGlzcy0wUDE1bjhOQk5hWUdNdk5mcXFqSENQVGdYNlV3UDVzSk1RbW85VTR5LUpmMlVRRDZVRjllUk12ODRSM29RTzczWEhkZmhGQUp0QjJjTG1EdnRYZW5oMlRwQWV2Nmc",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        },
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-28",
+          "title": "Outmarket Raises $34.5M Series B to Scale AI Insurance Workflows - unite.ai",
+          "summary": "Outmarket Raises $34.5M Series B to Scale AI Insurance Workflows &nbsp;&nbsp; unite.ai",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHJMU1c3VmFhZzNXMml3YnRSelpneHNfTFBvOHB1bFA0S1RXUmtPRlZPV3VGTFJmU0piRkt0REg1MG1sLWF5YW83ektTUnNCOHJhR0k5eVRmOHRwY29sX1l5SHZ1SjhXdnBKUW9yYlotdlpoNXJidDlaWHV2T3Bfc3IyY3hSODFUMnc",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        },
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-28",
+          "title": "Insurtech Outmarket raises $34.5M just months after prior round",
+          "summary": "Insurtech Outmarket raises $34.5M just months after prior round &nbsp;&nbsp; techcrunch.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUVJtcGYwOGYzSEh4c3hzY21EcTdxajNvWXViTFVucmFZUm95VnhMYmFjRDRQaGlwWGVTY3c5b1lCNTM3N2VJUzNMRW9kcWo5TGJtMG9iemFyWDRCS3hWd1VwZTdfR2pIWFVueXhZamMyRGR6MlJlMVBxU1A2ZG01UzhWWVBMSUIyX1FqY2NPaDQtLTcxZU9wbXRpMGxOMms",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Insurtech Outmarket raises $34.5M just months after prior round\nOutmarket AI Raises $34.5m in Series B Round - - Insurance Edge\nOutmarket Raises $34.5M Series B to Scale AI Insurance Workflows - unite.ai\nOutmarket in California AI Raises $34.5M Series B - Claims Journal",
+        "industry": "",
+        "product_description": "Provides AI tools for insurance brokerages, including quote comparisons, policy checking, coverage analysis, benefits comparisons and other document workflows.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Insurtech Outmarket raises $34.5M just months after prior round\nOutmarket AI Raises $34.5m in Series B Round - - Insurance Edge\nOutmarket Raises $34.5M Series B to Scale AI Insurance Workflows - unite.ai\nOutmarket in California AI Raises $34.5M Series B - Claims Journal\n\nProvides AI tools for insurance brokerages, including quote comparisons, policy checking, coverage analysis, benefits comparisons and other document workflows.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-039",
+      "company": "Iovance Biotherapeutics",
+      "description": "Develops and commercializes tumor-infiltrating lymphocyte cell therapies for people with cancer.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.iovance.com/culture/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-29",
+          "title": "Iovance Biotherapeutics Raises Full Year 2026 Revenue Guidance to $410 to $420 Million - GlobeNewswire",
+          "summary": "Iovance Biotherapeutics Raises Full Year 2026 Revenue Guidance to $410 to $420 Million &nbsp;&nbsp; GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUl9OSGRyU3lUNnU2QUh4cEFQNjRRRlRSTEdOdFdCV2hmWTY3STVYYWZfdE1sRUdNbkRJT0EwZW9BRjdVb1QwRGc0em5CNEVWUWNZWlVSa0JlWmc3Q0ZKQm1sUS1McjZGSWdpYjZDbUFFcUZOM0hxbkNPN0JkdE13aVltQ1QzZVNBVHM4UnBjSnNIbkVyLW9hSkxncTZrYUp0a3YtdldHcWZvc1hhZDh5M05kSjR4eVFtTkp2RFVPclNfMWhiNWpGN3Faa1h1RDA2dERTNm1SRklnalNLMk1hMGwyVVNmcTRxQVdubA",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Iovance Biotherapeutics Raises Full Year 2026 Revenue Guidance to $410 to $420 Million - GlobeNewswire",
+        "industry": "",
+        "product_description": "Develops and commercializes tumor-infiltrating lymphocyte cell therapies for people with cancer.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Iovance Biotherapeutics Raises Full Year 2026 Revenue Guidance to $410 to $420 Million - GlobeNewswire\n\nDevelops and commercializes tumor-infiltrating lymphocyte cell therapies for people with cancer.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-040",
+      "company": "Audivi AI",
+      "description": "Develops AI voice ordering systems for quick-service restaurant drive-through lanes, integrated with restaurant operating systems.",
+      "description_status": "sourced",
+      "description_source_url": "https://audivi.ai/audivi-ais-drive-thru-system-going-to-market-with-national-chains/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-28",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-28. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2057538/000205753826000003/0002057538-26-000003-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Audivi AI — SEC Form D filed 2026-09-28",
+        "industry": "Other Technology",
+        "product_description": "Develops AI voice ordering systems for quick-service restaurant drive-through lanes, integrated with restaurant operating systems.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Audivi AI — SEC Form D filed 2026-09-28\nOther Technology\nDevelops AI voice ordering systems for quick-service restaurant drive-through lanes, integrated with restaurant operating systems.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-041",
+      "company": "Destro AI",
+      "description": "Builds industrial AI and robotics software that coordinates human and robot workflows, including autonomous forklifts and mobile robots.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.destroai.com/mothership-os",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-30",
+          "title": "Destro AI Raises $8M in Seed Funding to Coordinate Warehouse Robot Fleets - AI Insider",
+          "summary": "Destro AI Raises $8M in Seed Funding to Coordinate Warehouse Robot Fleets &nbsp;&nbsp; AI Insider",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWlZSV3VyZlN2RFQwN0RrOVhWVGd4SWpicFh5RG5lQ1FJOFlFM0RyNzlBM3Fmb1ZwWlQyaGl0WTZLdWdNVy1QUlhmRVpheS1pbUlDbWoyWVV6dWVVbk9KdUU0Y3VoejR6NE9uMjVhdGZBQnZOSFhWTGk3Sk9NRWRRQ01QUldxMnN2RXVWZFhSSTZpaThxYzlWUTNnSk0tSmlaeDM0ZkhqYmFmbVBuak9N",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Destro AI Raises $8M in Seed Funding to Coordinate Warehouse Robot Fleets - AI Insider",
+        "industry": "",
+        "product_description": "Builds industrial AI and robotics software that coordinates human and robot workflows, including autonomous forklifts and mobile robots.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Destro AI Raises $8M in Seed Funding to Coordinate Warehouse Robot Fleets - AI Insider\n\nBuilds industrial AI and robotics software that coordinates human and robot workflows, including autonomous forklifts and mobile robots.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-042",
+      "company": "Spott",
+      "description": "Provides an AI-based applicant tracking and customer relationship management platform for recruiting firms, including candidate outreach and recruitment workflows.",
+      "description_status": "sourced",
+      "description_source_url": "https://spott.io/press",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Collector's Ex-McKinsey label corrected to Spott, the company explicitly named in the stored headline.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-22",
+          "title": "Ex-McKinsey, Bain and BCG trio’s Spott lands $21M to build AI recruiting platform",
+          "summary": "Ex-McKinsey, Bain and BCG trio’s Spott lands $21M to build AI recruiting platform &nbsp;&nbsp; Tech Funding News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSk5XUWF1a25nYWJ6VUFocnMzNnVLSmRibDdiRXBmOHdTcGpMNEF2X3Q0UEZVTlppVmFPWFR6YmlJU1c5MUNESUo1eGcxN2cwYVZsZW1tV2R1VHZYakVmUlFGS3d4V0kySFhkdlR0LWVLU2tsMWRpVk1HSjhVY29aYXpoTlNlUk9NaC1VVG91dndJMWFkZG9QblY4dU8xNU1hNmtyb1BFZ01rVjQ",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Ex-McKinsey, Bain and BCG trio’s Spott lands $21M to build AI recruiting platform",
+        "industry": "",
+        "product_description": "Provides an AI-based applicant tracking and customer relationship management platform for recruiting firms, including candidate outreach and recruitment workflows.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Ex-McKinsey, Bain and BCG trio’s Spott lands $21M to build AI recruiting platform\n\nProvides an AI-based applicant tracking and customer relationship management platform for recruiting firms, including candidate outreach and recruitment workflows.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-043",
+      "company": "Aligator",
+      "description": "Provides AI media monitoring, sentiment analysis and reputation management software for communications teams in Middle Eastern and multilingual markets.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.linkedin.com/company/aligator-ai",
+      "description_source_type": "Company LinkedIn",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-10-01",
+          "title": "Aligator Raises $1.2M in Seed Funding",
+          "summary": "Aligator Raises $1.2M in Seed Funding &nbsp;&nbsp; FinSMEs",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vcldzTDVGU2RKdXdCZE92MFFWLTVYaWJERmRveDdyUUgwbkZCR19QWVJ0cEctUEJ4Zlg5eWR0UXhZeFhSQlI4SUZuNmc4NlBsY2tkX2k3VHBTQUgtREtvWTU3Q3AxSkh3WmxCRDRHcjRzWEtBbHF5Y3d1MGZ6dw",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Aligator Raises $1.2M in Seed Funding",
+        "industry": "",
+        "product_description": "Provides AI media monitoring, sentiment analysis and reputation management software for communications teams in Middle Eastern and multilingual markets.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Aligator Raises $1.2M in Seed Funding\n\nProvides AI media monitoring, sentiment analysis and reputation management software for communications teams in Middle Eastern and multilingual markets.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-044",
+      "company": "YYForce",
+      "description": "Provides workforce deployment and facilities management services, using digital platforms, AI, automation and robotics.",
+      "description_status": "sourced",
+      "description_source_url": "https://yyforce.ai/about-us/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-29",
+          "title": "YYForce Secures S$15.96 Million in New Multi-Year Singapore Facility Services Contracts - GlobeNewswire",
+          "summary": "YYForce Secures S$15.96 Million in New Multi-Year Singapore Facility Services Contracts &nbsp;&nbsp; GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUDQxYzM5cmg4WC1yZVUtcWJ2SEpacFZxa2RZNjg1WjJKU2p0YkMxdGJTN2pFbXlLNDJrTlh1TFQ1NlNWYjVPN1E1SnhqUFBxWDAxc1RSTTdvSE9wLWVNbFNfeE9qdVJpakpaVFUtNkFyQU52RGc1bTRLSFEyeHowV2pXT0stTVRscGhOYkpQcHdIODhRbU1VQl9odlRxU29zSDlhS0VCVFlfMXV0aHB2ZWJwWXRjLTJsTFdoeUpRWGJoQ25WemVLTG1Oc2Y2bV82VTMtV2RkUnR2ODM1LW9lRmJ1MEx1cGRQYk5Ib2o3Y04",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "YYForce Secures S$15.96 Million in New Multi-Year Singapore Facility Services Contracts - GlobeNewswire",
+        "industry": "",
+        "product_description": "Provides workforce deployment and facilities management services, using digital platforms, AI, automation and robotics.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "YYForce Secures S$15.96 Million in New Multi-Year Singapore Facility Services Contracts - GlobeNewswire\n\nProvides workforce deployment and facilities management services, using digital platforms, AI, automation and robotics.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-045",
+      "company": "Niobium Microsystems",
+      "description": "Develops hardware-accelerated encrypted computing technology and developer tools that allow data processing while the data remains encrypted.",
+      "description_status": "sourced",
+      "description_source_url": "https://niobium.co/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-10-02",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-10-02. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2005917/000200591726000003/0002005917-26-000003-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Niobium Microsystems — SEC Form D filed 2026-10-02",
+        "industry": "Other Technology",
+        "product_description": "Develops hardware-accelerated encrypted computing technology and developer tools that allow data processing while the data remains encrypted.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Niobium Microsystems — SEC Form D filed 2026-10-02\nOther Technology\nDevelops hardware-accelerated encrypted computing technology and developer tools that allow data processing while the data remains encrypted.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-046",
+      "company": "Corridor",
+      "description": "Combines human advisors and AI to provide employee health benefits brokerage and guidance for small businesses.",
+      "description_status": "sourced",
+      "description_source_url": "https://corridoradvisors.com/newsroom/corridor-launches-with-25m-seed-round-led-by-bain-capital-ventures",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-23",
+          "title": "Corridor Raises $25M Seed Round to Use AI for Small Business Health Benefits - citybiz",
+          "summary": "Corridor Raises $25M Seed Round to Use AI for Small Business Health Benefits &nbsp;&nbsp; citybiz",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmtGcE5adC11UTZLM1h3aWNjNm0xVW9ZY1puckpEbl90aVFzazNxRWk3OFpQdGZRSTNHckxvcGVCcU81eGpWcEFnZUlwbUtoTnJFY3ZPSzNkM2RMek1CN0lqUTJYZzJvY1J4R0cxMTJWUUxieU5iWmNCYUlacjVQRWRIdGV0c21ZYWtxS2Z3U3lyalJiY1ZQUXdwX3ZpR041Mi1tSnVodG9adGhLQVBGaHI1dm4",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Corridor Raises $25M Seed Round to Use AI for Small Business Health Benefits - citybiz",
+        "industry": "",
+        "product_description": "Combines human advisors and AI to provide employee health benefits brokerage and guidance for small businesses.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Corridor Raises $25M Seed Round to Use AI for Small Business Health Benefits - citybiz\n\nCombines human advisors and AI to provide employee health benefits brokerage and guidance for small businesses.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-047",
+      "company": "Penelope Health",
+      "description": "Provides medical coverage policy intelligence, including payer requirements and updates used for claim checking, prior authorization and appeals.",
+      "description_status": "sourced",
+      "description_source_url": "https://penelope.health/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Legal entity identified in https://penelope.health/privacy",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-30",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/2131697/000147083126000913/0001470831-26-000913-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Penelope Health — SEC Form D filed 2026-09-30",
+        "industry": "Other Technology",
+        "product_description": "Provides medical coverage policy intelligence, including payer requirements and updates used for claim checking, prior authorization and appeals.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Penelope Health — SEC Form D filed 2026-09-30\nOther Technology\nProvides medical coverage policy intelligence, including payer requirements and updates used for claim checking, prior authorization and appeals.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-048",
+      "company": "Kanu AI",
+      "description": "Builds enterprise AI applications and workflow tools that connect to an organization's existing systems and infrastructure.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.getkanu.com/platform/apps",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-10-01",
+          "title": "Kanu AI raises $11.7m to turn how staff work into software they own - The Next Web",
+          "summary": "Kanu AI raises $11.7m to turn how staff work into software they own &nbsp;&nbsp; The Next Web",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFFHajUyamFGcEtZWmg4eUtDT2NKYktza3lEU0ZzdU5Dd1VXb0p3MURPYjVSSXZYVUxNT0RWZmEza0ppY1NVdVJMLWRDUTdlTjFIVmtpTWFkWU54VTFzS0U4MURNOXBjdmFFSlJvcEtvTVVUT04yQV9oTTNoeVRPbUhZWmw",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "Kanu AI raises $11.7m to turn how staff work into software they own - The Next Web",
+        "industry": "",
+        "product_description": "Builds enterprise AI applications and workflow tools that connect to an organization's existing systems and infrastructure.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Kanu AI raises $11.7m to turn how staff work into software they own - The Next Web\n\nBuilds enterprise AI applications and workflow tools that connect to an organization's existing systems and infrastructure.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-049",
+      "company": "Acuitive Technologies",
+      "description": "Develops orthopedic medical devices and biomaterials, including citrate-based polymers intended for tissue repair and regeneration.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.acuitivetech.com/about-us",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "SEC filing",
+          "record_date": "2026-09-24",
+          "title": "Form D",
+          "summary": "Issuer-reported industry: Other Health Care. New Form D notice filed 2026-09-24. A detailed business description and funding stage are not established by this filing.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1864239/000186423926000004/0001864239-26-000004-index.htm",
+          "note": "Date is filing date. Securities amounts sold do not establish round size, stage or open-raise status."
+        }
+      ],
+      "features": {
+        "title": "Acuitive Technologies — SEC Form D filed 2026-09-24",
+        "industry": "Other Health Care",
+        "product_description": "Develops orthopedic medical devices and biomaterials, including citrate-based polymers intended for tissue repair and regeneration.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "Acuitive Technologies — SEC Form D filed 2026-09-24\nOther Health Care\nDevelops orthopedic medical devices and biomaterials, including citrate-based polymers intended for tissue repair and regeneration.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    },
+    {
+      "review_id": "R2-050",
+      "company": "BigHat Biosciences",
+      "description": "Combines AI models with automated laboratory experiments to discover and engineer antibody-based therapeutics.",
+      "description_status": "sourced",
+      "description_source_url": "https://www.bighatbio.com/",
+      "description_source_type": "Company website",
+      "description_checked_date": "2026-10-06",
+      "identity_note": "Description is a paraphrase of the linked company source.",
+      "evidence": [
+        {
+          "type": "News candidate",
+          "record_date": "2026-09-24",
+          "title": "BigHat Biosciences Announces $75 Million Series C Financing to Advance AI-Designed Therapeutics and Leading Agentic Data Platform for Rapid Protein Design - businesswire.com",
+          "summary": "BigHat Biosciences Announces $75 Million Series C Financing to Advance AI-Designed Therapeutics and Leading Agentic Data Platform for Rapid Protein Design &nbsp;&nbsp; businesswire.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOc3lJUGptTEtvSnUwOGJvX2ZNbXY3MVFCa1ZXeFI4eXNVUXM5UVpDb0tGeXFGTzdYbVRUcmlOclpsNEVYOHhoaGZqMTViaUdGZXJRajBOQml5bUNzeDR0RW1EMmkzZFBITmExZEtuRklCa1UxTVFFSVNyaC1nMmlieFJCRlBIdkZLQ295SkZiVEtDazl1ejBubVFBTDkyUHJKZGp0QWp5X3V1eVR6Nzhkb0h2OG9UOHNEd3ZYRllnazBEeEtPcDJwbWRUN2V2Mm9IaW5heUlGWThFMlVKRHZkTk5HSGR0eGRndGpnY3AtRkV5c284RTlsdXF4RFFKckZIaW1VUGZNSmdtR1pXMzRDcVlmeWthSmRMTFk0S3JMcmgxZ0tqSGVkOE40bEZjRGdaMGkzVWJ5S2o",
+          "note": "Date is collector record date. Confirm the actual financing date and event from the linked article."
+        }
+      ],
+      "features": {
+        "title": "BigHat Biosciences Announces $75 Million Series C Financing to Advance AI-Designed Therapeutics and Leading Agentic Data Platform for Rapid Protein Design - businesswire.com",
+        "industry": "",
+        "product_description": "Combines AI models with automated laboratory experiments to discover and engineer antibody-based therapeutics.",
+        "stage_normalized": "unknown"
+      },
+      "model_text": "BigHat Biosciences Announces $75 Million Series C Financing to Advance AI-Designed Therapeutics and Leading Agentic Data Platform for Rapid Protein Design - businesswire.com\n\nCombines AI models with automated laboratory experiments to discover and engineer antibody-based therapeutics.",
+      "labels": {
+        "relevance": null,
+        "stage": null,
+        "financing_evidence": null,
+        "recent_financing": null,
+        "reason": null
+      }
+    }
+  ]
+}

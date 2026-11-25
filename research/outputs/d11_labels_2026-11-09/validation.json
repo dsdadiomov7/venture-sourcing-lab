@@ -1,0 +1,38 @@
+{
+  "status": "valid_complete",
+  "count": 30,
+  "counts": {
+    "High": 11,
+    "Low": 12,
+    "Medium": 7
+  },
+  "packet_sha256": "04941f26c1d7bf1b239761f69ce3b22d5b63a7ba7465bd710630c605b87cd08e",
+  "raw_submission_sha256": "1dadad811dc0781f1e88f67a1c8804ab10ed21065bda181940aa8d00f2c7b53d",
+  "missing_ids": [],
+  "duplicate_ids": [],
+  "company_mismatches": [],
+  "target_scope_flags": [
+    {
+      "review_id": "D11-003",
+      "company": "NPU Ventures Fund I, LP",
+      "submitted_label": "Medium",
+      "issue": "CVC fund-to-fund interest is a different relevance objective from operating insurance/benefits/corporate workflow applicability. Preserve label; clarify whether to model separately before combining training targets."
+    },
+    {
+      "review_id": "D11-007",
+      "company": "Xponential Venture Fund LP",
+      "submitted_label": "Medium",
+      "issue": "CVC fund-to-fund interest is a different relevance objective from operating insurance/benefits/corporate workflow applicability. Preserve label; clarify whether to model separately before combining training targets."
+    },
+    {
+      "review_id": "D11-023",
+      "company": "ARCH Venture Fund XIV, L.P.",
+      "submitted_label": "Medium",
+      "issue": "CVC fund-to-fund interest is a different relevance objective from operating insurance/benefits/corporate workflow applicability. Preserve label; clarify whether to model separately before combining training targets."
+    }
+  ],
+  "retraining_status": "Pending target-definition decision; no submitted label changed or discarded.",
+  "reviewer_notes_as_inputs": false,
+  "unverified_use_case_note": "Rossum claims use, benefits distribution and other suggested applications are reviewer hypotheses, not verified product facts. Never append reviewer notes to predictor descriptions.",
+  "protected_tests_unchanged": true
+}

@@ -1,0 +1,2193 @@
+{
+  "protocol_version": "fresh-company-test-2026-10-09-v2",
+  "created_on": "2026-10-09",
+  "setup_commit_before_selection": "564b55cf8e2c24d3863ea82292348397c125320f",
+  "snapshot_generated_at": "2026-10-09T18:44:31.696Z",
+  "sampling_window": [
+    "2026-07-12",
+    "2026-10-09"
+  ],
+  "selection_seed": 20261008,
+  "records": [
+    {
+      "review_id": "F1-001",
+      "company": "Exp MHP III LLC",
+      "stable_company_id": "company:d1ff3865fb80983d",
+      "aliases": [
+        "Exp MHP III LLC"
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Commercial",
+        "product_description": ""
+      },
+      "text": "Form D\nCommercial\n",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157823/000215782326000001/0002157823-26-000001-index.htm"
+      ],
+      "description_sourced": false,
+      "description_url": null,
+      "description_accessed_on": null,
+      "description_status": "not_verified",
+      "description_gap": "Exact legal name searched in two search engines. SEC identity found; official website/LinkedIn description not found.",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-30",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 0,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157823/000215782326000001/0002157823-26-000001-index.htm",
+          "first_sale_date": null,
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-002",
+      "company": "XBP Global Holdings, Inc.",
+      "stable_company_id": "company:44c2ee3b779896e5",
+      "aliases": [
+        "XBP Global Holdings, Inc."
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Business Services",
+        "product_description": "XBP Global is a multinational technology and services company powering intelligent workflows for organizations worldwide."
+      },
+      "text": "Form D\nBusiness Services\nXBP Global is a multinational technology and services company powering intelligent workflows for organizations worldwide.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1839530/000183953026000001/0001839530-26-000001-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://xbpglobal.com/press-release/xbp-global-holdings-inc-reports-second-quarter-2026-financial-results/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-30",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 6.05,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1839530/000183953026000001/0001839530-26-000001-index.htm",
+          "first_sale_date": "2026-09-15",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-003",
+      "company": "Modern Medical Holdings, Inc",
+      "stable_company_id": "company:f5751cfb9a777181",
+      "aliases": [
+        "Modern Medical Holdings, Inc"
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Hospitals and Physicians",
+        "product_description": ""
+      },
+      "text": "Form D\nHospitals and Physicians\n",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2139762/000213976226000002/0002139762-26-000002-index.htm"
+      ],
+      "description_sourced": false,
+      "description_url": null,
+      "description_accessed_on": null,
+      "description_status": "not_verified",
+      "description_gap": "Exact legal name and website searched in two engines. Florida identity found; official business description not matched.",
+      "identity_note": "Florida issuer. The similarly named Hong Kong Modern Medical Holdings was not treated as a match.",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-25",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 2.95,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2139762/000213976226000002/0002139762-26-000002-index.htm",
+          "first_sale_date": "2026-02-10",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-004",
+      "company": "GFG Resources Inc.",
+      "stable_company_id": "company:380f3998e3852c19",
+      "aliases": [
+        "GFG"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "GFG Announces Best Efforts Financing for up to $7 Million - GlobeNewswire",
+        "industry": "GFG Announces Best Efforts Financing for up to $7 Million &nbsp;&nbsp; GlobeNewswire",
+        "product_description": "a North American Precious Metals Exploration Company"
+      },
+      "text": "GFG Announces Best Efforts Financing for up to $7 Million - GlobeNewswire\nGFG Announces Best Efforts Financing for up to $7 Million &nbsp;&nbsp; GlobeNewswire\na North American Precious Metals Exploration Company",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDh6c1dsTkR0UmFSZFpNLTNNcEg1MGJ0NkZWUllIUE00eU5UenhxckFRVWpyb2Q1cHV1WjJMUWh5bnNaQW5LYWpGbW5FV29maUdSZUVtU0dxMDMyVWh0SEg0U0wwbTBUVnB1dk5ZOU9idTV0U2Q1RnVoandaa1NzREVVOWZMaFpfTUlMcHYtZVdYVFJZWnlmMm1od1Z1M1BXZ2FwNU9sQWdCVlduZWxTOXlfbExuOWQ5M2hHdXYtbGFVR2Y3QXFB"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.gfgresources.com/home/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "The issuer's October 1 announcement resolves the abbreviated GFG headline to GFG Resources Inc.",
+      "identity_urls": [
+        "https://www.gfgresources.com/news/press-release-details/2026/GFG-Announces-Best-Efforts-Financing-for-up-to-7-Million-2026-r1YBI53HRv/default.aspx"
+      ],
+      "funding_evidence": [
+        {
+          "date": "2026-10-01",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "GFG Announces Best Efforts Financing for up to $7 Million - GlobeNewswire",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDh6c1dsTkR0UmFSZFpNLTNNcEg1MGJ0NkZWUllIUE00eU5UenhxckFRVWpyb2Q1cHV1WjJMUWh5bnNaQW5LYWpGbW5FV29maUdSZUVtU0dxMDMyVWh0SEg0U0wwbTBUVnB1dk5ZOU9idTV0U2Q1RnVoandaa1NzREVVOWZMaFpfTUlMcHYtZVdYVFJZWnlmMm1od1Z1M1BXZ2FwNU9sQWdCVlduZWxTOXlfbExuOWQ5M2hHdXYtbGFVR2Y3QXFB",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-005",
+      "company": "Heartbeats",
+      "stable_company_id": "company:e8d3d6e5863b43e8",
+      "aliases": [
+        "Heartbeats"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Heartbeats Raises Approx. USD15M in Series C Funding",
+        "industry": "Heartbeats Raises Approx. USD15M in Series C Funding &nbsp;&nbsp; FinSMEs",
+        "product_description": "At HEARTBEATS, we develop and provide a range of products that support fans throughout every moment of their fan journey."
+      },
+      "text": "Heartbeats Raises Approx. USD15M in Series C Funding\nHeartbeats Raises Approx. USD15M in Series C Funding &nbsp;&nbsp; FinSMEs\nAt HEARTBEATS, we develop and provide a range of products that support fans throughout every moment of their fan journey.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUW9JVzdwUTZXeGtnNG03LUdGTjZ0LUV3em1LZ1VudHIwbXhLNzdVbkY3SWZBS0hJcGt1WXhKeldhT3ktU1c2UElMMGVfSFJWNU1uNnpNMGU3OTduUVl2N2gtQzlhQVA4N1lPdXVjNkg2Q3JEdXNhTk01SVBwaDN5bTZ1NE9TYTlwVG1GWDg1MXNpQQ"
+      ],
+      "description_sourced": true,
+      "description_url": "https://heartbeats-inc.co.jp/en/service/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "Matched to the Japanese ORICAL fan-engagement company, not a similarly named healthcare company.",
+      "identity_urls": [
+        "https://www.finsmes.com/2026/10/heartbeats-raises-approx-usd15m-in-series-c-funding.html"
+      ],
+      "funding_evidence": [
+        {
+          "date": "2026-10-02",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Heartbeats Raises Approx. USD15M in Series C Funding",
+          "stage_as_collected": "Series C",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUW9JVzdwUTZXeGtnNG03LUdGTjZ0LUV3em1LZ1VudHIwbXhLNzdVbkY3SWZBS0hJcGt1WXhKeldhT3ktU1c2UElMMGVfSFJWNU1uNnpNMGU3OTduUVl2N2gtQzlhQVA4N1lPdXVjNkg2Q3JEdXNhTk01SVBwaDN5bTZ1NE9TYTlwVG1GWDg1MXNpQQ",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-006",
+      "company": "PELVITAL USA, INC.",
+      "stable_company_id": "company:494599c24a819b3e",
+      "aliases": [
+        "PELVITAL USA, INC."
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Other Health Care",
+        "product_description": "Flyte is the first pelvic floor product to use the proven modality of mechanotherapy to treat urinary incontinence."
+      },
+      "text": "Form D\nOther Health Care\nFlyte is the first pelvic floor product to use the proven modality of mechanotherapy to treat urinary incontinence.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1707415/000170741526000002/0001707415-26-000002-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://flytesystem.com/pages/about-pelvital",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-05",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 0.52,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1707415/000170741526000002/0001707415-26-000002-index.htm",
+          "first_sale_date": "2026-09-18",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-007",
+      "company": "Rune",
+      "stable_company_id": "company:dcd69bed70a827d5",
+      "aliases": [
+        "Rune"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Rune raises $40 million Series A to build on-site, off-grid AI data centers at solar facilities - pv magazine USA",
+        "industry": "Rune raises $40 million Series A to build on-site, off-grid AI data centers at solar facilities &nbsp;&nbsp; pv magazine USA",
+        "product_description": "Compute at the point of generation. Every solar plant is a latent data center."
+      },
+      "text": "Rune raises $40 million Series A to build on-site, off-grid AI data centers at solar facilities - pv magazine USA\nRune raises $40 million Series A to build on-site, off-grid AI data centers at solar facilities &nbsp;&nbsp; pv magazine USA\nCompute at the point of generation. Every solar plant is a latent data center.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcnJ5UVNnM2lpYkRkdzVSQkFJSzI2ZWNhTnZwSFRKVnlSa2dEbHBHWHZjd3JjZURZZHRrdTd5c3BfdmpMQmVqZ1UyT216Tk82WllaSWhibTBjbHZyWjhHaC1ERmhpQUdvQWZyTzNVYXB0VkY1Ynlid0U5c05xY0VlQUZQaUhBSGU1OEhhTjZhdk12Z09QbjVTMnFCYkdOTGNsUDlUWXBZcTduRkhfQUdQRTlUWTN1UXU0MHFsZExubndJZ2xXc295cVNGbVdIdw"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.rune.energy/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-24",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Rune raises $40 million Series A to build on-site, off-grid AI data centers at solar facilities - pv magazine USA",
+          "stage_as_collected": "Series A",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcnJ5UVNnM2lpYkRkdzVSQkFJSzI2ZWNhTnZwSFRKVnlSa2dEbHBHWHZjd3JjZURZZHRrdTd5c3BfdmpMQmVqZ1UyT216Tk82WllaSWhibTBjbHZyWjhHaC1ERmhpQUdvQWZyTzNVYXB0VkY1Ynlid0U5c05xY0VlQUZQaUhBSGU1OEhhTjZhdk12Z09QbjVTMnFCYkdOTGNsUDlUWXBZcTduRkhfQUdQRTlUWTN1UXU0MHFsZExubndJZ2xXc295cVNGbVdIdw",
+          "first_sale_date": null,
+          "note": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-008",
+      "company": "Verda",
+      "stable_company_id": "company:0bd61193356f5081",
+      "aliases": [
+        "AI cloud startup Verda",
+        "Helsinki’s Verda becomes Europe’s newest AI cloud unicorn after $189M",
+        "Verda"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "AI cloud startup Verda raises $189m in Series B funding round - BeBeez International",
+        "industry": "AI cloud startup Verda raises $189m in Series B funding round &nbsp;&nbsp; BeBeez International",
+        "product_description": "Full-stack AI cloud with high-performance hardware, transparent pricing, and developer autonomy"
+      },
+      "text": "AI cloud startup Verda raises $189m in Series B funding round - BeBeez International\nAI cloud startup Verda raises $189m in Series B funding round &nbsp;&nbsp; BeBeez International\nFull-stack AI cloud with high-performance hardware, transparent pricing, and developer autonomy",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wbHVGc1oyeW9jNWN3M0xiQ1ZPVDBRMHB6WTVFYkplY2RBT3ZnM0NBZ09abmdPV2RPdC1kV00zRXVQdTdQWS02WF9lM3ZtY0tLX0VmVnN1bHZMTnNUN0ZnedIBYEFVX3lxTE9wbHVGc1oyeW9jNWN3M0xiQ1ZPVDBRMHB6WTVFYkplY2RBT3ZnM0NBZ09abmdPV2RPdC1kV00zRXVQdTdQWS02WF9lM3ZtY0tLX0VmVnN1bHZMTnNUN0ZneQ",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JaG9XdzduMWJwbmJwU1J4ZV9SelpDYmdiTXhEVmpXOW5fY3ZLcXhNWlU0UVpBWEtKVTlXNnFNemxzSzRFSTE3YlZPQUllbkF3Z1V1U2EyalVIV3RoQXdOVThlTHNJek85NnVkdWl0YlNISlpPU0J2NHBxZ1RmNzA",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWkVDM1ZjQThuem1Pd3dFQjFxZWw3OE11cXpvN0JIUTZ6eGVwa00xc19YdzhKVUhxLVpRLXdjT2R4UG0yVGtRNDdnUWtkX3hFMjUzME5RRzdaYWVhVTdnRXdqYXZtVFlFbXdjaksyeG1qeU1EQmtkejBSRHBDZmJFOVc5WnFuRGpvR2VmUWYyaE03SFpl"
+      ],
+      "description_sourced": true,
+      "description_url": "https://verda.com/ai-cloud",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-05",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "AI cloud startup Verda raises $189m in Series B funding round - BeBeez International",
+          "stage_as_collected": "Series B",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWkVDM1ZjQThuem1Pd3dFQjFxZWw3OE11cXpvN0JIUTZ6eGVwa00xc19YdzhKVUhxLVpRLXdjT2R4UG0yVGtRNDdnUWtkX3hFMjUzME5RRzdaYWVhVTdnRXdqYXZtVFlFbXdjaksyeG1qeU1EQmtkejBSRHBDZmJFOVc5WnFuRGpvR2VmUWYyaE03SFpl",
+          "first_sale_date": null,
+          "note": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        },
+        {
+          "date": "2026-09-24",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Verda raises $189 million - ArcticStartup - ArcticStartup",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wbHVGc1oyeW9jNWN3M0xiQ1ZPVDBRMHB6WTVFYkplY2RBT3ZnM0NBZ09abmdPV2RPdC1kV00zRXVQdTdQWS02WF9lM3ZtY0tLX0VmVnN1bHZMTnNUN0ZnedIBYEFVX3lxTE9wbHVGc1oyeW9jNWN3M0xiQ1ZPVDBRMHB6WTVFYkplY2RBT3ZnM0NBZ09abmdPV2RPdC1kV00zRXVQdTdQWS02WF9lM3ZtY0tLX0VmVnN1bHZMTnNUN0ZneQ",
+          "first_sale_date": null,
+          "note": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        },
+        {
+          "date": "2026-09-22",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Helsinki’s Verda becomes Europe’s newest AI cloud unicorn after $189M raise",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JaG9XdzduMWJwbmJwU1J4ZV9SelpDYmdiTXhEVmpXOW5fY3ZLcXhNWlU0UVpBWEtKVTlXNnFNemxzSzRFSTE3YlZPQUllbkF3Z1V1U2EyalVIV3RoQXdOVThlTHNJek85NnVkdWl0YlNISlpPU0J2NHBxZ1RmNzA",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of Tech Funding News; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-009",
+      "company": "WhiteHawk Minerals Corp.",
+      "stable_company_id": "company:02f840445859517e",
+      "aliases": [
+        "WhiteHawk Minerals Corp."
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Oil and Gas",
+        "product_description": "WhiteHawk is focused on being the premier natural gas mineral and royalty business in the United States."
+      },
+      "text": "Form D\nOil and Gas\nWhiteHawk is focused on being the premier natural gas mineral and royalty business in the United States.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1921603/000192160326000005/0001921603-26-000005-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://investors.whitehawkminerals.com/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-05",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 74.999994,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1921603/000192160326000005/0001921603-26-000005-index.htm",
+          "first_sale_date": "2026-09-18",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-010",
+      "company": "Vistiq.AI, Inc.",
+      "stable_company_id": "company:e22725550f8ae375",
+      "aliases": [
+        "Vistiq.AI, Inc."
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Other Technology",
+        "product_description": "The AI Operating System for Private Markets"
+      },
+      "text": "Form D\nOther Technology\nThe AI Operating System for Private Markets",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2115532/000211553226000002/0002115532-26-000002-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.vistiq.ai/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "Marc Menase appears in the issuer filing; the company website names Marc Menasé as co-founder. US issuer matched to the VistIQ private-markets platform.",
+      "identity_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2115532/000211553226000001/xslFormDX01/primary_doc.xml",
+        "https://www.vistiq.ai/about"
+      ],
+      "funding_evidence": [
+        {
+          "date": "2026-09-30",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 0.285,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2115532/000211553226000002/0002115532-26-000002-index.htm",
+          "first_sale_date": "2026-09-15",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-011",
+      "company": "Dash Dog Food",
+      "stable_company_id": "company:a9a2a499992edcff",
+      "aliases": [
+        "Dash Dog Food"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Dash Dog Food Raises USD1.5M in Seed Funding",
+        "industry": "Dash Dog Food Raises USD1.5M in Seed Funding &nbsp;&nbsp; FinSMEs",
+        "product_description": "Fresh food for the dog you love."
+      },
+      "text": "Dash Dog Food Raises USD1.5M in Seed Funding\nDash Dog Food Raises USD1.5M in Seed Funding &nbsp;&nbsp; FinSMEs\nFresh food for the dog you love.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYjctMDFSZ2VtalN4Tnp6amtRQU45bUhKSFdndjBvWm9XcmZoZV8yZVloWWRubjF2Y2F0UElXMndkcUx3Tnh4aWoyYk13Zl9RLV9GcV9YcTFIbGc3aFZzb2dCXzBncV9iX19FX1BZNFRfZU1yeVVSUnJBcWQ0SUdVNExIR1Bya2I3"
+      ],
+      "description_sourced": true,
+      "description_url": "https://dashdogfood.com/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "Financing coverage identifies the Massachusetts brand that separated from ButcherBox, matching the official site's former-name notice.",
+      "identity_urls": [
+        "https://www.petfoodindustry.com/business-strategy/news/15835451/dash-dog-food-raises-15-million-seed-round",
+        "https://www.finsmes.com/2026/09/dash-dog-food-raises-usd1-5m-in-seed-funding.html"
+      ],
+      "funding_evidence": [
+        {
+          "date": "2026-09-25",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Dash Dog Food Raises USD1.5M in Seed Funding",
+          "stage_as_collected": "Seed",
+          "amount_millions_as_collected": 1.5,
+          "currency": "USD",
+          "amount_basis": "round",
+          "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYjctMDFSZ2VtalN4Tnp6amtRQU45bUhKSFdndjBvWm9XcmZoZV8yZVloWWRubjF2Y2F0UElXMndkcUx3Tnh4aWoyYk13Zl9RLV9GcV9YcTFIbGc3aFZzb2dCXzBncV9iX19FX1BZNFRfZU1yeVVSUnJBcWQ0SUdVNExIR1Bya2I3",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-012",
+      "company": "SDP Greensboro McCloud LP, LLC",
+      "stable_company_id": "company:55552abf4d9687b5",
+      "aliases": [
+        "SDP Greensboro McCloud LP, LLC"
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Commercial",
+        "product_description": ""
+      },
+      "text": "Form D\nCommercial\n",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157071/000215707126000001/0002157071-26-000001-index.htm"
+      ],
+      "description_sourced": false,
+      "description_url": null,
+      "description_accessed_on": null,
+      "description_status": "not_verified",
+      "description_gap": "Exact legal name searched. SEC filing found, but no matched official website/LinkedIn description.",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-24",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 0,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157071/000215707126000001/0002157071-26-000001-index.htm",
+          "first_sale_date": null,
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-013",
+      "company": "Reco",
+      "stable_company_id": "company:324a65940c9148ba",
+      "aliases": [
+        "Reco"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Reco Announces $55M in Funding to Tackle AI Agent Sprawl Across Enterprises - AI Insider",
+        "industry": "Reco Announces $55M in Funding to Tackle AI Agent Sprawl Across Enterprises &nbsp;&nbsp; AI Insider",
+        "product_description": "Reco brings agent security, identity governance, and threat detection together in one platform."
+      },
+      "text": "Reco Announces $55M in Funding to Tackle AI Agent Sprawl Across Enterprises - AI Insider\nReco Announces $55M in Funding to Tackle AI Agent Sprawl Across Enterprises &nbsp;&nbsp; AI Insider\nReco brings agent security, identity governance, and threat detection together in one platform.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNFVJQ2pmd2RXVmRSSS1heXhtMXZOaUFiNVRVNWRSZm1UbEJkSEs5RUJzN2hxWDBXWFhfd09oeXBPZnAzMkxtRVFPLXNleTUtd0JwSmVEd2FJM3BoNk00MThoOG1uSk1NbkdZOVJvUlR5cTR6SnE3WmxpcWxWZGNfeXJSQjdDbDRvbmtWTGE3UC1HaUlMMHlLZVVUVjBNWmZDSHNVVkNLMk0xdk1NSGhiRjNR"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.reco.ai/about-us",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-30",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Reco Announces $55M in Funding to Tackle AI Agent Sprawl Across Enterprises - AI Insider",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNFVJQ2pmd2RXVmRSSS1heXhtMXZOaUFiNVRVNWRSZm1UbEJkSEs5RUJzN2hxWDBXWFhfd09oeXBPZnAzMkxtRVFPLXNleTUtd0JwSmVEd2FJM3BoNk00MThoOG1uSk1NbkdZOVJvUlR5cTR6SnE3WmxpcWxWZGNfeXJSQjdDbDRvbmtWTGE3UC1HaUlMMHlLZVVUVjBNWmZDSHNVVkNLMk0xdk1NSGhiRjNR",
+          "first_sale_date": null,
+          "note": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-014",
+      "company": "Astramir, Inc.",
+      "stable_company_id": "company:95cae943785cd122",
+      "aliases": [
+        "Astramir, Inc."
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Other Technology",
+        "product_description": "Astramir builds augmented intelligence for the people who run cities, transit, and public safety."
+      },
+      "text": "Form D\nOther Technology\nAstramir builds augmented intelligence for the people who run cities, transit, and public safety.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157283/000215728326000001/0002157283-26-000001-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.astramir.ai/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "Issuer's CEO Jagadish Garimella matches the official leadership page. The unrelated Estonian Astramir entity was not used.",
+      "identity_urls": [
+        "https://www.astramir.ai/leadership.html",
+        "https://www.streetinsider.com/SEC%2BFilings/Form%2BD%2BAstramir%2C%2BInc./27111542.html"
+      ],
+      "funding_evidence": [
+        {
+          "date": "2026-09-28",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 1,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157283/000215728326000001/0002157283-26-000001-index.htm",
+          "first_sale_date": "2026-09-22",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-015",
+      "company": "Red Dune Resources Ltd.",
+      "stable_company_id": "company:d93932c7e213a88a",
+      "aliases": [
+        "Red Dune Resources Ltd."
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Other",
+        "product_description": "We are launching an ambitious exploration program over a commanding position in the Kalahari Copper Belt."
+      },
+      "text": "Form D\nOther\nWe are launching an ambitious exploration program over a commanding position in the Kalahari Copper Belt.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157021/000091228226001349/0000912282-26-001349-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.linkedin.com/company/red-dune-resources",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "British Columbia mining issuer matched to Red Dune Resources' copper-exploration company page, not the Florida corporation of a similar name.",
+      "identity_urls": [
+        "https://www.streetinsider.com/news.php?classic=1&id=27147419"
+      ],
+      "funding_evidence": [
+        {
+          "date": "2026-10-05",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 0.347807,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157021/000091228226001349/0000912282-26-001349-index.htm",
+          "first_sale_date": "2026-09-18",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-016",
+      "company": "McDermott International, Ltd",
+      "stable_company_id": "company:c85aeedbddf2ee66",
+      "aliases": [
+        "McDermott International, Ltd"
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Construction",
+        "product_description": "McDermott is a leading provider of engineering and construction solutions for the energy industry."
+      },
+      "text": "Form D\nConstruction\nMcDermott is a leading provider of engineering and construction solutions for the energy industry.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2111901/000211190126000001/0002111901-26-000001-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.mcdermott.com/about-us",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-05",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 500,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2111901/000211190126000001/0002111901-26-000001-index.htm",
+          "first_sale_date": "2026-09-18",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-017",
+      "company": "Capintra Settlement Exchange Ltd",
+      "stable_company_id": "company:3b65b55b4504dbe6",
+      "aliases": [
+        "Capintra Settlement Exchange Ltd"
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Other",
+        "product_description": ""
+      },
+      "text": "Form D\nOther\n",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2158193/000215819326000001/0002158193-26-000001-index.htm"
+      ],
+      "description_sourced": false,
+      "description_url": null,
+      "description_accessed_on": null,
+      "description_status": "not_verified",
+      "description_gap": "Exact legal name searched. Filing found, but no matched official website/LinkedIn description.",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-02",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 0,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2158193/000215819326000001/0002158193-26-000001-index.htm",
+          "first_sale_date": null,
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-018",
+      "company": "ARES STRATEGIC MINING INC.",
+      "stable_company_id": "company:a16b91d771e4045f",
+      "aliases": [
+        "ARES STRATEGIC MINING INC."
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Other",
+        "product_description": "ARES Strategic Mining is a public mining company, on the cusp of becoming a fluorspar manufacturer."
+      },
+      "text": "Form D\nOther\nARES Strategic Mining is a public mining company, on the cusp of becoming a fluorspar manufacturer.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1804792/000149315226045741/0001493152-26-045741-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.aresmining.com/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-05",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 0.250192,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1804792/000149315226045741/0001493152-26-045741-index.htm",
+          "first_sale_date": "2026-10-02",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-019",
+      "company": "431 UNION ST MEMBERS LLC",
+      "stable_company_id": "company:b2ae954eee81fbe3",
+      "aliases": [
+        "431 UNION ST MEMBERS LLC"
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Construction",
+        "product_description": ""
+      },
+      "text": "Form D\nConstruction\n",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2150413/000215041326000001/0002150413-26-000001-index.htm"
+      ],
+      "description_sourced": false,
+      "description_url": null,
+      "description_accessed_on": null,
+      "description_status": "not_verified",
+      "description_gap": "Exact legal name searched. Filing found, but no matched official website/LinkedIn description.",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-29",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 2.5,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2150413/000215041326000001/0002150413-26-000001-index.htm",
+          "first_sale_date": "2026-06-25",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-020",
+      "company": "Cotierra",
+      "stable_company_id": "company:2b62d5a03f07550e",
+      "aliases": [
+        "Cotierra"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Cotierra Raises $3M in Funding",
+        "industry": "Cotierra Raises $3M in Funding &nbsp;&nbsp; FinSMEs",
+        "product_description": "Cotierra helps food and beverage companies accelerate the transition to regenerative agriculture. Starting with scalable, trusted, and data-driven biochar infrastructure."
+      },
+      "text": "Cotierra Raises $3M in Funding\nCotierra Raises $3M in Funding &nbsp;&nbsp; FinSMEs\nCotierra helps food and beverage companies accelerate the transition to regenerative agriculture. Starting with scalable, trusted, and data-driven biochar infrastructure.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NNmZncGpWalN3Z1FqMDM3SjN6bTVKZ1E1dk1PZTNxRHpER3dSTmxPWUdjQVJSdVRTZW56RjJrZjRVWGdHeTR5TjVrRUVGU3NDalpRampKUnZXeHRaQ3g1aTd4dGNOejFBTGw5TlNfX0R5T2w1"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.cotierra.com/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-29",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Cotierra Raises $3M in Funding",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NNmZncGpWalN3Z1FqMDM3SjN6bTVKZ1E1dk1PZTNxRHpER3dSTmxPWUdjQVJSdVRTZW56RjJrZjRVWGdHeTR5TjVrRUVGU3NDalpRampKUnZXeHRaQ3g1aTd4dGNOejFBTGw5TlNfX0R5T2w1",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-021",
+      "company": "Fleuret AI",
+      "stable_company_id": "company:39f25bf2bb4b8866",
+      "aliases": [
+        "Fleuret AI",
+        "Pitch deck: French AI pentesting startup Fleuret AI"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Pitch deck: French AI pentesting startup Fleuret AI raises €4M pre-seed",
+        "industry": "Pitch deck: French AI pentesting startup Fleuret AI raises €4M pre-seed &nbsp;&nbsp; Tech Funding News",
+        "product_description": "Fleuret runs pentests on your web apps and APIs with agentic AI."
+      },
+      "text": "Pitch deck: French AI pentesting startup Fleuret AI raises €4M pre-seed\nPitch deck: French AI pentesting startup Fleuret AI raises €4M pre-seed &nbsp;&nbsp; Tech Funding News\nFleuret runs pentests on your web apps and APIs with agentic AI.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa0ZrT0M1TVpxUEFvWHRKZzFoOFR0UGFBYkE2aXNubEpTSFpkOG9zZmVVN3NNT29ld1RTekNFZWtQX3JWem1BYXZrb1RHME5LZHp1T3drNE5falc2ejZiY01CRkRtX3Vmb3BRaGd1cm5jOVR2SDk2TGhYOHY2UDVCUHJKcVU",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMWhIUThPZmM1ZEJHRFEtMVRoLS12ejZsNHEtQXlUam1IOHoxOVhsSW83R2I2UlRVX3NWcUFQRWEzUnl3NjZ4SDh3SmdFQjlNRklJVmVnend1SVd3dGU3ZFpJM1FpZzlKekJFZjAzbXZKcGJUc2hucXdreVRaTUNRZmJyRVNlcTJORDZIOTlwTkNTRnNLcTFsUGk3bw"
+      ],
+      "description_sourced": true,
+      "description_url": "https://fleuret.ai/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-05",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Fleuret AI Raises €4M in Pre-Seed Funding",
+          "stage_as_collected": "Pre-seed",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa0ZrT0M1TVpxUEFvWHRKZzFoOFR0UGFBYkE2aXNubEpTSFpkOG9zZmVVN3NNT29ld1RTekNFZWtQX3JWem1BYXZrb1RHME5LZHp1T3drNE5falc2ejZiY01CRkRtX3Vmb3BRaGd1cm5jOVR2SDk2TGhYOHY2UDVCUHJKcVU",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        },
+        {
+          "date": "2026-10-05",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Pitch deck: French AI pentesting startup Fleuret AI raises €4M pre-seed",
+          "stage_as_collected": "Pre-seed",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMWhIUThPZmM1ZEJHRFEtMVRoLS12ejZsNHEtQXlUam1IOHoxOVhsSW83R2I2UlRVX3NWcUFQRWEzUnl3NjZ4SDh3SmdFQjlNRklJVmVnend1SVd3dGU3ZFpJM1FpZzlKekJFZjAzbXZKcGJUc2hucXdreVRaTUNRZmJyRVNlcTJORDZIOTlwTkNTRnNLcTFsUGk3bw",
+          "first_sale_date": null,
+          "note": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-022",
+      "company": "Power Solutions International",
+      "stable_company_id": "company:6faa2feb973f44dc",
+      "aliases": [
+        "Power Solutions International"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Power Solutions International, Inc. Secures $220 Million - GlobeNewswire",
+        "industry": "Power Solutions International, Inc. Secures $220 Million &nbsp;&nbsp; GlobeNewswire",
+        "product_description": "PSI provides integrated turnkey solutions to leading global original equipment manufacturers and end-user customers within the power systems, industrial and transportation end markets."
+      },
+      "text": "Power Solutions International, Inc. Secures $220 Million - GlobeNewswire\nPower Solutions International, Inc. Secures $220 Million &nbsp;&nbsp; GlobeNewswire\nPSI provides integrated turnkey solutions to leading global original equipment manufacturers and end-user customers within the power systems, industrial and transportation end markets.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMingJBVV95cUxPVUlXVFN2Z21JdllEb21BSTFLZVloSUF3aWxTRFc0ZTg4cUJEUVNwOWZqQWRxYlVJbFUtMnRmYUN1ZFV4cHVqR0lmeTRWRUUzMmc3a3QwZ1dtUjFTYm15RHZqUEFXdU9qNWhvYndySm5EdE1QeWJTZGxOR3hjdUxrcXZyUlBhclNqOVZxVEFwczhvdW9PWHIzNGVNekszQTB5R3NEemt3QzE0VEp6WkkxZDNzcXpNR3VyN3VENlJmVnRzY2tVTzlobDJ3ODh4OW5TUFFrakhESjFwbkU4bVBVSEo5N2ctQ1h0MzRjeXlBXy1uNHNhVmJJOEFvWlAzZnp0WHRMR0ZMWVZkMEtybnJCU1NoLVdXMGt3WWpxR1dR"
+      ],
+      "description_sourced": true,
+      "description_url": "https://psiengines.com/company",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-30",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Power Solutions International, Inc. Secures $220 Million - GlobeNewswire",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPVUlXVFN2Z21JdllEb21BSTFLZVloSUF3aWxTRFc0ZTg4cUJEUVNwOWZqQWRxYlVJbFUtMnRmYUN1ZFV4cHVqR0lmeTRWRUUzMmc3a3QwZ1dtUjFTYm15RHZqUEFXdU9qNWhvYndySm5EdE1QeWJTZGxOR3hjdUxrcXZyUlBhclNqOVZxVEFwczhvdW9PWHIzNGVNekszQTB5R3NEemt3QzE0VEp6WkkxZDNzcXpNR3VyN3VENlJmVnRzY2tVTzlobDJ3ODh4OW5TUFFrakhESjFwbkU4bVBVSEo5N2ctQ1h0MzRjeXlBXy1uNHNhVmJJOEFvWlAzZnp0WHRMR0ZMWVZkMEtybnJCU1NoLVdXMGt3WWpxR1dR",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-023",
+      "company": "Blackswan Space",
+      "stable_company_id": "company:6628afc0a8dc3562",
+      "aliases": [
+        "Blackswan Space"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Blackswan Space Raises EUR2.5M in Seed Funding",
+        "industry": "Blackswan Space Raises EUR2.5M in Seed Funding &nbsp;&nbsp; FinSMEs",
+        "product_description": "The simulator is comprehensive virtual environment where users can prototype and test their entire space mission in real-time using one software package."
+      },
+      "text": "Blackswan Space Raises EUR2.5M in Seed Funding\nBlackswan Space Raises EUR2.5M in Seed Funding &nbsp;&nbsp; FinSMEs\nThe simulator is comprehensive virtual environment where users can prototype and test their entire space mission in real-time using one software package.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTmhoQ29zRDhQOTBocWxWbDRpaFpfRzFOenNYQVhfem1oalVWa0xkeG5MZGE5bnk4RThZRWV3WWFWODNSWlFKRi1ObUNEYjBVbW01b19Cd2pXWGZvbzVvckRielhqN2N2SS03V19JUXRPc05zd2JQUjg3M3RMWEUzVTNTNUp1eTZubVZN"
+      ],
+      "description_sourced": true,
+      "description_url": "https://blackswanspace.com/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-02",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Blackswan Space Raises EUR2.5M in Seed Funding",
+          "stage_as_collected": "Seed",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTmhoQ29zRDhQOTBocWxWbDRpaFpfRzFOenNYQVhfem1oalVWa0xkeG5MZGE5bnk4RThZRWV3WWFWODNSWlFKRi1ObUNEYjBVbW01b19Cd2pXWGZvbzVvckRielhqN2N2SS03V19JUXRPc05zd2JQUjg3M3RMWEUzVTNTNUp1eTZubVZN",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-024",
+      "company": "Quartermaster AI, Inc",
+      "stable_company_id": "company:c4628e04af33b4cb",
+      "aliases": [
+        "Quartermaster AI, Inc"
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Other Technology",
+        "product_description": "Quartermaster AI is building the world's largest maritime awareness network on the planet."
+      },
+      "text": "Form D\nOther Technology\nQuartermaster AI is building the world's largest maritime awareness network on the planet.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2132947/000213294726000002/0002132947-26-000002-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.linkedin.com/company/quartermasterai",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-29",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 122.649481,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2132947/000213294726000002/0002132947-26-000002-index.htm",
+          "first_sale_date": "2026-09-14",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-025",
+      "company": "HH OH Beacon Ortho LLC",
+      "stable_company_id": "company:036972eb04bf8ae3",
+      "aliases": [
+        "HH OH Beacon Ortho LLC"
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Commercial",
+        "product_description": ""
+      },
+      "text": "Form D\nCommercial\n",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2156148/000215614826000001/0002156148-26-000001-index.htm"
+      ],
+      "description_sourced": false,
+      "description_url": null,
+      "description_accessed_on": null,
+      "description_status": "not_verified",
+      "description_gap": "Exact legal name searched. Filing found, but no matched official website/LinkedIn description.",
+      "identity_note": "The issuer filing reports Commercial. No link to an operating orthopedics provider has been verified from this name.",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-24",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 1.265,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2156148/000215614826000001/0002156148-26-000001-index.htm",
+          "first_sale_date": null,
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-026",
+      "company": "Biotia",
+      "stable_company_id": "company:6dbef260ec9435f9",
+      "aliases": [
+        "Biotia"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Biotia Raises $9M in Funding",
+        "industry": "Biotia Raises $9M in Funding &nbsp;&nbsp; FinSMEs",
+        "product_description": "Biotia is a health tech company advancing infectious disease diagnostics for challenging infections."
+      },
+      "text": "Biotia Raises $9M in Funding\nBiotia Raises $9M in Funding &nbsp;&nbsp; FinSMEs\nBiotia is a health tech company advancing infectious disease diagnostics for challenging infections.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE00Qk1lV25OVHlvOTNHTkUzNlRqOTIxUERaLUxuVzlWRThSSkRZWXp1SDl2MllNemJ0RkpJNEdudURVamhpdUtxRkItQTVWeENXTm1TUWFzU2ZJU1BjN3Z1VDRjcTc2RVJVTG85amY2TjdPZw"
+      ],
+      "description_sourced": true,
+      "description_url": "https://biotia.io/about",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-01",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Biotia Raises $9M in Funding",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00Qk1lV25OVHlvOTNHTkUzNlRqOTIxUERaLUxuVzlWRThSSkRZWXp1SDl2MllNemJ0RkpJNEdudURVamhpdUtxRkItQTVWeENXTm1TUWFzU2ZJU1BjN3Z1VDRjcTc2RVJVTG85amY2TjdPZw",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-027",
+      "company": "SKB-Trellis West LLC",
+      "stable_company_id": "company:0f58dadfa517c162",
+      "aliases": [
+        "SKB-Trellis West LLC"
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Other Real Estate",
+        "product_description": ""
+      },
+      "text": "Form D\nOther Real Estate\n",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2158362/000215836226000001/0002158362-26-000001-index.htm"
+      ],
+      "description_sourced": false,
+      "description_url": null,
+      "description_accessed_on": null,
+      "description_status": "not_verified",
+      "description_gap": "Exact legal name searched. Filing found, but no matched official website/LinkedIn description.",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-05",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 2.6,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2158362/000215836226000001/0002158362-26-000001-index.htm",
+          "first_sale_date": "2026-09-29",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-028",
+      "company": "Old Glory Holding Co",
+      "stable_company_id": "company:4719818616373870",
+      "aliases": [
+        "Old Glory Holding Co"
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Other Banking and Financial Services",
+        "product_description": "Old Glory Bank will be a chartered, FDIC insured bank, providing digital-first banking solutions throughout America."
+      },
+      "text": "Form D\nOther Banking and Financial Services\nOld Glory Bank will be a chartered, FDIC insured bank, providing digital-first banking solutions throughout America.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2016561/000149315226045291/0001493152-26-045291-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://blog.oldglorybank.com/ogb-to-acquire-fsbec",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "Description is an archived company statement about the bank subsidiary. Parent ownership is separately confirmed by the company's private-placement announcement.",
+      "identity_urls": [
+        "https://blog.oldglorybank.com/public-private-placement"
+      ],
+      "funding_evidence": [
+        {
+          "date": "2026-10-01",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 7.5,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2016561/000149315226045291/0001493152-26-045291-index.htm",
+          "first_sale_date": "2026-09-20",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-029",
+      "company": "Cruitical, Inc.",
+      "stable_company_id": "company:c05d2e04aaa8e6c4",
+      "aliases": [
+        "Cruitical, Inc."
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Computers",
+        "product_description": "See how candidates work, use AI, and solve real problems via virtual work trials, even before the first interview."
+      },
+      "text": "Form D\nComputers\nSee how candidates work, use AI, and solve real problems via virtual work trials, even before the first interview.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2156647/000215664726000001/0002156647-26-000001-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.cruitical.com/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-01",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 0.1,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2156647/000215664726000001/0002156647-26-000001-index.htm",
+          "first_sale_date": "2026-08-20",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-030",
+      "company": "Standard Thinking, Inc.",
+      "stable_company_id": "company:0fa05041606c2db0",
+      "aliases": [
+        "Standard Thinking, Inc."
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Computers",
+        "product_description": "Open-model inference for products and coding"
+      },
+      "text": "Form D\nComputers\nOpen-model inference for products and coding",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157249/000215724926000002/0002157249-26-000002-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://standardthinking.ai/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "Seoul issuer address matches the Korean AI-inference company. The similarly named California LLC was not used.",
+      "identity_urls": [
+        "https://www.streetinsider.com/SEC%2BFilings/Form%2B%2BD%2B%2B%2B%2B%2B%2B%2B%2B%2B%2BStandard%2BThinking%2C%2BInc./27105981.html"
+      ],
+      "funding_evidence": [
+        {
+          "date": "2026-09-25",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 0.05,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157249/000215724926000002/0002157249-26-000002-index.htm",
+          "first_sale_date": "2026-09-15",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-031",
+      "company": "Pace Pharmaceuticals, Inc.",
+      "stable_company_id": "company:7d538c9092635be4",
+      "aliases": [
+        "Pace Pharmaceuticals, Inc."
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Biotechnology",
+        "product_description": "We deeply integrate AI and robotics at all stages, enabling us to develop drugs with unprecedented efficiency."
+      },
+      "text": "Form D\nBiotechnology\nWe deeply integrate AI and robotics at all stages, enabling us to develop drugs with unprecedented efficiency.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157304/000215730426000001/0002157304-26-000001-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://pacepharmaceuticals.com/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-28",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 0.05,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157304/000215730426000001/0002157304-26-000001-index.htm",
+          "first_sale_date": "2026-09-18",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-032",
+      "company": "Argonaute RNA Ltd",
+      "stable_company_id": "company:d7f5ac13f24f494a",
+      "aliases": [
+        "Argonaute RNA Ltd"
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Biotechnology",
+        "product_description": "Argonaute RNA is pursuing a number of therapeutic opportunities in RNA interference."
+      },
+      "text": "Form D\nBiotechnology\nArgonaute RNA is pursuing a number of therapeutic opportunities in RNA interference.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157150/000215715026000001/0002157150-26-000001-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://argonauterna.com/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-24",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 1.8,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157150/000215715026000001/0002157150-26-000001-index.htm",
+          "first_sale_date": "2026-09-09",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-033",
+      "company": "BlueOne Technologies, Inc.",
+      "stable_company_id": "company:f4bdb4b0447b6b12",
+      "aliases": [
+        "BlueOne Technologies, Inc."
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Other",
+        "product_description": "Manage your money effortlessly with a card accepted worldwide. Send funds to family and friends quickly and reliably."
+      },
+      "text": "Form D\nOther\nManage your money effortlessly with a card accepted worldwide. Send funds to family and friends quickly and reliably.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1496690/000168316826007477/0001683168-26-007477-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://blueonecard.com/about-us/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "BlueOne Card changed its corporate name to BlueOne Technologies; official site retains the BlueOne Card brand.",
+      "identity_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1496690/000168316826001841/blueone_8k.htm"
+      ],
+      "funding_evidence": [
+        {
+          "date": "2026-09-29",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 0.0045,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1496690/000168316826007477/0001683168-26-007477-index.htm",
+          "first_sale_date": "2026-09-25",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-034",
+      "company": "ARS X Merritt REIT",
+      "stable_company_id": "company:6dfcf34c1ff153eb",
+      "aliases": [
+        "ARS X Merritt REIT"
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "REITS and Finance",
+        "product_description": ""
+      },
+      "text": "Form D\nREITS and Finance\n",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2155767/000215576726000001/0002155767-26-000001-index.htm"
+      ],
+      "description_sourced": false,
+      "description_url": null,
+      "description_accessed_on": null,
+      "description_status": "not_verified",
+      "description_gap": "Exact legal name searched. REIT filing found, but no matched official website/LinkedIn description.",
+      "identity_note": "Issuer is a REIT. Operating-company versus investment-vehicle eligibility remains unverified; no detailed business description was inferred.",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-01",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 0.125,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2155767/000215576726000001/0002155767-26-000001-index.htm",
+          "first_sale_date": "2026-10-01",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-035",
+      "company": "Ameritec IPS, LLC",
+      "stable_company_id": "company:e343c2b822a60d94",
+      "aliases": [
+        "Ameritec IPS, LLC"
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Other Technology",
+        "product_description": "Ameritec IPS is an Intrusion Prevention System company organized under the laws of the State of Texas, USA."
+      },
+      "text": "Form D\nOther Technology\nAmeritec IPS is an Intrusion Prevention System company organized under the laws of the State of Texas, USA.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157270/000215727026000004/0002157270-26-000004-index.htm"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.qamchain.com/about",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-28",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 0,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157270/000215727026000004/0002157270-26-000004-index.htm",
+          "first_sale_date": null,
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-036",
+      "company": "Beam Europe",
+      "stable_company_id": "company:a867bf573786b080",
+      "aliases": [
+        "Beam Europe"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Beam Europe Secures Approximately $4 Million in Q3 Smart City Infrastructure Orders - GlobeNewswire",
+        "industry": "Beam Europe Secures Approximately $4 Million in Q3 Smart City Infrastructure Orders &nbsp;&nbsp; GlobeNewswire",
+        "product_description": ""
+      },
+      "text": "Beam Europe Secures Approximately $4 Million in Q3 Smart City Infrastructure Orders - GlobeNewswire\nBeam Europe Secures Approximately $4 Million in Q3 Smart City Infrastructure Orders &nbsp;&nbsp; GlobeNewswire\n",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQkFIc08xYTMzMjVOSmJSRlhxak1tb09MM0xDOXhLRDFPMUNlRGk4MTN6Q1hmYjBQbzNkZGJpaUlyM0hpNFI1aHF4VDRkUnVZd2t1NjhWNFRfcmhJaDB4MW5xMHZJOTdyX0JlT3AwNHdSMzg2RDBwWU9tckN2aXdwdFJ2bFZLYkVXQ1dQejVhR3MzaUM3V1ZrQ3ZtUnVGVHQ4WGNzMm1ReWhZTVNVLVMyWVJPdzhMelNqUlh3a2pIRWFmMjFVLWYxZ2pCaFFZR0Y0RXItUmVnaWRzVGV3czhXdm9vQWN5U1JNanc"
+      ],
+      "description_sourced": false,
+      "description_url": null,
+      "description_accessed_on": null,
+      "description_status": "not_verified",
+      "description_gap": "Parent acquisition announcement verifies the subsidiary identity. Current subsidiary-specific product description was not confidently extracted.",
+      "identity_note": "Beam Europe is the former Amiga business acquired by Beam Global. It is not the unrelated offshore-wind company at beam.global.",
+      "identity_urls": [
+        "https://beamforall.com/beam-global-closes-acquisition-of-europe-based-amiga-creates-beam-europe/"
+      ],
+      "funding_evidence": [
+        {
+          "date": "2026-10-01",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Beam Europe Secures Approximately $4 Million in Q3 Smart City Infrastructure Orders - GlobeNewswire",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQkFIc08xYTMzMjVOSmJSRlhxak1tb09MM0xDOXhLRDFPMUNlRGk4MTN6Q1hmYjBQbzNkZGJpaUlyM0hpNFI1aHF4VDRkUnVZd2t1NjhWNFRfcmhJaDB4MW5xMHZJOTdyX0JlT3AwNHdSMzg2RDBwWU9tckN2aXdwdFJ2bFZLYkVXQ1dQejVhR3MzaUM3V1ZrQ3ZtUnVGVHQ4WGNzMm1ReWhZTVNVLVMyWVJPdzhMelNqUlh3a2pIRWFmMjFVLWYxZ2pCaFFZR0Y0RXItUmVnaWRzVGV3czhXdm9vQWN5U1JNanc",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-037",
+      "company": "Spotable",
+      "stable_company_id": "company:24bba5d6454b320b",
+      "aliases": [
+        "Spotable"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Spotable Raises €4M in Seed Funding",
+        "industry": "Spotable Raises €4M in Seed Funding &nbsp;&nbsp; FinSMEs",
+        "product_description": "Generate precise roof and façade measurements digitally, in 3D & in bill of quantities."
+      },
+      "text": "Spotable Raises €4M in Seed Funding\nSpotable Raises €4M in Seed Funding &nbsp;&nbsp; FinSMEs\nGenerate precise roof and façade measurements digitally, in 3D & in bill of quantities.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qdktoYXFUc0JPZDloeTljRDNVYkd6cVV3blo0TXI2OGhJT29vZjFVUFNIUFhjTUZuaFZhTndjR2hPZEQtV3YwNjYzU0xqa0VnWmNmZFAyRHByNk1HVDlPb05sVFZxR0hveHRCRktSTGRmX3NvYk0wY25rbUg"
+      ],
+      "description_sourced": true,
+      "description_url": "https://spotable.com/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-05",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Spotable Raises €4M in Seed Funding",
+          "stage_as_collected": "Seed",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qdktoYXFUc0JPZDloeTljRDNVYkd6cVV3blo0TXI2OGhJT29vZjFVUFNIUFhjTUZuaFZhTndjR2hPZEQtV3YwNjYzU0xqa0VnWmNmZFAyRHByNk1HVDlPb05sVFZxR0hveHRCRktSTGRmX3NvYk0wY25rbUg",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-038",
+      "company": "Bounce Systems, Inc.",
+      "stable_company_id": "company:25f9ddd2b7ccc7e4",
+      "aliases": [
+        "Bounce Systems, Inc."
+      ],
+      "grade": null,
+      "source_group": "SEC-containing",
+      "features": {
+        "title": "Form D",
+        "industry": "Other Technology",
+        "product_description": ""
+      },
+      "text": "Form D\nOther Technology\n",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157564/000215756426000002/0002157564-26-000002-index.htm"
+      ],
+      "description_sourced": false,
+      "description_url": null,
+      "description_accessed_on": null,
+      "description_status": "not_verified",
+      "description_gap": "Exact legal name searched. Charlotte issuer found, but no matched official website/LinkedIn description.",
+      "identity_note": "No official website could be confidently matched to this Charlotte issuer. California Bounce Systems is a different entity.",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-29",
+          "date_meaning": "SEC filing date",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": 0.035,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157564/000215756426000002/0002157564-26-000002-index.htm",
+          "first_sale_date": "2026-09-14",
+          "note": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-039",
+      "company": "Ema",
+      "stable_company_id": "company:8c15a763882d4862",
+      "aliases": [
+        "Ema"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Ema Raises $77 Million Series B Led By Creaegis, Bringing Total Funding To $140 Million - Pulse 2.0",
+        "industry": "Ema Raises $77 Million Series B Led By Creaegis, Bringing Total Funding To $140 Million &nbsp;&nbsp; Pulse 2.0",
+        "product_description": "AI Employees that automate busy work including recruiting, onboarding, benefits, performance and more. Empower your people across the full hire-to-retire journey."
+      },
+      "text": "Ema Raises $77 Million Series B Led By Creaegis, Bringing Total Funding To $140 Million - Pulse 2.0\nEma Raises $77 Million Series B Led By Creaegis, Bringing Total Funding To $140 Million &nbsp;&nbsp; Pulse 2.0\nAI Employees that automate busy work including recruiting, onboarding, benefits, performance and more. Empower your people across the full hire-to-retire journey.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YOXQzVVVFaEZBV1g0OXpwV3NqTGJKT2Q5NkRTdnhTVDRaazNIZDBDazh3aHRvLXhJWUdyWGtJcG16Q2M2MVA5OE05YmVhWnFPNEVSVGFPZXBnSG1VRjY40gFkQVVfeXFMUDVJZTJ6T1lTWXVqOHZBbGZFLTNadGtoSWZCZE5lN05lUUpDZEhnTHEzdUpibHJ2amY0WjVnNUF2VGNtUThvUEplbkh5ZEVuRTNyWTNFZlpCMUM2MXNCTk5vMkVoMA"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.ema.ai/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-24",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Ema Raises $77 Million Series B Led By Creaegis, Bringing Total Funding To $140 Million - Pulse 2.0",
+          "stage_as_collected": "Series B",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YOXQzVVVFaEZBV1g0OXpwV3NqTGJKT2Q5NkRTdnhTVDRaazNIZDBDazh3aHRvLXhJWUdyWGtJcG16Q2M2MVA5OE05YmVhWnFPNEVSVGFPZXBnSG1VRjY40gFkQVVfeXFMUDVJZTJ6T1lTWXVqOHZBbGZFLTNadGtoSWZCZE5lN05lUUpDZEhnTHEzdUpibHJ2amY0WjVnNUF2VGNtUThvUEplbkh5ZEVuRTNyWTNFZlpCMUM2MXNCTk5vMkVoMA",
+          "first_sale_date": null,
+          "note": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-040",
+      "company": "Northland Power",
+      "stable_company_id": "company:e7cf42ee2e4c740b",
+      "aliases": [
+        "Northland Power"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Northland Power Closes Financing for Two Battery Storage Projects in Poland - GlobeNewswire",
+        "industry": "Northland Power Closes Financing for Two Battery Storage Projects in Poland &nbsp;&nbsp; GlobeNewswire",
+        "product_description": "Northland Power is a Canadian-owned global power producer dedicated to accelerating the global energy transition."
+      },
+      "text": "Northland Power Closes Financing for Two Battery Storage Projects in Poland - GlobeNewswire\nNorthland Power Closes Financing for Two Battery Storage Projects in Poland &nbsp;&nbsp; GlobeNewswire\nNorthland Power is a Canadian-owned global power producer dedicated to accelerating the global energy transition.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN2p6T3RlMjdNQW5XcThNX1lJTElJeF8xQTNHSEk3MWYxc2RXc2ZJZjE3aFdUQlJjOTdlRGhtOGt1TnNQZjZCTFZMWXhVeGI0Q1lwcGgydVdJZ0xmMWk3dE51UWVIaElYZDNmb20tSURoYzRGME5BZEstTnRaVjVsLThGNHVNUGRfcUxfWFd3YTAwOFJDaVFvc2JxY1lJQloxT01SMHhVdUY5RGJmY3g5QUgzY3JZeFB6R09kM3NCWV83b0NtekN6RnFvNGJTYzhuYktfOTgwSmhzQUtYUG9mRA"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.linkedin.com/company/northland-power/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-30",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Northland Power Closes Financing for Two Battery Storage Projects in Poland - GlobeNewswire",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN2p6T3RlMjdNQW5XcThNX1lJTElJeF8xQTNHSEk3MWYxc2RXc2ZJZjE3aFdUQlJjOTdlRGhtOGt1TnNQZjZCTFZMWXhVeGI0Q1lwcGgydVdJZ0xmMWk3dE51UWVIaElYZDNmb20tSURoYzRGME5BZEstTnRaVjVsLThGNHVNUGRfcUxfWFd3YTAwOFJDaVFvc2JxY1lJQloxT01SMHhVdUY5RGJmY3g5QUgzY3JZeFB6R09kM3NCWV83b0NtekN6RnFvNGJTYzhuYktfOTgwSmhzQUtYUG9mRA",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-041",
+      "company": "Photon",
+      "stable_company_id": "company:db44daf2e965f230",
+      "aliases": [
+        "Photon",
+        "Vercel-backed Photon"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Photon Raises USD4.5M in Seed Funding",
+        "industry": "Photon Raises USD4.5M in Seed Funding &nbsp;&nbsp; FinSMEs",
+        "product_description": "Bring your agents to iMessage, WhatsApp, Telegram, Slack, and beyond"
+      },
+      "text": "Photon Raises USD4.5M in Seed Funding\nPhoton Raises USD4.5M in Seed Funding &nbsp;&nbsp; FinSMEs\nBring your agents to iMessage, WhatsApp, Telegram, Slack, and beyond",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXTS1uTVlpWjhoTW1LVDRneVdCOU95WkxQdVNpd25abS1PTXpiZTUzVGFqLXNGb0ZvWEZfd2YxMTdJX2tTN2ZOS3BWR1E4MTZCSFg1Wm5iQUtqVklnUi1vOUdGZjYzdDF6T3BSRGhCaFRmRTdWOE1qZEJydHl3SjQ",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb20yaFBsVDZpSUVWSmh0VU5TOVhIX0N5XzhlRktVS0JPRHo4dExodDU1QU1Ba19weVpseU5kbG9HSkhWbEI0Q2UwdTBVWktQMjVCaDFsenlJRVpWaXpBMDJhZ3dKdUotemRyWVB4cVBZNXNKRWxKNUZZcWtOQnhiR0RoUjVjckxfMUhqaDNlY3djY25jLWhmalJIMUhiTWw4WnlDckNsbTJpOWc"
+      ],
+      "description_sourced": true,
+      "description_url": "https://photon.codes/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "Matched to the messaging-infrastructure company founded by Daniel Tian and Ryan Zhu, not other companies named Photon.",
+      "identity_urls": [
+        "https://www.thesaasnews.com/news/photon-raises-4-5m-seed/"
+      ],
+      "funding_evidence": [
+        {
+          "date": "2026-10-02",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Photon Raises USD4.5M in Seed Funding",
+          "stage_as_collected": "Seed",
+          "amount_millions_as_collected": 4.5,
+          "currency": "USD",
+          "amount_basis": "round",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXTS1uTVlpWjhoTW1LVDRneVdCOU95WkxQdVNpd25abS1PTXpiZTUzVGFqLXNGb0ZvWEZfd2YxMTdJX2tTN2ZOS3BWR1E4MTZCSFg1Wm5iQUtqVklnUi1vOUdGZjYzdDF6T3BSRGhCaFRmRTdWOE1qZEJydHl3SjQ",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        },
+        {
+          "date": "2026-10-01",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Vercel-backed Photon raises $4.5M to put AI agents inside iMessage and WhatsApp",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb20yaFBsVDZpSUVWSmh0VU5TOVhIX0N5XzhlRktVS0JPRHo4dExodDU1QU1Ba19weVpseU5kbG9HSkhWbEI0Q2UwdTBVWktQMjVCaDFsenlJRVpWaXpBMDJhZ3dKdUotemRyWVB4cVBZNXNKRWxKNUZZcWtOQnhiR0RoUjVjckxfMUhqaDNlY3djY25jLWhmalJIMUhiTWw4WnlDckNsbTJpOWc",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of Tech Funding News; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-042",
+      "company": "Mojave",
+      "stable_company_id": "company:b5b81b348f7f084a",
+      "aliases": [
+        "Mojave"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Mojave Raises $19 Million to Accelerate Shift to Humidity-First Climate Systems - GlobeNewswire",
+        "industry": "Mojave Raises $19 Million to Accelerate Shift to Humidity-First Climate Systems &nbsp;&nbsp; GlobeNewswire",
+        "product_description": "Mojave significantly lowers electricity cost and climate impact, while improving comfort and air quality, without compromising product reliability."
+      },
+      "text": "Mojave Raises $19 Million to Accelerate Shift to Humidity-First Climate Systems - GlobeNewswire\nMojave Raises $19 Million to Accelerate Shift to Humidity-First Climate Systems &nbsp;&nbsp; GlobeNewswire\nMojave significantly lowers electricity cost and climate impact, while improving comfort and air quality, without compromising product reliability.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR0lDM09LaVQ1N0NzVVdOR0JjWFdNU1BiM0c3a1JTQ0ZHNjFJc2NLTUc0VWJzS2NrbmkzUlRDV0tNdTNqYjVQV2o0anBId2hmMjhhNjQ4ejdid3NBblRhZkJjZGg4b3lJVWpiR0xMSFozMG1nUFlzQWhfNjZMUWJtX1J2N1hmcHA0NkNWUXkxZFZhZnFUQU1TdnNTS1JLcXIxbjh0V0h5RXJseml5aHdVbjVKZkVlY3J4NW05TDREQXREQ3plR2l1Zk15dDFOVGdVSkMwbUdVVjA3MHRrWWpGbGd5Z2Q"
+      ],
+      "description_sourced": true,
+      "description_url": "https://mojavehvac.com/about/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-23",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Mojave Raises $19 Million to Accelerate Shift to Humidity-First Climate Systems - GlobeNewswire",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR0lDM09LaVQ1N0NzVVdOR0JjWFdNU1BiM0c3a1JTQ0ZHNjFJc2NLTUc0VWJzS2NrbmkzUlRDV0tNdTNqYjVQV2o0anBId2hmMjhhNjQ4ejdid3NBblRhZkJjZGg4b3lJVWpiR0xMSFozMG1nUFlzQWhfNjZMUWJtX1J2N1hmcHA0NkNWUXkxZFZhZnFUQU1TdnNTS1JLcXIxbjh0V0h5RXJseml5aHdVbjVKZkVlY3J4NW05TDREQXREQ3plR2l1Zk15dDFOVGdVSkMwbUdVVjA3MHRrWWpGbGd5Z2Q",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-043",
+      "company": "Flow Engineering",
+      "stable_company_id": "company:1df9396622c217db",
+      "aliases": [
+        "AI hardware startup Flow Engineering",
+        "Flow",
+        "Flow Engineering"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Flow Engineering Secures $50M Series B at $750M Valuation for AI Hardware Design Agents - AI Insider",
+        "industry": "Flow Engineering Secures $50M Series B at $750M Valuation for AI Hardware Design Agents &nbsp;&nbsp; AI Insider",
+        "product_description": "Requirements management and AI agents that continuously align CAD, simulation, code, and test. A living system of record for hardware development."
+      },
+      "text": "Flow Engineering Secures $50M Series B at $750M Valuation for AI Hardware Design Agents - AI Insider\nFlow Engineering Secures $50M Series B at $750M Valuation for AI Hardware Design Agents &nbsp;&nbsp; AI Insider\nRequirements management and AI agents that continuously align CAD, simulation, code, and test. A living system of record for hardware development.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE16SDVONVFGVmI3aVpDTk1jdC1nNGw3SHJnTUJwa2s5TExPTC1fNURiaE9PbDd6X0FLbmhqWi1FTjA1WnRpNkwyeHN3RzNkZEZKaGtPdkozRWRVb1hBdmZiMkV0dFBXcHAyemFr",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1lRaldFb1JVWG5Fc1g1ZEhaR0NZY0ViejFvc1dUY19KRW9GN2QxbG5HcXRyd0JpaUR5YU5ZT1pHTEVIY2JHYTRPejNYNVVTcEtwVUI0SEltbWtMRHFCRS1uUGlyaWhMMURUU290TmpOYjI3Q2p6cmVlczE0cHJQZVUwVGI4VkNXSHlQRjZIaUlmdDBKVjVGc0gzaEh3QnV2NUdpVzlSbHhSUQ",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTElzV2sxemtvZC1aWWtxc2FnSGhfMGoyRGdDS0wtMzlRTE9NTzJXVHlqY2VsbnE5czd1ZmpfQ1BtS2trQmhnbjctSjJIWGNvRHlfMmt0UERqRktiRUd1NTNxNlJGWEk5dzBwTjY4VGNTWkhCcXBFTHZFcnJ5dGYyS3dNVUhkY1k5YlhZLXFKNDJlRlhacVgtYUg1SzJPYzJvTFJUckwzVkEyX1Zjd0Fnd2tnVE5hUjkwU0pBT1UtTjQ"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.flowengineering.com/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-01",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "AI hardware startup Flow Engineering raises $50 million from Valor, Atreides, and Sequoia - The American Bazaar",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1lRaldFb1JVWG5Fc1g1ZEhaR0NZY0ViejFvc1dUY19KRW9GN2QxbG5HcXRyd0JpaUR5YU5ZT1pHTEVIY2JHYTRPejNYNVVTcEtwVUI0SEltbWtMRHFCRS1uUGlyaWhMMURUU290TmpOYjI3Q2p6cmVlczE0cHJQZVUwVGI4VkNXSHlQRjZIaUlmdDBKVjVGc0gzaEh3QnV2NUdpVzlSbHhSUQ",
+          "first_sale_date": null,
+          "note": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        },
+        {
+          "date": "2026-10-02",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Flow Engineering Secures $50M Series B at $750M Valuation for AI Hardware Design Agents - AI Insider",
+          "stage_as_collected": "Series B",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTElzV2sxemtvZC1aWWtxc2FnSGhfMGoyRGdDS0wtMzlRTE9NTzJXVHlqY2VsbnE5czd1ZmpfQ1BtS2trQmhnbjctSjJIWGNvRHlfMmt0UERqRktiRUd1NTNxNlJGWEk5dzBwTjY4VGNTWkhCcXBFTHZFcnJ5dGYyS3dNVUhkY1k5YlhZLXFKNDJlRlhacVgtYUg1SzJPYzJvTFJUckwzVkEyX1Zjd0Fnd2tnVE5hUjkwU0pBT1UtTjQ",
+          "first_sale_date": null,
+          "note": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        },
+        {
+          "date": "2026-10-01",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Flow raises $50m in Series B funding for AI engineering platform - develop3d",
+          "stage_as_collected": "Series B",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16SDVONVFGVmI3aVpDTk1jdC1nNGw3SHJnTUJwa2s5TExPTC1fNURiaE9PbDd6X0FLbmhqWi1FTjA1WnRpNkwyeHN3RzNkZEZKaGtPdkozRWRVb1hBdmZiMkV0dFBXcHAyemFr",
+          "first_sale_date": null,
+          "note": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-044",
+      "company": "Ascerta",
+      "stable_company_id": "company:45a68d2bddbf7794",
+      "aliases": [
+        "Ascerta",
+        "Pay-i rebrands as Ascerta and"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Pay-i rebrands as Ascerta and raises $18M to help enterprises track AI business value - GeekWire",
+        "industry": "Pay-i rebrands as Ascerta and raises $18M to help enterprises track AI business value &nbsp;&nbsp; GeekWire",
+        "product_description": "Ascerta connects every agent to measurable business outcomes. Prove ROI, optimize spend, and scale with confidence."
+      },
+      "text": "Pay-i rebrands as Ascerta and raises $18M to help enterprises track AI business value - GeekWire\nPay-i rebrands as Ascerta and raises $18M to help enterprises track AI business value &nbsp;&nbsp; GeekWire\nAscerta connects every agent to measurable business outcomes. Prove ROI, optimize spend, and scale with confidence.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNDNNWlJOTWJYOVk3bVVia2ZWTEhQWURlQjZZM2JkdXRhTVJIa0lrUzJnSVUyaV81eWhSMVU1NzlIYVhOVlhZLU9jLTVkdHFlLVM5SV9SU2Jpa21vZzdBVG1OVWlxNVc5OVdiOFQ4WXpqY29vcGJ4clJGbVNrd054cXpJZno4M2oxYU5GeklPal9ZZ0ZGTkJoWHZNTmI2S0k",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamY1dWE4RW9wSExlOC0zSm9oc1phdGFzaWVLWXI5WmlxWUFLRkNneVZLX012R0VwMjFCamxGZUtlT2NRUDIwZ3RRMmdWdncwcmZPVGY4TzVmQXR3dTJ3c2EyVXlpeGd4VDlhR2ttUG1paEdMYktYWlE2NnowbXVETzU1TmpXVXowZUJta0xqQmM2eFpQSGtWS093S0FUZGFycEZvNzloUEp0U0xBS2NULS16NGhUQQ"
+      ],
+      "description_sourced": true,
+      "description_url": "https://ascerta.com/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-30",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Pay-i rebrands as Ascerta and raises $18M to help enterprises track AI business value - GeekWire",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamY1dWE4RW9wSExlOC0zSm9oc1phdGFzaWVLWXI5WmlxWUFLRkNneVZLX012R0VwMjFCamxGZUtlT2NRUDIwZ3RRMmdWdncwcmZPVGY4TzVmQXR3dTJ3c2EyVXlpeGd4VDlhR2ttUG1paEdMYktYWlE2NnowbXVETzU1TmpXVXowZUJta0xqQmM2eFpQSGtWS093S0FUZGFycEZvNzloUEp0U0xBS2NULS16NGhUQQ",
+          "first_sale_date": null,
+          "note": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        },
+        {
+          "date": "2026-09-30",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Ascerta raised $18M to tie AI spend to results - StartupHub.ai",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNDNNWlJOTWJYOVk3bVVia2ZWTEhQWURlQjZZM2JkdXRhTVJIa0lrUzJnSVUyaV81eWhSMVU1NzlIYVhOVlhZLU9jLTVkdHFlLVM5SV9SU2Jpa21vZzdBVG1OVWlxNVc5OVdiOFQ4WXpqY29vcGJ4clJGbVNrd054cXpJZno4M2oxYU5GeklPal9ZZ0ZGTkJoWHZNTmI2S0k",
+          "first_sale_date": null,
+          "note": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-045",
+      "company": "Tangent Robotics",
+      "stable_company_id": "company:a7bd639fe50f5a3a",
+      "aliases": [
+        "Tangent Robotics"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Tangent Robotics Raises $4.5M in Pre-Seed Funding",
+        "industry": "Tangent Robotics Raises $4.5M in Pre-Seed Funding &nbsp;&nbsp; FinSMEs",
+        "product_description": "We combine touch sensing, hand design, and motor learning, to build the fine motor skill layer for robotic dexterity and automate complex, high-precision manipulation tasks."
+      },
+      "text": "Tangent Robotics Raises $4.5M in Pre-Seed Funding\nTangent Robotics Raises $4.5M in Pre-Seed Funding &nbsp;&nbsp; FinSMEs\nWe combine touch sensing, hand design, and motor learning, to build the fine motor skill layer for robotic dexterity and automate complex, high-precision manipulation tasks.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXk5NS1zZTdMdU9EWk9ISkhERTJndHlabG9vNXl5TEhQSDRIbHRKbWR1UDA0RlE4M2NBVTQxN1JWckIwM0ViWHRkY0JsWHdhbU1XXzltdVNZYUVsb1Bob3JMdldGc1pyaUFGdXFZNktSYmN3TTJJcW9HejlKMnJQME5KcWkzM3R1OHQ0d2p3"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.tangentrobotics.ai/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-01",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Tangent Robotics Raises $4.5M in Pre-Seed Funding",
+          "stage_as_collected": "Pre-seed",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXk5NS1zZTdMdU9EWk9ISkhERTJndHlabG9vNXl5TEhQSDRIbHRKbWR1UDA0RlE4M2NBVTQxN1JWckIwM0ViWHRkY0JsWHdhbU1XXzltdVNZYUVsb1Bob3JMdldGc1pyaUFGdXFZNktSYmN3TTJJcW9HejlKMnJQME5KcWkzM3R1OHQ0d2p3",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-046",
+      "company": "Volantis",
+      "stable_company_id": "company:0d0dd4bc07420a2c",
+      "aliases": [
+        "Volantis"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Volantis Raises $88M in Series A Funding",
+        "industry": "Volantis Raises $88M in Series A Funding &nbsp;&nbsp; FinSMEs",
+        "product_description": "We’re building a system for AI inference that uses photonics to break the memory wall."
+      },
+      "text": "Volantis Raises $88M in Series A Funding\nVolantis Raises $88M in Series A Funding &nbsp;&nbsp; FinSMEs\nWe’re building a system for AI inference that uses photonics to break the memory wall.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUmRPbE04OXRIU2ZLT1VieDJ4UGc5cTJKZDFadDk4TTRoM2FhY0Rqa1NaY00xMEhxVGhUbnVxUFBPb0VFdDg5Nm9iM0kwbzJ0dXdZNDlqZENYWnpVYmozS3dxVUptbjVYWW9zanpoR0lfYVNNaW9QOV8xU2sxV2dzdUhn"
+      ],
+      "description_sourced": true,
+      "description_url": "https://volantissemi.ai/news-insights/our-88m-series-a-demolishing-the-memory-wall-with-photonics-post",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-01",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Volantis Raises $88M in Series A Funding",
+          "stage_as_collected": "Series A",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUmRPbE04OXRIU2ZLT1VieDJ4UGc5cTJKZDFadDk4TTRoM2FhY0Rqa1NaY00xMEhxVGhUbnVxUFBPb0VFdDg5Nm9iM0kwbzJ0dXdZNDlqZENYWnpVYmozS3dxVUptbjVYWW9zanpoR0lfYVNNaW9QOV8xU2sxV2dzdUhn",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-047",
+      "company": "Biolevate",
+      "stable_company_id": "company:ef72af0454a81e52",
+      "aliases": [
+        "Biolevate"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Biolevate Raises €30M in Series A Funding",
+        "industry": "Biolevate Raises €30M in Series A Funding - FinSMEs &nbsp;&nbsp; FinSMEs",
+        "product_description": "Biolevate is the evidence-grade AI platform helping life sciences teams scale trusted, auditable AI collaboration across regulated operations."
+      },
+      "text": "Biolevate Raises €30M in Series A Funding\nBiolevate Raises €30M in Series A Funding - FinSMEs &nbsp;&nbsp; FinSMEs\nBiolevate is the evidence-grade AI platform helping life sciences teams scale trusted, auditable AI collaboration across regulated operations.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkJCQWpWdjJzSTN0MGl1VkJ6SDZhMjB5dHMzQTZVSkkyMlJVdDl6Y2pFQWhwUVZBQjVrcDQzcVBaMTB2UUhhV1YxdEhTemtIWXA3M1hXUGJEaGxEWl80bDU1S2x6bGtyNF9KZHFmRmJVMF9mSGdVSVVGUDZDSW45S3dLeDM"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.biolevate.com/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-22",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Biolevate Raises €30M in Series A Funding",
+          "stage_as_collected": "Series A",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkJCQWpWdjJzSTN0MGl1VkJ6SDZhMjB5dHMzQTZVSkkyMlJVdDl6Y2pFQWhwUVZBQjVrcDQzcVBaMTB2UUhhV1YxdEhTemtIWXA3M1hXUGJEaGxEWl80bDU1S2x6bGtyNF9KZHFmRmJVMF9mSGdVSVVGUDZDSW45S3dLeDM",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-048",
+      "company": "Menos AI",
+      "stable_company_id": "company:4b49fcc30b9a847a",
+      "aliases": [
+        "Menos AI"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Menos AI Raises $5.1M in Pre-A Funding",
+        "industry": "Menos AI Raises $5.1M in Pre-A Funding &nbsp;&nbsp; FinSMEs",
+        "product_description": "Menos AI is an AI-native fintech company built by and for institutional investors"
+      },
+      "text": "Menos AI Raises $5.1M in Pre-A Funding\nMenos AI Raises $5.1M in Pre-A Funding &nbsp;&nbsp; FinSMEs\nMenos AI is an AI-native fintech company built by and for institutional investors",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtSE9HZlZBaFZmUjZJM01YNE03amQzdGg2UlNoV0dwcUxxZHRKYzRJVHZmdnVOQkVxYUc0bFJtd256cmdjNFdielRBTVFKeDNpUmRiN3hqUTgyYngtYXliNnd0UVlSX1RWbzRjdTRDUE5YNHFlQU1lTjMtbmhKc2c"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.menosai.com/about",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-29",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Menos AI Raises $5.1M in Pre-A Funding",
+          "stage_as_collected": "Unspecified",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtSE9HZlZBaFZmUjZJM01YNE03amQzdGg2UlNoV0dwcUxxZHRKYzRJVHZmdnVOQkVxYUc0bFJtd256cmdjNFdielRBTVFKeDNpUmRiN3hqUTgyYngtYXliNnd0UVlSX1RWbzRjdTRDUE5YNHFlQU1lTjMtbmhKc2c",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-049",
+      "company": "Azulene Labs",
+      "stable_company_id": "company:42b7511645cef39f",
+      "aliases": [
+        "Azulene Labs"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Azulene Labs Raises $3.4 Million Pre-Seed Round to Build Physics-Grounded AI Foundation Models for Chemistry - Quantum Computing Report",
+        "industry": "Azulene Labs Raises $3.4 Million Pre-Seed Round to Build Physics-Grounded AI Foundation Models for Chemistry &nbsp;&nbsp; Quantum Computing Report",
+        "product_description": "Our AI and physics methods support structure-based design by predicting molecular properties, binding affinities, and reaction energetics, with a focus on accuracy for unseen chemistry."
+      },
+      "text": "Azulene Labs Raises $3.4 Million Pre-Seed Round to Build Physics-Grounded AI Foundation Models for Chemistry - Quantum Computing Report\nAzulene Labs Raises $3.4 Million Pre-Seed Round to Build Physics-Grounded AI Foundation Models for Chemistry &nbsp;&nbsp; Quantum Computing Report\nOur AI and physics methods support structure-based design by predicting molecular properties, binding affinities, and reaction energetics, with a focus on accuracy for unseen chemistry.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2Z3cjlkRmppNmVOZ2MtVk5qZGY1WUNSZUtDalJIcTBlaVZsajNDZ0cxbzVfNzhkNzNRSDJ4Y1B3MzVhVng3NkJCX240aHpuY2k2cGFTeGpjRkhnWjlRbmhCa19CYUFRbzIzYjJKYVhoMnVUS1FLWmxFaWtKX3UzNGVsTzQ5ek53aXBONFlwaGo3UWQ2T1RlNnh5bDZxbjB3SF9tdEl5UnJUeU5HSmpPeHFGUnZ6WGoxY04wdWtaZTh6bjlUUXpWQVhLUUJHZ3FuUkstbDQwWVktWGvSAeABQVVfeXFMTjNGQUpQVUJXWHM1QlpacmhzaVpOSWNGTHY3TUQwME5SYVhfUTRkcG1wNTZqS2ZDeDliVzhhaHRWelZrVl9nOWZrN3BYM05NNTMxbHBNRW9SeFFNUGk1Tl9ZRWU3QXZVMkxOaS05WHA0SFRoNExGY1k5c0ktSnMtWVJGNDdWN0llZEFuSENuTDJ1djhFZWs1eWd5V3lJRVlqazVvR2RhYmRSalZibG1Na0JJR29wNE03UFdvekpRMmpqaU5JbDhyNkhtQlVScDJpaUFMZWhzYkRTaS1JdS03WEI"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.azulenelabs.com/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-09-25",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Azulene Labs Raises $3.4 Million Pre-Seed Round to Build Physics-Grounded AI Foundation Models for Chemistry - Quantum Computing Report",
+          "stage_as_collected": "Pre-seed",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2Z3cjlkRmppNmVOZ2MtVk5qZGY1WUNSZUtDalJIcTBlaVZsajNDZ0cxbzVfNzhkNzNRSDJ4Y1B3MzVhVng3NkJCX240aHpuY2k2cGFTeGpjRkhnWjlRbmhCa19CYUFRbzIzYjJKYVhoMnVUS1FLWmxFaWtKX3UzNGVsTzQ5ek53aXBONFlwaGo3UWQ2T1RlNnh5bDZxbjB3SF9tdEl5UnJUeU5HSmpPeHFGUnZ6WGoxY04wdWtaZTh6bjlUUXpWQVhLUUJHZ3FuUkstbDQwWVktWGvSAeABQVVfeXFMTjNGQUpQVUJXWHM1QlpacmhzaVpOSWNGTHY3TUQwME5SYVhfUTRkcG1wNTZqS2ZDeDliVzhhaHRWelZrVl9nOWZrN3BYM05NNTMxbHBNRW9SeFFNUGk1Tl9ZRWU3QXZVMkxOaS05WHA0SFRoNExGY1k5c0ktSnMtWVJGNDdWN0llZEFuSENuTDJ1djhFZWs1eWd5V3lJRVlqazVvR2RhYmRSalZibG1Na0JJR29wNE03UFdvekpRMmpqaU5JbDhyNkhtQlVScDJpaUFMZWhzYkRTaS1JdS03WEI",
+          "first_sale_date": null,
+          "note": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    },
+    {
+      "review_id": "F1-050",
+      "company": "Laki Power",
+      "stable_company_id": "company:280afbd9531e633f",
+      "aliases": [
+        "Laki Power"
+      ],
+      "grade": null,
+      "source_group": "news-only",
+      "features": {
+        "title": "Laki Power Raises €6M in Series A Funding",
+        "industry": "Laki Power Raises €6M in Series A Funding &nbsp;&nbsp; FinSMEs",
+        "product_description": "We combine cameras and sensors in a single unit to give utilities complete grid insight—reducing downtime, improving safety, and maximizing line performance."
+      },
+      "text": "Laki Power Raises €6M in Series A Funding\nLaki Power Raises €6M in Series A Funding &nbsp;&nbsp; FinSMEs\nWe combine cameras and sensors in a single unit to give utilities complete grid insight—reducing downtime, improving safety, and maximizing line performance.",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdDFIRFQ2RzZzSnFyc1d5TkxpSTZWQjMzZmJLbURrakY0eXBRclgtNld2U2gxVUxLd1lLcEtUVWYySjVJYUp5TUdYRXVyS0REeUt3dmFPTHFYbTVXbzBPVzNad0dvYmN0eHJKTGxqOE5DXzVEQ2pBN1B2dUZQamptczhIMzk"
+      ],
+      "description_sourced": true,
+      "description_url": "https://www.lakipower.com/",
+      "description_accessed_on": "2026-10-09",
+      "description_status": "sourced_excerpt",
+      "description_gap": "",
+      "identity_note": "",
+      "identity_urls": [],
+      "funding_evidence": [
+        {
+          "date": "2026-10-05",
+          "date_meaning": "collector announcement date",
+          "kind": "announcement",
+          "title": "Laki Power Raises €6M in Series A Funding",
+          "stage_as_collected": "Series A",
+          "amount_millions_as_collected": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdDFIRFQ2RzZzSnFyc1d5TkxpSTZWQjMzZmJLbURrakY0eXBRclgtNld2U2gxVUxLd1lLcEtUVWYySjVJYUp5TUdYRXVyS0REeUt3dmFPTHFYbTVXbzBPVzNad0dvYmN0eHJKTGxqOE5DXzVEQ2pBN1B2dUZQamptczhIMzk",
+          "first_sale_date": null,
+          "note": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ]
+    }
+  ]
+}

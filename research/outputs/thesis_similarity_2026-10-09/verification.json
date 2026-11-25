@@ -1,0 +1,24 @@
+{
+  "verified": true,
+  "known_labels": 95,
+  "unknown_excluded": 5,
+  "company_vectors_checked": 100,
+  "dimension": 384,
+  "cosine_scores_and_all_ranking_metrics_recomputed": true,
+  "absolute_numeric_tolerance": 1e-12,
+  "input_and_model_provenance_match": true,
+  "files_sha256": {
+    "embeddings.json": "711f70f4dcdc7aac4dd486b0f1acebe668c9f8bd82813d5453d2dbaebf863379",
+    "manifest.json": "95dfc5e625e459410ad8bf1a09ae49e8ddde80343611df044f1add4814552b0a",
+    "metrics.json": "cb1be6d5b2b73959f9f2eced65ede216626ca9402aad20fbc8ad565fceb5bb1f",
+    "report.html": "f0aefa4ae8d8270028c945c52200d8ebc73e563d810cd049c9ba27f595a526d5",
+    "scores.json": "4967cf12b0eecbc050f400fba01121a0420b8a03841d7bbb197e1934acfaa072"
+  },
+  "limits": "Checks saved vectors, labels, scores and declared provenance; does not independently rerun the encoder, verify source facts or provide held-out performance.",
+  "original_zip_sha256": "6276c2b1e70710cd0925ebd6f8b307b27a1ae446017128295227cf16bee61322",
+  "original_zip_name": "thesis-similarity-20261009T180515990563Z.zip",
+  "original_runner_git_commit": "5255afbe7d81a454593dfce03ade680e4a2dbea1",
+  "original_runner_git_blob": "cd37ef33dc7339a8b201dcbd5f61c168b4c1e95d",
+  "report_reproduced_byte_for_byte": true,
+  "embedding_storage": "Lossless compact JSON; verifier reconstructs original formatting and checks original SHA-256."
+}

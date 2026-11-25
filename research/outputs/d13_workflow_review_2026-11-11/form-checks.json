@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "cards": 12,
+  "blank_initial_labels": 12,
+  "answer_roundtrip": true,
+  "rejects_wrong_hash_missing_duplicate_invalid_label_wrong_company": true,
+  "storage_failure_fallback": true,
+  "download_handler": true,
+  "script_syntax": true,
+  "visual_browser_check": "Not performed; headless Chromium was blocked in this environment during prior checks. DOM stub checks do not verify browser layout."
+}

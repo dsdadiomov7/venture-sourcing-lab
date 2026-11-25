@@ -1,0 +1,1 @@
+{"passed":true,"labels_and_original_records_unchanged":true,"source_records":48,"predictor_serialization_checked":true,"revised_classifier_refits":40,"revised_pairwise_refits":40,"original_scores_matched":true,"predictions_checked":2880,"fold_metric_sets":240,"repeat_metric_sets":60,"verifier_sha256":"602825eaa8c6c5d4b859b60ec64136dedf3a22dee800db87efca5707619b2c9a"}

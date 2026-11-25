@@ -1,0 +1,85 @@
+{
+  "completed": 24,
+  "pending": 0,
+  "new_ratings": 16,
+  "retained_prior_ratings": 8,
+  "public_fit_counts": {
+    "High": 5,
+    "Medium": 8,
+    "Low": 11
+  },
+  "strategic_priority_counts": {
+    "High": 6,
+    "Low": 9,
+    "Medium": 8,
+    "Unknown": 1
+  },
+  "by_source": {
+    "targeted-discovery": {
+      "High": 5,
+      "Medium": 1,
+      "Low": 2
+    },
+    "SEC-containing": {
+      "Medium": 4,
+      "Low": 4
+    },
+    "news-only": {
+      "Low": 5,
+      "Medium": 3
+    }
+  },
+  "conflicting_revisions": [],
+  "ids_and_names_match_packet": true,
+  "normalization": "None; original wording, spelling and whitespace preserved.",
+  "flags": [
+    {
+      "review_ids": [
+        "D7-009",
+        "D7-010"
+      ],
+      "note": "Employee-benefits applicability and legacy-system compatibility are reviewer diligence questions, not verified product facts."
+    },
+    {
+      "review_ids": [
+        "D7-014",
+        "D7-016",
+        "D7-019"
+      ],
+      "note": "Medium ratings indicate potential corporate recruiting, technology and M&A use cases beyond direct insurance workflows; a versioned target definition must account for this scope."
+    },
+    {
+      "review_ids": [
+        "D7-020",
+        "D7-021"
+      ],
+      "note": "Claims and Unum UK applications are reviewer hypotheses, not evidence of deployments or customer relationships."
+    },
+    {
+      "review_ids": [
+        "D7-011",
+        "D7-014"
+      ],
+      "note": "Previously flagged exact SEC issuer-to-website matches remain unconfirmed. Ratings do not validate those associations."
+    },
+    {
+      "review_ids": [
+        "D7-022",
+        "D7-024"
+      ],
+      "note": "Different capability-fit and strategic-interest values intentionally preserved; do not collapse the two fields."
+    }
+  ],
+  "prior_batch_flags": "Carry forward review-audit.json from development_expansion_labels_2026-10-14_batch1, including private relationship exclusions and scope refinements.",
+  "model_input_allowlist": [
+    "features.product_description"
+  ],
+  "training_status": "Not run. Complete labels are available for a scope-aligned development experiment; do not silently treat them as labels under the older broad public-capability definition.",
+  "test_status": "No training, scoring, changes to F1/U5 or new performance claims.",
+  "limitations": [
+    "Purposeful development selection, not a representative holdout.",
+    "All five High labels are in targeted discovery; source and label are confounded.",
+    "One reviewer; no inter-rater agreement estimate.",
+    "Private reviewer notes must remain outside model input and public website."
+  ]
+}

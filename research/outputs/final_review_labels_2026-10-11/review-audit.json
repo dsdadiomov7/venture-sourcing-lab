@@ -1,0 +1,509 @@
+{
+  "imported_at_utc": "2026-10-11T23:54:07.038843+00:00",
+  "workbook_library_file_id": "libfile_7de7da4bbd008191af88ff400358a7ef",
+  "workbook_sha256": "552f07c32fe4934fd2d48f79a100b8b07dbe588f9015427d3b5940ad05a68267",
+  "original_workbook_sha256": "4a4b31c1c0836dc26b64baead339a6365bdcb753773e24fb6b574bb26d14e7bc",
+  "packet_sha256": "44cc9ce9c89737bf11e5c0cdff8a99e05c3a6ee4e70a706ed41cc463cd30be5e",
+  "labels_as_returned": true,
+  "reviewer_count": 1,
+  "model_inputs_changed": false,
+  "model_predictions_evaluated": false,
+  "reviewed_count": 50,
+  "label_counts": {
+    "Low": 41,
+    "Medium": 6,
+    "Unknown": 2,
+    "High": 1
+  },
+  "source_stratum_counts": {
+    "SEC-containing": {
+      "Low": 21,
+      "Medium": 2,
+      "Unknown": 2
+    },
+    "news-only": {
+      "Low": 20,
+      "Medium": 4,
+      "High": 1
+    }
+  },
+  "funding_counts_as_reviewed": {
+    "Other financing / event": 10,
+    "Supported early round": 24,
+    "Later / public": 5,
+    "Unknown": 11
+  },
+  "review_minutes_as_reported": null,
+  "reviewer_notes": [
+    {
+      "review_id": "F1-001",
+      "notes": "https://app.edgar.tools/filing/2157823/0002157823-26-000001/formd",
+      "funding_eligibility_as_reviewed": "Other financing / event"
+    },
+    {
+      "review_id": "F1-002",
+      "notes": "https://www.marketscreener.com/news/xbp-global-holdings-inc-announced-that-it-has-received-6-052152-million-in-funding-from-hci-llc-ce785ad3da81fe22",
+      "funding_eligibility_as_reviewed": "Other financing / event"
+    },
+    {
+      "review_id": "F1-003",
+      "notes": "https://nomas.fyi/filings/0002139762-26-000002",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-004",
+      "notes": "not remotely relevant",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-005",
+      "notes": "feel like this only got flagged cause of the name this has nothing relevant",
+      "funding_eligibility_as_reviewed": "Later / public"
+    },
+    {
+      "review_id": "F1-006",
+      "notes": "low this is more for hosptials",
+      "funding_eligibility_as_reviewed": "Other financing / event"
+    },
+    {
+      "review_id": "F1-007",
+      "notes": "this is around AI infrastructure, not around what we are searching for ",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-008",
+      "notes": "full stack AI is not relevant",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-009",
+      "notes": "this is minerals not relevant",
+      "funding_eligibility_as_reviewed": "Unknown"
+    },
+    {
+      "review_id": "F1-010",
+      "notes": "this is for investing. I am the head of our CVC with Unum Group",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-011",
+      "notes": "xdog food is not relevant. Manage CVC for Unum group",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-012",
+      "notes": "SDP Greensboro McCloud Land LLC is a registered commercial real estate investment entity linked to Strategic Real Estate Partners (SDP), a real estate firm based out of Atlanta, Georgia. Not relevant",
+      "funding_eligibility_as_reviewed": "Unknown"
+    },
+    {
+      "review_id": "F1-013",
+      "notes": "This would be interesting and revelant to me because it seems to be for large enterprises",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-014",
+      "notes": "Manage CVC for Unum Group. Does not fall into its description",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-015",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Other financing / event"
+    },
+    {
+      "review_id": "F1-016",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Other financing / event"
+    },
+    {
+      "review_id": "F1-017",
+      "notes": "Unknown",
+      "funding_eligibility_as_reviewed": "Unknown"
+    },
+    {
+      "review_id": "F1-018",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Other financing / event"
+    },
+    {
+      "review_id": "F1-019",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Other financing / event"
+    },
+    {
+      "review_id": "F1-020",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-021",
+      "notes": "interesting to see if they have any enterprise customers ",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-022",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Later / public"
+    },
+    {
+      "review_id": "F1-023",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-024",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Unknown"
+    },
+    {
+      "review_id": "F1-025",
+      "notes": "clearly says ortho so not relevant",
+      "funding_eligibility_as_reviewed": "Unknown"
+    },
+    {
+      "review_id": "F1-026",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-027",
+      "notes": "nothing to do with Unm group or group insurance space",
+      "funding_eligibility_as_reviewed": "Unknown"
+    },
+    {
+      "review_id": "F1-028",
+      "notes": "nothing to do with Unm group or group insurance space",
+      "funding_eligibility_as_reviewed": "Other financing / event"
+    },
+    {
+      "review_id": "F1-029",
+      "notes": "something to do with unum group and insurance",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-030",
+      "notes": "nothing to do with Unm group or group insurance space",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-031",
+      "notes": "nothing to do with Unm group or group insurance space",
+      "funding_eligibility_as_reviewed": "Unknown"
+    },
+    {
+      "review_id": "F1-032",
+      "notes": "nothing to do with Unm group or group insurance space",
+      "funding_eligibility_as_reviewed": "Unknown"
+    },
+    {
+      "review_id": "F1-033",
+      "notes": "nothing to do with Unm group or group insurance space",
+      "funding_eligibility_as_reviewed": "Unknown"
+    },
+    {
+      "review_id": "F1-034",
+      "notes": "nothing to do with Unm group or group insurance space",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-035",
+      "notes": "nothing to do with Unm group or group insurance space",
+      "funding_eligibility_as_reviewed": "Unknown"
+    },
+    {
+      "review_id": "F1-036",
+      "notes": "nothing to do with Unm group or group insurance space",
+      "funding_eligibility_as_reviewed": "Other financing / event"
+    },
+    {
+      "review_id": "F1-037",
+      "notes": "nothing to do with Unm group or group insurance space",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-038",
+      "notes": "in stealth",
+      "funding_eligibility_as_reviewed": "Unknown"
+    },
+    {
+      "review_id": "F1-039",
+      "notes": "relevant to Unum Group and insurance",
+      "funding_eligibility_as_reviewed": "Later / public"
+    },
+    {
+      "review_id": "F1-040",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Other financing / event"
+    },
+    {
+      "review_id": "F1-041",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-042",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-043",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Later / public"
+    },
+    {
+      "review_id": "F1-044",
+      "notes": "something to do with unum group and insurance",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-045",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-046",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Later / public"
+    },
+    {
+      "review_id": "F1-047",
+      "notes": "something to do with unum group and insurance",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-048",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-049",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    },
+    {
+      "review_id": "F1-050",
+      "notes": "nothing to do with Unm group or insurance space",
+      "funding_eligibility_as_reviewed": "Supported early round"
+    }
+  ],
+  "changes_outside_review_inputs": [
+    {
+      "sheet": "Review",
+      "cell": "D8",
+      "original": "Description not verified. See the filing / announcement and Evidence tab.",
+      "returned": "Description not verified. See the filing / announcement and Evidence tab. ",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Review",
+      "cell": "H11",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDh6c1dsTkR0UmFSZFpNLTNNcEg1MGJ0NkZWUllIUE00eU5UenhxckFRVWpyb2Q1cHV1WjJMUWh5bnNaQW5LYWpGbW5FV29maUdSZUVtU0dxMDMyVWh0SEg0U0wwbTBUVnB1dk5ZOU9idTV0U2Q1RnVoandaa1NzREVVOWZMaFpfTUlMcHYtZVdYVFJZWnlmMm1od1Z1M1BXZ2FwNU9sQWdCVlduZWxTOXlfbExuOWQ5M2hHdXYtbGFVR2Y3QXFB\",\"Read funding source\"),\"Read funding source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDh6c1dsTkR0UmFSZFpNLTNNcEg1MGJ0NkZWUllIUE00eU5UenhxckFRVWpyb2Q1cHV1WjJMUWh5bnNaQW5LYWpGbW5FV29maUdSZUVtU0dxMDMyVWh0SEg0U0wwbTBUVnB1dk5ZOU9idTV0U2Q1RnVoandaa1NzREVVOWZMaFpfTUlMcHYtZVdYVFJZWnlmMm1od1Z1M1\",\"BXZ2FwNU9sQWdCVlduZWxTOXlfbExuOWQ5M2hHdXYtbGFVR2Y3QXFB\"),\"Read funding source\"),\"Read funding source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Review",
+      "cell": "H14",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQcnJ5UVNnM2lpYkRkdzVSQkFJSzI2ZWNhTnZwSFRKVnlSa2dEbHBHWHZjd3JjZURZZHRrdTd5c3BfdmpMQmVqZ1UyT216Tk82WllaSWhibTBjbHZyWjhHaC1ERmhpQUdvQWZyTzNVYXB0VkY1Ynlid0U5c05xY0VlQUZQaUhBSGU1OEhhTjZhdk12Z09QbjVTMnFCYkdOTGNsUDlUWXBZcTduRkhfQUdQRTlUWTN1UXU0MHFsZExubndJZ2xXc295cVNGbVdIdw\",\"Read funding source\"),\"Read funding source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQcnJ5UVNnM2lpYkRkdzVSQkFJSzI2ZWNhTnZwSFRKVnlSa2dEbHBHWHZjd3JjZURZZHRrdTd5c3BfdmpMQmVqZ1UyT216Tk82WllaSWhibTBjbHZyWjhHaC1ERmhpQUdvQWZyTzNVYXB0VkY1Ynlid0U5c05xY0VlQUZQaUhBSGU1OEhhTjZhdk12Z09QbjVTMnFCYkdOTG\",\"NsUDlUWXBZcTduRkhfQUdQRTlUWTN1UXU0MHFsZExubndJZ2xXc295cVNGbVdIdw\"),\"Read funding source\"),\"Read funding source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Review",
+      "cell": "H20",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNNFVJQ2pmd2RXVmRSSS1heXhtMXZOaUFiNVRVNWRSZm1UbEJkSEs5RUJzN2hxWDBXWFhfd09oeXBPZnAzMkxtRVFPLXNleTUtd0JwSmVEd2FJM3BoNk00MThoOG1uSk1NbkdZOVJvUlR5cTR6SnE3WmxpcWxWZGNfeXJSQjdDbDRvbmtWTGE3UC1HaUlMMHlLZVVUVjBNWmZDSHNVVkNLMk0xdk1NSGhiRjNR\",\"Read funding source\"),\"Read funding source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNNFVJQ2pmd2RXVmRSSS1heXhtMXZOaUFiNVRVNWRSZm1UbEJkSEs5RUJzN2hxWDBXWFhfd09oeXBPZnAzMkxtRVFPLXNleTUtd0JwSmVEd2FJM3BoNk00MThoOG1uSk1NbkdZOVJvUlR5cTR6SnE3WmxpcWxWZGNfeXJSQjdDbDRvbmtWTGE3UC1HaUlMMHlLZVVUVjBNWm\",\"ZDSHNVVkNLMk0xdk1NSGhiRjNR\"),\"Read funding source\"),\"Read funding source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Review",
+      "cell": "I21",
+      "original": "Other Technology",
+      "returned": "1 million seed raised",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": false
+    },
+    {
+      "sheet": "Review",
+      "cell": "D26",
+      "original": "Description not verified. See the filing / announcement and Evidence tab.",
+      "returned": " 31 UNION ST MEMBERS LLC operates in the real estate and construction sector.\nLegally, it is structured as a special-purpose investment holding vehicle (a Delaware Limited Liability Company) utilized to pool capital from investors.\nBased on its legal filings, address, and management structure, its exact operations involve:\n• Real Estate Holding & Project Financing: The company acts as the capital-raising entity for a specific property or development. Its primary address is tied to Brooklyn, New York.\n• Capital Sourcing: It manages and distributes equity investments for its members. The vehicle was used to successfully secure and close a $2.5 million private equity placement from five specific investors to fund operations or development.\n• Corporate Control: The entity's commercial and voting operations are entirely directed by its management entity, 431 Union St Managers LLC, under the stewardship of principals Long Chuan Zhang and Man Su.",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": false
+    },
+    {
+      "sheet": "Review",
+      "cell": "H29",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMingJBVV95cUxPVUlXVFN2Z21JdllEb21BSTFLZVloSUF3aWxTRFc0ZTg4cUJEUVNwOWZqQWRxYlVJbFUtMnRmYUN1ZFV4cHVqR0lmeTRWRUUzMmc3a3QwZ1dtUjFTYm15RHZqUEFXdU9qNWhvYndySm5EdE1QeWJTZGxOR3hjdUxrcXZyUlBhclNqOVZxVEFwczhvdW9PWHIzNGVNekszQTB5R3NEemt3QzE0VEp6WkkxZDNzcXpNR3VyN3VENlJmVnRzY2tVTzlobDJ3ODh4OW5TUFFrakhESjFwbkU4bVBVSEo5N2ctQ1h0MzRjeXlBXy1uNHNhVmJJOEFvWlAzZnp0WHRMR0ZMWVZkMEtybnJCU1NoLVdXMGt3WWpxR1dR\",\"Read funding source\"),\"Read funding source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMingJBVV95cUxPVUlXVFN2Z21JdllEb21BSTFLZVloSUF3aWxTRFc0ZTg4cUJEUVNwOWZqQWRxYlVJbFUtMnRmYUN1ZFV4cHVqR0lmeTRWRUUzMmc3a3QwZ1dtUjFTYm15RHZqUEFXdU9qNWhvYndySm5EdE1QeWJTZGxOR3hjdUxrcXZyUlBhclNqOVZxVEFwczhvdW9PWHIzNGVNekszQT\",\"B5R3NEemt3QzE0VEp6WkkxZDNzcXpNR3VyN3VENlJmVnRzY2tVTzlobDJ3ODh4OW5TUFFrakhESjFwbkU4bVBVSEo5N2ctQ1h0MzRjeXlBXy1uNHNhVmJJOEFvWlAzZnp0WHRMR0ZMWVZkMEtybnJCU1NoLVdXMGt3WWpxR1dR\"),\"Read funding source\"),\"Read funding source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Review",
+      "cell": "H36",
+      "original": "=IFERROR(HYPERLINK(\"https://www.sec.gov/Archives/edgar/data/2156647/000215664726000001/0002156647-26-000001-index.htm\",\"Read funding source\"),\"Read funding source\")",
+      "returned": "=IFERROR(HYPERLINK(\"https://pitchbook.com/profiles/company/1414139-50#overview\",\"Read funding source\"),\"Read funding source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": false
+    },
+    {
+      "sheet": "Review",
+      "cell": "H43",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQkFIc08xYTMzMjVOSmJSRlhxak1tb09MM0xDOXhLRDFPMUNlRGk4MTN6Q1hmYjBQbzNkZGJpaUlyM0hpNFI1aHF4VDRkUnVZd2t1NjhWNFRfcmhJaDB4MW5xMHZJOTdyX0JlT3AwNHdSMzg2RDBwWU9tckN2aXdwdFJ2bFZLYkVXQ1dQejVhR3MzaUM3V1ZrQ3ZtUnVGVHQ4WGNzMm1ReWhZTVNVLVMyWVJPdzhMelNqUlh3a2pIRWFmMjFVLWYxZ2pCaFFZR0Y0RXItUmVnaWRzVGV3czhXdm9vQWN5U1JNanc\",\"Read funding source\"),\"Read funding source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQkFIc08xYTMzMjVOSmJSRlhxak1tb09MM0xDOXhLRDFPMUNlRGk4MTN6Q1hmYjBQbzNkZGJpaUlyM0hpNFI1aHF4VDRkUnVZd2t1NjhWNFRfcmhJaDB4MW5xMHZJOTdyX0JlT3AwNHdSMzg2RDBwWU9tckN2aXdwdFJ2bFZLYkVXQ1dQejVhR3MzaUM3V1ZrQ3ZtUnVGVH\",\"Q4WGNzMm1ReWhZTVNVLVMyWVJPdzhMelNqUlh3a2pIRWFmMjFVLWYxZ2pCaFFZR0Y0RXItUmVnaWRzVGV3czhXdm9vQWN5U1JNanc\"),\"Read funding source\"),\"Read funding source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Review",
+      "cell": "H46",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YOXQzVVVFaEZBV1g0OXpwV3NqTGJKT2Q5NkRTdnhTVDRaazNIZDBDazh3aHRvLXhJWUdyWGtJcG16Q2M2MVA5OE05YmVhWnFPNEVSVGFPZXBnSG1VRjY40gFkQVVfeXFMUDVJZTJ6T1lTWXVqOHZBbGZFLTNadGtoSWZCZE5lN05lUUpDZEhnTHEzdUpibHJ2amY0WjVnNUF2VGNtUThvUEplbkh5ZEVuRTNyWTNFZlpCMUM2MXNCTk5vMkVoMA\",\"Read funding source\"),\"Read funding source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YOXQzVVVFaEZBV1g0OXpwV3NqTGJKT2Q5NkRTdnhTVDRaazNIZDBDazh3aHRvLXhJWUdyWGtJcG16Q2M2MVA5OE05YmVhWnFPNEVSVGFPZXBnSG1VRjY40gFkQVVfeXFMUDVJZTJ6T1lTWXVqOHZBbGZFLTNadGtoSWZCZE5lN05lUUpDZEhnTHEzdUpibHJ2amY0WjVnNU\",\"F2VGNtUThvUEplbkh5ZEVuRTNyWTNFZlpCMUM2MXNCTk5vMkVoMA\"),\"Read funding source\"),\"Read funding source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Review",
+      "cell": "H47",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN2p6T3RlMjdNQW5XcThNX1lJTElJeF8xQTNHSEk3MWYxc2RXc2ZJZjE3aFdUQlJjOTdlRGhtOGt1TnNQZjZCTFZMWXhVeGI0Q1lwcGgydVdJZ0xmMWk3dE51UWVIaElYZDNmb20tSURoYzRGME5BZEstTnRaVjVsLThGNHVNUGRfcUxfWFd3YTAwOFJDaVFvc2JxY1lJQloxT01SMHhVdUY5RGJmY3g5QUgzY3JZeFB6R09kM3NCWV83b0NtekN6RnFvNGJTYzhuYktfOTgwSmhzQUtYUG9mRA\",\"Read funding source\"),\"Read funding source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN2p6T3RlMjdNQW5XcThNX1lJTElJeF8xQTNHSEk3MWYxc2RXc2ZJZjE3aFdUQlJjOTdlRGhtOGt1TnNQZjZCTFZMWXhVeGI0Q1lwcGgydVdJZ0xmMWk3dE51UWVIaElYZDNmb20tSURoYzRGME5BZEstTnRaVjVsLThGNHVNUGRfcUxfWFd3YTAwOFJDaVFvc2JxY1lJQl\",\"oxT01SMHhVdUY5RGJmY3g5QUgzY3JZeFB6R09kM3NCWV83b0NtekN6RnFvNGJTYzhuYktfOTgwSmhzQUtYUG9mRA\"),\"Read funding source\"),\"Read funding source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Review",
+      "cell": "H49",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR0lDM09LaVQ1N0NzVVdOR0JjWFdNU1BiM0c3a1JTQ0ZHNjFJc2NLTUc0VWJzS2NrbmkzUlRDV0tNdTNqYjVQV2o0anBId2hmMjhhNjQ4ejdid3NBblRhZkJjZGg4b3lJVWpiR0xMSFozMG1nUFlzQWhfNjZMUWJtX1J2N1hmcHA0NkNWUXkxZFZhZnFUQU1TdnNTS1JLcXIxbjh0V0h5RXJseml5aHdVbjVKZkVlY3J4NW05TDREQXREQ3plR2l1Zk15dDFOVGdVSkMwbUdVVjA3MHRrWWpGbGd5Z2Q\",\"Read funding source\"),\"Read funding source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR0lDM09LaVQ1N0NzVVdOR0JjWFdNU1BiM0c3a1JTQ0ZHNjFJc2NLTUc0VWJzS2NrbmkzUlRDV0tNdTNqYjVQV2o0anBId2hmMjhhNjQ4ejdid3NBblRhZkJjZGg4b3lJVWpiR0xMSFozMG1nUFlzQWhfNjZMUWJtX1J2N1hmcHA0NkNWUXkxZFZhZnFUQU1TdnNTS1JLcX\",\"Ixbjh0V0h5RXJseml5aHdVbjVKZkVlY3J4NW05TDREQXREQ3plR2l1Zk15dDFOVGdVSkMwbUdVVjA3MHRrWWpGbGd5Z2Q\"),\"Read funding source\"),\"Read funding source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Review",
+      "cell": "H50",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTElzV2sxemtvZC1aWWtxc2FnSGhfMGoyRGdDS0wtMzlRTE9NTzJXVHlqY2VsbnE5czd1ZmpfQ1BtS2trQmhnbjctSjJIWGNvRHlfMmt0UERqRktiRUd1NTNxNlJGWEk5dzBwTjY4VGNTWkhCcXBFTHZFcnJ5dGYyS3dNVUhkY1k5YlhZLXFKNDJlRlhacVgtYUg1SzJPYzJvTFJUckwzVkEyX1Zjd0Fnd2tnVE5hUjkwU0pBT1UtTjQ\",\"Read funding source\"),\"Read funding source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTElzV2sxemtvZC1aWWtxc2FnSGhfMGoyRGdDS0wtMzlRTE9NTzJXVHlqY2VsbnE5czd1ZmpfQ1BtS2trQmhnbjctSjJIWGNvRHlfMmt0UERqRktiRUd1NTNxNlJGWEk5dzBwTjY4VGNTWkhCcXBFTHZFcnJ5dGYyS3dNVUhkY1k5YlhZLXFKNDJlRlhacVgtYUg1SzJPYz\",\"JvTFJUckwzVkEyX1Zjd0Fnd2tnVE5hUjkwU0pBT1UtTjQ\"),\"Read funding source\"),\"Read funding source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Review",
+      "cell": "H51",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNNDNNWlJOTWJYOVk3bVVia2ZWTEhQWURlQjZZM2JkdXRhTVJIa0lrUzJnSVUyaV81eWhSMVU1NzlIYVhOVlhZLU9jLTVkdHFlLVM5SV9SU2Jpa21vZzdBVG1OVWlxNVc5OVdiOFQ4WXpqY29vcGJ4clJGbVNrd054cXpJZno4M2oxYU5GeklPal9ZZ0ZGTkJoWHZNTmI2S0k\",\"Read funding source\"),\"Read funding source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNNDNNWlJOTWJYOVk3bVVia2ZWTEhQWURlQjZZM2JkdXRhTVJIa0lrUzJnSVUyaV81eWhSMVU1NzlIYVhOVlhZLU9jLTVkdHFlLVM5SV9SU2Jpa21vZzdBVG1OVWlxNVc5OVdiOFQ4WXpqY29vcGJ4clJGbVNrd054cXpJZno4M2oxYU5GeklPal9ZZ0ZGTkJoWHZNTmI2S0\",\"k\"),\"Read funding source\"),\"Read funding source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Review",
+      "cell": "H56",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2Z3cjlkRmppNmVOZ2MtVk5qZGY1WUNSZUtDalJIcTBlaVZsajNDZ0cxbzVfNzhkNzNRSDJ4Y1B3MzVhVng3NkJCX240aHpuY2k2cGFTeGpjRkhnWjlRbmhCa19CYUFRbzIzYjJKYVhoMnVUS1FLWmxFaWtKX3UzNGVsTzQ5ek53aXBONFlwaGo3UWQ2T1RlNnh5bDZxbjB3SF9tdEl5UnJUeU5HSmpPeHFGUnZ6WGoxY04wdWtaZTh6bjlUUXpWQVhLUUJHZ3FuUkstbDQwWVktWGvSAeABQVVfeXFMTjNGQUpQVUJXWHM1QlpacmhzaVpOSWNGTHY3TUQwME5SYVhfUTRkcG1wNTZqS2ZDeDliVzhhaHRWelZrVl9nOWZrN3BYM05NNTMxbHBNRW9SeFFNUGk1Tl9ZRWU3QXZVMkxOaS05WHA0SFRoNExGY1k5c0ktSnMtWVJGNDdWN0llZEFuSENuTDJ1djhFZWs1eWd5V3lJRVlqazVvR2RhYmRSalZibG1Na0JJR29wNE03UFdvekpRMmpqaU5JbDhyNkhtQlVScDJpaUFMZWhzYkRTaS1JdS03WEI\",\"Read funding source\"),\"Read funding source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2Z3cjlkRmppNmVOZ2MtVk5qZGY1WUNSZUtDalJIcTBlaVZsajNDZ0cxbzVfNzhkNzNRSDJ4Y1B3MzVhVng3NkJCX240aHpuY2k2cGFTeGpjRkhnWjlRbmhCa19CYUFRbzIzYjJKYVhoMnVUS1FLWmxFaWtKX3UzNGVsTzQ5ek53aXBONFlwaGo3UWQ2T1RlNnh5bDZxbj\",\"B3SF9tdEl5UnJUeU5HSmpPeHFGUnZ6WGoxY04wdWtaZTh6bjlUUXpWQVhLUUJHZ3FuUkstbDQwWVktWGvSAeABQVVfeXFMTjNGQUpQVUJXWHM1QlpacmhzaVpOSWNGTHY3TUQwME5SYVhfUTRkcG1wNTZqS2ZDeDliVzhhaHRWelZrVl9nOWZrN3BYM05NNTMxbHBNRW9SeFFNUGk1Tl9ZRWU3QXZVMkxOaS05WHA0SFRoNExGY1k5c0ktSnMtW\",\"VJGNDdWN0llZEFuSENuTDJ1djhFZWs1eWd5V3lJRVlqazVvR2RhYmRSalZibG1Na0JJR29wNE03UFdvekpRMmpqaU5JbDhyNkhtQlVScDJpaUFMZWhzYkRTaS1JdS03WEI\"),\"Read funding source\"),\"Read funding source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K10",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDh6c1dsTkR0UmFSZFpNLTNNcEg1MGJ0NkZWUllIUE00eU5UenhxckFRVWpyb2Q1cHV1WjJMUWh5bnNaQW5LYWpGbW5FV29maUdSZUVtU0dxMDMyVWh0SEg0U0wwbTBUVnB1dk5ZOU9idTV0U2Q1RnVoandaa1NzREVVOWZMaFpfTUlMcHYtZVdYVFJZWnlmMm1od1Z1M1BXZ2FwNU9sQWdCVlduZWxTOXlfbExuOWQ5M2hHdXYtbGFVR2Y3QXFB\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDh6c1dsTkR0UmFSZFpNLTNNcEg1MGJ0NkZWUllIUE00eU5UenhxckFRVWpyb2Q1cHV1WjJMUWh5bnNaQW5LYWpGbW5FV29maUdSZUVtU0dxMDMyVWh0SEg0U0wwbTBUVnB1dk5ZOU9idTV0U2Q1RnVoandaa1NzREVVOWZMaFpfTUlMcHYtZVdYVFJZWnlmMm1od1Z1M1\",\"BXZ2FwNU9sQWdCVlduZWxTOXlfbExuOWQ5M2hHdXYtbGFVR2Y3QXFB\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K13",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQcnJ5UVNnM2lpYkRkdzVSQkFJSzI2ZWNhTnZwSFRKVnlSa2dEbHBHWHZjd3JjZURZZHRrdTd5c3BfdmpMQmVqZ1UyT216Tk82WllaSWhibTBjbHZyWjhHaC1ERmhpQUdvQWZyTzNVYXB0VkY1Ynlid0U5c05xY0VlQUZQaUhBSGU1OEhhTjZhdk12Z09QbjVTMnFCYkdOTGNsUDlUWXBZcTduRkhfQUdQRTlUWTN1UXU0MHFsZExubndJZ2xXc295cVNGbVdIdw\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQcnJ5UVNnM2lpYkRkdzVSQkFJSzI2ZWNhTnZwSFRKVnlSa2dEbHBHWHZjd3JjZURZZHRrdTd5c3BfdmpMQmVqZ1UyT216Tk82WllaSWhibTBjbHZyWjhHaC1ERmhpQUdvQWZyTzNVYXB0VkY1Ynlid0U5c05xY0VlQUZQaUhBSGU1OEhhTjZhdk12Z09QbjVTMnFCYkdOTG\",\"NsUDlUWXBZcTduRkhfQUdQRTlUWTN1UXU0MHFsZExubndJZ2xXc295cVNGbVdIdw\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K15",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wbHVGc1oyeW9jNWN3M0xiQ1ZPVDBRMHB6WTVFYkplY2RBT3ZnM0NBZ09abmdPV2RPdC1kV00zRXVQdTdQWS02WF9lM3ZtY0tLX0VmVnN1bHZMTnNUN0ZnedIBYEFVX3lxTE9wbHVGc1oyeW9jNWN3M0xiQ1ZPVDBRMHB6WTVFYkplY2RBT3ZnM0NBZ09abmdPV2RPdC1kV00zRXVQdTdQWS02WF9lM3ZtY0tLX0VmVnN1bHZMTnNUN0ZneQ\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wbHVGc1oyeW9jNWN3M0xiQ1ZPVDBRMHB6WTVFYkplY2RBT3ZnM0NBZ09abmdPV2RPdC1kV00zRXVQdTdQWS02WF9lM3ZtY0tLX0VmVnN1bHZMTnNUN0ZnedIBYEFVX3lxTE9wbHVGc1oyeW9jNWN3M0xiQ1ZPVDBRMHB6WTVFYkplY2RBT3ZnM0NBZ09abmdPV2RPdC1kV0\",\"0zRXVQdTdQWS02WF9lM3ZtY0tLX0VmVnN1bHZMTnNUN0ZneQ\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K21",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNNFVJQ2pmd2RXVmRSSS1heXhtMXZOaUFiNVRVNWRSZm1UbEJkSEs5RUJzN2hxWDBXWFhfd09oeXBPZnAzMkxtRVFPLXNleTUtd0JwSmVEd2FJM3BoNk00MThoOG1uSk1NbkdZOVJvUlR5cTR6SnE3WmxpcWxWZGNfeXJSQjdDbDRvbmtWTGE3UC1HaUlMMHlLZVVUVjBNWmZDSHNVVkNLMk0xdk1NSGhiRjNR\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNNFVJQ2pmd2RXVmRSSS1heXhtMXZOaUFiNVRVNWRSZm1UbEJkSEs5RUJzN2hxWDBXWFhfd09oeXBPZnAzMkxtRVFPLXNleTUtd0JwSmVEd2FJM3BoNk00MThoOG1uSk1NbkdZOVJvUlR5cTR6SnE3WmxpcWxWZGNfeXJSQjdDbDRvbmtWTGE3UC1HaUlMMHlLZVVUVjBNWm\",\"ZDSHNVVkNLMk0xdk1NSGhiRjNR\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K31",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMingJBVV95cUxPVUlXVFN2Z21JdllEb21BSTFLZVloSUF3aWxTRFc0ZTg4cUJEUVNwOWZqQWRxYlVJbFUtMnRmYUN1ZFV4cHVqR0lmeTRWRUUzMmc3a3QwZ1dtUjFTYm15RHZqUEFXdU9qNWhvYndySm5EdE1QeWJTZGxOR3hjdUxrcXZyUlBhclNqOVZxVEFwczhvdW9PWHIzNGVNekszQTB5R3NEemt3QzE0VEp6WkkxZDNzcXpNR3VyN3VENlJmVnRzY2tVTzlobDJ3ODh4OW5TUFFrakhESjFwbkU4bVBVSEo5N2ctQ1h0MzRjeXlBXy1uNHNhVmJJOEFvWlAzZnp0WHRMR0ZMWVZkMEtybnJCU1NoLVdXMGt3WWpxR1dR\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMingJBVV95cUxPVUlXVFN2Z21JdllEb21BSTFLZVloSUF3aWxTRFc0ZTg4cUJEUVNwOWZqQWRxYlVJbFUtMnRmYUN1ZFV4cHVqR0lmeTRWRUUzMmc3a3QwZ1dtUjFTYm15RHZqUEFXdU9qNWhvYndySm5EdE1QeWJTZGxOR3hjdUxrcXZyUlBhclNqOVZxVEFwczhvdW9PWHIzNGVNekszQT\",\"B5R3NEemt3QzE0VEp6WkkxZDNzcXpNR3VyN3VENlJmVnRzY2tVTzlobDJ3ODh4OW5TUFFrakhESjFwbkU4bVBVSEo5N2ctQ1h0MzRjeXlBXy1uNHNhVmJJOEFvWlAzZnp0WHRMR0ZMWVZkMEtybnJCU1NoLVdXMGt3WWpxR1dR\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K45",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQkFIc08xYTMzMjVOSmJSRlhxak1tb09MM0xDOXhLRDFPMUNlRGk4MTN6Q1hmYjBQbzNkZGJpaUlyM0hpNFI1aHF4VDRkUnVZd2t1NjhWNFRfcmhJaDB4MW5xMHZJOTdyX0JlT3AwNHdSMzg2RDBwWU9tckN2aXdwdFJ2bFZLYkVXQ1dQejVhR3MzaUM3V1ZrQ3ZtUnVGVHQ4WGNzMm1ReWhZTVNVLVMyWVJPdzhMelNqUlh3a2pIRWFmMjFVLWYxZ2pCaFFZR0Y0RXItUmVnaWRzVGV3czhXdm9vQWN5U1JNanc\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQkFIc08xYTMzMjVOSmJSRlhxak1tb09MM0xDOXhLRDFPMUNlRGk4MTN6Q1hmYjBQbzNkZGJpaUlyM0hpNFI1aHF4VDRkUnVZd2t1NjhWNFRfcmhJaDB4MW5xMHZJOTdyX0JlT3AwNHdSMzg2RDBwWU9tckN2aXdwdFJ2bFZLYkVXQ1dQejVhR3MzaUM3V1ZrQ3ZtUnVGVH\",\"Q4WGNzMm1ReWhZTVNVLVMyWVJPdzhMelNqUlh3a2pIRWFmMjFVLWYxZ2pCaFFZR0Y0RXItUmVnaWRzVGV3czhXdm9vQWN5U1JNanc\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K48",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YOXQzVVVFaEZBV1g0OXpwV3NqTGJKT2Q5NkRTdnhTVDRaazNIZDBDazh3aHRvLXhJWUdyWGtJcG16Q2M2MVA5OE05YmVhWnFPNEVSVGFPZXBnSG1VRjY40gFkQVVfeXFMUDVJZTJ6T1lTWXVqOHZBbGZFLTNadGtoSWZCZE5lN05lUUpDZEhnTHEzdUpibHJ2amY0WjVnNUF2VGNtUThvUEplbkh5ZEVuRTNyWTNFZlpCMUM2MXNCTk5vMkVoMA\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YOXQzVVVFaEZBV1g0OXpwV3NqTGJKT2Q5NkRTdnhTVDRaazNIZDBDazh3aHRvLXhJWUdyWGtJcG16Q2M2MVA5OE05YmVhWnFPNEVSVGFPZXBnSG1VRjY40gFkQVVfeXFMUDVJZTJ6T1lTWXVqOHZBbGZFLTNadGtoSWZCZE5lN05lUUpDZEhnTHEzdUpibHJ2amY0WjVnNU\",\"F2VGNtUThvUEplbkh5ZEVuRTNyWTNFZlpCMUM2MXNCTk5vMkVoMA\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K49",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN2p6T3RlMjdNQW5XcThNX1lJTElJeF8xQTNHSEk3MWYxc2RXc2ZJZjE3aFdUQlJjOTdlRGhtOGt1TnNQZjZCTFZMWXhVeGI0Q1lwcGgydVdJZ0xmMWk3dE51UWVIaElYZDNmb20tSURoYzRGME5BZEstTnRaVjVsLThGNHVNUGRfcUxfWFd3YTAwOFJDaVFvc2JxY1lJQloxT01SMHhVdUY5RGJmY3g5QUgzY3JZeFB6R09kM3NCWV83b0NtekN6RnFvNGJTYzhuYktfOTgwSmhzQUtYUG9mRA\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN2p6T3RlMjdNQW5XcThNX1lJTElJeF8xQTNHSEk3MWYxc2RXc2ZJZjE3aFdUQlJjOTdlRGhtOGt1TnNQZjZCTFZMWXhVeGI0Q1lwcGgydVdJZ0xmMWk3dE51UWVIaElYZDNmb20tSURoYzRGME5BZEstTnRaVjVsLThGNHVNUGRfcUxfWFd3YTAwOFJDaVFvc2JxY1lJQl\",\"oxT01SMHhVdUY5RGJmY3g5QUgzY3JZeFB6R09kM3NCWV83b0NtekN6RnFvNGJTYzhuYktfOTgwSmhzQUtYUG9mRA\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K51",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb20yaFBsVDZpSUVWSmh0VU5TOVhIX0N5XzhlRktVS0JPRHo4dExodDU1QU1Ba19weVpseU5kbG9HSkhWbEI0Q2UwdTBVWktQMjVCaDFsenlJRVpWaXpBMDJhZ3dKdUotemRyWVB4cVBZNXNKRWxKNUZZcWtOQnhiR0RoUjVjckxfMUhqaDNlY3djY25jLWhmalJIMUhiTWw4WnlDckNsbTJpOWc\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb20yaFBsVDZpSUVWSmh0VU5TOVhIX0N5XzhlRktVS0JPRHo4dExodDU1QU1Ba19weVpseU5kbG9HSkhWbEI0Q2UwdTBVWktQMjVCaDFsenlJRVpWaXpBMDJhZ3dKdUotemRyWVB4cVBZNXNKRWxKNUZZcWtOQnhiR0RoUjVjckxfMUhqaDNlY3djY25jLWhmalJIMUhiTW\",\"w4WnlDckNsbTJpOWc\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K52",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR0lDM09LaVQ1N0NzVVdOR0JjWFdNU1BiM0c3a1JTQ0ZHNjFJc2NLTUc0VWJzS2NrbmkzUlRDV0tNdTNqYjVQV2o0anBId2hmMjhhNjQ4ejdid3NBblRhZkJjZGg4b3lJVWpiR0xMSFozMG1nUFlzQWhfNjZMUWJtX1J2N1hmcHA0NkNWUXkxZFZhZnFUQU1TdnNTS1JLcXIxbjh0V0h5RXJseml5aHdVbjVKZkVlY3J4NW05TDREQXREQ3plR2l1Zk15dDFOVGdVSkMwbUdVVjA3MHRrWWpGbGd5Z2Q\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR0lDM09LaVQ1N0NzVVdOR0JjWFdNU1BiM0c3a1JTQ0ZHNjFJc2NLTUc0VWJzS2NrbmkzUlRDV0tNdTNqYjVQV2o0anBId2hmMjhhNjQ4ejdid3NBblRhZkJjZGg4b3lJVWpiR0xMSFozMG1nUFlzQWhfNjZMUWJtX1J2N1hmcHA0NkNWUXkxZFZhZnFUQU1TdnNTS1JLcX\",\"Ixbjh0V0h5RXJseml5aHdVbjVKZkVlY3J4NW05TDREQXREQ3plR2l1Zk15dDFOVGdVSkMwbUdVVjA3MHRrWWpGbGd5Z2Q\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K53",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1lRaldFb1JVWG5Fc1g1ZEhaR0NZY0ViejFvc1dUY19KRW9GN2QxbG5HcXRyd0JpaUR5YU5ZT1pHTEVIY2JHYTRPejNYNVVTcEtwVUI0SEltbWtMRHFCRS1uUGlyaWhMMURUU290TmpOYjI3Q2p6cmVlczE0cHJQZVUwVGI4VkNXSHlQRjZIaUlmdDBKVjVGc0gzaEh3QnV2NUdpVzlSbHhSUQ\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1lRaldFb1JVWG5Fc1g1ZEhaR0NZY0ViejFvc1dUY19KRW9GN2QxbG5HcXRyd0JpaUR5YU5ZT1pHTEVIY2JHYTRPejNYNVVTcEtwVUI0SEltbWtMRHFCRS1uUGlyaWhMMURUU290TmpOYjI3Q2p6cmVlczE0cHJQZVUwVGI4VkNXSHlQRjZIaUlmdDBKVjVGc0gzaEh3Qn\",\"V2NUdpVzlSbHhSUQ\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K54",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTElzV2sxemtvZC1aWWtxc2FnSGhfMGoyRGdDS0wtMzlRTE9NTzJXVHlqY2VsbnE5czd1ZmpfQ1BtS2trQmhnbjctSjJIWGNvRHlfMmt0UERqRktiRUd1NTNxNlJGWEk5dzBwTjY4VGNTWkhCcXBFTHZFcnJ5dGYyS3dNVUhkY1k5YlhZLXFKNDJlRlhacVgtYUg1SzJPYzJvTFJUckwzVkEyX1Zjd0Fnd2tnVE5hUjkwU0pBT1UtTjQ\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTElzV2sxemtvZC1aWWtxc2FnSGhfMGoyRGdDS0wtMzlRTE9NTzJXVHlqY2VsbnE5czd1ZmpfQ1BtS2trQmhnbjctSjJIWGNvRHlfMmt0UERqRktiRUd1NTNxNlJGWEk5dzBwTjY4VGNTWkhCcXBFTHZFcnJ5dGYyS3dNVUhkY1k5YlhZLXFKNDJlRlhacVgtYUg1SzJPYz\",\"JvTFJUckwzVkEyX1Zjd0Fnd2tnVE5hUjkwU0pBT1UtTjQ\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K56",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPamY1dWE4RW9wSExlOC0zSm9oc1phdGFzaWVLWXI5WmlxWUFLRkNneVZLX012R0VwMjFCamxGZUtlT2NRUDIwZ3RRMmdWdncwcmZPVGY4TzVmQXR3dTJ3c2EyVXlpeGd4VDlhR2ttUG1paEdMYktYWlE2NnowbXVETzU1TmpXVXowZUJta0xqQmM2eFpQSGtWS093S0FUZGFycEZvNzloUEp0U0xBS2NULS16NGhUQQ\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPamY1dWE4RW9wSExlOC0zSm9oc1phdGFzaWVLWXI5WmlxWUFLRkNneVZLX012R0VwMjFCamxGZUtlT2NRUDIwZ3RRMmdWdncwcmZPVGY4TzVmQXR3dTJ3c2EyVXlpeGd4VDlhR2ttUG1paEdMYktYWlE2NnowbXVETzU1TmpXVXowZUJta0xqQmM2eFpQSGtWS093S0FUZG\",\"FycEZvNzloUEp0U0xBS2NULS16NGhUQQ\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K57",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNNDNNWlJOTWJYOVk3bVVia2ZWTEhQWURlQjZZM2JkdXRhTVJIa0lrUzJnSVUyaV81eWhSMVU1NzlIYVhOVlhZLU9jLTVkdHFlLVM5SV9SU2Jpa21vZzdBVG1OVWlxNVc5OVdiOFQ4WXpqY29vcGJ4clJGbVNrd054cXpJZno4M2oxYU5GeklPal9ZZ0ZGTkJoWHZNTmI2S0k\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNNDNNWlJOTWJYOVk3bVVia2ZWTEhQWURlQjZZM2JkdXRhTVJIa0lrUzJnSVUyaV81eWhSMVU1NzlIYVhOVlhZLU9jLTVkdHFlLVM5SV9SU2Jpa21vZzdBVG1OVWlxNVc5OVdiOFQ4WXpqY29vcGJ4clJGbVNrd054cXpJZno4M2oxYU5GeklPal9ZZ0ZGTkJoWHZNTmI2S0\",\"k\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    },
+    {
+      "sheet": "Evidence",
+      "cell": "K62",
+      "original": "=IFERROR(HYPERLINK(\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2Z3cjlkRmppNmVOZ2MtVk5qZGY1WUNSZUtDalJIcTBlaVZsajNDZ0cxbzVfNzhkNzNRSDJ4Y1B3MzVhVng3NkJCX240aHpuY2k2cGFTeGpjRkhnWjlRbmhCa19CYUFRbzIzYjJKYVhoMnVUS1FLWmxFaWtKX3UzNGVsTzQ5ek53aXBONFlwaGo3UWQ2T1RlNnh5bDZxbjB3SF9tdEl5UnJUeU5HSmpPeHFGUnZ6WGoxY04wdWtaZTh6bjlUUXpWQVhLUUJHZ3FuUkstbDQwWVktWGvSAeABQVVfeXFMTjNGQUpQVUJXWHM1QlpacmhzaVpOSWNGTHY3TUQwME5SYVhfUTRkcG1wNTZqS2ZDeDliVzhhaHRWelZrVl9nOWZrN3BYM05NNTMxbHBNRW9SeFFNUGk1Tl9ZRWU3QXZVMkxOaS05WHA0SFRoNExGY1k5c0ktSnMtWVJGNDdWN0llZEFuSENuTDJ1djhFZWs1eWd5V3lJRVlqazVvR2RhYmRSalZibG1Na0JJR29wNE03UFdvekpRMmpqaU5JbDhyNkhtQlVScDJpaUFMZWhzYkRTaS1JdS03WEI\",\"Read source\"),\"Read source\")",
+      "returned": "=IFERROR(HYPERLINK(_xlfn._LONGTEXT(\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2Z3cjlkRmppNmVOZ2MtVk5qZGY1WUNSZUtDalJIcTBlaVZsajNDZ0cxbzVfNzhkNzNRSDJ4Y1B3MzVhVng3NkJCX240aHpuY2k2cGFTeGpjRkhnWjlRbmhCa19CYUFRbzIzYjJKYVhoMnVUS1FLWmxFaWtKX3UzNGVsTzQ5ek53aXBONFlwaGo3UWQ2T1RlNnh5bDZxbj\",\"B3SF9tdEl5UnJUeU5HSmpPeHFGUnZ6WGoxY04wdWtaZTh6bjlUUXpWQVhLUUJHZ3FuUkstbDQwWVktWGvSAeABQVVfeXFMTjNGQUpQVUJXWHM1QlpacmhzaVpOSWNGTHY3TUQwME5SYVhfUTRkcG1wNTZqS2ZDeDliVzhhaHRWelZrVl9nOWZrN3BYM05NNTMxbHBNRW9SeFFNUGk1Tl9ZRWU3QXZVMkxOaS05WHA0SFRoNExGY1k5c0ktSnMtW\",\"VJGNDdWN0llZEFuSENuTDJ1djhFZWs1eWd5V3lJRVlqazVvR2RhYmRSalZibG1Na0JJR29wNE03UFdvekpRMmpqaU5JbDhyNkhtQlVScDJpaUFMZWhzYkRTaS1JdS03WEI\"),\"Read source\"),\"Read source\")",
+      "equivalent_after_formula_wrapper_and_whitespace_normalization": true
+    }
+  ],
+  "limitations": [
+    "Source-balanced broad-pool sample, not a model-ranked shortlist or natural market sample.",
+    "Only one High label; recall for that class will be extremely unstable.",
+    "Reviewer supplied external evidence and changed some source fields; inference must retain the original frozen text.",
+    "Funding judgments are reviewer annotations, not independently verified financing facts.",
+    "No second reviewer or inter-reviewer agreement measurement.",
+    "Do not train or tune on these labels while calling this an untouched final test."
+  ]
+}

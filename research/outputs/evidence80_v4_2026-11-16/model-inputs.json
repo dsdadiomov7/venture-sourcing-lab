@@ -1,0 +1,485 @@
+{
+  "version": "evidence80-v4",
+  "records": [
+    {
+      "review_id": "D7-001",
+      "group_id": "discovery:45226a001cf34b1c",
+      "text": "Customer: Life and health insurance teams.\nProduct: Insurance workflow AI.\nWorkflow: Process applications and medical records, compare policies, check eligibility and structure claims documents.\nInputs: Applications, census files, medical evidence, EOBs and provider notes.\nOutputs: Underwriting packets, policy redlines, eligibility flags and searchable claim records.\nMarket: Life and health insurance.",
+      "text_sha256": "7f2ebaa4e75e1a029b3eb506c020a342e359346a156674d0ff8be7b64463e3d8"
+    },
+    {
+      "review_id": "D7-002",
+      "group_id": "discovery:2ca0b302b885c506",
+      "text": "Customer: P&C carriers, brokers and TPAs.\nProduct: Policy servicing agents.\nWorkflow: Process endorsements, certificates and premium audits.\nInputs: Policy data, change requests and payroll documents.\nOutputs: Draft endorsements, certificates and extracted audit data.\nMarket: P&C insurance operations.",
+      "text_sha256": "dac30aa8a70ad83fcd7b7aa8426627458202f76843aba68d76173315f86f52a3"
+    },
+    {
+      "review_id": "D7-003",
+      "group_id": "discovery:0a1bacb2c5edcda4",
+      "text": "Customer: Commercial MGAs, carriers, TPAs and wholesalers.\nProduct: Submission intake automation.\nWorkflow: Extract submission data, check appetite and synchronize policy systems.\nInputs: Submission emails, supplemental documents and loss runs.\nOutputs: Underwriter-ready records and policy-system updates.\nMarket: Commercial insurance.",
+      "text_sha256": "1bc18278af2bd64d2ed099f6b957c891c2dfbb58bd20651781118de4eab71918"
+    },
+    {
+      "review_id": "D7-004",
+      "group_id": "discovery:0244e83155065b84",
+      "text": "Customer: Insurance carriers, brokers, MGAs and TPAs.\nProduct: AI operations platform.\nWorkflow: Execute procedures, update systems and route exceptions.\nInputs: Operating procedures and workflow documents.\nOutputs: Completed tasks, system updates and exception routing.\nMarket: Insurance operations.",
+      "text_sha256": "8a53b6131b436296ef2202d1d2a362bfa9ade7a203aa080045b5ab4acd60498e"
+    },
+    {
+      "review_id": "D7-005",
+      "group_id": "discovery:572abb02bf77ffe2",
+      "text": "Customer: Employers and employees.\nProduct: Benefits guidance platform.\nWorkflow: Recommend benefits and assist enrollment, claims and appeals.\nInputs: Health needs, family circumstances and financial goals.\nOutputs: Personalized guidance and employee-benefit actions.\nMarket: Health and wealth benefits.",
+      "text_sha256": "0ba6c0eb1631d8dedb5b7f6fb00fe98b31b24bab2fc123219d450a3e3356f94f"
+    },
+    {
+      "review_id": "D7-006",
+      "group_id": "discovery:dee7a7a4cb417b25",
+      "text": "Customer: Employers, benefits advisors, TPAs and PEOs.\nProduct: Benefits navigation platform.\nWorkflow: Answer benefits questions and support coverage and cost decisions.\nInputs: Plan documents, enrollment, networks and cost data.\nOutputs: Personalized answers and benefit recommendations.\nMarket: Employer health benefits.",
+      "text_sha256": "6ccd0a782b67bff171a9cbbb126adab33509dee0fdc80f17b6b6a0e294cfb784"
+    },
+    {
+      "review_id": "D7-007",
+      "group_id": "discovery:59b5b21d5d23f118",
+      "text": "Customer: Employee-benefits enrollees.\nProduct: AI benefits assistant.\nWorkflow: Answer plan-specific enrollment and education questions.\nInputs: Plan documents and enrollee questions.\nOutputs: Benefits answers.\nMarket: Employee benefits.",
+      "text_sha256": "bf5102207166dab08e0f0b1a9f114dcf794306068cff9546ddf3a9f53c52e6ce"
+    },
+    {
+      "review_id": "D7-008",
+      "group_id": "discovery:dab85c987b7632ee",
+      "text": "Customer: Life and health insurance brokers and carriers.\nProduct: Underwriting and distribution AI.\nWorkflow: Review APS, prepare quotes and support case placement.\nInputs: APS records, intake emails and underwriting inquiries.\nOutputs: Source-linked APS summaries and carrier-ready quotes.\nMarket: Life and health insurance distribution.",
+      "text_sha256": "3a9c7975e197d6ec98528d9f8e690c35ee5fc8fca6cd748ec6012315ed6580ea"
+    },
+    {
+      "review_id": "D7-009",
+      "group_id": "company:5b355841bb84eb8c",
+      "text": "Customer: Molecular diagnostics and precision medicine teams.\nProduct: Reimbursement intelligence.\nWorkflow: Maintain and operationalize reimbursement policies and rules.\nInputs: Payer policies, contracts and coverage rules.\nOutputs: Cited rules usable in billing systems.\nMarket: Diagnostics reimbursement.",
+      "text_sha256": "aea856c20507cd354f2632443d5567d4a8c95715fd8e6a58e0bdd694c396fa84"
+    },
+    {
+      "review_id": "D7-010",
+      "group_id": "company:13a819c9de4fe923",
+      "text": "Customer: Enterprise data teams.\nProduct: Data migration platform.\nWorkflow: Profile, map, transform, reconcile and validate migration.\nInputs: Schemas, source data, files or DDL.\nOutputs: Proposed mappings, migrated records and validation results.\nMarket: Enterprise data operations.",
+      "text_sha256": "28d90279733d1d2401eba49a44aa83628dc81002b2526055b1c4678ad6e03dab"
+    },
+    {
+      "review_id": "D7-011",
+      "group_id": "company:b54696a811b74166",
+      "text": "Customer: Organizations automating internal work.\nProduct: Local automation applications.\nWorkflow: Read emails, organize documents, summarize intake and notify staff.\nInputs: Emails, PDFs and requests.\nOutputs: Summaries, categorized intake and notifications.\nMarket: General business operations.",
+      "text_sha256": "eee9c0e87d677f075e66f65c6c011e02649d60ea2489fb7ca2f0db7e174e24c3"
+    },
+    {
+      "review_id": "D7-012",
+      "group_id": "company:c24254b582290c7f",
+      "text": "Customer: Government and enterprise teams.\nProduct: Cryptographic security and identity platforms.\nWorkflow: Cryptographic discovery, protection and identity assurance.\nInputs: Endpoint and network observations of cryptographic assets.\nOutputs: Cryptographic inventories, risk findings and approved change records.\nMarket: Cybersecurity.",
+      "text_sha256": "06b2e1601138af5e2584fe268adbfd54861a01d119b069a0a2bb592d18dd2354"
+    },
+    {
+      "review_id": "D7-013",
+      "group_id": "company:0eb566dd1cd3d02b",
+      "text": "Customer: Content creators.\nProduct: Accounting and financial services.\nWorkflow: Provide bookkeeping, tax filing and financial guidance.\nInputs: Creator business and income information.\nOutputs: Tax filings and financial guidance.\nMarket: Creator-economy accounting.",
+      "text_sha256": "75f18f14dd25acbe856a76e98e87650b71423fcc28a89ff8e460b2f464d6283e"
+    },
+    {
+      "review_id": "D7-014",
+      "group_id": "company:0620dd017a853ccd",
+      "text": "Customer: Recruiters and hiring teams.\nProduct: Recruiting AI.\nWorkflow: Source candidates, conduct outreach, review applications, screen candidates, record interview notes and prepare reports, with hiring decisions made by people.\nInputs: Hiring requirements and candidate applications.\nOutputs: Candidate shortlists, outreach and interview reports.\nMarket: Recruiting.",
+      "text_sha256": "89a29039bcde4981524deff0d5aab24a2e2830ab7b18a987a8f4b80d9472e1a4"
+    },
+    {
+      "review_id": "D7-015",
+      "group_id": "company:ead520c1f68be60e",
+      "text": "Customer: United States and allied national-security organizations.\nProduct: Cyber-operations software.\nWorkflow: Develop and scale capabilities for cyber conflict.\nMarket: Defense.",
+      "text_sha256": "1b9cb33c3ce5e62583c90ce3a7ba5882b7d7f184d757a388544ccb6edfdf52b2"
+    },
+    {
+      "review_id": "D7-016",
+      "group_id": "company:9c1376cb4600cae8",
+      "text": "Customer: Product, engineering and other enterprise teams.\nProduct: Technical knowledge platform.\nWorkflow: Answer technical questions from a codebase.\nInputs: Code and questions.\nOutputs: Technical answers via web, Slack, Teams or agents.\nMarket: Software knowledge.",
+      "text_sha256": "24e9010051e78cf47f226594322afc52e57438a0d0d5ae729c0d738be8862d09"
+    },
+    {
+      "review_id": "D7-017",
+      "group_id": "company:875cee4ea7e0ee8b",
+      "text": "Customer: Financial institutions.\nProduct: Regulated-operations AI agents.\nWorkflow: Support loan servicing, file review and payment follow-up.\nInputs: Servicing files and customer calls.\nOutputs: Reviews, call summaries and activity records.\nMarket: Lending and banking.",
+      "text_sha256": "d7c394e24bc0658311fd6ed5068f76558c8ed2ce2655c4c953a4a3703ac6cd0d"
+    },
+    {
+      "review_id": "D7-018",
+      "group_id": "company:386d1c91f44e045f",
+      "text": "Customer: Space and defense companies.\nProduct: Space insurance brokerage.\nWorkflow: Arrange insurance for spacecraft missions.\nOutputs: Arranged commercial and space-asset insurance coverage.\nMarket: Space insurance.",
+      "text_sha256": "39636d4aa77b65434e60610500fbda9bb55fb60cb9d9c06a07b671d068195631"
+    },
+    {
+      "review_id": "D7-019",
+      "group_id": "company:cb3a9e70e51c2f47",
+      "text": "Customer: Financial-services and advisory teams preparing deal analyses and client materials.\nProduct: Workflow automation.\nWorkflow: Prepare presentations and financial models; answer diligence requests from documents; screen acquisition targets; assemble investment-committee memos.\nInputs: Templates, earnings releases and transcripts.\nOutputs: Documents, decks and financial models.\nMarket: Financial research, transaction advisory and investment workflows.",
+      "text_sha256": "285d44e69bf3a3163d8f28408c8b8a86b5ede33fbe2b9276bf6f5aa5f6bfca8f"
+    },
+    {
+      "review_id": "D7-020",
+      "group_id": "company:40a9543b0f7b0cf9",
+      "text": "Customer: Enterprises and developers.\nProduct: Voice intelligence.\nWorkflow: Detect conversational fraud, abuse, compliance issues and agent failures.\nInputs: Conversation audio.\nOutputs: Alerts and detected events.\nMarket: Cross-industry voice operations.",
+      "text_sha256": "3ea99d970c8de7b1fede5afcea332f77290e879aadf4a3736ecc0ec89bca001c"
+    },
+    {
+      "review_id": "D7-021",
+      "group_id": "company:bb84dd8999b353a3",
+      "text": "Customer: European insurers.\nProduct: Speech-to-speech infrastructure.\nWorkflow: Handle first notice of loss, policy inquiries and renewal calls.\nInputs: Spoken policy numbers, claims references and damage descriptions.\nOutputs: Captured insurance data and voice responses.\nMarket: European insurance.",
+      "text_sha256": "83afe8070559d55bf08db43deb0cbcb1da4ba10318c899b155f76e002d9fdef4"
+    },
+    {
+      "review_id": "D7-022",
+      "group_id": "company:1af095e545cb5dee",
+      "text": "Customer: Organizations seeking ISO certification.\nProduct: Compliance platform.\nWorkflow: Track controls, organize evidence and assign audit tasks.\nInputs: Policies and compliance evidence.\nOutputs: Progress tracking, organized evidence and task notifications.\nMarket: Compliance operations.",
+      "text_sha256": "c6c19dc105eb57b325230146abcd09e230c4e359aab6d1193fdc5ed578b85064"
+    },
+    {
+      "review_id": "D7-023",
+      "group_id": "company:0ba89a138d533c1c",
+      "text": "Customer: Hospitals and care teams.\nProduct: Patient-journey software.\nWorkflow: Coordinate acquisition, care and post-discharge workflows alongside hospital systems.\nInputs: Patient interactions and connected hospital systems.\nOutputs: Drafts, routing and reminders for human approval.\nMarket: Healthcare delivery.",
+      "text_sha256": "b320ce0187c5f1279f1ab9ff8b5e2249cfb69b8015ae0da7e53cffce42ca49ad"
+    },
+    {
+      "review_id": "D7-024",
+      "group_id": "company:7496647d73e07322",
+      "text": "Customer: Engineering, research and operations teams.\nProduct: Human-agent collaboration workspace.\nWorkflow: Support collaboration and integrations with work tools.\nInputs: Team messages, requests and connected work context.\nOutputs: Agent and human messages, coordinated tasks and work products.\nMarket: Team collaboration.",
+      "text_sha256": "2507f02efd3d9e2229ea8ce3a7823b5c068cc4961dfb25f79a9a1695dfb14828"
+    },
+    {
+      "review_id": "D8-001",
+      "group_id": "reuse:U4-012",
+      "text": "Customer: Hiring managers and external-workforce teams.\nProduct: Workforce AI agents.\nWorkflow: Classify engagements, source workers, onboard and coordinate payments.\nInputs: Hiring requests, supplier panels, documents and timesheets.\nOutputs: Scopes, shortlists, onboarding actions and payment workflows.\nMarket: External workforce management.",
+      "text_sha256": "51ee00b29c18ec8982bbb2ddbeaffb48faab24db5de04827b4aa8db7a089c91d"
+    },
+    {
+      "review_id": "D8-002",
+      "group_id": "reuse:D6-001",
+      "text": "Customer: Italian employers and employees.\nProduct: Benefits card and HR platform.\nWorkflow: Provide fringe, flexible and meal benefits through a payment card.\nOutputs: Benefits and meal-card payments.\nMarket: Italian employee welfare.",
+      "text_sha256": "58ba03d9a1f6f6b9f7a4ee986ef597ab560d34568571714468312aefe015b86d"
+    },
+    {
+      "review_id": "D8-003",
+      "group_id": "reuse:D6-003",
+      "text": "Customer: Financial institutions, lenders and business-verification teams.\nProduct: Business identity and risk platform.\nWorkflow: Verify businesses and assess credit and fraud risk.\nInputs: Business registries, liens, verification and digital-footprint data.\nOutputs: Business verification and risk ratings.\nMarket: Financial identity and risk.",
+      "text_sha256": "d262124f161f6fbec19ff5d0ed630fac772341ed98ece58357be2ab785a34e5e"
+    },
+    {
+      "review_id": "D8-004",
+      "group_id": "reuse:U4-006",
+      "text": "Customer: Employers and dual-income families.\nProduct: Health reimbursement arrangement and plan decision support.\nWorkflow: Compare household health plans and administer reimbursement for spouse-plan expenses.\nInputs: Health-plan details and employee reimbursement claims.\nOutputs: Plan comparisons and reimbursement payments.\nMarket: Employer health benefits.",
+      "text_sha256": "078a3380698e101b1b449d8ca7bd087e503a3e35c12ef8a03abc8ecad7473f98"
+    },
+    {
+      "review_id": "D8-005",
+      "group_id": "reuse:U4-014",
+      "text": "Customer: Healthcare teams using payer coverage rules.\nProduct: Medical-policy intelligence.\nWorkflow: Track coverage policies and extract required codes and documentation.\nInputs: Payer medical coverage policies.\nOutputs: Coverage intelligence and extracted medical codes.\nMarket: Healthcare reimbursement.",
+      "text_sha256": "561807f40f089899b88753a573864717b2305e18d91753b93be709b8ba008007"
+    },
+    {
+      "review_id": "D8-006",
+      "group_id": "reuse:U4-008",
+      "text": "Customer: Mortgage and auto lenders, vehicle dealerships, rental-car businesses, employers checking driver coverage, and software platforms.\nProduct: Insurance data infrastructure.\nWorkflow: Verify coverage, monitor policies, extract documents and update policy data.\nInputs: Carrier policy data and documents.\nOutputs: Extracted coverage data, validation and change alerts.\nMarket: Vehicle and property insurance verification, including home, renters and flood policies.",
+      "text_sha256": "b8178e61de49afe5c5632f51e07d5dde77f5f1cc02b9a26e949c3d7a47c6b606"
+    },
+    {
+      "review_id": "D8-007",
+      "group_id": "reuse:U4-007",
+      "text": "Customer: Construction employers.\nProduct: Workforce management platform.\nWorkflow: Combine payroll, HR, finance and field operations.\nInputs: Time, project, employee and expense data.\nOutputs: Payroll, field reports and job-cost tracking.\nMarket: Construction workforce operations.",
+      "text_sha256": "9aafef76cb2e997e70d53e2d58f0acdbcca4871a1606bd84b9a79232a365b6ad"
+    },
+    {
+      "review_id": "D8-008",
+      "group_id": "reuse:U4-002",
+      "text": "Customer: Health insurers and TPAs, general insurers, and organizations in life insurance; separate offerings serve hospitals and banks.\nProduct: Risk AI for fraud and claims adjudication, DocInsight for document digitization, AutoClaim for claims processing, and CIPHR for hospital patient journeys.\nWorkflow: Assess insurance fraud and claims; digitize contracts and claims documents; check coverage, clinical information and coding; separately support hospital care coordination.\nInputs: Documents and clinical data.\nOutputs: Risk findings and document validation.\nMarket: Health and general insurance operations, with life insurance listed among served industries; distinct hospital and banking applications.",
+      "text_sha256": "97064c7364b072fb868fb520bb92f9a94fa6e99404ed15c17e3ed3f6a401bbd7"
+    },
+    {
+      "review_id": "D8-009",
+      "group_id": "reuse:U4-011",
+      "text": "Customer: Healthcare providers.\nProduct: Patient voice automation.\nWorkflow: Answer calls, schedule appointments and provide billing or coverage assistance.\nInputs: Patient calls and EHR scheduling data.\nOutputs: Appointments, routed calls and reminders.\nMarket: Healthcare-provider administration.",
+      "text_sha256": "a2e01a6663e3e95fac3ab4def791c4c467275ea2284949fb32f8b14cfb3d17a5"
+    },
+    {
+      "review_id": "D8-010",
+      "group_id": "reuse:U4-003",
+      "text": "Customer: Businesses with 1\u2013500 employees.\nProduct: Employee-benefits brokerage.\nWorkflow: Select plans, manage enrollment and support denied claims.\nInputs: Benefit-plan and enrollment needs.\nOutputs: Plan arrangements, enrollment support and claims assistance.\nMarket: Employee benefits.",
+      "text_sha256": "141d21982d6fbbbee1f8635b7db514624ef770496fe11186609473aef39ef59b"
+    },
+    {
+      "review_id": "D8-011",
+      "group_id": "reuse:D6-006",
+      "text": "Customer: Community health plans.\nProduct: Member intelligence.\nWorkflow: Identify member risks and recommend targeted engagement.\nInputs: Clinical, social and environmental data.\nOutputs: Member-risk insights and intervention recommendations.\nMarket: Managed care.",
+      "text_sha256": "5e637ed0299c14cb0ec7fe8e15d5432857f7071039d7bb50d785f37446586a07"
+    },
+    {
+      "review_id": "D8-012",
+      "group_id": "reuse:U4-013",
+      "text": "Customer: In-house legal teams.\nProduct: Legal intelligence.\nWorkflow: Route requests, review and redline agreements, extract metadata.\nInputs: Contracts, drafts and legal decisions.\nOutputs: Redlines, liability rankings and searchable contract metadata.\nMarket: Corporate legal operations.",
+      "text_sha256": "9b17caa2d39bf61a359fbe0988401eba004f128b0cb89345bbe98b48ae685eb9"
+    },
+    {
+      "review_id": "D9-001",
+      "group_id": "reuse-group:REUSE-048",
+      "text": "Customer: Insurance operations teams.\nProduct: Insurance workflow AI.\nWorkflow: Support underwriting, policy servicing and claims preparation.\nInputs: Applicant, policy and claim documents.\nOutputs: Quotes, missing-information flags and adjuster recommendations.\nMarket: Insurance operations.",
+      "text_sha256": "634dd0a21877563aace339e758617787bb326d735be396ff74dd1a1ecf7128e8"
+    },
+    {
+      "review_id": "D9-002",
+      "group_id": "reuse-group:REUSE-105",
+      "text": "Customer: Banks and credit unions.\nProduct: BSA/AML and fraud platform.\nWorkflow: Business verification, monitoring and due diligence.\nInputs: Customer profiles, behavior and transactions.\nOutputs: Risk alerts, investigation reports and regulatory filings.\nMarket: Banking compliance.",
+      "text_sha256": "b7b7d01aae8e54da3902a5ade7b2cb9e3e53d3a926e0ae75f47d02fbe1dda309"
+    },
+    {
+      "review_id": "D9-003",
+      "group_id": "reuse-group:REUSE-057",
+      "text": "Customer: Insurance organizations and enterprises in banking, lending and wealth management.\nProduct: Document process automation.\nWorkflow: Process policy endorsements; apply reimbursement rules to health-provider billing; categorize and route complaints.\nInputs: Endorsement requests, billing documents and complaints.\nOutputs: Processed invoices, compliance validation and routed complaints.\nMarket: Insurance and other regulated financial-services document workflows.",
+      "text_sha256": "ad01b999c58fee7249778cb78954b0cf81981883feb826d05b9565a5a0df420b"
+    },
+    {
+      "review_id": "D9-004",
+      "group_id": "reuse-group:REUSE-065",
+      "text": "Customer: German digital businesses.\nProduct: Tax advisory and accounting platform.\nWorkflow: Maintain bookkeeping, payroll and tax filings with human review.\nInputs: Transactions and accounting documents.\nOutputs: Financial statements, payroll and tax returns.\nMarket: German business accounting.",
+      "text_sha256": "f535a49f6c3752adaef483f6e2dbb45f21e15ad7cecd62745fa397064b44aae0"
+    },
+    {
+      "review_id": "D9-005",
+      "group_id": "reuse-group:REUSE-019",
+      "text": "Customer: Brokers and underwriters.\nProduct: Insurance risk-trading platform.\nWorkflow: Structure submissions, support underwriting and report portfolio risk.\nInputs: Submission documents and risk data.\nOutputs: Structured risk records and reports.\nMarket: Specialty insurance and reinsurance.",
+      "text_sha256": "25ce103fdd094985b03407e4e6e315783638e816a973e718796f75efe4f02b13"
+    },
+    {
+      "review_id": "D9-006",
+      "group_id": "reuse-group:REUSE-104",
+      "text": "Customer: Enterprise teams deploying AI agents.\nProduct: Agent-tool governance.\nWorkflow: Apply identity, access and argument-level policies to agent actions.\nInputs: Tool calls, identities and policy rules.\nOutputs: Governed actions, human-review requests and audit records.\nMarket: Enterprise AI governance.",
+      "text_sha256": "e2c904eda01991d66735afea84b42298e3a3be49acb0434e3d6c7f59db095774"
+    },
+    {
+      "review_id": "D9-007",
+      "group_id": "reuse-group:REUSE-038",
+      "text": "Customer: Insurance brokerages.\nProduct: Brokerage AI platform.\nWorkflow: Check policies, process documents and update agency records.\nInputs: Policy documents and agency-system data.\nOutputs: Policy checks, notes, tasks and endorsement requests.\nMarket: Commercial, personal and employee-benefits insurance.",
+      "text_sha256": "d02743601fd2c57c734ba0b7b2cab303fc9d23aed63b0ff3160ac6e37501369b"
+    },
+    {
+      "review_id": "D9-008",
+      "group_id": "reuse-group:REUSE-053",
+      "text": "Customer: French insurance brokers.\nProduct: Broker workflow assistant.\nWorkflow: Import customer records, request quotes and prepare renewals with human validation.\nInputs: Customer records, contracts and broker requests.\nOutputs: Quote requests, customer records and renewal workflows.\nMarket: Insurance brokerage.",
+      "text_sha256": "64201ae352952d2923752f2ccbdb07f6078439860dca1cbed6c124a933422233"
+    },
+    {
+      "review_id": "D9-009",
+      "group_id": "reuse-group:REUSE-026",
+      "text": "Customer: Healthcare organizations.\nProduct: Patient access AI.\nWorkflow: Schedule appointments, process referral faxes and run patient outreach.\nInputs: Patient communications, faxes and visit notes.\nOutputs: Booked appointments, classified referrals and patient responses.\nMarket: Healthcare-provider operations.",
+      "text_sha256": "456063b4fe73f561bb3eabe28bafaa45ef20af1240f1a21eac5bc99c3e7f3f89"
+    },
+    {
+      "review_id": "D9-010",
+      "group_id": "reuse-group:REUSE-108",
+      "text": "Customer: Small-business owners and advisors.\nProduct: AI business advisory.\nWorkflow: Analyze business performance and support planning.\nInputs: Business financial data and owner questions.\nOutputs: Business insights, valuation and plans.\nMarket: Small-business advisory.",
+      "text_sha256": "f2fbcff48f9408e3610908d7bf1db2c9da1221383af01665321300e793638bf1"
+    },
+    {
+      "review_id": "D9-011",
+      "group_id": "reuse-group:REUSE-102",
+      "text": "Customer: Founders, operators and sponsors of mid-market companies.\nProduct: AI-assisted professional advisory.\nWorkflow: Assess growth, margins and exit readiness under senior professional review.\nOutputs: Reviewed advisory findings.\nMarket: Professional advisory.",
+      "text_sha256": "83375decad18f7ec71630e61cee70be2bfba74350b1a182318b5845638c315d1"
+    },
+    {
+      "review_id": "D9-012",
+      "group_id": "reuse-group:REUSE-084",
+      "text": "Customer: Insurers, TPAs, brokers and industrial enterprises.\nProduct: Risk prevention and insurance automation.\nWorkflow: Connect site monitoring with underwriting, claims triage and fraud analysis.\nInputs: Site imagery, sensor data and product prospectus.\nOutputs: Site risk scores, pricing and claims analysis.\nMarket: Industrial risk and multiple insurance lines.",
+      "text_sha256": "ce35bfd36ab55b19856eab1f121648227964bce72e257ee5c076c4afb95a059b"
+    },
+    {
+      "review_id": "D11-001",
+      "group_id": "d11:cf389f08facb4703",
+      "text": "Customer: Insurance fraud and investigation teams.\nProduct: Fraud and risk AI.\nWorkflow: Prioritize fraud cases, guide investigations and automate case tasks.\nInputs: Claims, policy documents and external data.\nOutputs: Fraud alerts, case insights and investigation plans.\nMarket: Insurance fraud management.",
+      "text_sha256": "c53cfa6e36d77492c2000bfb74f47f4e07ade062931a9a70c328d5623ff1fe78"
+    },
+    {
+      "review_id": "D11-002",
+      "group_id": "d11:469fb54a76586d9d",
+      "text": "Customer: Real-estate deal teams.\nProduct: Deal-management platform.\nWorkflow: Centralize deal data, manage pipelines and execute transactions.\nInputs: Deal data.\nOutputs: Pipeline views and deal insights.\nMarket: Real-estate investment.",
+      "text_sha256": "e827a9c33f80ff2d4f57adf1bd3a098740ca311aec25a18e7270b70a866201e0"
+    },
+    {
+      "review_id": "D11-006",
+      "group_id": "d11:7898a8874a8fc48e",
+      "text": "Customer: Finance and accounting teams.\nProduct: Accounts-payable AI.\nWorkflow: Capture and code invoices, match purchase orders, route approvals and exceptions, post accounting entries, and initiate payments through VicPay.\nInputs: Invoices.\nOutputs: Coded invoices, approval audit trails, accounting postings and payments through VicPay.\nMarket: Accounts payable.",
+      "text_sha256": "d35d625d6ff62db3879cc88c6be57cf65ef95e0842a91246f394a0808d18c550"
+    },
+    {
+      "review_id": "D11-008",
+      "group_id": "d11:7bc88ebb6d01d4dd",
+      "text": "Customer: Procurement teams.\nProduct: Procurement orchestration.\nWorkflow: Coordinate purchasing requests from intake through payment.\nInputs: Purchasing requests.\nOutputs: Requests routed to responsible teams and procurement visibility.\nMarket: Corporate procurement.",
+      "text_sha256": "61438d0100e0cb8f0620356b49140b5935bd692e7bdf4636014b75df42d4ebc6"
+    },
+    {
+      "review_id": "D11-009",
+      "group_id": "d11:6c9fdfc5eb4bae98",
+      "text": "Customer: Insurers, MGAs and TPAs.\nProduct: Claims workflow platform.\nWorkflow: Enable claims teams to configure workflow automation.\nInputs: Claim events, claim data and workflow rules.\nOutputs: Status messages, populated forms and external summaries.\nMarket: P&C claims management.",
+      "text_sha256": "3c1fa8839ff81b7194009491efb2eacc184d0e94bb0dda52b59561952148f4ef"
+    },
+    {
+      "review_id": "D11-010",
+      "group_id": "d11:55b57c9d6eba0e2c",
+      "text": "Customer: Commercial real-estate teams.\nProduct: Real-estate deal software.\nWorkflow: Manage relationships, market deals and close transactions.\nInputs: Confirmed deal facts and firm templates.\nOutputs: Offering memorandums, financing packages and investment memos.\nMarket: Commercial real estate.",
+      "text_sha256": "be90554fa90eb2c5c5a88a21ddf93f748a8ae7e9d0f41317a31d1973b931d28e"
+    },
+    {
+      "review_id": "D11-011",
+      "group_id": "d11:07e76553e8d135be",
+      "text": "Customer: Insurers and companies outsourcing claims.\nProduct: Technology-enabled claims service.\nWorkflow: Combine AI and claims staff to handle outsourced claims.\nInputs: Claims.\nOutputs: Claims handling service.\nMarket: Insurance claims administration.",
+      "text_sha256": "8f5a3f14f82fdd17393096516f9185cc285ee49531ba795f07b7275951f0aaf1"
+    },
+    {
+      "review_id": "D11-012",
+      "group_id": "d11:c8c384ef6cd26471",
+      "text": "Customer: Accounts-payable teams.\nProduct: Invoice automation.\nWorkflow: Extract and validate invoice data and post to ERP, including medical invoices in a published customer case.\nInputs: Supplier and medical invoices plus validation reference data.\nOutputs: Validated invoice records and ERP postings.\nMarket: Accounts payable.",
+      "text_sha256": "b8beb4b7d86d080eb791a5b9a2196e0a73eba4319f3624de22a9c93c078aa7d4"
+    },
+    {
+      "review_id": "D11-014",
+      "group_id": "d11:1d5aa3fde75bf929",
+      "text": "Customer: Legal, procurement and sales teams.\nProduct: Contract lifecycle management.\nWorkflow: Create, review, sign, store and analyze agreements.\nInputs: Contracts, deal history and negotiation knowledge.\nOutputs: Managed contracts and contract intelligence.\nMarket: Corporate contracting.",
+      "text_sha256": "100a3d4810de9046f3ea3ee6a753905a823d61c05c8fc192863cec671ba05f9e"
+    },
+    {
+      "review_id": "D11-016",
+      "group_id": "d11:12099977087b53c2",
+      "text": "Customer: Accountants and finance teams.\nProduct: Technical-accounting subledger.\nWorkflow: Calculate leases, debt, accruals and fixed assets and reconcile transactions.\nInputs: Source documents, invoices and bank feeds.\nOutputs: Schedules, journal entries, disclosure reports and variance flags.\nMarket: Technical accounting.",
+      "text_sha256": "f1d100c84ea26436e619091c304b5c76e8173feaf83ef7712d7d2b45959d6e2f"
+    },
+    {
+      "review_id": "D11-017",
+      "group_id": "d11:413d49a6318ebd8e",
+      "text": "Customer: Small businesses and employees.\nProduct: Health plans and benefits administration.\nWorkflow: Provide health coverage and administer member enrollment changes.\nInputs: Employee enrollment and benefit changes.\nOutputs: Updated plan enrollment and health coverage.\nMarket: Employer health insurance.",
+      "text_sha256": "158509614d7bd9de69ea3e5c4a2a64c6e4fb84d06e086433c4bb171b38d72948"
+    },
+    {
+      "review_id": "D11-020",
+      "group_id": "d11:735c9686fc9378a1",
+      "text": "Customer: Employers and employees.\nProduct: Flexible-benefits platform.\nWorkflow: Administer spending accounts and benefit payments.\nInputs: Employer benefit rules and employee claims.\nOutputs: Benefit purchases, card payments and claims administration.\nMarket: Employee benefits.",
+      "text_sha256": "a54d525beedfac1dbbd81ace76695e46314af801f08f3c44186478ba9f31d498"
+    },
+    {
+      "review_id": "D11-021",
+      "group_id": "d11:228133f61f06b126",
+      "text": "Customer: Landlords and property managers.\nProduct: Property management software.\nWorkflow: Manage rentals, residents, payments and routine workflows.\nInputs: Property and resident data.\nOutputs: Property workflows and financial reports.\nMarket: Rental property operations.",
+      "text_sha256": "a528b65ce93e26ef1842775a7d5642c37c4e5452356a8dc5a309a6a0954b3c29"
+    },
+    {
+      "review_id": "D11-022",
+      "group_id": "d11:30b5b45bb2159bf3",
+      "text": "Customer: Enterprise employees.\nProduct: Enterprise search and AI.\nWorkflow: Find information across connected applications.\nInputs: Company content and search questions.\nOutputs: Company-context answers and search results.\nMarket: Cross-industry knowledge work.",
+      "text_sha256": "436763f77e473ec6aee578553b00fa0bb21ad013e9186a8f6439190bd05f9b09"
+    },
+    {
+      "review_id": "D11-024",
+      "group_id": "d11:4e06862384940062",
+      "text": "Customer: Private-market fund managers.\nProduct: Fund operating system.\nWorkflow: Connect investor relations, fundraising, accounting, treasury and reporting.\nInputs: Investor and fund data.\nOutputs: Fund reports and capital-activity workflows.\nMarket: Private-market investment operations.",
+      "text_sha256": "24df4b31b65fbbfbfe5887b9ffe9889bdb7c8dd7edfe6d60a14e53489b2b5ed3"
+    },
+    {
+      "review_id": "D11-025",
+      "group_id": "d11:ea617aee713ba8f5",
+      "text": "Customer: Insurance underwriters.\nProduct: Underwriting recommendations.\nWorkflow: Assess submissions against guidelines and prioritize cases for review.\nInputs: Business name, address, applications and underwriting guidelines.\nOutputs: Decline, quote or manual-review recommendations.\nMarket: Business insurance underwriting.",
+      "text_sha256": "9d32040ec96d46811404011264b443350486ddcb35a905eea265f6466a255dd4"
+    },
+    {
+      "review_id": "D11-027",
+      "group_id": "d11:e3fd9218ac70cf83",
+      "text": "Customer: Insurance carriers, reinsurers, MGAs and brokers.\nProduct: Insurance document ingestion.\nWorkflow: Read unstructured documents, structure fields and update connected systems.\nInputs: Submissions, loss runs, claims documents, correspondence and financial transactions.\nOutputs: Structured fields delivered to insurance systems.\nMarket: Insurance operations.",
+      "text_sha256": "654e45a655a5f8b059d45a1073eb9f6d6e1d85a817fa5c3641541c506a9d5f9a"
+    },
+    {
+      "review_id": "D11-028",
+      "group_id": "d11:8d68c70296ab89ef",
+      "text": "Customer: Carriers and MGAs.\nProduct: Insurance core platform.\nWorkflow: Process submissions, quotes, servicing and renewals.\nInputs: Submissions and policy transactions.\nOutputs: Quotes and updated policy records.\nMarket: Insurance operations.",
+      "text_sha256": "b2805acee80c26cd79c6b2a2bf648498477bbee90a6f2c10a7cbaa00b992bc9f"
+    },
+    {
+      "review_id": "D11-029",
+      "group_id": "d11:10149e16ea3c915d",
+      "text": "Customer: Employers and employees.\nProduct: Employee-benefits platform.\nWorkflow: Administer spending accounts and integrate enrollment, contributions and deductions.\nInputs: HRIS and payroll data.\nOutputs: Benefit enrollment, contributions and deductions.\nMarket: Employee benefits.",
+      "text_sha256": "dcc9b0521fa782112993303b5048326ce23b98723eb8d0fbb14c5cbc33485a2c"
+    },
+    {
+      "review_id": "D11-030",
+      "group_id": "d11:7c2a7fd430f4ffa4",
+      "text": "Customer: Carriers, ECAs, MGAs and brokers.\nProduct: Specialty-insurance platforms.\nWorkflow: Run specialty lines, process documents, route work and support underwriting.\nInputs: Insurance documents.\nOutputs: Routed workflows and decision support.\nMarket: Trade credit, surety and specialty insurance.",
+      "text_sha256": "1953d06b1442e747be2437a7f390f0d661423d7cf0af3056d6f4563e769b3635"
+    },
+    {
+      "review_id": "D13-001",
+      "group_id": "d13:cocoon",
+      "text": "Customer: Employer HR teams and employees.\nProduct: Leave-claims software.\nWorkflow: Identify benefits, prefill claims and track claim status.\nInputs: HRIS tenure, address and salary data.\nOutputs: Prefilled forms, guidance and claims tracking.\nMarket: Employee leave benefits.",
+      "text_sha256": "30e94190e75bfccccff418e8e417fad97cbcb844334c0ce58a6bd51ba3c8ae11"
+    },
+    {
+      "review_id": "D13-002",
+      "group_id": "d13:tractable",
+      "text": "Customer: Auto insurers, repairers, recyclers and fleet operators.\nProduct: Image-based damage assessment.\nWorkflow: Assess damage and support motor claims, appraisal and salvage.\nInputs: Vehicle images.\nOutputs: Damage estimates, certainty scores and parts identification.\nMarket: Automotive insurance and repairs.",
+      "text_sha256": "3542551c15cf5e033af6c463ad71dde575b959b42596e9b9de4cdaa114d677b7"
+    },
+    {
+      "review_id": "D13-003",
+      "group_id": "d13:noyo",
+      "text": "Customer: Benefits software providers and carrier-connected teams.\nProduct: Benefits operating system.\nWorkflow: Connect carriers and automate setup, enrollment and auditing.\nInputs: Benefits case and enrollment data.\nOutputs: Carrier-routed enrollment and tracked cases.\nMarket: Employee benefits administration.",
+      "text_sha256": "23499152047e698ec0752471bfe11885881f4327ac8b4e3fe58edf379b5792b9"
+    },
+    {
+      "review_id": "D13-004",
+      "group_id": "d13:abridge",
+      "text": "Customer: Clinicians, nurses and revenue-cycle teams.\nProduct: Clinical documentation AI.\nWorkflow: Convert clinical conversations into draft and billable documentation.\nInputs: Clinical conversations.\nOutputs: Draft clinical documentation.\nMarket: Healthcare-provider operations.",
+      "text_sha256": "34a9394a92bc56810f72f979281cc4e621423360d2ba5ea24f54f930d06e80e7"
+    },
+    {
+      "review_id": "D13-005",
+      "group_id": "d13:evolutioniq",
+      "text": "Customer: Insurance claims teams.\nProduct: Claims guidance AI.\nWorkflow: Support claims staff during claimant recovery.\nInputs: Medical information.\nOutputs: Claims guidance and medical insights.\nMarket: Disability, income protection, workers compensation and auto casualty.",
+      "text_sha256": "6280422f6e096bd9364058185eff3601e4b0b09a1274efe7b15ca09372be0efe"
+    },
+    {
+      "review_id": "D13-006",
+      "group_id": "d13:vanta",
+      "text": "Customer: Security, risk and compliance teams.\nProduct: Trust-management platform.\nWorkflow: Monitor compliance, assess vendor risk, complete questionnaires and manage procurement assessments.\nInputs: Compliance evidence, questionnaires and vendor-intake requests.\nOutputs: Policies, responses, risk assessments and procurement status.\nMarket: Enterprise compliance.",
+      "text_sha256": "f57aeb4840b0e3d32cf3d355ca008a7512c9742ce50c1d4afe90203a2942ac42"
+    },
+    {
+      "review_id": "D13-007",
+      "group_id": "d13:tilt",
+      "text": "Customer: HR teams.\nProduct: Leave-management platform.\nWorkflow: Manage leave and report trends.\nInputs: Leave-case data.\nOutputs: Leave reports and planning support.\nMarket: Employee leave administration.",
+      "text_sha256": "6108aebbbea3c66f28698148b1ea4a1125e8bc4a9edf9fc928f3e472f6e43a5f"
+    },
+    {
+      "review_id": "D13-008",
+      "group_id": "d13:akur8",
+      "text": "Customer: P&C and life insurers and pension firms.\nProduct: Actuarial software.\nWorkflow: Support pricing, reserving and life actuarial modeling.\nInputs: Model assumptions.\nOutputs: Actuarial modeling results.\nMarket: P&C, life insurance and pensions.",
+      "text_sha256": "1ee102c53c29e828be0453fe16c5ff0239ee089fa8b1a348bc1f2acb044674c5"
+    },
+    {
+      "review_id": "D13-009",
+      "group_id": "d13:anterior",
+      "text": "Customer: Health plans and delegated partners.\nProduct: Clinical and administrative AI.\nWorkflow: Support utilization management, payment integrity, policy reviews and appeals.\nInputs: Claims, charts, contracts and policies.\nOutputs: Clinical reviews, source-linked findings and determination letters.\nMarket: Health-plan operations.",
+      "text_sha256": "2b490c8c8843d34ea1102e3176538722df97e34c3e1b38b86d6ae096e38997cc"
+    },
+    {
+      "review_id": "D13-010",
+      "group_id": "d13:ramp",
+      "text": "Customer: Finance and accounting teams.\nProduct: Spend-management platform.\nWorkflow: Manage cards, expenses, procure-to-pay and accounting.\nInputs: Receipts and financial transactions.\nOutputs: Coded transactions and payment workflows.\nMarket: Corporate finance.",
+      "text_sha256": "6fb4997584f3a626b665ad9f74f1fa731ef0e6e27116f5c5cbfcc31a22c41c9d"
+    },
+    {
+      "review_id": "D13-011",
+      "group_id": "d13:sparrow",
+      "text": "Customer: Employers, payroll teams and employees.\nProduct: Leave-management software and service.\nWorkflow: Coordinate leave plans, filings and payroll calculations.\nInputs: Employee leave and payroll information.\nOutputs: Leave plans, notices and payroll reports.\nMarket: Employee leave administration.",
+      "text_sha256": "28a8908cd9aa8c7cc76ed9057aa0e47a14937410fe8884846673b28aadecd0a1"
+    },
+    {
+      "review_id": "D13-012",
+      "group_id": "d13:tennr",
+      "text": "Customer: Healthcare providers.\nProduct: Patient-flow AI.\nWorkflow: Process referrals, verify benefits, submit prior authorizations and transcribe orders.\nInputs: Clinical and coverage information, referrals and communications.\nOutputs: Referral routing, eligibility findings, authorization submissions and transcribed orders.\nMarket: Healthcare-provider administration.",
+      "text_sha256": "90862eba5e4d536ef3ad6906c13fff279ea2a19cf8f99fdef51f357cada90cc1"
+    }
+  ]
+}

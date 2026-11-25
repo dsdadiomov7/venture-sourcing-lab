@@ -1,0 +1,10 @@
+{
+  "passed_development_gate": false,
+  "baseline_reproduction_max_probability_difference": 0,
+  "changed_development_flags": 20,
+  "labels_changed": false,
+  "descriptions_changed": false,
+  "h14_rescored": false,
+  "deployed": false,
+  "independent_test": false
+}

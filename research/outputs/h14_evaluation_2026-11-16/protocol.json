@@ -1,0 +1,40 @@
+{
+  "packet_sha256": "e9825553ea88643a2aeaa294b144e0241408a195bc47cb63f66b287505431298",
+  "labels_sha256": "89eaec9f3c3ddfaa18a8982264a1f66767326061ea09d81d68326e6f58a61cc3",
+  "model_hashes": {
+    "tfidf-baseline-model.json": "d771c6ddc2be9377b09e13cc99d7cf8ff5a3aeb0fbfe2cfbe03e2be34d8e6ced",
+    "candidate-model.json": "c64e88c00409acd22fc6a87849892861b3cd21a2a78baf51f812b82a49d34590",
+    "before-corrections-model.json": "9d184241030a38b8f4977e87c623289a86cff95f835e1e151f09ec8685a422fc"
+  },
+  "script_sha256": "8c09ea06c69e1e3c1bc1406d0267b76742cc11d1dbb59756f3b17f2b7735e74c",
+  "primary_ids": [
+    "H14-001",
+    "H14-003",
+    "H14-004",
+    "H14-006",
+    "H14-007",
+    "H14-008",
+    "H14-009",
+    "H14-010",
+    "H14-014",
+    "H14-017",
+    "H14-019",
+    "H14-020",
+    "H14-021",
+    "H14-022",
+    "H14-023",
+    "H14-024",
+    "H14-025",
+    "H14-026",
+    "H14-027",
+    "H14-029",
+    "H14-030"
+  ],
+  "fit_count": 0,
+  "tuning": false,
+  "scope": "Frozen sourced operating subset; 21/30 selected; 7 unresolved excluded; 2 funds separate; no changed evidence or ratings",
+  "ranking": "P(Medium)+3P(High), rounded 12 decimals, gains 0/1/3, expected tie credit",
+  "primary": "candidate versus before-corrections",
+  "secondary": "tfidf-baseline",
+  "source_strata": "Small source samples; absent-class recall null; macro F1 fixed 3 labels; absent classes contribute zero."
+}

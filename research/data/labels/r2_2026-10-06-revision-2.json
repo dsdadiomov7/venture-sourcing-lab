@@ -1,0 +1,1191 @@
+{
+  "dataset_role": "post_test_user_correction_sensitivity",
+  "reviewer_count": 1,
+  "submitted_date_pacific": "2026-10-06",
+  "review_date": null,
+  "source_workbook": "Venture-Review-R2-50-Companies(2).xlsx",
+  "source_workbook_sha256": "c706b4c56153313bc99fd7726cd7cd12b433f9be48638ad61df75da35a55190f",
+  "source_library_file_id": "libfile_0d00e682c66c8191a94977ea9527550a",
+  "packet_sha256": "7eadde4891600f328e549e1fcd6034ebf1a82d0bbf72f634df312166fe0eb018",
+  "records": [
+    {
+      "review_id": "R2-001",
+      "company": "Miter",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Series B",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://www.prnewswire.com/news-releases/miter-the-ai-platform-for-construction-raises-40-million-for-the-built-world-302893778.html"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Source text starts mid-URL (ticles/...) and is not a usable complete link."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ],
+      "revision_review": {
+        "status": "replacement_link_verified",
+        "note": "Miter company release dated September 30, 2026 supports Series B financing. Broken-link issue resolved.",
+        "sources": [
+          "https://www.prnewswire.com/news-releases/miter-the-ai-platform-for-construction-raises-40-million-for-the-built-world-302893778.html"
+        ]
+      }
+    },
+    {
+      "review_id": "R2-002",
+      "company": "McAllen Digestive Surgery Center, LLC",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Unknown",
+        "financing_evidence": "SEC notice only",
+        "recent_financing": "Unknown",
+        "reason_or_link": "Surgery practice is not relevant"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": false,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [],
+      "quality_flags": []
+    },
+    {
+      "review_id": "R2-003",
+      "company": "STARTRADER",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Unknown",
+        "financing_evidence": "Other financing",
+        "recent_financing": "No",
+        "reason_or_link": "This is a trading platform, not relevant"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": false,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [],
+      "quality_flags": []
+    },
+    {
+      "review_id": "R2-004",
+      "company": "Sunflower Labs",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Series B",
+        "financing_evidence": "Venture round",
+        "recent_financing": "No",
+        "reason_or_link": "https://app.fundz.net/fundings/sunflower-labs-funding-round-fbd4e4"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-005",
+      "company": "Endovia Health Sciences",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Unknown",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "not relevant"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": false,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [],
+      "quality_flags": []
+    },
+    {
+      "review_id": "R2-006",
+      "company": "ARTBnk / ARTDAI",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "No",
+        "reason_or_link": "https://tracxn.com/d/companies/artdai/__JWLp52feyw41gpDeexyAu4Y6_IvVIKy0trD1bY0y9wQ"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-007",
+      "company": "Upstream Metabolics, Inc.",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Unknown",
+        "financing_evidence": "Other financing",
+        "recent_financing": "No",
+        "reason_or_link": "https://pitchbook.com/profiles/company/1510549-84"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-008",
+      "company": "Frequency Exchange",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Public / established",
+        "financing_evidence": "Other financing",
+        "recent_financing": "No",
+        "reason_or_link": "https://markets.businessinsider.com/news/stocks/frequency-holdings-activates-new-5-million-zero-dilution-growth-facility-with-new-153-000-reachout-customer-agreement-1036585295"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-009",
+      "company": "Celaid Therapeutics",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Series B",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://www.finsmes.com/2026/10/celaid-therapeutics-raises-approx-usd-2-6m-in-second-close-series-b-funding.html"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-010",
+      "company": "Advantage Insurance",
+      "labels_original": {
+        "relevance": "Medium",
+        "funding_stage": "Seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://app.fundz.net/fundings/advantage-insurance-funding-round-a4c3ee"
+      },
+      "relevance_grade": 1,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-011",
+      "company": "Longtail Insurance Holdings Ltd.",
+      "labels_original": {
+        "relevance": "Medium",
+        "funding_stage": "Unknown",
+        "financing_evidence": "Other financing",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://app.edgar.tools/news/f84bfe48fb289a8e"
+      },
+      "relevance_grade": 1,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-012",
+      "company": "Numerant, Inc.",
+      "labels_original": {
+        "relevance": "High",
+        "funding_stage": "Later stage",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://pitchbook.com/profiles/company/1513059-04#overview"
+      },
+      "relevance_grade": 2,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Packet identifies Numerant, Inc.; submitted link names Numeral. Entity match needs confirmation.",
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ],
+      "revision_review": {
+        "status": "replacement_recorded_verification_open",
+        "note": "Numeral link replaced by PitchBook profile. Page could not be retrieved. Numerant identity, stage and High-relevance rationale remain unverified.",
+        "sources": [
+          "https://pitchbook.com/profiles/company/1513059-04#overview"
+        ]
+      }
+    },
+    {
+      "review_id": "R2-013",
+      "company": "Westport Fuel Systems",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Public / established",
+        "financing_evidence": "Other financing",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://investors.westport.com/news/news-details/2026/Westport-Enters-Into-Committed-Equity-Facility-of-up-to-US25-Million/default.aspx"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-014",
+      "company": "Serán Bioscience",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Later stage",
+        "financing_evidence": "Other financing",
+        "recent_financing": "No",
+        "reason_or_link": "https://www.seranbio.com/news/seran-bioscience-announces-200-million-strategic-growth-transaction-and-plans-for-new-commercial-facility"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-015",
+      "company": "Tiny Health",
+      "labels_original": {
+        "relevance": "High",
+        "funding_stage": "Series B",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://www.finsmes.com/2026/09/tiny-health-raises-33m-in-series-b-funding.html"
+      },
+      "relevance_grade": 2,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-016",
+      "company": "Sironin",
+      "labels_original": {
+        "relevance": "Medium",
+        "funding_stage": "Seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://app.dealroom.co/news/note/sironin-raises-150-000-seed-for-ai-mental-health-pill-box"
+      },
+      "relevance_grade": 1,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-017",
+      "company": "Precision Neuroscience",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Later stage",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://www.fiercebiotech.com/medtech/precision-neuroscience-taps-250m-series-d-funding-brain-computer-interface"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-018",
+      "company": "mutex",
+      "labels_original": {
+        "relevance": "High",
+        "funding_stage": "Series A",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://www.thesaasnews.com/news/mutex-co-ltd-raises-281-6m-series-a/"
+      },
+      "relevance_grade": 2,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "mutex row repeats the Precision Neuroscience link from R2-017; likely copied source."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ],
+      "revision_review": {
+        "status": "replacement_link_verified_rationale_open",
+        "note": "Replacement article and company release support mutex Series A on September 30, 2026. Reze assists medical institutions with claims preparation/checking. This is assistant-sourced evidence, not a human-written rationale or proof of an insurer-side buyer.",
+        "sources": [
+          "https://www.thesaasnews.com/news/mutex-co-ltd-raises-281-6m-series-a/",
+          "https://prtimes.jp/main/html/rd/p/000000021.000133022.html"
+        ]
+      }
+    },
+    {
+      "review_id": "R2-019",
+      "company": "Artificial Labs",
+      "labels_original": {
+        "relevance": "High",
+        "funding_stage": "Series B",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://dealroom.co/news/157389-insurtech-artificial-labs-raises-45m-series-b-rebrands-after-us-and-germ/"
+      },
+      "relevance_grade": 2,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-020",
+      "company": "Zenflow",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Later stage",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://www.cookmedical.com/newsroom/zenflow-distributor/"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-021",
+      "company": "Circlz Labs, Inc.",
+      "labels_original": {
+        "relevance": "Insufficient information",
+        "funding_stage": "Pre-seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://pitchbook.com/profiles/company/1510484-95"
+      },
+      "relevance_grade": null,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-022",
+      "company": "First Atlantic Nickel & Cobalt",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Unknown",
+        "financing_evidence": "Unclear",
+        "recent_financing": "Unknown",
+        "reason_or_link": "zero relevance"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": false,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [],
+      "quality_flags": []
+    },
+    {
+      "review_id": "R2-023",
+      "company": "EliseAI",
+      "labels_original": {
+        "relevance": "Medium",
+        "funding_stage": "Later stage",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://techfundingnews.com/eliseai-raises-350m-at-4b-valuation-from-a16z-and-bessemer-to-automate-housing-and-healthcare/"
+      },
+      "relevance_grade": 1,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-024",
+      "company": "Aptadir Therapeutics",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXhacWNGT1AzMG5NUjZWY2pOSjhmWkpWN2pqYXM5MXlHS3U0U1NJcjBhTTJwYTZPUEtsVmNOQlFTbWxpcWZ1eE91ME5ZSXhLWmVfTllnXzJCR29GQUFIazllTS16ZFFGMWtMd0M2ZXFQc3BWNnhjWnBZM2d6clR0SVVlM29WY1dNeGYtZ25n"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-025",
+      "company": "PFARADIGM Health, Inc.",
+      "labels_original": {
+        "relevance": "Insufficient information",
+        "funding_stage": "Series A",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Unknown",
+        "reason_or_link": "https://pitchbook.com/profiles/company/1508997-88#overview"
+      },
+      "relevance_grade": null,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-026",
+      "company": "Parakeet Health",
+      "labels_original": {
+        "relevance": "Medium",
+        "funding_stage": "Series A",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://hlth.com/insights/news/parakeet-health-raises-10m-to-expand-ai-powered-patient-engagement"
+      },
+      "relevance_grade": 1,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-027",
+      "company": "Usawa Care",
+      "labels_original": {
+        "relevance": "Medium",
+        "funding_stage": "Seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://www.thesaasnews.com/news/usawa-raises-3m-seed/"
+      },
+      "relevance_grade": 1,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Submitted funding stage is Series A; submitted URL names a seed round. Stage needs confirmation.",
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ],
+      "revision_review": {
+        "status": "stage_conflict_resolved",
+        "note": "Series A changed to Seed, consistent with the linked article reporting a September 23, 2026 seed round.",
+        "sources": [
+          "https://www.thesaasnews.com/news/usawa-raises-3m-seed/"
+        ]
+      }
+    },
+    {
+      "review_id": "R2-028",
+      "company": "OptoVista Holdings, LLC",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Unknown",
+        "financing_evidence": "Other financing",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://nomas.fyi/filings/0002036372-26-000003"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-029",
+      "company": "Cargo Produce",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://recentfunding.com/companies/cargo-produce/"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-030",
+      "company": "Tandem Health",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Series B",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://www.mobihealthnews.com/news/tandem-health-raises-100m-expand-clinical-ai-across-europe"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-031",
+      "company": "Pocket Bard",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "not even remotely relevant"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": false,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [],
+      "quality_flags": []
+    },
+    {
+      "review_id": "R2-032",
+      "company": "Kasvu Therapeutics",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Series A",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://www.globenewswire.com/news-release/2026/09/24/3367998/0/en/kasvu-therapeutics-raises-30-million-series-a-financing-round-led-by-hadean-ventures-to-advance-its-novel-trkb-potentiator-into-clinical-development-targeting-neuropsychiatric-diso.html"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-033",
+      "company": "Yerk, Inc.",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Pre-seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "not even close to what we are looking for     https://pitchbook.com/profiles/company/1510590-52"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": false,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Recent financing is Yes while financing evidence is Unclear; event/date needs confirmation."
+      ],
+      "quality_flags": [],
+      "revision_review": {
+        "status": "logical_conflict_resolved_verification_open",
+        "note": "Financing evidence changed from Unclear to Venture round. This removes the label inconsistency with recent financing Yes. The event and date have not been independently verified.",
+        "sources": [
+          "https://pitchbook.com/profiles/company/1510590-52"
+        ]
+      }
+    },
+    {
+      "review_id": "R2-034",
+      "company": "ALTHEA TECHNOLOGIES PBC",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Pre-seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://fundup.ai/recently-funded-startups/company/074dfd8b11b7d2265a20ca475bf37315e66d9b60e6b5fac82bd1ce807d31e14f/althea-technologies"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-035",
+      "company": "Xisiid Intelligence",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://dealroom.co/news/157696-xisiid-intelligence-raises-3-7m-seed-for-brain-inspired-ai/"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-036",
+      "company": "Chamelio",
+      "labels_original": {
+        "relevance": "Medium",
+        "funding_stage": "Series A",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://dealroom.co/news/15536"
+      },
+      "relevance_grade": 1,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-037",
+      "company": "p°Motion",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Series A",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://dealroom.co/news/155784-pmotion-raises-series-a-to-scale-injury-spotting-app-beyond-pro-athletes/"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-038",
+      "company": "Outmarket AI",
+      "labels_original": {
+        "relevance": "High",
+        "funding_stage": "Series B",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://finance.yahoo.com/technology/ai/articles/outmarket-ai-raises-34-5m-141400060.html"
+      },
+      "relevance_grade": 2,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-039",
+      "company": "Iovance Biotherapeutics",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Public / established",
+        "financing_evidence": "Other financing",
+        "recent_financing": "No",
+        "reason_or_link": "https://www.stocktitan.net/sec-filings/IOVA/8-k-iovance-biotherapeutics-inc-reports-material-event-9c719119c5f2.html"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-040",
+      "company": "Audivi AI",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Unknown",
+        "financing_evidence": "Venture round",
+        "recent_financing": "No",
+        "reason_or_link": "https://pitchbook.com/profiles/company/731181-25"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-041",
+      "company": "Destro AI",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://www.destroai.com/newsroom/destro-raises-8m"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-042",
+      "company": "Spott",
+      "labels_original": {
+        "relevance": "Medium",
+        "funding_stage": "Series A",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://dealroom.co/news/155265-recruitment-startup-spott-raises-21m-series-a-led-by-balderton/"
+      },
+      "relevance_grade": 1,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-043",
+      "company": "Aligator",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://dealroom.co/news/158038-qatars-aligator-raises-1-2m-seed-to-put-ai-agents-to-work-in-pr/"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-044",
+      "company": "YYForce",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Public / established",
+        "financing_evidence": "Other financing",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://scanx.trade/stock-market-news/ipo/yyforce-announces-20-million-offering-class-shares/52777805"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-045",
+      "company": "Niobium Microsystems",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "No",
+        "reason_or_link": "https://finance.yahoo.com/news/niobium-secures-23m-oversubscribed-financing-134000171.html"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-046",
+      "company": "Corridor",
+      "labels_original": {
+        "relevance": "High",
+        "funding_stage": "Seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://corridoradvisors.com/newsroom/corridor-launches-with-25m-seed-round-led-by-bain-capital-ventures"
+      },
+      "relevance_grade": 2,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-047",
+      "company": "Penelope Health",
+      "labels_original": {
+        "relevance": "High",
+        "funding_stage": "Unknown",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://fundraiseinsider.com/blog/thoreau-backs-penelope-health-with-100m-for-payer-policy-data/"
+      },
+      "relevance_grade": 2,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-048",
+      "company": "Kanu AI",
+      "labels_original": {
+        "relevance": "High",
+        "funding_stage": "Seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://www.thesaasnews.com/news/kanu-ai-raises-11-7m-seed/"
+      },
+      "relevance_grade": 2,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    },
+    {
+      "review_id": "R2-049",
+      "company": "Acuitive Technologies",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Seed",
+        "financing_evidence": "Venture round",
+        "recent_financing": "No",
+        "reason_or_link": "https://app.fundz.net/fundings/acuitive-technologies-funding-round-8aa6e6"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Acuitive Technologies row links to an automotive article naming Active Technology. Entity match needs confirmation.",
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ],
+      "revision_review": {
+        "status": "replacement_recorded_verification_open",
+        "note": "Automotive article replaced with Acuitive-named Fundz URL; stage changed from Unknown to Seed. Page could not be retrieved, so stage, event and date remain unverified.",
+        "sources": [
+          "https://app.fundz.net/fundings/acuitive-technologies-funding-round-8aa6e6"
+        ]
+      }
+    },
+    {
+      "review_id": "R2-050",
+      "company": "BigHat Biosciences",
+      "labels_original": {
+        "relevance": "Low",
+        "funding_stage": "Later stage",
+        "financing_evidence": "Venture round",
+        "recent_financing": "Yes",
+        "reason_or_link": "https://finance.yahoo.com/healthcare/articles/bighat-biosciences-announces-75-million-110000123.html"
+      },
+      "relevance_grade": 0,
+      "reviewer_id": "David",
+      "review_batch": "R2",
+      "reason_is_url_only": true,
+      "factual_verification": "Not comprehensively verified; targeted revision checks recorded separately.",
+      "initial_quality_flags": [
+        "Reason cell supplies a URL only; no written product/buyer rationale."
+      ],
+      "quality_flags": [
+        "No written product/buyer rationale; URL only."
+      ]
+    }
+  ],
+  "policy": "Preserve first-submission labels and initial held-out results. These are post-result reviewer corrections, not a new independent test. No model fitting or feature changes.",
+  "supersedes_for_current_labels": "data/labels/r2_2026-10-06.json",
+  "initial_labels_sha256": "9870e97c82cbf87126f307955d1079acffc2ca13d1f639f5669e11ae2ba81ef5",
+  "changes_from_first_submission": [
+    {
+      "sheet": "Review",
+      "row": 7,
+      "col": 9,
+      "before": "ticles/miter-ai-platform-construction-raises-130000536.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAABorYJcTACNQovqxj3BbL3zIUaTinTZ99K1LpDD7QYK9iRuqL8nZ4WR5LFcPymJFRg15CpzSeb3Yvse0o779EGahlMwd4PJ6Oo0j9flh01RjsE5I4KAQNXO9i6jKYhNplMvLNTsxBA9a1drOb3IvJs_bsqmzG_TGc9W2fGyAxMiZ",
+      "after": "https://www.prnewswire.com/news-releases/miter-the-ai-platform-for-construction-raises-40-million-for-the-built-world-302893778.html"
+    },
+    {
+      "sheet": "Review",
+      "row": 18,
+      "col": 9,
+      "before": "https://finance.yahoo.com/technology/ai/articles/numeral-raises-100m-series-c-172728597.html",
+      "after": "https://pitchbook.com/profiles/company/1513059-04#overview"
+    },
+    {
+      "sheet": "Review",
+      "row": 24,
+      "col": 9,
+      "before": "this is really relevanthttps://www.fiercebiotech.com/medtech/precision-neuroscience-taps-250m-series-d-funding-brain-computer-interface",
+      "after": "https://www.thesaasnews.com/news/mutex-co-ltd-raises-281-6m-series-a/"
+    },
+    {
+      "sheet": "Review",
+      "row": 33,
+      "col": 6,
+      "before": "Series A",
+      "after": "Seed"
+    },
+    {
+      "sheet": "Review",
+      "row": 39,
+      "col": 7,
+      "before": "Unclear",
+      "after": "Venture round"
+    },
+    {
+      "sheet": "Review",
+      "row": 55,
+      "col": 6,
+      "before": "Unknown",
+      "after": "Seed"
+    },
+    {
+      "sheet": "Review",
+      "row": 55,
+      "col": 9,
+      "before": "https://autonews.gasgoo.com/articles/news/seeds-active-technology-completes-330-million-yuan-financing-2084632684872568833",
+      "after": "https://app.fundz.net/fundings/acuitive-technologies-funding-round-8aa6e6"
+    }
+  ],
+  "revision_date_pacific": "2026-10-06"
+}

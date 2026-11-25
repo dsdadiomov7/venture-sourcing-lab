@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "answers": 28,
+  "ratings": {
+    "Low": 23,
+    "Unknown": 2,
+    "Medium": 3
+  },
+  "labels_changed": false,
+  "notes_model_input": false
+}

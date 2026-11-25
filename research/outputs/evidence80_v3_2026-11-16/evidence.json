@@ -1,0 +1,2324 @@
+{
+  "version": "evidence80-v3",
+  "checked_on": "2026-11-16",
+  "parent": {
+    "path": "research/outputs/evidence80_v2_2026-11-16/evidence-register.json",
+    "github_blob_sha": "2322f837d1318467344dfb340408287ee1ffbc78"
+  },
+  "records": [
+    {
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "group_id": "discovery:45226a001cf34b1c",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Life and health insurance teams",
+        "product": "Insurance workflow AI",
+        "workflow": "Process applications and medical records, compare policies, check eligibility and structure claims documents",
+        "inputs": "Applications, census files, medical evidence, EOBs and provider notes",
+        "outputs": "Underwriting packets, policy redlines, eligibility flags and searchable claim records",
+        "market": "Life and health insurance"
+      },
+      "sources": [
+        {
+          "url": "https://www.furtherai.com/",
+          "retrieval_ref": "turn356view0",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.furtherai.com/lob/life-health",
+          "retrieval_ref": "turn369view0",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "group_id": "discovery:2ca0b302b885c506",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "P&C carriers, brokers and TPAs",
+        "product": "Policy servicing agents",
+        "workflow": "Process endorsements, certificates and premium audits",
+        "inputs": "Policy data, change requests and payroll documents",
+        "outputs": "Draft endorsements, certificates and extracted audit data",
+        "market": "P&C insurance operations"
+      },
+      "sources": [
+        {
+          "url": "https://www.bevaya.ai/platform/ai-agents/policy-servicing-automation",
+          "retrieval_ref": "turn356view1",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-003",
+      "company": "Heron",
+      "group_id": "discovery:0a1bacb2c5edcda4",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Commercial MGAs, carriers, TPAs and wholesalers",
+        "product": "Submission intake automation",
+        "workflow": "Extract submission data, check appetite and synchronize policy systems",
+        "inputs": "Submission emails, supplemental documents and loss runs",
+        "outputs": "Underwriter-ready records and policy-system updates",
+        "market": "Commercial insurance"
+      },
+      "sources": [
+        {
+          "url": "https://www.herondata.io/insurance/email-submission-clearance",
+          "retrieval_ref": "turn356view2",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-004",
+      "company": "Pace",
+      "group_id": "discovery:0244e83155065b84",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Insurance carriers, brokers, MGAs and TPAs",
+        "product": "AI operations platform",
+        "workflow": "Execute procedures, update systems and route exceptions",
+        "inputs": "Operating procedures and workflow documents",
+        "outputs": "Completed tasks, system updates and exception routing",
+        "market": "Insurance operations"
+      },
+      "sources": [
+        {
+          "url": "https://withpace.com/",
+          "retrieval_ref": "turn356view3",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "group_id": "discovery:572abb02bf77ffe2",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Employers and employees",
+        "product": "Benefits guidance platform",
+        "workflow": "Recommend benefits and assist enrollment, claims and appeals",
+        "inputs": "Health needs, family circumstances and financial goals",
+        "outputs": "Personalized guidance and employee-benefit actions",
+        "market": "Health and wealth benefits"
+      },
+      "sources": [
+        {
+          "url": "https://www.nayya.com/platform",
+          "retrieval_ref": "turn356view4",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "group_id": "discovery:dee7a7a4cb417b25",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Employers, benefits advisors, TPAs and PEOs",
+        "product": "Benefits navigation platform",
+        "workflow": "Answer benefits questions and support coverage and cost decisions",
+        "inputs": "Plan documents, enrollment, networks and cost data",
+        "outputs": "Personalized answers and benefit recommendations",
+        "market": "Employer health benefits"
+      },
+      "sources": [
+        {
+          "url": "https://healthee.com/faqs/",
+          "retrieval_ref": "turn356view5",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "group_id": "discovery:59b5b21d5d23f118",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Employee-benefits enrollees",
+        "product": "AI benefits assistant",
+        "workflow": "Answer plan-specific enrollment and education questions",
+        "inputs": "Plan documents and enrollee questions",
+        "outputs": "Benefits answers",
+        "market": "Employee benefits"
+      },
+      "sources": [
+        {
+          "url": "https://pasito.ai/what-we-do",
+          "retrieval_ref": "turn356view6",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "group_id": "discovery:dab85c987b7632ee",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Life and health insurance brokers and carriers",
+        "product": "Underwriting and distribution AI",
+        "workflow": "Review APS, prepare quotes and support case placement",
+        "inputs": "APS records, intake emails and underwriting inquiries",
+        "outputs": "Source-linked APS summaries and carrier-ready quotes",
+        "market": "Life and health insurance distribution"
+      },
+      "sources": [
+        {
+          "url": "https://www.pathwork.com/ai-life-insurance-underwriting",
+          "retrieval_ref": "turn356view7",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "group_id": "company:5b355841bb84eb8c",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Molecular diagnostics and precision medicine teams",
+        "product": "Reimbursement intelligence",
+        "workflow": "Maintain and operationalize reimbursement policies and rules",
+        "inputs": "Payer policies, contracts and coverage rules",
+        "outputs": "Cited rules usable in billing systems",
+        "market": "Diagnostics reimbursement"
+      },
+      "sources": [
+        {
+          "url": "https://www.converus.ai/",
+          "retrieval_ref": "turn357view0",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "group_id": "company:13a819c9de4fe923",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Enterprise data teams",
+        "product": "Data migration platform",
+        "workflow": "Profile, map, transform, reconcile and validate migration",
+        "inputs": "Schemas, source data, files or DDL",
+        "outputs": "Proposed mappings, migrated records and validation results",
+        "market": "Enterprise data operations"
+      },
+      "sources": [
+        {
+          "url": "https://www.settledata.ai/",
+          "retrieval_ref": "turn357view1",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "group_id": "company:b54696a811b74166",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Organizations automating internal work",
+        "product": "Local automation applications",
+        "workflow": "Read emails, organize documents, summarize intake and notify staff",
+        "inputs": "Emails, PDFs and requests",
+        "outputs": "Summaries, categorized intake and notifications",
+        "market": "General business operations"
+      },
+      "sources": [
+        {
+          "url": "https://www.clearofficehub.com/",
+          "retrieval_ref": "turn357view2",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "group_id": "company:c24254b582290c7f",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Government and enterprise teams",
+        "product": "Cryptographic security and identity platforms",
+        "workflow": "Cryptographic discovery, protection and identity assurance",
+        "inputs": "Endpoint and network observations of cryptographic assets",
+        "outputs": "Cryptographic inventories, risk findings and approved change records",
+        "market": "Cybersecurity"
+      },
+      "sources": [
+        {
+          "url": "https://enquanta.com/company",
+          "retrieval_ref": "turn357view3",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://enquanta.com/quantaview",
+          "retrieval_ref": "turn370view0",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "group_id": "company:0eb566dd1cd3d02b",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Content creators",
+        "product": "Accounting and financial services",
+        "workflow": "Provide bookkeeping, tax filing and financial guidance",
+        "inputs": "Creator business and income information",
+        "outputs": "Tax filings and financial guidance",
+        "market": "Creator-economy accounting"
+      },
+      "sources": [
+        {
+          "url": "https://cookiefinance.co/about-us",
+          "retrieval_ref": "turn357view4",
+          "status": "failed_original_url"
+        },
+        {
+          "url": "https://www.cookiefinance.co/about",
+          "retrieval_ref": "turn367view0",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "group_id": "company:0620dd017a853ccd",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Recruiters and hiring teams",
+        "product": "Recruiting AI",
+        "workflow": "Source, contact and screen candidates; prepare notes and reports",
+        "inputs": "Hiring requirements and candidate applications",
+        "outputs": "Candidate shortlists, outreach and interview reports",
+        "market": "Recruiting"
+      },
+      "sources": [
+        {
+          "url": "https://www.metaview.ai/about",
+          "retrieval_ref": "turn357view5",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "group_id": "company:ead520c1f68be60e",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "United States and allied national-security organizations",
+        "product": "Cyber-operations software",
+        "workflow": "Develop and scale capabilities for cyber conflict",
+        "inputs": null,
+        "outputs": null,
+        "market": "Defense"
+      },
+      "sources": [
+        {
+          "url": "https://twenty.io/",
+          "retrieval_ref": "turn357view6",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://twenty.io/about",
+          "retrieval_ref": "turn371view0",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [
+        "inputs",
+        "outputs"
+      ],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "group_id": "company:9c1376cb4600cae8",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Product, engineering and other enterprise teams",
+        "product": "Technical knowledge platform",
+        "workflow": "Answer technical questions from a codebase",
+        "inputs": "Code and questions",
+        "outputs": "Technical answers via web, Slack, Teams or agents",
+        "market": "Software knowledge"
+      },
+      "sources": [
+        {
+          "url": "https://prode.ai/",
+          "retrieval_ref": "turn357view7",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "group_id": "company:875cee4ea7e0ee8b",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Financial institutions",
+        "product": "Regulated-operations AI agents",
+        "workflow": "Support loan servicing, file review and payment follow-up",
+        "inputs": "Servicing files and customer calls",
+        "outputs": "Reviews, call summaries and activity records",
+        "market": "Lending and banking"
+      },
+      "sources": [
+        {
+          "url": "https://www.kastle.ai/",
+          "retrieval_ref": "turn358view0",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "group_id": "company:386d1c91f44e045f",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Space and defense companies",
+        "product": "Space insurance brokerage",
+        "workflow": "Arrange insurance for spacecraft missions",
+        "inputs": null,
+        "outputs": "Arranged commercial and space-asset insurance coverage",
+        "market": "Space insurance"
+      },
+      "sources": [
+        {
+          "url": "https://www.charter.space/news",
+          "retrieval_ref": "turn358view1",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.charter.space/news/seed-round-2026",
+          "retrieval_ref": "turn371view1",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [
+        "inputs"
+      ],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "group_id": "company:cb3a9e70e51c2f47",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Firms producing financial work products",
+        "product": "Workflow automation",
+        "workflow": "Generate client deliverables using firm templates",
+        "inputs": "Templates, earnings releases and transcripts",
+        "outputs": "Documents, decks and financial models",
+        "market": "Financial workflows"
+      },
+      "sources": [
+        {
+          "url": "https://modelml.com/product/workflows",
+          "retrieval_ref": "turn358view2",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "group_id": "company:40a9543b0f7b0cf9",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Enterprises and developers",
+        "product": "Voice intelligence",
+        "workflow": "Detect conversational fraud, abuse, compliance issues and agent failures",
+        "inputs": "Conversation audio",
+        "outputs": "Alerts and detected events",
+        "market": "Cross-industry voice operations"
+      },
+      "sources": [
+        {
+          "url": "https://www.modulate.ai/",
+          "retrieval_ref": "turn358view3",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "group_id": "company:bb84dd8999b353a3",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "European insurers",
+        "product": "Speech-to-speech infrastructure",
+        "workflow": "Handle first notice of loss, policy inquiries and renewal calls",
+        "inputs": "Spoken policy numbers, claims references and damage descriptions",
+        "outputs": "Captured insurance data and voice responses",
+        "market": "European insurance"
+      },
+      "sources": [
+        {
+          "url": "https://deepslate.eu/solutions/insurance",
+          "retrieval_ref": "turn358view4",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "group_id": "company:1af095e545cb5dee",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Organizations seeking ISO certification",
+        "product": "Compliance platform",
+        "workflow": "Track controls, organize evidence and assign audit tasks",
+        "inputs": "Policies and compliance evidence",
+        "outputs": "Progress tracking, organized evidence and task notifications",
+        "market": "Compliance operations"
+      },
+      "sources": [
+        {
+          "url": "https://www.complaion.com/platform",
+          "retrieval_ref": "turn358view5",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "group_id": "company:0ba89a138d533c1c",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Hospitals and care teams",
+        "product": "Patient-journey software",
+        "workflow": "Coordinate acquisition, care and post-discharge workflows alongside hospital systems",
+        "inputs": "Patient interactions and connected hospital systems",
+        "outputs": "Drafts, routing and reminders for human approval",
+        "market": "Healthcare delivery"
+      },
+      "sources": [
+        {
+          "url": "https://www.prodoc.ai/about",
+          "retrieval_ref": "turn358view6",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D7-024",
+      "company": "Ando",
+      "group_id": "company:7496647d73e07322",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Engineering, research and operations teams",
+        "product": "Human-agent collaboration workspace",
+        "workflow": "Support collaboration and integrations with work tools",
+        "inputs": "Team messages, requests and connected work context",
+        "outputs": "Agent and human messages, coordinated tasks and work products",
+        "market": "Team collaboration"
+      },
+      "sources": [
+        {
+          "url": "https://www.ando.so/blog/introducing-ando",
+          "retrieval_ref": "turn358view7",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D8-001",
+      "company": "Sherpa",
+      "group_id": "reuse:U4-012",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Hiring managers and external-workforce teams",
+        "product": "Workforce AI agents",
+        "workflow": "Classify engagements, source workers, onboard and coordinate payments",
+        "inputs": "Hiring requests, supplier panels, documents and timesheets",
+        "outputs": "Scopes, shortlists, onboarding actions and payment workflows",
+        "market": "External workforce management"
+      },
+      "sources": [
+        {
+          "url": "https://sherpahq.ai/",
+          "retrieval_ref": "turn359view0",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D8-002",
+      "company": "Tundr",
+      "group_id": "reuse:D6-001",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Italian employers and employees",
+        "product": "Benefits card and HR platform",
+        "workflow": "Provide fringe, flexible and meal benefits through a payment card",
+        "inputs": null,
+        "outputs": "Benefits and meal-card payments",
+        "market": "Italian employee welfare"
+      },
+      "sources": [
+        {
+          "url": "https://tundr.tech/",
+          "retrieval_ref": "turn359view1",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://tundr.tech/welfare",
+          "retrieval_ref": "turn370view4",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [
+        "inputs"
+      ],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D8-003",
+      "company": "Baselayer",
+      "group_id": "reuse:D6-003",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Financial institutions, lenders and business-verification teams",
+        "product": "Business identity and risk platform",
+        "workflow": "Verify businesses and assess credit and fraud risk",
+        "inputs": "Business registries, liens, verification and digital-footprint data",
+        "outputs": "Business verification and risk ratings",
+        "market": "Financial identity and risk"
+      },
+      "sources": [
+        {
+          "url": "https://baselayer.com/brand-facts/",
+          "retrieval_ref": "turn359view2",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D8-004",
+      "company": "Healia",
+      "group_id": "reuse:U4-006",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Employers and dual-income families",
+        "product": "Health reimbursement arrangement and plan decision support",
+        "workflow": "Compare household health plans and administer reimbursement for spouse-plan expenses",
+        "inputs": "Health-plan details and employee reimbursement claims",
+        "outputs": "Plan comparisons and reimbursement payments",
+        "market": "Employer health benefits"
+      },
+      "sources": [
+        {
+          "url": "https://healiahealth.com/",
+          "retrieval_ref": "turn359view3",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D8-005",
+      "company": "Penelope Health",
+      "group_id": "reuse:U4-014",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Healthcare teams using payer coverage rules",
+        "product": "Medical-policy intelligence",
+        "workflow": "Track coverage policies and extract required codes and documentation",
+        "inputs": "Payer medical coverage policies",
+        "outputs": "Coverage intelligence and extracted medical codes",
+        "market": "Healthcare reimbursement"
+      },
+      "sources": [
+        {
+          "url": "https://penelope.health/",
+          "retrieval_ref": "turn359view4",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D8-006",
+      "company": "Axle",
+      "group_id": "reuse:U4-008",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Organizations verifying user insurance",
+        "product": "Insurance data infrastructure",
+        "workflow": "Verify coverage, monitor policies, extract documents and update policy data",
+        "inputs": "Carrier policy data and documents",
+        "outputs": "Extracted coverage data, validation and change alerts",
+        "market": "Insurance verification"
+      },
+      "sources": [
+        {
+          "url": "https://www.axle.insure/",
+          "retrieval_ref": "turn359view5",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D8-007",
+      "company": "Miter",
+      "group_id": "reuse:U4-007",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Construction employers",
+        "product": "Workforce management platform",
+        "workflow": "Combine payroll, HR, finance and field operations",
+        "inputs": "Time, project, employee and expense data",
+        "outputs": "Payroll, field reports and job-cost tracking",
+        "market": "Construction workforce operations"
+      },
+      "sources": [
+        {
+          "url": "https://www.miter.com/",
+          "retrieval_ref": "turn359view6",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D8-008",
+      "company": "Consint.AI",
+      "group_id": "reuse:U4-002",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Insurers, TPAs, hospitals and banks",
+        "product": "Risk and fraud intelligence",
+        "workflow": "Process claims, digitize documents and identify fraud or clinical inconsistencies",
+        "inputs": "Documents and clinical data",
+        "outputs": "Risk findings and document validation",
+        "market": "Insurance, healthcare and banking"
+      },
+      "sources": [
+        {
+          "url": "https://consint.ai/",
+          "retrieval_ref": "turn359view7",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D8-009",
+      "company": "EliseAI",
+      "group_id": "reuse:U4-011",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Healthcare providers",
+        "product": "Patient voice automation",
+        "workflow": "Answer calls, schedule appointments and provide billing or coverage assistance",
+        "inputs": "Patient calls and EHR scheduling data",
+        "outputs": "Appointments, routed calls and reminders",
+        "market": "Healthcare-provider administration"
+      },
+      "sources": [
+        {
+          "url": "https://health.eliseai.com/voiceai",
+          "retrieval_ref": "turn360view0",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D8-010",
+      "company": "Corridor",
+      "group_id": "reuse:U4-003",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Businesses with 1–500 employees",
+        "product": "Employee-benefits brokerage",
+        "workflow": "Select plans, manage enrollment and support denied claims",
+        "inputs": "Benefit-plan and enrollment needs",
+        "outputs": "Plan arrangements, enrollment support and claims assistance",
+        "market": "Employee benefits"
+      },
+      "sources": [
+        {
+          "url": "https://corridoradvisors.com/",
+          "retrieval_ref": "turn360view1",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D8-011",
+      "company": "Siftwell Analytics, Inc.",
+      "group_id": "reuse:D6-006",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Community health plans",
+        "product": "Member intelligence",
+        "workflow": "Identify member risks and recommend targeted engagement",
+        "inputs": "Clinical, social and environmental data",
+        "outputs": "Member-risk insights and intervention recommendations",
+        "market": "Managed care"
+      },
+      "sources": [
+        {
+          "url": "https://siftwell.ai/",
+          "retrieval_ref": "turn360view2",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D8-012",
+      "company": "Chamelio",
+      "group_id": "reuse:U4-013",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "In-house legal teams",
+        "product": "Legal intelligence",
+        "workflow": "Route requests, review and redline agreements, extract metadata",
+        "inputs": "Contracts, drafts and legal decisions",
+        "outputs": "Redlines, liability rankings and searchable contract metadata",
+        "market": "Corporate legal operations"
+      },
+      "sources": [
+        {
+          "url": "https://www.chamelio.ai/",
+          "retrieval_ref": "turn360view3",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D9-001",
+      "company": "Kanu AI",
+      "group_id": "reuse-group:REUSE-048",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Insurance operations teams",
+        "product": "Insurance workflow AI",
+        "workflow": "Support underwriting, policy servicing and claims preparation",
+        "inputs": "Applicant, policy and claim documents",
+        "outputs": "Quotes, missing-information flags and adjuster recommendations",
+        "market": "Insurance operations"
+      },
+      "sources": [
+        {
+          "url": "https://www.getkanu.com/industries/insurance",
+          "retrieval_ref": "turn360view4",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D9-002",
+      "company": "RiskScout",
+      "group_id": "reuse-group:REUSE-105",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Banks and credit unions",
+        "product": "BSA/AML and fraud platform",
+        "workflow": "Business verification, monitoring and due diligence",
+        "inputs": "Customer profiles, behavior and transactions",
+        "outputs": "Risk alerts, investigation reports and regulatory filings",
+        "market": "Banking compliance"
+      },
+      "sources": [
+        {
+          "url": "https://www.riskscout.com/",
+          "retrieval_ref": "turn360view5",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.riskscout.com/bsa-aml-platform",
+          "retrieval_ref": "turn370view1",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D9-003",
+      "company": "Fisent Technologies",
+      "group_id": "reuse-group:REUSE-057",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Insurance organizations",
+        "product": "Document process automation",
+        "workflow": "Process insurance endorsements, health-provider invoices and complaint intake",
+        "inputs": "Endorsement requests, billing documents and complaints",
+        "outputs": "Processed invoices, compliance validation and routed complaints",
+        "market": "Insurance operations"
+      },
+      "sources": [
+        {
+          "url": "https://fisent.com/use-cases-insurance/",
+          "retrieval_ref": "turn360view6",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D9-004",
+      "company": "Integral",
+      "group_id": "reuse-group:REUSE-065",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "German digital businesses",
+        "product": "Tax advisory and accounting platform",
+        "workflow": "Maintain bookkeeping, payroll and tax filings with human review",
+        "inputs": "Transactions and accounting documents",
+        "outputs": "Financial statements, payroll and tax returns",
+        "market": "German business accounting"
+      },
+      "sources": [
+        {
+          "url": "https://www.integral.de/en",
+          "retrieval_ref": "turn360view7",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D9-005",
+      "company": "Artificial Labs",
+      "group_id": "reuse-group:REUSE-019",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Brokers and underwriters",
+        "product": "Insurance risk-trading platform",
+        "workflow": "Structure submissions, support underwriting and report portfolio risk",
+        "inputs": "Submission documents and risk data",
+        "outputs": "Structured risk records and reports",
+        "market": "Specialty insurance and reinsurance"
+      },
+      "sources": [
+        {
+          "url": "https://artificial.io/",
+          "retrieval_ref": "turn361view0",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D9-006",
+      "company": "Palma.ai",
+      "group_id": "reuse-group:REUSE-104",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Enterprise teams deploying AI agents",
+        "product": "Agent-tool governance",
+        "workflow": "Apply identity, access and argument-level policies to agent actions",
+        "inputs": "Tool calls, identities and policy rules",
+        "outputs": "Governed actions, human-review requests and audit records",
+        "market": "Enterprise AI governance"
+      },
+      "sources": [
+        {
+          "url": "https://palma.ai/",
+          "retrieval_ref": "turn361view1",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D9-007",
+      "company": "Outmarket AI",
+      "group_id": "reuse-group:REUSE-038",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Insurance brokerages",
+        "product": "Brokerage AI platform",
+        "workflow": "Check policies, process documents and update agency records",
+        "inputs": "Policy documents and agency-system data",
+        "outputs": "Policy checks, notes, tasks and endorsement requests",
+        "market": "Commercial, personal and employee-benefits insurance"
+      },
+      "sources": [
+        {
+          "url": "https://outmarket.ai/",
+          "retrieval_ref": "turn361view2",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D9-008",
+      "company": "Panora",
+      "group_id": "reuse-group:REUSE-053",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "French insurance brokers",
+        "product": "Broker workflow assistant",
+        "workflow": "Import customer records, request quotes and prepare renewals with human validation",
+        "inputs": "Customer records, contracts and broker requests",
+        "outputs": "Quote requests, customer records and renewal workflows",
+        "market": "Insurance brokerage"
+      },
+      "sources": [
+        {
+          "url": "https://www.panora.co/",
+          "retrieval_ref": "turn361view3",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D9-009",
+      "company": "Parakeet Health",
+      "group_id": "reuse-group:REUSE-026",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Healthcare organizations",
+        "product": "Patient access AI",
+        "workflow": "Schedule appointments, process referral faxes and run patient outreach",
+        "inputs": "Patient communications, faxes and visit notes",
+        "outputs": "Booked appointments, classified referrals and patient responses",
+        "market": "Healthcare-provider operations"
+      },
+      "sources": [
+        {
+          "url": "https://parakeethealth.com/",
+          "retrieval_ref": "turn361view4",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D9-010",
+      "company": "Orca Advisor, Inc.",
+      "group_id": "reuse-group:REUSE-108",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Small-business owners and advisors",
+        "product": "AI business advisory",
+        "workflow": "Analyze business performance and support planning",
+        "inputs": "Business financial data and owner questions",
+        "outputs": "Business insights, valuation and plans",
+        "market": "Small-business advisory"
+      },
+      "sources": [
+        {
+          "url": "https://www.orcaadvisor.com/",
+          "retrieval_ref": "turn361view5",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D9-011",
+      "company": "Mezisa Systems Inc.",
+      "group_id": "reuse-group:REUSE-102",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Founders, operators and sponsors of mid-market companies",
+        "product": "AI-assisted professional advisory",
+        "workflow": "Assess growth, margins and exit readiness under senior professional review",
+        "inputs": null,
+        "outputs": "Reviewed advisory findings",
+        "market": "Professional advisory"
+      },
+      "sources": [
+        {
+          "url": "https://mezisa.com/",
+          "retrieval_ref": "turn361view6",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [
+        "inputs"
+      ],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D9-012",
+      "company": "NeuralKart",
+      "group_id": "reuse-group:REUSE-084",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Insurers, TPAs, brokers and industrial enterprises",
+        "product": "Risk prevention and insurance automation",
+        "workflow": "Connect site monitoring with underwriting, claims triage and fraud analysis",
+        "inputs": "Site imagery, sensor data and product prospectus",
+        "outputs": "Site risk scores, pricing and claims analysis",
+        "market": "Industrial risk and multiple insurance lines"
+      },
+      "sources": [
+        {
+          "url": "https://www.neuralkart.com/",
+          "retrieval_ref": "turn361view7",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-001",
+      "company": "Shift Technology",
+      "group_id": "d11:cf389f08facb4703",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Insurance fraud and investigation teams",
+        "product": "Fraud and risk AI",
+        "workflow": "Prioritize fraud cases, guide investigations and automate case tasks",
+        "inputs": "Claims, policy documents and external data",
+        "outputs": "Fraud alerts, case insights and investigation plans",
+        "market": "Insurance fraud management"
+      },
+      "sources": [
+        {
+          "url": "https://www.shift-technology.com/solutions/fraud-risk",
+          "retrieval_ref": "turn362view0",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-002",
+      "company": "Dealpath",
+      "group_id": "d11:469fb54a76586d9d",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Real-estate deal teams",
+        "product": "Deal-management platform",
+        "workflow": "Centralize deal data, manage pipelines and execute transactions",
+        "inputs": "Deal data",
+        "outputs": "Pipeline views and deal insights",
+        "market": "Real-estate investment"
+      },
+      "sources": [
+        {
+          "url": "https://www.dealpath.com/faq/",
+          "retrieval_ref": "turn362view1",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-006",
+      "company": "Vic.ai",
+      "group_id": "d11:7898a8874a8fc48e",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Finance and accounting teams",
+        "product": "Accounts-payable AI",
+        "workflow": "Ingest, code and post invoices",
+        "inputs": "Invoices",
+        "outputs": "Coded invoices and accounting postings",
+        "market": "Accounts payable"
+      },
+      "sources": [
+        {
+          "url": "https://www.vic.ai/frequently-asked-questions",
+          "retrieval_ref": "turn362view2",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-008",
+      "company": "Zip",
+      "group_id": "d11:7bc88ebb6d01d4dd",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Procurement teams",
+        "product": "Procurement orchestration",
+        "workflow": "Coordinate purchasing requests from intake through payment",
+        "inputs": "Purchasing requests",
+        "outputs": "Requests routed to responsible teams and procurement visibility",
+        "market": "Corporate procurement"
+      },
+      "sources": [
+        {
+          "url": "https://zip.com/",
+          "retrieval_ref": "turn362view3",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://zip.com/walkthroughs/zip-intake-to-procure",
+          "retrieval_ref": "turn370view2",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-009",
+      "company": "Five Sigma",
+      "group_id": "d11:6c9fdfc5eb4bae98",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Insurers, MGAs and TPAs",
+        "product": "Claims workflow platform",
+        "workflow": "Enable claims teams to configure workflow automation",
+        "inputs": "Claim events, claim data and workflow rules",
+        "outputs": "Status messages, populated forms and external summaries",
+        "market": "P&C claims management"
+      },
+      "sources": [
+        {
+          "url": "https://fivesigma.ai/press/five-sigma-puts-workflow-automation-in-the-hands-of-claims-teams-no-it-required/",
+          "retrieval_ref": "turn362view4",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-010",
+      "company": "Lev",
+      "group_id": "d11:55b57c9d6eba0e2c",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Commercial real-estate teams",
+        "product": "Real-estate deal software",
+        "workflow": "Manage relationships, market deals and close transactions",
+        "inputs": "Confirmed deal facts and firm templates",
+        "outputs": "Offering memorandums, financing packages and investment memos",
+        "market": "Commercial real estate"
+      },
+      "sources": [
+        {
+          "url": "https://www.lev.com/about",
+          "retrieval_ref": "turn362view5",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.lev.com/products/lev-memo",
+          "retrieval_ref": "turn370view3",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-011",
+      "company": "ClaimSorted",
+      "group_id": "d11:07e76553e8d135be",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Insurers and companies outsourcing claims",
+        "product": "Technology-enabled claims service",
+        "workflow": "Combine AI and claims staff to handle outsourced claims",
+        "inputs": "Claims",
+        "outputs": "Claims handling service",
+        "market": "Insurance claims administration"
+      },
+      "sources": [
+        {
+          "url": "https://claimsorted.com/",
+          "retrieval_ref": "turn362view6",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-012",
+      "company": "Rossum",
+      "group_id": "d11:c8c384ef6cd26471",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Accounts-payable teams",
+        "product": "Invoice automation",
+        "workflow": "Extract and validate invoice data and post to ERP, including medical invoices in a published customer case",
+        "inputs": "Supplier and medical invoices plus validation reference data",
+        "outputs": "Validated invoice records and ERP postings",
+        "market": "Accounts payable"
+      },
+      "sources": [
+        {
+          "url": "https://rossum.ai/solutions/accounts-payable/",
+          "retrieval_ref": "turn362view7",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://rossum.ai/customer-stories/trust/",
+          "retrieval_ref": "turn367view2",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-014",
+      "company": "Ironclad",
+      "group_id": "d11:1d5aa3fde75bf929",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Legal, procurement and sales teams",
+        "product": "Contract lifecycle management",
+        "workflow": "Create, review, sign, store and analyze agreements",
+        "inputs": "Contracts, deal history and negotiation knowledge",
+        "outputs": "Managed contracts and contract intelligence",
+        "market": "Corporate contracting"
+      },
+      "sources": [
+        {
+          "url": "https://ironcladapp.com/product/ai-based-contract-management",
+          "retrieval_ref": "turn363view0",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-016",
+      "company": "FinQuery",
+      "group_id": "d11:12099977087b53c2",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Accountants and finance teams",
+        "product": "Technical-accounting subledger",
+        "workflow": "Calculate leases, debt, accruals and fixed assets and reconcile transactions",
+        "inputs": "Source documents, invoices and bank feeds",
+        "outputs": "Schedules, journal entries, disclosure reports and variance flags",
+        "market": "Technical accounting"
+      },
+      "sources": [
+        {
+          "url": "https://finquery.com/accounting/",
+          "retrieval_ref": "turn363view1",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-017",
+      "company": "Sana Benefits",
+      "group_id": "d11:413d49a6318ebd8e",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Small businesses and employees",
+        "product": "Health plans and benefits administration",
+        "workflow": "Provide health coverage and administer member enrollment changes",
+        "inputs": "Employee enrollment and benefit changes",
+        "outputs": "Updated plan enrollment and health coverage",
+        "market": "Employer health insurance"
+      },
+      "sources": [
+        {
+          "url": "https://www.sanabenefits.com/employer-faqs/",
+          "retrieval_ref": "turn363view2",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-020",
+      "company": "Forma",
+      "group_id": "d11:735c9686fc9378a1",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Employers and employees",
+        "product": "Flexible-benefits platform",
+        "workflow": "Administer spending accounts and benefit payments",
+        "inputs": "Employer benefit rules and employee claims",
+        "outputs": "Benefit purchases, card payments and claims administration",
+        "market": "Employee benefits"
+      },
+      "sources": [
+        {
+          "url": "https://www.joinforma.com/",
+          "retrieval_ref": "turn363view3",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-021",
+      "company": "AppFolio",
+      "group_id": "d11:228133f61f06b126",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Landlords and property managers",
+        "product": "Property management software",
+        "workflow": "Manage rentals, residents, payments and routine workflows",
+        "inputs": "Property and resident data",
+        "outputs": "Property workflows and financial reports",
+        "market": "Rental property operations"
+      },
+      "sources": [
+        {
+          "url": "https://www.appfolio.com/property-management-software",
+          "retrieval_ref": "turn363view4",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-022",
+      "company": "Glean",
+      "group_id": "d11:30b5b45bb2159bf3",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Enterprise employees",
+        "product": "Enterprise search and AI",
+        "workflow": "Find information across connected applications",
+        "inputs": "Company content and search questions",
+        "outputs": "Company-context answers and search results",
+        "market": "Cross-industry knowledge work"
+      },
+      "sources": [
+        {
+          "url": "https://www.glean.com/enterprise-search",
+          "retrieval_ref": "turn363view5",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-024",
+      "company": "Juniper Square",
+      "group_id": "d11:4e06862384940062",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Private-market fund managers",
+        "product": "Fund operating system",
+        "workflow": "Connect investor relations, fundraising, accounting, treasury and reporting",
+        "inputs": "Investor and fund data",
+        "outputs": "Fund reports and capital-activity workflows",
+        "market": "Private-market investment operations"
+      },
+      "sources": [
+        {
+          "url": "https://www.junipersquare.com/gpx",
+          "retrieval_ref": "turn363view6",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-025",
+      "company": "Planck",
+      "group_id": "d11:ea617aee713ba8f5",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Insurance underwriters",
+        "product": "Underwriting recommendations",
+        "workflow": "Assess submissions against guidelines and prioritize cases for review",
+        "inputs": "Business name, address, applications and underwriting guidelines",
+        "outputs": "Decline, quote or manual-review recommendations",
+        "market": "Business insurance underwriting"
+      },
+      "sources": [
+        {
+          "url": "https://www.planckdata.com/underwriting-recommendations",
+          "retrieval_ref": "turn363view7",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-027",
+      "company": "mea Platform",
+      "group_id": "d11:e3fd9218ac70cf83",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Insurance carriers, reinsurers, MGAs and brokers",
+        "product": "Insurance document ingestion",
+        "workflow": "Read unstructured documents, structure fields and update connected systems",
+        "inputs": "Submissions, loss runs, claims documents, correspondence and financial transactions",
+        "outputs": "Structured fields delivered to insurance systems",
+        "market": "Insurance operations"
+      },
+      "sources": [
+        {
+          "url": "https://www.meaplatform.com/mea-ingestion/",
+          "retrieval_ref": "turn364view0",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-028",
+      "company": "Federato",
+      "group_id": "d11:8d68c70296ab89ef",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Carriers and MGAs",
+        "product": "Insurance core platform",
+        "workflow": "Process submissions, quotes, servicing and renewals",
+        "inputs": "Submissions and policy transactions",
+        "outputs": "Quotes and updated policy records",
+        "market": "Insurance operations"
+      },
+      "sources": [
+        {
+          "url": "https://www.federato.ai/platform/policy-administration",
+          "retrieval_ref": "turn364view1",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-029",
+      "company": "Benepass",
+      "group_id": "d11:10149e16ea3c915d",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Employers and employees",
+        "product": "Employee-benefits platform",
+        "workflow": "Administer spending accounts and integrate enrollment, contributions and deductions",
+        "inputs": "HRIS and payroll data",
+        "outputs": "Benefit enrollment, contributions and deductions",
+        "market": "Employee benefits"
+      },
+      "sources": [
+        {
+          "url": "https://benepass.com/benefits",
+          "retrieval_ref": "turn364view2",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D11-030",
+      "company": "Tinubu",
+      "group_id": "d11:7c2a7fd430f4ffa4",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Carriers, ECAs, MGAs and brokers",
+        "product": "Specialty-insurance platforms",
+        "workflow": "Run specialty lines, process documents, route work and support underwriting",
+        "inputs": "Insurance documents",
+        "outputs": "Routed workflows and decision support",
+        "market": "Trade credit, surety and specialty insurance"
+      },
+      "sources": [
+        {
+          "url": "https://www.tinubu.com/",
+          "retrieval_ref": "turn364view3",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D13-001",
+      "company": "Cocoon",
+      "group_id": "d13:cocoon",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Employer HR teams and employees",
+        "product": "Leave-claims software",
+        "workflow": "Identify benefits, prefill claims and track claim status",
+        "inputs": "HRIS tenure, address and salary data",
+        "outputs": "Prefilled forms, guidance and claims tracking",
+        "market": "Employee leave benefits"
+      },
+      "sources": [
+        {
+          "url": "https://www.cocoon.com/product/claims",
+          "retrieval_ref": "turn364view4",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D13-002",
+      "company": "Tractable",
+      "group_id": "d13:tractable",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Auto insurers, repairers, recyclers and fleet operators",
+        "product": "Image-based damage assessment",
+        "workflow": "Assess damage and support motor claims, appraisal and salvage",
+        "inputs": "Vehicle images",
+        "outputs": "Damage estimates, certainty scores and parts identification",
+        "market": "Automotive insurance and repairs"
+      },
+      "sources": [
+        {
+          "url": "https://tractable.ai/",
+          "retrieval_ref": "turn364view5",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D13-003",
+      "company": "Noyo",
+      "group_id": "d13:noyo",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Benefits software providers and carrier-connected teams",
+        "product": "Benefits operating system",
+        "workflow": "Connect carriers and automate setup, enrollment and auditing",
+        "inputs": "Benefits case and enrollment data",
+        "outputs": "Carrier-routed enrollment and tracked cases",
+        "market": "Employee benefits administration"
+      },
+      "sources": [
+        {
+          "url": "https://noyo.com/os",
+          "retrieval_ref": "turn364view6",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D13-004",
+      "company": "Abridge",
+      "group_id": "d13:abridge",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Clinicians, nurses and revenue-cycle teams",
+        "product": "Clinical documentation AI",
+        "workflow": "Convert clinical conversations into draft and billable documentation",
+        "inputs": "Clinical conversations",
+        "outputs": "Draft clinical documentation",
+        "market": "Healthcare-provider operations"
+      },
+      "sources": [
+        {
+          "url": "https://www.abridge.com/",
+          "retrieval_ref": "turn364view7",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D13-005",
+      "company": "EvolutionIQ",
+      "group_id": "d13:evolutioniq",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Insurance claims teams",
+        "product": "Claims guidance AI",
+        "workflow": "Support claims staff during claimant recovery",
+        "inputs": "Medical information",
+        "outputs": "Claims guidance and medical insights",
+        "market": "Disability, income protection, workers compensation and auto casualty"
+      },
+      "sources": [
+        {
+          "url": "https://www.evolutioniq.com/",
+          "retrieval_ref": "turn365view0",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D13-006",
+      "company": "Vanta",
+      "group_id": "d13:vanta",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Security, risk and compliance teams",
+        "product": "Trust-management platform",
+        "workflow": "Monitor compliance, assess vendor risk, complete questionnaires and manage procurement assessments",
+        "inputs": "Compliance evidence, questionnaires and vendor-intake requests",
+        "outputs": "Policies, responses, risk assessments and procurement status",
+        "market": "Enterprise compliance"
+      },
+      "sources": [
+        {
+          "url": "https://www.vanta.com/",
+          "retrieval_ref": "turn365view1",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://help.vanta.com/en/articles/13688317-managing-vendor-procurement",
+          "retrieval_ref": "turn367view1",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D13-007",
+      "company": "Tilt",
+      "group_id": "d13:tilt",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "HR teams",
+        "product": "Leave-management platform",
+        "workflow": "Manage leave and report trends",
+        "inputs": "Leave-case data",
+        "outputs": "Leave reports and planning support",
+        "market": "Employee leave administration"
+      },
+      "sources": [
+        {
+          "url": "https://hellotilt.com/platform/",
+          "retrieval_ref": "turn365view2",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D13-008",
+      "company": "Akur8",
+      "group_id": "d13:akur8",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "P&C and life insurers and pension firms",
+        "product": "Actuarial software",
+        "workflow": "Support pricing, reserving and life actuarial modeling",
+        "inputs": "Model assumptions",
+        "outputs": "Actuarial modeling results",
+        "market": "P&C, life insurance and pensions"
+      },
+      "sources": [
+        {
+          "url": "https://www.akur8.com/",
+          "retrieval_ref": "turn365view3",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.akur8.com/life",
+          "retrieval_ref": "turn369view1",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": true,
+      "evidence_change_note": "Prior description was P&C-only; current primary site explicitly includes life-insurance and pension actuarial modeling. Preserve old ratings pending focused review."
+    },
+    {
+      "review_id": "D13-009",
+      "company": "Anterior",
+      "group_id": "d13:anterior",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Health plans and delegated partners",
+        "product": "Clinical and administrative AI",
+        "workflow": "Support utilization management, payment integrity, policy reviews and appeals",
+        "inputs": "Claims, charts, contracts and policies",
+        "outputs": "Clinical reviews, source-linked findings and determination letters",
+        "market": "Health-plan operations"
+      },
+      "sources": [
+        {
+          "url": "https://www.anterior.com/",
+          "retrieval_ref": "turn365view4",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D13-010",
+      "company": "Ramp",
+      "group_id": "d13:ramp",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Finance and accounting teams",
+        "product": "Spend-management platform",
+        "workflow": "Manage cards, expenses, procure-to-pay and accounting",
+        "inputs": "Receipts and financial transactions",
+        "outputs": "Coded transactions and payment workflows",
+        "market": "Corporate finance"
+      },
+      "sources": [
+        {
+          "url": "https://ramp.com/",
+          "retrieval_ref": "turn365view5",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D13-011",
+      "company": "Sparrow",
+      "group_id": "d13:sparrow",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Employers, payroll teams and employees",
+        "product": "Leave-management software and service",
+        "workflow": "Coordinate leave plans, filings and payroll calculations",
+        "inputs": "Employee leave and payroll information",
+        "outputs": "Leave plans, notices and payroll reports",
+        "market": "Employee leave administration"
+      },
+      "sources": [
+        {
+          "url": "https://sparrow.com/",
+          "retrieval_ref": "turn365view6",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    },
+    {
+      "review_id": "D13-012",
+      "company": "Tennr",
+      "group_id": "d13:tennr",
+      "checked_on": "2026-11-16",
+      "evidence_level": "vendor_primary_description",
+      "fields": {
+        "customer": "Healthcare providers",
+        "product": "Patient-flow AI",
+        "workflow": "Process referrals, verify benefits, submit prior authorizations and transcribe orders",
+        "inputs": "Clinical and coverage information, referrals and communications",
+        "outputs": "Referral routing, eligibility findings, authorization submissions and transcribed orders",
+        "market": "Healthcare-provider administration"
+      },
+      "sources": [
+        {
+          "url": "https://www.tennr.com/",
+          "retrieval_ref": "turn365view7",
+          "status": "retrieved"
+        },
+        {
+          "url": "https://www.tennr.com/solutions/health-systems",
+          "retrieval_ref": "turn367view3",
+          "status": "retrieved"
+        }
+      ],
+      "missing_fields": [],
+      "deployment_at_unum": null,
+      "transfer_to_unum": "Not established by this review; capability descriptions do not confirm suitability or deployment at Unum.",
+      "identity_scope": "Existing dataset website association retained; SEC issuer-to-website linkage not independently re-established in this pass.",
+      "label_review_required": false,
+      "evidence_change_note": null
+    }
+  ]
+}

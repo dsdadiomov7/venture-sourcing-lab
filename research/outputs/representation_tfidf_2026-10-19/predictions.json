@@ -1,0 +1,3844 @@
+{
+  "records": [
+    {
+      "seed": 20261014,
+      "review_id": "D7-001",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5020751046827253,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5006905408142833,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-002",
+      "source_group": "targeted-discovery",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5054518968719884,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5115359460813632,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-003",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5431665324257434,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.538120955586973,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-004",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5361623343404052,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5332804087685258,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-005",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5433678614568516,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5345414186330759,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-006",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5572424587851549,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5531915131242375,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-007",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5213921516306698,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5183300400002994,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-008",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5311702474453457,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5233787397106899,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-009",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5290804712837668,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5259249595701726,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-010",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.498540072064065,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.49212408887310544,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-011",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5110128640397397,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.505508932383514,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-012",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.48493641599771603,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.48965264859033963,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-013",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.519187529382405,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5179776742529737,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-014",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5126205727453157,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5026232320764493,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-015",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5255811645994145,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5204324246742964,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-016",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5108046193852005,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5038517556425829,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-017",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.49024968140074343,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.48770139274687985,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-018",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5147318069615879,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5161706300340656,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-019",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4706436366611488,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.47551948171442165,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-020",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.524625623013674,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5109246365066695,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-021",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5038747571154578,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5047096052413622,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-022",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5080455617427403,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5018016126540067,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-023",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.528424894955999,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.525673270786628,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261014,
+      "review_id": "D7-024",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.537419783732456,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5387432413515753,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-001",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5209323681828432,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5200588818421912,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-002",
+      "source_group": "targeted-discovery",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5340393016234064,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.530394499159336,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-003",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5557585932945749,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5507284651659923,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-004",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5189677613875103,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5179331960914056,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-005",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5534412213287023,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5432783338949718,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-006",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5570307440769244,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5553152098078372,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-007",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5416409551001823,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5394911166323045,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-008",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.55036816987742,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.548214847338283,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-009",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5108848922507717,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5079027212245146,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-010",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4835395732257962,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.48710717429332373,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-011",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5172701559756495,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.510450056282433,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-012",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.48823469004079134,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.4930556382588408,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-013",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5260028314852607,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.524973797371141,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-014",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5103081491823106,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.49930796503282177,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-015",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5259196966182071,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5207225452524786,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-016",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5212184860827627,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5199369661597251,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-017",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5009263956484667,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.4975415898891752,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-018",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5189567465851189,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5229937748159096,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-019",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.49222628173105426,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.4866621224325486,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-020",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5480583071392968,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5319519426909735,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-021",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5383157762482548,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5369942258324376,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-022",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5136324900308049,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5058259023120919,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-023",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5431517529193804,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5389135953839264,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261015,
+      "review_id": "D7-024",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5495468481858141,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5472650373036855,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-001",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.522481796123414,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5254368683160806,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-002",
+      "source_group": "targeted-discovery",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.490216433191665,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.4911025963739235,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-003",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5487248960935975,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5388687196183971,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-004",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4907633194726635,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.4898693168375303,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-005",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5557102585401292,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5436069633998394,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-006",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5566899639570886,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5524165113410403,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-007",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.526782538320739,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.52698888281621,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-008",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5234569392846206,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5204186652256715,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-009",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5025663697042702,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5001598409174483,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-010",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4811996678920758,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.4794981137700769,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-011",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5266594479575212,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5264903334090103,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-012",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.48956519206275884,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.490972962548948,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-013",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5202963477176814,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5181326176802326,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-014",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5204936024751206,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5136841658374666,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-015",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5045904121256635,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5001727404404458,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-016",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4952495814510934,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.49159712349579887,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-017",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5156266817141396,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5088124790696626,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-018",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5060677703724374,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5081994085693582,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-019",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4791524043276114,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.47958263081614344,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-020",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5129836215014714,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.49504553926990674,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-021",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5042733992447586,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5065820927644801,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-022",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.49955411470594907,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.491932910982816,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-023",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5404444931018031,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5370069806161805,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "review_id": "D7-024",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5316131438616272,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5299392199390554,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-001",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5238397014372351,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5171419179926204,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-002",
+      "source_group": "targeted-discovery",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5217920905684414,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5232023488409189,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-003",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5407728934388129,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5322789502416102,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-004",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5451969661218357,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5418221364409195,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-005",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5505893459616762,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5352163649214854,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-006",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5541037438970724,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5496122673740421,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-007",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5281022251115105,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5275649060720072,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-008",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5253493499649274,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5249430215161853,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-009",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.502123938831143,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.49932883905525877,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-010",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5174078325184576,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5120567956411306,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-011",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5169003899386647,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5182702021832987,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-012",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4803170842946548,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.4879881616113642,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-013",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5323656571036719,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5300723101263277,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-014",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5146249910307679,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5119697524526046,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-015",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5166539769347757,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5132077925387343,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-016",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5072101346638627,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5032205684356028,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-017",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5325203891790742,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5240268057988331,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-018",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5283731068560495,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5306338388424094,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-019",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.47792385535259424,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.4761081600455571,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-020",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5233376444921026,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5033433817218356,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-021",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5279974830296241,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5286115012169601,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-022",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5309365208316661,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5255306094467396,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-023",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5574399155730986,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5532421578254874,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "review_id": "D7-024",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5703300016046361,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5607730722289284,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-001",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5017188423963377,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5001717308669371,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-002",
+      "source_group": "targeted-discovery",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.532495215703783,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5335463255508783,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-003",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5437915578704381,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5322218327881739,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-004",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5460462641364958,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5411026700194954,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-005",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5564095537024131,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5402807051051698,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-006",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5621210844522563,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5591782234139402,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-007",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5330678045594576,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5306487282774485,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-008",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5326339645132444,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5240072275533592,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-009",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5374637998514105,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.528662936907832,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-010",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5190491401361101,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5197893989973361,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-011",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5213924992616171,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5251717550007591,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-012",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4816519670986426,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.4891588359793765,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-013",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5320899968625024,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5295832278563177,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-014",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5102385331960698,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.4987159029436055,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-015",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.49536333386177495,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.49351361514675207,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-016",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5099971153661494,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5046461841678134,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-017",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5017863362577787,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5019079028079247,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-018",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.504738699248324,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5075646113021052,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-019",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.47753013941908634,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.4740294765120738,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-020",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5309934849430631,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5135342559827344,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-021",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5406253459213397,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5394147686801716,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-022",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5277749278906081,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5269804498922058,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-023",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5255538137728126,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5235263913604696,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "review_id": "D7-024",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5514940343763786,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.544597881108612,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-001",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5136492708808896,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5090183447724068,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-002",
+      "source_group": "targeted-discovery",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5097760439043768,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5062428411942702,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-003",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5337121317054894,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5354750251337496,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-004",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.505408982524788,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.501989253240139,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-005",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.542659005581599,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5289543342609958,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-006",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.556796053423624,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5548731930807578,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-007",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5317643160617457,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.533905536880739,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-008",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5347858733284734,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5276986362520975,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-009",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.504169917040367,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5019057225251281,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-010",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4833434518367199,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.47977457838032106,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-011",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5159094316348245,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5235940388647079,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-012",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4969053508308394,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.493558539996039,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-013",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5304671799601015,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5289340137084931,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-014",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5134283703796457,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5015129275196132,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-015",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5041304615783321,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.4987394713846976,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-016",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5238498494044249,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5208151655890301,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-017",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5078796166985641,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5115284704363445,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-018",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5069462046282034,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.51039859717571,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-019",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4924267643058691,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.4975593948299744,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-020",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5453783926656139,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5201297797538305,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-021",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5355952936529013,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5348905841855849,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-022",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5095194849676721,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5017476570789623,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-023",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5266674084001646,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5246096049936996,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261019,
+      "review_id": "D7-024",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5519038814628775,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.548276210240263,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-001",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5225269375802138,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5197639697002054,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-002",
+      "source_group": "targeted-discovery",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.546762767932235,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5430702658638444,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-003",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5440101126521882,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5347195646614441,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-004",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5325711635492163,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5349696270912268,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-005",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5346131151873229,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5203442350912642,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-006",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5717765877707569,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5677627991507672,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-007",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5354952196521208,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.532853418067627,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-008",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5314929199562619,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5293514234338229,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-009",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5110783861419502,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5086395445258525,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-010",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4872484393646672,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.487271401488049,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-011",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5177195781071188,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5124195062173281,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-012",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.49176579692068917,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.5005393909958343,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-013",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5241517771002532,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5226220624736685,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-014",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5053129116427478,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.49562333459377955,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-015",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5037075012227978,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.4979023774768427,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-016",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5057245544615231,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5008983870036714,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-017",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5007712776442335,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.49698217692242397,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-018",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.513611620991518,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5158244140268835,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-019",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5032818476856916,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.4964588662673204,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-020",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5349712072819623,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5246324643816195,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-021",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5461169889391222,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5448523029281395,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-022",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5166182794749701,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5207968855278879,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-023",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5190225629764527,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5166967121294124,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261020,
+      "review_id": "D7-024",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5334068821865702,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5401786110514101,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-001",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5199650095144831,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5162467165650236,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-002",
+      "source_group": "targeted-discovery",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5368325671798194,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5315639566824686,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-003",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5358944069369685,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5299218540252246,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-004",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5535654506830922,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5513945035469461,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-005",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5271203857400242,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.514816721354098,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-006",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5704881551964728,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5659939401889096,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-007",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.498797953217956,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.502316509806348,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-008",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5236685000585004,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.52766922850001,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-009",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5078820656081882,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5065530656710749,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-010",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.48901027708506045,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.48415533656197074,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-011",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5230623592777671,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5271123963537793,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-012",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.46969119297902195,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.47345919266683617,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-013",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5291452249914469,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5265081889651106,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-014",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5173760421501679,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5149182879940819,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-015",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5263249118136656,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5208724910382422,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-016",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5108722782871669,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5095935386642029,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-017",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5100882891509714,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5079241081007305,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-018",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5173967988249203,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5207873102023625,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-019",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4552435214533019,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.458954838400242,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-020",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5448273617943795,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.519182724904464,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-021",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5404179811260748,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5396115108260022,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-022",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5122698244723118,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5027248037342082,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-023",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5306147992515914,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5278146189046189,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261021,
+      "review_id": "D7-024",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5165701355895258,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5147125994914218,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-001",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.529636898064719,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5261396740237244,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-002",
+      "source_group": "targeted-discovery",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.543491082332522,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5401988628900357,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-003",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5399963265832943,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5330629640955261,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-004",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5222352367651957,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5244939661147877,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-005",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.550694310274952,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5369797452744176,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-006",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5500056563868048,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5461935936350989,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-007",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.530803115900441,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5271091039182361,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-008",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5258529515119192,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5241785745416818,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-009",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5026996566385645,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5019185715115501,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-010",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4849319528607911,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.48493391424535703,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-011",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5214888482879866,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.515360443867143,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-012",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4943730656834708,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.49875619555615236,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-013",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5247325621806798,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5235885794559731,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-014",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5471702988901395,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5408141306086532,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-015",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5112816227039638,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.505451874601838,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-016",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5193433318565136,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5157487800947014,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-017",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5010263132967896,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5031589216840592,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-018",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5000119505350804,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5010101155018114,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-019",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5011533222794184,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.49546731383852394,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-020",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5535703672039322,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5382878620548521,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-021",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5204877258848046,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.521384466616593,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-022",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5123515835371713,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.49926309146924785,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-023",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.531184530081211,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5275668404657572,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261022,
+      "review_id": "D7-024",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5360852016659486,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5300413651272806,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-001",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5206400864360418,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5166137665390584,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-002",
+      "source_group": "targeted-discovery",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5244072701883771,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5193889738545974,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-003",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5463994404533786,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5380359511041052,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-004",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5263737827927565,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5204718335579,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-005",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5259034682226241,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5185357032614829,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-006",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.567155985844496,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5628563591848713,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-007",
+      "source_group": "targeted-discovery",
+      "label": "High",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5155940550847673,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5151460948713185,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-008",
+      "source_group": "targeted-discovery",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5356778292927178,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5283579637389977,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-009",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5182193603684446,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5139127579107634,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-010",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4882176234494931,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.4852494328289197,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-011",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5248093890922213,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5266995584572461,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-012",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4825645694452636,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.48824475691638075,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-013",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5323980877064439,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5275733066963373,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-014",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5209669051677749,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5073432388334274,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-015",
+      "source_group": "SEC-containing",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5101830163500781,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5045739404030954,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-016",
+      "source_group": "SEC-containing",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.515819411355479,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5160613388230946,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-017",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.4908484990549588,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.48850079222840403,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-018",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5193092356596783,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5209759367388824,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-019",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.474290644500535,
+          "predicted_relevant": false
+        },
+        "structured_tfidf": {
+          "score": 0.47215740494220515,
+          "predicted_relevant": false
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-020",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5313912104626652,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5133849766564198,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-021",
+      "source_group": "news-only",
+      "label": "Medium",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5317858211691389,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5311840605651177,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-022",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5191200831084433,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5131838827410116,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-023",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5340077664990028,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5318449699140811,
+          "predicted_relevant": true
+        }
+      }
+    },
+    {
+      "seed": 20261023,
+      "review_id": "D7-024",
+      "source_group": "news-only",
+      "label": "Low",
+      "methods": {
+        "original_tfidf": {
+          "score": 0.5521153415957676,
+          "predicted_relevant": true
+        },
+        "structured_tfidf": {
+          "score": 0.5502414234445298,
+          "predicted_relevant": true
+        }
+      }
+    }
+  ]
+}

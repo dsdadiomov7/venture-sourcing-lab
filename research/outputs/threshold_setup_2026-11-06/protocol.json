@@ -1,0 +1,49 @@
+{
+  "purpose": "exploratory_nested_development_not_independent_test",
+  "input_sha256": {
+    "outputs/development36_2026-10-19/dataset.json": "a6fb63b019d40803d2412bec0dd17e4beb0ed3423bd0d5b4319b622b65b60b22",
+    "outputs/development36_setup_2026-10-21/protocol.json": "864776b375a231b7047228369f72c2eda5e1780cb14dd983e5bce17b198a922c",
+    "outputs/development36_setup_2026-10-21/folds.json": "5a9137a2a036648fe99f5536e12c137d6faa08010fd356595c265b9750d71997",
+    "outputs/development36_training_2026-10-21/predictions.json": "9b81a8751aab3726c4be506f0733d507024e82ef11dc6e94783baff2b8e7eb24",
+    "scripts/train_development36.py": "db14f802f837796087f8001e1815b727c08ee8a7aedfabf9f9377d71a16853fa"
+  },
+  "thresholds": [
+    0.5,
+    0.525,
+    0.55,
+    0.575,
+    0.6,
+    0.625,
+    0.65,
+    0.675,
+    0.7,
+    0.725,
+    0.75,
+    0.775,
+    0.8,
+    0.825,
+    0.85,
+    0.875,
+    0.9
+  ],
+  "selection": "maximize inner out-of-fold F0.5, then recall, then lower threshold; never use outer validation labels",
+  "inner_folds": 3,
+  "inner_seed": "20261106 + outer seed + outer fold",
+  "methods": [
+    "original_binary",
+    "structured_binary",
+    "original_graded",
+    "structured_graded"
+  ],
+  "objective": "Reduce false positives; F0.5 weights precision more strongly than recall. No promised improvement.",
+  "outer_folds": "Reuse all 40 saved folds for paired development comparison",
+  "scope": "Only threshold selection; fixed vectorizers/classifiers and rankings. Graded relevant probability = P(High)+P(Medium).",
+  "audit": "Exact TF-IDF contribution decomposition for original-binary outer false positives; descriptive, not causal.",
+  "limitations": [
+    "Outer development results were inspected before this experiment; not an unbiased final test",
+    "Single reviewer and 36 selected companies",
+    "No test-set scoring, deployment or automatic model promotion",
+    "Threshold changes do not improve ranking scores",
+    "No full-data production threshold selected in this experiment"
+  ]
+}

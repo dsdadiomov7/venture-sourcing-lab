@@ -1,0 +1,23 @@
+{
+  "records": 80,
+  "reviewed": 7,
+  "modified": 6,
+  "unchanged_model_texts": 74,
+  "changed_ids": [
+    "D7-014",
+    "D7-019",
+    "D8-006",
+    "D8-008",
+    "D9-003",
+    "D11-006"
+  ],
+  "targets_path": "research/outputs/evidence80_v3_2026-11-16/targets-revised.json",
+  "targets_sha256": "588b8adf4c7ee7cb173289b1904f43b23d36cc9ed3d017ddbf3c50c6c827407b",
+  "labels_modified": false,
+  "model_trained": false,
+  "deployed": false,
+  "inputs_contain_only": "review_id, group_id, text, text_sha256; text restricted to six factual fields",
+  "parent_model_inputs_sha256": "8e68e4d45e403a3d3ae685461be98e4d6a483c48ecaa9341b2f66c759cc826da",
+  "source_review_sha256": "5026f5b2f13b4489d0bdd38b845ea9080265b2424aba724360f4d0c9b4dc54ee",
+  "script_sha256": "6b65ae7e19fafe8430adc3ada780c80ccf90aa4e340a8d010f045f08056a5b8e"
+}

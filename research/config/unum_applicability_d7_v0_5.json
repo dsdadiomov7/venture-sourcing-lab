@@ -1,0 +1,59 @@
+{
+  "version": "unum-applicability-d7-0.5",
+  "created_on": "2026-10-14",
+  "status": "label_informed_exploratory_development_not_deployed",
+  "target": "Reviewer-rated organizational applicability to Unum, inferred from sourced public company descriptions",
+  "scope": {
+    "primary": "Life/health insurance, employee benefits, claims and insurance back-office workflows.",
+    "adjacent": "Concrete transferable corporate workflows, including recruiting, enterprise data migration, software engineering and financial/M&A analysis.",
+    "insufficient_alone": "Commercial/P&C insurance, lending, space insurance, hospital care, generic AI or general automation without a specific applicable workflow.",
+    "judgment_limit": "Underwriting/distribution does not guarantee a High rating; preserve reviewer judgments such as Pathwork without inventing claims capabilities or a company-specific scoring exception.",
+    "funding": "Recent funding, round stage and current open raises remain separate eligibility dimensions, not relevance features or labels."
+  },
+  "label_policy": {
+    "source": "D7 public_fit values retained exactly as submitted; renamed analytically as reviewer applicability, not universal public-capability truth.",
+    "positive": ["High", "Medium"],
+    "negative": ["Low"],
+    "unknown": "Exclude from supervised training and report coverage; D7 contains none.",
+    "graded_ranking_gain": {"Low": 0, "Medium": 1, "High": 3},
+    "strategic_priority": "Never merged with applicability; not a model feature or target.",
+    "private_notes": "Never included in prompts, vocabulary, features, model artifacts or public results.",
+    "D6": "Retain as separate developmental feedback; exclude from this run because its mixed target semantics are unresolved. No relabeling or silent pooling.",
+    "older_reviews": "Excluded: different scope; F1 and U5 stay protected, not reused for training or new evaluation."
+  },
+  "data": {
+    "packet": "outputs/development_expansion_2026-10-14/review-packet.json",
+    "labels": "outputs/development_expansion_labels_2026-10-14_complete/labels.json",
+    "model_input_allowlist": ["features.product_description"],
+    "groups": "Company identity components from names, aliases, SEC CIKs, source URLs and official domains; metadata used for boundary checks only, never as predictors."
+  },
+  "experiment": {
+    "purpose": "Exploratory internal development comparison. Labels informed scope and keyword design before evaluation; cross-validation does not erase this analyst-level exposure.",
+    "cv": "StratifiedGroupKFold",
+    "folds": 4,
+    "seeds": [20261014,20261015,20261016,20261017,20261018,20261019,20261020,20261021,20261022,20261023],
+    "primary_seed": 20261014,
+    "classification_threshold": 0.5,
+    "vectorizer": {"ngram_range": [1,2], "min_df": 1, "sublinear_tf": true, "stop_words": "english", "strip_accents": "unicode"},
+    "classifier": {"C": 1.0, "class_weight": "balanced", "solver": "liblinear", "max_iter": 2000, "random_state": 20261014},
+    "tuning": "None. Fixed settings; no threshold search or best-seed selection.",
+    "metrics": ["precision", "recall", "f1", "balanced_accuracy", "confusion_matrix", "precision_at_5", "recall_at_5", "ndcg_at_5", "precision_at_10", "recall_at_10", "ndcg_at_10"],
+    "ranking": "Tie-aware expected Precision@K and Recall@K; NDCG uses gains Low=0, Medium=1, High=3 and tie averaging. ML pooled out-of-fold ranking mixes folds; also report within-validation-fold top-3 ranking.",
+    "uncertainty": "Report mean, standard deviation and min/max across 10 seeded CV partitions. Repeats reuse the same 24 companies: not 240 independent observations and not a confidence interval.",
+    "baselines": ["always_relevant", "legacy_keyword_v0.3", "scope_aligned_keyword_v0.5"],
+    "final_model": "Refit fixed pipeline on all 24 after evaluation; save portable weights for reproducibility, no in-sample performance claim or deployment."
+  },
+  "keyword_v0_5": {
+    "threshold": 2,
+    "positive_terms": {"life insurance":4,"health insurance":4,"life and health insurance":4,"employee benefits":4,"health benefits":4,"benefits":2,"insurance":2,"insurers":2,"claims":2,"policy servicing":2,"underwriting":1,"recruiting":2,"data migration":2,"technical documentation":2,"financial models":2,"fraud":2},
+    "negative_terms": {"commercial insurance":-4,"property and casualty":-4,"lending":-3,"space":-4,"hospitals":-4,"content creators":-4,"cryptographic":-4,"military":-4},
+    "match": "Lowercase and replace punctuation/hyphens with spaces; whole-phrase token boundary match; each term contributes once, overlapping terms allowed; no company-name exceptions."
+  },
+  "limitations": [
+    "24 purposefully selected companies, one reviewer, analyst-written descriptions.",
+    "All five High examples are targeted discovery; selection source and relevance are confounded.",
+    "Descriptions enriched after the archived collector snapshot; not a historical backtest.",
+    "Two SEC issuer associations unresolved; these do not invalidate the website capability descriptions but cannot establish financing identity.",
+    "No untouched evaluation under this new target; no claim of generalization improvement."
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "checked_on": "2026-11-09",
+  "method": "Bounded web identity lookup, primary company pages or LinkedIn fallback. Analyst paraphrases; vendor claims are not independently validated performance.",
+  "records": [
+    {
+      "review_id": "H10-001",
+      "company": "EMIP 27, LLC",
+      "aliases": [
+        "EMIP 27, LLC"
+      ],
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": null,
+      "additional_source_urls": [],
+      "description_sourced": false,
+      "evidence_note": "No sufficiently specific official website or LinkedIn product description was verified in bounded identity research. Filing or headline alone does not establish a business capability.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-002",
+      "company": "Smirta Innovations Inc",
+      "aliases": [
+        "Smirta",
+        "Smirta Innovations Inc"
+      ],
+      "evidence_fields": {
+        "Customer": "Cancer-care practices and oncology operations teams.",
+        "Product": "AI-assisted oncology scheduling and resource-management platform.",
+        "Workflow": "Coordinates infusion scheduling, nurse assignments, physician appointments and lab resources.",
+        "Market": "Cancer-care delivery operations."
+      },
+      "evidence_description": "Customer: Cancer-care practices and oncology operations teams. Product: AI-assisted oncology scheduling and resource-management platform. Workflow: Coordinates infusion scheduling, nurse assignments, physician appointments and lab resources. Market: Cancer-care delivery operations.",
+      "description_url": "https://www.smirta.com/smirta-innovations-seamlessly-transitions-comprehensive-oncology-practice-to-their-oncosmarto-platform",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "evidence_note": "Official release names Smirta Innovations Inc. and describes an Oklahoma oncology practice deployment.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-003",
+      "company": "Cardinal Club, LLC",
+      "aliases": [
+        "Cardinal Club, LLC"
+      ],
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": null,
+      "additional_source_urls": [],
+      "description_sourced": false,
+      "evidence_note": "No sufficiently specific official website or LinkedIn product description was verified in bounded identity research. Filing or headline alone does not establish a business capability.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-004",
+      "company": "Toggle Bio",
+      "aliases": [
+        "Toggle Bio"
+      ],
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": null,
+      "additional_source_urls": [],
+      "description_sourced": false,
+      "evidence_note": "No sufficiently specific official website or LinkedIn product description was verified in bounded identity research. Filing or headline alone does not establish a business capability. Candidate domain togglebio.com could not be retrieved.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-005",
+      "company": "Westfield Fluid Controls, Inc.",
+      "aliases": [
+        "Westfield Fluid Controls, Inc.",
+        "Westfield Hydraulics"
+      ],
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "Aviation and aerospace component manufacturing facility.",
+        "Workflow": "Manufactures as an affiliate of a hydraulics company.",
+        "Market": "Aviation and aerospace components."
+      },
+      "evidence_description": "Product: Aviation and aerospace component manufacturing facility. Workflow: Manufactures as an affiliate of a hydraulics company. Market: Aviation and aerospace components.",
+      "description_url": "https://www.linkedin.com/showcase/westfield-fluid-controls-inc/",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "evidence_note": "Exact company-name LinkedIn page identifies Lafayette, Louisiana and affiliation with Westfield Hydraulics. Specific customer and product detail is limited.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-006",
+      "company": "B3R ESTATES LLC",
+      "aliases": [
+        "B3R ESTATES LLC"
+      ],
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": null,
+      "additional_source_urls": [],
+      "description_sourced": false,
+      "evidence_note": "No sufficiently specific official website or LinkedIn product description was verified in bounded identity research. Filing or headline alone does not establish a business capability.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-007",
+      "company": "ROC",
+      "aliases": [
+        "ROC",
+        "Rank One Computing",
+        "Rank One Computing Corporation"
+      ],
+      "evidence_fields": {
+        "Customer": "Government agencies and integrator partners.",
+        "Product": "Vision AI, biometrics, video analytics and digital-evidence software.",
+        "Workflow": "Ingests, reviews, analyzes and produces digital evidence, including mobile-phone and social-media data, for federal prosecutions.",
+        "Market": "Public safety, defense and digital commerce."
+      },
+      "evidence_description": "Customer: Government agencies and integrator partners. Product: Vision AI, biometrics, video analytics and digital-evidence software. Workflow: Ingests, reviews, analyzes and produces digital evidence, including mobile-phone and social-media data, for federal prosecutions. Market: Public safety, defense and digital commerce.",
+      "description_url": "https://investors.roc.ai/pr/roc-secures-643-million-us-department-of-justice-contract-for-digital-evidence-technology",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "evidence_note": "Official investor release names Rank One Computing Corporation d/b/a ROC. The archived event is a contract, not a financing round.",
+      "funding_note": "Verified contract announcement, not a venture financing round. The $64.3M figure is a multi-year contract ceiling including options."
+    },
+    {
+      "review_id": "H10-008",
+      "company": "Ambitious Bio",
+      "aliases": [
+        "Ambitious Bio"
+      ],
+      "evidence_fields": {
+        "Customer": "Teams training biological AI models.",
+        "Product": "Whole-body biological dataset with tissue-level molecular profiles.",
+        "Workflow": "Generates matched molecular measurements across organs and links them to donor clinical history for model development.",
+        "Market": "Biological AI and life-sciences data infrastructure."
+      },
+      "evidence_description": "Customer: Teams training biological AI models. Product: Whole-body biological dataset with tissue-level molecular profiles. Workflow: Generates matched molecular measurements across organs and links them to donor clinical history for model development. Market: Biological AI and life-sciences data infrastructure.",
+      "description_url": "https://ambitious.bio/about",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "evidence_note": "Official about page matches the biological-data company in the archived announcement.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-009",
+      "company": "mika",
+      "aliases": [
+        "Exclusive: mika"
+      ],
+      "evidence_fields": {
+        "Customer": "German small businesses, startups and agencies.",
+        "Product": "AI-assisted bookkeeping and tax-preparation software.",
+        "Workflow": "Validates invoices, assigns accounts, prepares VAT returns and supports financial statements with accountant or tax-adviser involvement.",
+        "Market": "Small-business accounting in Germany."
+      },
+      "evidence_description": "Customer: German small businesses, startups and agencies. Product: AI-assisted bookkeeping and tax-preparation software. Workflow: Validates invoices, assigns accounts, prepares VAT returns and supports financial statements with accountant or tax-adviser involvement. Market: Small-business accounting in Germany.",
+      "description_url": "https://getmika.de/en",
+      "additional_source_urls": [
+        "https://getmika.de/en/press"
+      ],
+      "description_sourced": true,
+      "evidence_note": "Company press page links the same September 2026 funding announcement; English-language product page reviewed.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-010",
+      "company": "Outerlimit",
+      "aliases": [
+        "Outerlimit"
+      ],
+      "evidence_fields": {
+        "Customer": "Enterprises deploying AI agents.",
+        "Product": "Security and authorization layer for agentic AI.",
+        "Workflow": "Provides controls and observability over agent actions and enforces authorization policies.",
+        "Market": "Enterprise AI security."
+      },
+      "evidence_description": "Customer: Enterprises deploying AI agents. Product: Security and authorization layer for agentic AI. Workflow: Provides controls and observability over agent actions and enforces authorization policies. Market: Enterprise AI security.",
+      "description_url": "https://www.outerlimit.com/",
+      "additional_source_urls": [
+        "https://www.outerlimit.com/company-news/outerlimit-launch"
+      ],
+      "description_sourced": true,
+      "evidence_note": "Official launch announcement matches the archived pre-seed story.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-011",
+      "company": "Raveum-PVC-Texas-D1 LLC",
+      "aliases": [
+        "Raveum-PVC-Texas-D1 LLC"
+      ],
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": null,
+      "additional_source_urls": [],
+      "description_sourced": false,
+      "evidence_note": "No sufficiently specific official website or LinkedIn product description was verified in bounded identity research. Filing or headline alone does not establish a business capability.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-012",
+      "company": "Marital Home Holdings, Inc.",
+      "aliases": [
+        "Marital Home Holdings, Inc."
+      ],
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": null,
+      "additional_source_urls": [],
+      "description_sourced": false,
+      "evidence_note": "No sufficiently specific official website or LinkedIn product description was verified in bounded identity research. Filing or headline alone does not establish a business capability.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-013",
+      "company": "Capna Intellectual",
+      "aliases": [
+        "Bloom",
+        "Bloom Brands",
+        "Capna Intellectual"
+      ],
+      "evidence_fields": {
+        "Customer": "Cannabis consumers.",
+        "Product": "Cannabis vape products and pre-roll brand.",
+        "Workflow": "Develops cannabis formulations and consumer vaping products.",
+        "Market": "Cannabis products."
+      },
+      "evidence_description": "Customer: Cannabis consumers. Product: Cannabis vape products and pre-roll brand. Workflow: Develops cannabis formulations and consumer vaping products. Market: Cannabis products.",
+      "description_url": "https://thebloombrands.com/2021/05/04/capna-intellectual-dba-bloom-brands-launches-a-new-brand-treat-to-bring-back-old-school-cannabis-pre-rolls/",
+      "additional_source_urls": [
+        "https://thebloombrands.com/about-us/"
+      ],
+      "description_sourced": true,
+      "evidence_note": "Company-owned historical release explicitly identifies Capna Intellectual as d/b/a Bloom Brands; current about page supplies product context.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-014",
+      "company": "Skyline Investors, LLC",
+      "aliases": [
+        "Skyline Investors, LLC"
+      ],
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": null,
+      "additional_source_urls": [],
+      "description_sourced": false,
+      "evidence_note": "No sufficiently specific official website or LinkedIn product description was verified in bounded identity research. Filing or headline alone does not establish a business capability.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-015",
+      "company": "DF Marquis, LLC",
+      "aliases": [
+        "DF Marquis, LLC"
+      ],
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": null,
+      "additional_source_urls": [],
+      "description_sourced": false,
+      "evidence_note": "No sufficiently specific official website or LinkedIn product description was verified in bounded identity research. Filing or headline alone does not establish a business capability.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-016",
+      "company": "Lakeside Landing Investment Group LLC",
+      "aliases": [
+        "Lakeside Landing Investment Group LLC"
+      ],
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": null,
+      "additional_source_urls": [],
+      "description_sourced": false,
+      "evidence_note": "No sufficiently specific official website or LinkedIn product description was verified in bounded identity research. Filing or headline alone does not establish a business capability.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-017",
+      "company": "Creek Two Land LLC",
+      "aliases": [
+        "Creek Two Land LLC"
+      ],
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": null,
+      "additional_source_urls": [],
+      "description_sourced": false,
+      "evidence_note": "No sufficiently specific official website or LinkedIn product description was verified in bounded identity research. Filing or headline alone does not establish a business capability.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-018",
+      "company": "Dextr AI",
+      "aliases": [
+        "Dextr AI",
+        "Exclusive: From Booking Calls To Late Check-Ins"
+      ],
+      "evidence_fields": {
+        "Customer": "Hotels, resorts and hospitality property managers.",
+        "Product": "AI workforce and guest-service automation.",
+        "Workflow": "Handles reservation conversations, guest requests, check-in and service coordination with hotel systems.",
+        "Market": "Hospitality operations."
+      },
+      "evidence_description": "Customer: Hotels, resorts and hospitality property managers. Product: AI workforce and guest-service automation. Workflow: Handles reservation conversations, guest requests, check-in and service coordination with hotel systems. Market: Hospitality operations.",
+      "description_url": "https://www.dextr.ai/",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "evidence_note": "Official homepage identifies hospitality products and the same $6.7M announcement.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-019",
+      "company": "Trebellar",
+      "aliases": [
+        "Trebellar"
+      ],
+      "evidence_fields": {
+        "Customer": "Corporate real-estate teams.",
+        "Product": "AI agents and unified real-estate data platform.",
+        "Workflow": "Analyzes portfolios, models space demand, extracts lease information and tracks renewals and expirations.",
+        "Market": "Corporate real-estate planning and operations."
+      },
+      "evidence_description": "Customer: Corporate real-estate teams. Product: AI agents and unified real-estate data platform. Workflow: Analyzes portfolios, models space demand, extracts lease information and tracks renewals and expirations. Market: Corporate real-estate planning and operations.",
+      "description_url": "https://trebellar.com/",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "evidence_note": "Company product matches archived real-estate AI announcement.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-020",
+      "company": "FC Pompano A Note BH, LLC",
+      "aliases": [
+        "FC Pompano A Note BH, LLC"
+      ],
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": null,
+      "additional_source_urls": [],
+      "description_sourced": false,
+      "evidence_note": "No sufficiently specific official website or LinkedIn product description was verified in bounded identity research. Filing or headline alone does not establish a business capability.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-021",
+      "company": "Curated Drops LLC",
+      "aliases": [
+        "Curated Drops LLC"
+      ],
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": null,
+      "additional_source_urls": [],
+      "description_sourced": false,
+      "evidence_note": "No sufficiently specific official website or LinkedIn product description was verified in bounded identity research. Filing or headline alone does not establish a business capability.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-022",
+      "company": "Supabase",
+      "aliases": [
+        "Supabase"
+      ],
+      "evidence_fields": {
+        "Customer": "Application developers.",
+        "Product": "Postgres development platform with database, authentication, storage and server-side functions.",
+        "Workflow": "Provides application backends, user management, data storage and real-time event synchronization.",
+        "Market": "Software infrastructure."
+      },
+      "evidence_description": "Customer: Application developers. Product: Postgres development platform with database, authentication, storage and server-side functions. Workflow: Provides application backends, user management, data storage and real-time event synchronization. Market: Software infrastructure.",
+      "description_url": "https://supabase.com/",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "evidence_note": "Official domain and product match Supabase. Early-stage eligibility has not been verified.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-023",
+      "company": "Bilt.me",
+      "aliases": [
+        "Bilt",
+        "Bilt.me",
+        "BuildingPP"
+      ],
+      "evidence_fields": {
+        "Customer": "People and teams building mobile applications.",
+        "Product": "AI mobile application builder.",
+        "Workflow": "Generates applications from descriptions or reference materials, supports phone previews and publication to app stores.",
+        "Market": "Mobile software development."
+      },
+      "evidence_description": "Customer: People and teams building mobile applications. Product: AI mobile application builder. Workflow: Generates applications from descriptions or reference materials, supports phone previews and publication to app stores. Market: Mobile software development.",
+      "description_url": "https://bilt.me/",
+      "additional_source_urls": [
+        "https://bilt.me/terms"
+      ],
+      "description_sourced": true,
+      "evidence_note": "Domain matches the archived Bilt.me name; terms identify BuildingPP OU. Not Bilt Rewards.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-024",
+      "company": "StandardX",
+      "aliases": [
+        "StandardX"
+      ],
+      "evidence_fields": {
+        "Customer": "Medical researchers, hospitals, drug developers and industrial users.",
+        "Product": "Particle-accelerator-based isotope production platform under development.",
+        "Workflow": "Plans scalable production of isotopes for cancer diagnosis and therapy, industrial applications and fusion fuel.",
+        "Market": "Medical materials, industry and energy."
+      },
+      "evidence_description": "Customer: Medical researchers, hospitals, drug developers and industrial users. Product: Particle-accelerator-based isotope production platform under development. Workflow: Plans scalable production of isotopes for cancer diagnosis and therapy, industrial applications and fusion fuel. Market: Medical materials, industry and energy.",
+      "description_url": "https://www.standardx.tech/",
+      "additional_source_urls": [
+        "https://www.standardx.tech/news-stories/standardx-launches-with-ps10m-seed-round-to-create-the-rare-isotopes-needed-to-advance-medical-and-fusion-innovation"
+      ],
+      "description_sourced": true,
+      "evidence_note": "Official launch announcement matches the archived isotope-refinery story. Planned production is not treated as a completed deployment.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-025",
+      "company": "Rig Security",
+      "aliases": [
+        "Wiz veteran"
+      ],
+      "evidence_fields": {
+        "Customer": "Enterprise security teams.",
+        "Product": "Identity-protection platform for human users, service accounts and AI agents.",
+        "Workflow": "Maps accounts, tokens and agents to their human owners to monitor and enforce access.",
+        "Market": "Cybersecurity and enterprise identity management."
+      },
+      "evidence_description": "Customer: Enterprise security teams. Product: Identity-protection platform for human users, service accounts and AI agents. Workflow: Maps accounts, tokens and agents to their human owners to monitor and enforce access. Market: Cybersecurity and enterprise identity management.",
+      "description_url": "https://www.rig.security/",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "evidence_note": "Official homepage matches name, product and $12M seed announcement.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-026",
+      "company": "New Crypto: AlphaPepe Presale Crosses $2.8M",
+      "aliases": [
+        "New Crypto: AlphaPepe Presale Crosses $2.8M"
+      ],
+      "evidence_fields": {
+        "Customer": "",
+        "Product": "",
+        "Workflow": "",
+        "Market": ""
+      },
+      "evidence_description": "",
+      "description_url": null,
+      "additional_source_urls": [],
+      "description_sourced": false,
+      "evidence_note": "The archived company field contains a promotional crypto headline. A matching token-brand website was located, but legal company identity was not established; leave product input empty.",
+      "funding_note": "Promotional token-presale headline; not verified as a venture-company financing."
+    },
+    {
+      "review_id": "H10-027",
+      "company": "Foundational",
+      "aliases": [
+        "Foundational",
+        "Foundational Limited"
+      ],
+      "evidence_fields": {
+        "Customer": "Satellite operators and space-mission teams.",
+        "Product": "Satellite laser-ranging network, retroreflectors and orbital-data platform.",
+        "Workflow": "Runs ground stations, measures satellite position and delivers ranging data for mission operations.",
+        "Market": "Space infrastructure and satellite tracking."
+      },
+      "evidence_description": "Customer: Satellite operators and space-mission teams. Product: Satellite laser-ranging network, retroreflectors and orbital-data platform. Workflow: Runs ground stations, measures satellite position and delivers ranging data for mission operations. Market: Space infrastructure and satellite tracking.",
+      "description_url": "https://foundational.space/",
+      "additional_source_urls": [
+        "https://foundational.space/news/foundational-emerges-from-stealth"
+      ],
+      "description_sourced": true,
+      "evidence_note": "Official October 1 launch matches the archived £8.2M story. Not a similarly named enterprise-data company.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-028",
+      "company": "Efficient Computer",
+      "aliases": [
+        "Efficient Computer"
+      ],
+      "evidence_fields": {
+        "Customer": "Developers of embedded and edge-computing applications.",
+        "Product": "Energy-efficient general-purpose processor architecture and compiler.",
+        "Workflow": "Compiles application code onto a distributed hardware architecture to run complete workloads with lower energy use.",
+        "Market": "Semiconductors and computing infrastructure."
+      },
+      "evidence_description": "Customer: Developers of embedded and edge-computing applications. Product: Energy-efficient general-purpose processor architecture and compiler. Workflow: Compiles application code onto a distributed hardware architecture to run complete workloads with lower energy use. Market: Semiconductors and computing infrastructure.",
+      "description_url": "https://www.efficient.computer/",
+      "additional_source_urls": [],
+      "description_sourced": true,
+      "evidence_note": "Official company domain matches the archived processor-company story.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-029",
+      "company": "Klang",
+      "aliases": [
+        "Klang AI",
+        "Klang AI AB",
+        "Sweden's Klang"
+      ],
+      "evidence_fields": {
+        "Customer": "Businesses and institutions handling recorded conversations.",
+        "Product": "AI transcription, summarization and conversation-analysis software.",
+        "Workflow": "Makes conversations searchable and produces summaries and insights; offers EU hosting and customized on-premise configurations.",
+        "Market": "Enterprise conversation software."
+      },
+      "evidence_description": "Customer: Businesses and institutions handling recorded conversations. Product: AI transcription, summarization and conversation-analysis software. Workflow: Makes conversations searchable and produces summaries and insights; offers EU hosting and customized on-premise configurations. Market: Enterprise conversation software.",
+      "description_url": "https://klang.ai/",
+      "additional_source_urls": [
+        "https://trust.klang.ai/faq",
+        "https://klang.ai/newsroom/"
+      ],
+      "description_sourced": true,
+      "evidence_note": "Official newsroom links the exact Dealroom headline. Not Klang Games.",
+      "funding_note": "Original collector record is unverified. Stage and current open-raise status are not established. SEC amounts sold are not confirmed round sizes."
+    },
+    {
+      "review_id": "H10-030",
+      "company": "Mal",
+      "aliases": [
+        "Mal"
+      ],
+      "evidence_fields": {
+        "Customer": "Individuals and businesses.",
+        "Product": "AI-enabled digital financial platform with personal and business offerings.",
+        "Workflow": "Describes money transfers, spending assistance and a business dashboard for payments, payroll and cash flow.",
+        "Market": "Digital financial services."
+      },
+      "evidence_description": "Customer: Individuals and businesses. Product: AI-enabled digital financial platform with personal and business offerings. Workflow: Describes money transfers, spending assistance and a business dashboard for payments, payroll and cash flow. Market: Digital financial services.",
+      "description_url": "https://www.mal.ai/",
+      "additional_source_urls": [
+        "https://www.linkedin.com/company/maldigital/"
+      ],
+      "description_sourced": true,
+      "evidence_note": "Company site and LinkedIn identify Mal. Some features are waitlisted or planned. A secondary financing source dates the $230M event to January, so archived October recency and Seed classification remain unverified.",
+      "funding_note": "Archived October event may repeat January financing. Recency and Seed stage are not verified."
+    }
+  ]
+}

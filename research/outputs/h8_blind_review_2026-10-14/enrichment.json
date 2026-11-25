@@ -1,0 +1,361 @@
+{
+  "version": "h8-primary-description-enrichment-v1",
+  "selection_frozen_commit": "5747b674eccbf42110186165ff320a0ea0d8c906",
+  "description_policy": "Neutral analyst paraphrases of company sources, no relevance labels or proposed Unum uses. Unverified descriptions left blank.",
+  "records": [
+    {
+      "review_id": "H8-001",
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "Exact-name searches in two search engines found filing records but no confidently matched company website or company LinkedIn description."
+    },
+    {
+      "review_id": "H8-002",
+      "description": "Steward provides financing and support services for regenerative farms, ranchers and food producers. Its online lending platform enables individuals to participate in financing agricultural businesses.",
+      "description_url": "https://www.linkedin.com/company/go-steward",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "B Lab identifies the exact Steward Holdings (US) legal entity and links gosteward.com; the company LinkedIn links the same domain.",
+      "additional_source_urls": [
+        "https://www.bcorporation.net/en-us/find-a-b-corp/company/steward-holdings-us-inc-a-public-benefit-corporation/"
+      ],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-003",
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "Exact-name searches in two search engines found SEC and filing aggregators; no confidently matched operating-company description."
+    },
+    {
+      "review_id": "H8-004",
+      "description": "Superhuman provides workplace software including an AI assistant, email tools, collaborative documents and Grammarly writing assistance. Its described workflows include drafting and organizing email, preparing meetings, summarizing notes and building agents that operate across business applications.",
+      "description_url": "https://superhuman.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official privacy policy names Superhuman Platform Inc., formerly Grammarly, and its product subsidiaries.",
+      "additional_source_urls": [
+        "https://superhuman.com/legal/privacy-policy"
+      ],
+      "description_gap": null,
+      "aliases": [
+        "Superhuman Platform Inc.",
+        "Grammarly",
+        "Grammarly Inc.",
+        "Coda Project LLC",
+        "Superhuman Labs LLC"
+      ]
+    },
+    {
+      "review_id": "H8-005",
+      "description": "Notes provides music distribution, publishing administration and royalty collection in one account. It distributes recordings, registers compositions and helps musicians, managers, labels and publishers manage rights and collect payments.",
+      "description_url": "https://notes.fm/ai-info/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official company information names Notes Frequencies, Inc. as its legal entity.",
+      "additional_source_urls": [
+        "https://notes.fm/legal/privacy/"
+      ],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-006",
+      "description": "Fortem Technologies develops counter-drone systems combining radar sensors, command-and-control software and autonomous interceptors. Its systems detect and respond to unauthorized or hostile drones for military, government and commercial operations.",
+      "description_url": "https://fortemtech.com/about/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Distinctive company name and counter-drone business on its official site.",
+      "additional_source_urls": [
+        "https://fortemtech.com/press-releases/"
+      ],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-007",
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "Exact-name searches found filing records and real-estate references, but no exact issuer website or LinkedIn business description was verified."
+    },
+    {
+      "review_id": "H8-008",
+      "description": "Maase provides and operates AI-focused digital systems. Its business description covers computing infrastructure, smart hardware, energy deployment and commercial network operations, with an aim to deploy AI systems across industries.",
+      "description_url": "https://ir.maaseai.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official investor-relations site identifies Maase Inc. and lists the matching $50 million PIPE announcement.",
+      "additional_source_urls": [],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-009",
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "Exact-name searches found filing records and similarly named cast-album material. An exact issuer-owned website or company LinkedIn description was not verified; no business description inferred from its name."
+    },
+    {
+      "review_id": "H8-010",
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "Exact-name searches found filings and property references, but no exact issuer website or company LinkedIn description was verified."
+    },
+    {
+      "review_id": "H8-011",
+      "description": "Swarm Defense Technologies develops drone hardware and software for coordinated military drone operations. Its product descriptions include mission planning, training systems, fleet coordination and systems enabling one operator to manage multiple aircraft.",
+      "description_url": "https://www.swarmdefense.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official website uses the distinctive Swarm Defense Technologies name; business description is company-reported.",
+      "additional_source_urls": [
+        "https://www.swarmdefense.com/software"
+      ],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-012",
+      "description": "Erad provides financing solutions for small and medium-sized businesses in the Middle East. Its offerings include working-capital and revenue-based financing, with an online platform intended to make business funding easier to access.",
+      "description_url": "https://www.linkedin.com/company/eradco",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Company LinkedIn links erad.co and its own $22 million Series A announcement, matching the archived headline.",
+      "additional_source_urls": [
+        "https://erad.co/en/stories/"
+      ],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-013",
+      "description": "Evolution Metals & Technologies manufactures rare-earth magnets for industrial customers. It describes commercial-scale production in South Korea using non-China metal supplies and a focus on traceable supply chains for electronics and other manufacturers.",
+      "description_url": "https://evolution-metals.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official company and investor pages name Evolution Metals & Technologies Corp.",
+      "additional_source_urls": [
+        "https://evolution-metals.com/leadership"
+      ],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-014",
+      "description": "Varda Space Industries develops systems for processing materials in orbit and returning them to Earth. Its life-sciences work uses microgravity and terrestrial laboratory screening to support pharmaceutical material development.",
+      "description_url": "https://www.varda.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official website and media page identify Varda Space Industries and the matching $251 million Series D announcement.",
+      "additional_source_urls": [
+        "https://www.varda.com/media"
+      ],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-015",
+      "description": "Mangoceuticals develops men\u2019s wellness products and telemedicine services. Its company overview identifies erectile-dysfunction treatments, hair-growth products and hormone-replacement therapies as focus areas.",
+      "description_url": "https://www.mangoceuticals.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official corporate website identifies Mangoceuticals, Inc.",
+      "additional_source_urls": [],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-016",
+      "description": "Apogee Semiconductor develops radiation-hardened and radiation-tolerant semiconductor products for space, defense and other demanding environments. Its products include logic components and power-management devices for mission-critical electronics.",
+      "description_url": "https://apogeesemi.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official terms of sale name Apogee Semiconductor, Inc.",
+      "additional_source_urls": [
+        "https://apogeesemi.com/terms-of-sale/"
+      ],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-017",
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "A possible Pictura Bio website describes diagnostics and lists an address consistent with filing mirrors. The exact Pictura Bio US, Inc. relationship was not independently verified from an accessible primary issuer document; description withheld pending identity confirmation.",
+      "candidate_urls": [
+        "https://pictura.bio/about",
+        "https://pictura.bio/contact"
+      ]
+    },
+    {
+      "review_id": "H8-018",
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "A possible unlokd.app site was found but returned a gateway error. Its relationship to the exact SEC issuer was not confirmed; similarly named companies exist."
+    },
+    {
+      "review_id": "H8-019",
+      "description": "South Pacific Metals explores for gold and copper in Papua New Guinea through its subsidiary Kainantu Resources. Its portfolio comprises exploration projects in several mineral districts.",
+      "description_url": "https://southpacificmetals.ca/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official site names South Pacific Metals Corp. and its subsidiary.",
+      "additional_source_urls": [],
+      "description_gap": null,
+      "aliases": [
+        "South Pacific Metals Corp.",
+        "Kainantu Resources Ltd."
+      ]
+    },
+    {
+      "review_id": "H8-020",
+      "description": "Series 96-1 is a series of StartEngine Private LLC offered as an investment vehicle. StartEngine describes the series as providing an interest that may hold Vulcan Elements shares directly or through another special-purpose vehicle, rather than purchasing that company\u2019s stock directly.",
+      "description_url": "https://www.linkedin.com/company/startengined",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "StartEngine company post explicitly identifies Series 96-1 as Series Vulcan Elements. The sampled issuer is the vehicle, not the underlying operating company.",
+      "additional_source_urls": [
+        "https://www.startengine.com/"
+      ],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-021",
+      "description": "Serco North America provides services for government and commercial clients. It supports the delivery and operation of public services and programs, including work for federal, state and local governments in the United States and Canada.",
+      "description_url": "https://www.serco.com/na/about-serco-north-america",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official Serco page identifies Serco Inc. as the Americas division of Serco Group. The archived event is a Navy services contract, not a venture round.",
+      "additional_source_urls": [
+        "https://www.serco.com/about"
+      ],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-022",
+      "description": "Relay provides voice-based communication and operational tools for frontline workers. Its platform converts workplace conversations into structured, searchable information and supports safety, productivity and operational coordination.",
+      "description_url": "https://relaypro.com/press-releases/relay-raises-36-million-in-new-funding-from-industry-leaders-to-drive-frontline-safety-productivity-and-operational-intelligence/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Company-issued $36 million announcement matches the archived headline. This is Relay at relaypro.com, not the small-business banking company at relayfi.com.",
+      "additional_source_urls": [
+        "https://relaypro.com/about-us/"
+      ],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-023",
+      "description": "Nscale develops infrastructure and systems for training, deploying and scaling AI. It serves practitioners, enterprises and governments with computing infrastructure intended to support large AI workloads.",
+      "description_url": "https://www.nscale.com/about",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official company page matches the AI-infrastructure business in the archived headline.",
+      "additional_source_urls": [],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-024",
+      "description": "Global Uranium is a mineral-exploration company focused on uranium assets. It develops and evaluates exploration projects intended to provide exposure to uranium resources in North American and international markets.",
+      "description_url": "https://www.globaluranium.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official Global Uranium corporate site matches the issuer name; LIFE in a financing headline is not evidence of a life-insurance product.",
+      "additional_source_urls": [
+        "https://www.globaluranium.com/company/"
+      ],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-025",
+      "description": "EUCLYD develops processors, memory architecture and data-center systems for AI models. Its business is semiconductor and computing infrastructure designed to reduce the power and cost required to run advanced AI.",
+      "description_url": "https://www.linkedin.com/company/euclyd-ai",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official company LinkedIn links euclyd.ai and discusses the matching Series A announcement.",
+      "additional_source_urls": [
+        "https://euclyd.ai/"
+      ],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-026",
+      "description": "Newcleo develops lead-cooled fast nuclear reactors and associated fuel technologies. Its stated approach is to use existing nuclear material in next-generation energy systems.",
+      "description_url": "https://investors.newcleo.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official investor-relations site identifies the nuclear-energy business. The archived signal concerns a business combination.",
+      "additional_source_urls": [],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-027",
+      "description": "VoltaBack provides software for tracking home charging of company electric vehicles and preparing reimbursement records. It measures charging sessions, associates them with vehicles and automatically generates expense reports for employees and fleet management.",
+      "description_url": "https://www.voltaback.com/en/driver/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official company product page and company LinkedIn identify the VoltaBack brand and domain.",
+      "additional_source_urls": [
+        "https://www.linkedin.com/company/voltaback/"
+      ],
+      "description_gap": null
+    },
+    {
+      "review_id": "H8-028",
+      "description": "SafeSpace Global develops AI-powered physical-safety and monitoring software. Its products support threat detection, investigations and monitoring of people at risk of wandering, with applications in schools, senior living and other facilities.",
+      "description_url": "https://safespaceglobal.ai/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official site identifies SafeSpace Global and its former HiTC brand.",
+      "additional_source_urls": [
+        "https://www.linkedin.com/company/safespaceglobal-ssgc"
+      ],
+      "description_gap": null,
+      "aliases": [
+        "SafeSpace Global",
+        "Healthcare Integrated Technologies",
+        "HiTC"
+      ]
+    },
+    {
+      "review_id": "H8-029",
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "Searches found third-party reporting for Xirang Kaiwu/XIRRA but no verified company website or company LinkedIn description. Third-party reporting was not substituted for the required primary company description."
+    },
+    {
+      "review_id": "H8-030",
+      "description": "Dialybrid develops vascular-access devices for hemodialysis. Its Silkothane graft combines silk fibroin and polyurethane, and the company describes clinical validation of that device alongside development of other vascular applications.",
+      "description_url": "https://dialybrid.com/company/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official company page identifies the business and matching \u20ac15 million Series A; the sampled company is Dialybrid S.r.l.",
+      "additional_source_urls": [
+        "https://dialybrid.com/contacts/"
+      ],
+      "description_gap": null
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "status": "specified_not_run",
+  "hypothesis": "Separate buyer/market text representation may improve Medium classification without harming ranking",
+  "dataset": "research/outputs/evidence80_v3_2026-11-16/model-inputs.json",
+  "targets": "research/outputs/evidence80_v3_2026-11-16/targets-revised.json",
+  "folds": "research/outputs/d13_setup_2026-11-11/folds.json",
+  "candidate": {
+    "channels": [
+      [
+        "Customer",
+        "Market"
+      ],
+      [
+        "Product",
+        "Workflow",
+        "Inputs",
+        "Outputs"
+      ]
+    ],
+    "parsing": "Parse exact field prefixes; strip prefixes; preserve field text and missingness; join field values in specified order with newline. Reject unknown/duplicate prefixes.",
+    "vectorizer_each": {
+      "stop_words": "english",
+      "strip_accents": "unicode",
+      "sublinear_tf": true,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "norm": "l2"
+    },
+    "channel_weights": [
+      1,
+      1
+    ],
+    "indicators": "Unchanged compare_operating68.features, applied to original full text at weight 0.25",
+    "classifier": {
+      "C": 1,
+      "class_weight": "balanced",
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "random_state": 20261021
+    }
+  },
+  "comparator": "refreshed quarter_indicators; verify hashes and saved metrics before reusing",
+  "fit_count": 20,
+  "metrics": "Same compare_refreshed80.measure plus per-seed Medium recall; probabilities ordered Low Medium High",
+  "gate": "Mean macro F1 and NDCG@10 strictly increase; mean Precision@10 and Medium recall do not decrease. No automatic deployment.",
+  "constraints": [
+    "No changes to labels or descriptions",
+    "No historical test reads",
+    "No tuning channel weights or hyperparameters",
+    "Fit each vocabulary/IDF on training folds only",
+    "Preserve first predictions before metric generation",
+    "Repeated folds are dependent; no independent generalization claim",
+    "No candidate training performed in current audit"
+  ]
+}
+

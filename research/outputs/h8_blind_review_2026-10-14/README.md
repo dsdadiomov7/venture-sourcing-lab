@@ -1,0 +1,17 @@
+# H8 blind review — 30 unseen archive records
+
+The current D7 model, applicability definition, thresholds and original/updated keywords were frozen by hash before selecting this packet. Protocol and sample were committed at 5747b674eccbf42110186165ff320a0ea0d8c906 before description enrichment or reviewer labels. No predictions have been generated.
+
+Sample: 15 SEC-containing and 15 news-only company records, selected using a fixed salted SHA256 ordering after prior-identity exclusions. Eligible archive strata contain 359 SEC-containing and 132 news-only records. The source is the reconciled October 9 snapshot, not new October 14 funding. This is an unseen-company evaluation within an existing archive, not a temporal backtest or live population sample. The earlier archive reconciliation already involved exclusions; conclusions apply only to that frame.
+
+22 descriptions were sourced from company websites or company LinkedIn pages: 8 SEC-containing and 14 news-only. Eight retain empty descriptions because a primary company description or exact identity could not be verified. Missing descriptions were not replaced with easier companies or generic SEC industry text. Pictura Bio's possible parent/site relationship is recorded as a gap, not assumed to establish the exact US issuer. No source-based relevance labels are assigned. No prior identities overlap after enrichment; no replacements were made.
+
+Open review.html, review ten cards at a time and download h8-review-answers.json. Replying in the conversation is also acceptable. Fields start blank. Choose Unknown when the evidence is insufficient; a missing description is not automatically Low. Capability/applicability and strategic interest remain separate. The form contains no model scores. Download answers before closing; the form does not automatically persist input. An optional import button can restore a previous H8 export with matching packet hash and identities.
+
+Rate applicability independently of funding. Some raw records may represent public companies, investment vehicles, contracts or later-stage events. They remain present to expose collector quality; a search hit does not confirm a recent Series B-or-earlier financing. SEC amounts sold remain issuer-reported securities amounts, not round sizes. No current open raises are established here.
+
+After labels are frozen, evaluate the already saved model without fitting, changing thresholds or revising rules. Unknown labels stay outside judged relevance denominators, with coverage reported. Missing descriptions cause abstention, not automatic negative predictions. Report source-specific and balanced-sample metrics, plus explicitly weighted archive estimates only where justified by sampling fractions. All 30 records remain in the coverage audit. Do not claim that a small, selected archive test proves live performance.
+
+If alias enrichment later reveals prior exposure, flag and exclude that company without replacement. Do not move difficult or low-rated cases into development to improve the test result. H8 stays excluded from future training for this comparison. A single reviewer is used as requested.
+
+Reproduction: select_h8_blind_review.py recreates protocol/selection in a clean output directory; enrichment.json is analyst-authored primary-source evidence; build_h8_blind_packet.py verifies frozen artifacts and generates the blind packet and form. Both scripts refuse output overwrite. Earlier D7 and F1/U5 files remain unchanged.

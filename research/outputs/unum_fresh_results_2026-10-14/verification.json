@@ -1,0 +1,60 @@
+{
+  "status": "verified",
+  "checks": [
+    "original frozen file hashes",
+    "packet, labels and protocol hashes",
+    "50 unique matched IDs",
+    "abstentions match missing descriptions",
+    "binary confusion counts and precision/recall/F1",
+    "three-class macro-F1 using scikit-learn",
+    "tie-averaged Precision@K and Recall@K using independent cutoff calculation",
+    "NDCG using scikit-learn",
+    "paired stratified bootstrap from saved predictions"
+  ],
+  "model_scoring_rerun": false,
+  "training_or_tuning_performed": false,
+  "label_freeze_commit_before_scoring": "a5c93447b7b73a22fbe06942e063b98642ebb0c0",
+  "public_fit_counts": {
+    "Medium": 10,
+    "Low": 39,
+    "Unknown": 1
+  },
+  "source_counts": {
+    "news-only": 25,
+    "SEC-containing": 25
+  },
+  "positive_counts_by_source": {
+    "SEC-containing": 0,
+    "news-only": 10
+  },
+  "descriptions_sourced": 32,
+  "known_labels_without_description": 17,
+  "error_counts": {
+    "unum_v041": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 9,
+      "missed_with_sourced_description": 8,
+      "missed_without_description": 1
+    },
+    "legacy_description_first": {
+      "tp": 6,
+      "fp": 7,
+      "fn": 4,
+      "missed_with_sourced_description": 3,
+      "missed_without_description": 1
+    },
+    "keywords_common_input": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 9,
+      "missed_with_sourced_description": 8,
+      "missed_without_description": 1
+    }
+  },
+  "output_sha256": {
+    "predictions.json": "d34cbea8fa0a6b6e449bd6b64f4b784fc414ce32f96a56f19356ccf2f237d110",
+    "metrics.json": "8f02a0285eed2eb07e26c725ac2ed2ec9cda4cbdd16dd344f0c1c55e1947f923",
+    "manifest.json": "c87ef7361089f2da425c50511c32a8ca4f865fdefb695c7796e3b8eae7f63b0e"
+  }
+}

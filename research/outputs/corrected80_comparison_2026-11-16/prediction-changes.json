@@ -1,0 +1,202 @@
+[
+  {
+    "seed": 20261111,
+    "review_id": "D7-001",
+    "actual": "High",
+    "v3": "Medium",
+    "v4": "High",
+    "description_changed": false
+  },
+  {
+    "seed": 20261111,
+    "review_id": "D9-006",
+    "actual": "Medium",
+    "v3": "Low",
+    "v4": "Medium",
+    "description_changed": false
+  },
+  {
+    "seed": 20261111,
+    "review_id": "D9-003",
+    "actual": "Medium",
+    "v3": "High",
+    "v4": "Medium",
+    "description_changed": true
+  },
+  {
+    "seed": 20261111,
+    "review_id": "D8-011",
+    "actual": "High",
+    "v3": "High",
+    "v4": "Low",
+    "description_changed": false
+  },
+  {
+    "seed": 20261112,
+    "review_id": "D7-008",
+    "actual": "Low",
+    "v3": "Low",
+    "v4": "High",
+    "description_changed": false
+  },
+  {
+    "seed": 20261112,
+    "review_id": "D8-008",
+    "actual": "High",
+    "v3": "Medium",
+    "v4": "High",
+    "description_changed": true
+  },
+  {
+    "seed": 20261112,
+    "review_id": "D9-003",
+    "actual": "Medium",
+    "v3": "High",
+    "v4": "Medium",
+    "description_changed": true
+  },
+  {
+    "seed": 20261112,
+    "review_id": "D13-008",
+    "actual": "Medium",
+    "v3": "Low",
+    "v4": "High",
+    "description_changed": false
+  },
+  {
+    "seed": 20261112,
+    "review_id": "D7-018",
+    "actual": "Low",
+    "v3": "Low",
+    "v4": "High",
+    "description_changed": false
+  },
+  {
+    "seed": 20261112,
+    "review_id": "D11-028",
+    "actual": "High",
+    "v3": "High",
+    "v4": "Low",
+    "description_changed": false
+  },
+  {
+    "seed": 20261113,
+    "review_id": "D8-011",
+    "actual": "High",
+    "v3": "High",
+    "v4": "Low",
+    "description_changed": false
+  },
+  {
+    "seed": 20261113,
+    "review_id": "D9-003",
+    "actual": "Medium",
+    "v3": "High",
+    "v4": "Medium",
+    "description_changed": true
+  },
+  {
+    "seed": 20261113,
+    "review_id": "D8-008",
+    "actual": "High",
+    "v3": "Medium",
+    "v4": "Low",
+    "description_changed": true
+  },
+  {
+    "seed": 20261113,
+    "review_id": "D13-008",
+    "actual": "Medium",
+    "v3": "Low",
+    "v4": "High",
+    "description_changed": false
+  },
+  {
+    "seed": 20261114,
+    "review_id": "D7-016",
+    "actual": "Medium",
+    "v3": "High",
+    "v4": "Low",
+    "description_changed": false
+  },
+  {
+    "seed": 20261114,
+    "review_id": "D7-004",
+    "actual": "High",
+    "v3": "High",
+    "v4": "Medium",
+    "description_changed": false
+  },
+  {
+    "seed": 20261114,
+    "review_id": "D8-011",
+    "actual": "High",
+    "v3": "High",
+    "v4": "Low",
+    "description_changed": false
+  },
+  {
+    "seed": 20261114,
+    "review_id": "D7-020",
+    "actual": "Medium",
+    "v3": "Medium",
+    "v4": "Low",
+    "description_changed": false
+  },
+  {
+    "seed": 20261114,
+    "review_id": "D9-003",
+    "actual": "Medium",
+    "v3": "High",
+    "v4": "Medium",
+    "description_changed": true
+  },
+  {
+    "seed": 20261115,
+    "review_id": "D8-011",
+    "actual": "High",
+    "v3": "High",
+    "v4": "Low",
+    "description_changed": false
+  },
+  {
+    "seed": 20261115,
+    "review_id": "D7-024",
+    "actual": "Low",
+    "v3": "Medium",
+    "v4": "Low",
+    "description_changed": false
+  },
+  {
+    "seed": 20261115,
+    "review_id": "D9-003",
+    "actual": "Medium",
+    "v3": "High",
+    "v4": "Medium",
+    "description_changed": true
+  },
+  {
+    "seed": 20261115,
+    "review_id": "D11-002",
+    "actual": "Low",
+    "v3": "High",
+    "v4": "Low",
+    "description_changed": false
+  },
+  {
+    "seed": 20261115,
+    "review_id": "D13-008",
+    "actual": "Medium",
+    "v3": "Low",
+    "v4": "High",
+    "description_changed": false
+  },
+  {
+    "seed": 20261115,
+    "review_id": "D9-002",
+    "actual": "Medium",
+    "v3": "High",
+    "v4": "Medium",
+    "description_changed": false
+  }
+]

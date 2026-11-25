@@ -1,0 +1,19 @@
+{
+  "input_sha256": {
+    "outputs/d9_reuse_review_2026-11-06/review-packet.json": "803db4cb314480c88d080ac2c73de5f5bc817ed3e4d9b372fcf410e7728d72a6",
+    "outputs/d9_reuse_review_2026-11-06/identity-map.json": "f202a2b772b7ff7cbaab93d94baabaad870081070197e2c337e3ab4316367e6c",
+    "outputs/development36_2026-10-19/dataset.json": "a6fb63b019d40803d2412bec0dd17e4beb0ed3423bd0d5b4319b622b65b60b22",
+    "outputs/label_reuse_audit_2026-10-19/inventory.json": "4ee95f031c72577a8755089a19fcaf729b3231d3a1fb5ace32a4da38d285e8b4",
+    "outputs/final_review_2026-10-09/review-packet.json": "44cc9ce9c89737bf11e5c0cdff8a99e05c3a6ee4e70a706ed41cc463cd30be5e",
+    "outputs/unum_fresh_review_2026-10-13/review-packet.json": "8aa96d4947f43606fbe7bdbf0b264d662194dbf92790dea080dcd7b124b3f68d",
+    "outputs/h8_blind_review_2026-10-14/review-packet.json": "e3d6bfc545df05e5e17d8ff19d05be18793480a459cbe2da154aed55947c771b"
+  },
+  "submitted_answers_sha256": "fe16b356d54c107cfe1cfad3aecddb8d5d702f466977532ec3ee770a0a0270c4",
+  "script_sha256": "cbbf1a38ed1f68171975047ed9d551e094d16131cd1de021de62ea0ef59fc49a",
+  "submitted_labels_sha256": "0951091f2ffc6449957a1b2244e7ad387c9162d3a421125e421f38e065d52bd9",
+  "pending_review_ids": [
+    "D9-011",
+    "D9-012"
+  ],
+  "prior_records_copied_exactly": true
+}

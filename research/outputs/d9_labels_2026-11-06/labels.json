@@ -1,0 +1,97 @@
+{
+  "version": "d9-reuse-review-v1",
+  "packet_sha256": "803db4cb314480c88d080ac2c73de5f5bc817ed3e4d9b372fcf410e7728d72a6",
+  "purpose": "development_relabeling_not_test",
+  "labels_frozen": true,
+  "records": [
+    {
+      "review_id": "D9-001",
+      "company": "Kanu AI",
+      "public_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "claims and underwriting"
+    },
+    {
+      "review_id": "D9-002",
+      "company": "RiskScout",
+      "public_fit": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "info security would probably atleast takea look at it"
+    },
+    {
+      "review_id": "D9-003",
+      "company": "Fisent Technologies",
+      "public_fit": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "put this in front our AI organization"
+    },
+    {
+      "review_id": "D9-004",
+      "company": "Integral",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "not US based"
+    },
+    {
+      "review_id": "D9-005",
+      "company": "Artificial Labs",
+      "public_fit": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "not sure but worth exploring"
+    },
+    {
+      "review_id": "D9-006",
+      "company": "Palma.ai",
+      "public_fit": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "in front of governance seems interesting"
+    },
+    {
+      "review_id": "D9-007",
+      "company": "Outmarket AI",
+      "public_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "something to offer to brokers"
+    },
+    {
+      "review_id": "D9-008",
+      "company": "Panora",
+      "public_fit": "Medium",
+      "strategic_priority": "Medium",
+      "reviewer_note": "needs to be US based but worth monitoring"
+    },
+    {
+      "review_id": "D9-009",
+      "company": "Parakeet Health",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "seems hospital or healthcare provider focused"
+    },
+    {
+      "review_id": "D9-010",
+      "company": "Orca Advisor, Inc.",
+      "public_fit": "Low",
+      "strategic_priority": "Medium",
+      "reviewer_note": "Maybe something we could try to sell in colonial life but unlikely"
+    },
+    {
+      "review_id": "D9-011",
+      "company": "Mezisa Systems Inc.",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "not US based"
+    },
+    {
+      "review_id": "D9-012",
+      "company": "NeuralKart",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "this is made for property and causality insurance"
+    }
+  ],
+  "freeze_scope": "Submitted ratings preserved; two rows pending training-eligibility clarification, not adjudicated.",
+  "received_on": "2026-11-06",
+  "reviewer_count": 1,
+  "source_sha256": "fe16b356d54c107cfe1cfad3aecddb8d5d702f466977532ec3ee770a0a0270c4",
+  "policy": "No rating changed or inferred. Private notes and strategic priority excluded from predictors; notes are reviewer judgments, not verified company facts."
+}

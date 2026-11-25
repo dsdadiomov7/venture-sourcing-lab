@@ -1,0 +1,23 @@
+{
+  "records": 30,
+  "label_counts": {
+    "Low": 20,
+    "Unknown": 2,
+    "Medium": 7,
+    "High": 1
+  },
+  "packet_sha256": "7dcd605444ecb53e8907d1ff4c2f6e00a75ae1784bce33e2369a97ff821eb8d6",
+  "missing_ids": [],
+  "duplicate_ids": [],
+  "labels_changed": 0,
+  "test_predictions_generated_at_freeze": false,
+  "reviewer_count": 1,
+  "quality_flags": {
+    "H10-014": "Reviewer note describes Los Angeles Skyline Investors, whereas packet issuer is Pennsylvania CIK 2157173. Preserve submitted Low, flag identity mismatch; model abstains.",
+    "H10-003": "Investment-club characterization in note is an inference not established by the packet. Preserve submitted Low; model abstains.",
+    "H10-009": "Not US based is a geographic/strategic criterion. Submitted Low is retained; do not silently reinterpret the public-fit target.",
+    "H10-008": "Genetic-predisposition use is hypothetical reviewer reasoning, not a verified company capability. Preserve submitted Medium; never add this claim to model input.",
+    "H10-021": "Stealth-mode note is not independently verified. Preserve Unknown; model abstains."
+  },
+  "interpretation": "As-submitted single-reviewer organizational-applicability judgments, with possible strategic/geographic target mixing. Not independently adjudicated ground truth."
+}

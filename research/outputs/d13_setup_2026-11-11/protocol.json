@@ -1,0 +1,54 @@
+{
+  "methods": [
+    "baseline",
+    "quarter_indicators",
+    "workflow_indicators"
+  ],
+  "workflow_patterns": {
+    "leave_workflow": "\\b(leave|return to work|absence)\\b",
+    "benefits_workflow": "\\b(benefits administration|benefits enrollment|employee benefits|benefits systems|enrollment changes)\\b",
+    "disability_or_life": "\\b(disability|life insurance|life and health|life health|income protection)\\b",
+    "pc_market": "\\b(property and casualty|p c insurance|motor claims|auto insurers|automotive insurance|commercial property insurance)\\b",
+    "provider_market": "\\b(healthcare provider|healthcare providers|clinical documentation|patient intake|post acute|hospital|hospitals)\\b",
+    "health_plan_market": "\\b(health plans|health plan|prior authorization|utilization management)\\b",
+    "document_workflow": "\\b(records|documentation|forms|documents|claims|reconciliation)\\b"
+  },
+  "workflow_weight": 0.25,
+  "workflow_scope": "Each indicator is a regex presence feature in the sourced evidence description; not an exclusion rule.",
+  "target": "Operating capability relevance. Do not merge Unum priority into this target.",
+  "classifier": {
+    "C": 1,
+    "class_weight": "balanced",
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 20261021
+  },
+  "vectorizer": {
+    "stop_words": "english",
+    "strip_accents": "unicode",
+    "sublinear_tf": true,
+    "ngram_range": [
+      1,
+      2
+    ]
+  },
+  "fold_policy": "Five fixed seeds, four folds each; same 60/20 train/validation splits for every method. Unique affiliated groups, fold-local vocabulary and IDF. No test labels or notes.",
+  "ranking": "Expected ties, linear gains 0/1/3, rank P(Medium)+3P(High). Within-fold P@10 and NDCG@10; macro F1 from all out-of-fold predictions per seed.",
+  "decision": "Report all three methods; no parameter search, no threshold tuning, no deployment. Prefer workflow candidate for future independent test only if mean macro F1 AND within-fold NDCG@10 exceed both comparators.",
+  "limitations": [
+    "Adaptive development after examining H12 and D13 labels, not independent validation.",
+    "D13 purposively sampled; all five High companies already familiar to reviewer.",
+    "Agreement of both targets on 12 examples does not establish equivalent labels generally.",
+    "Older development labels may still mix capability and strategic preferences.",
+    "No causal improvement claim versus earlier 68-company metrics: populations and splits changed."
+  ],
+  "input_sha256": {
+    "outputs/d13_workflow_review_2026-11-11/review-packet.json": "2a9a37c4dc7fd33f257644d183e5b43b9e09e632763f563a54116f8dc107b8e9",
+    "outputs/development68_setup_2026-11-09/operating-dataset.json": "b18629e2ecffc015ab1883306a162a8b4ab599382c81031f699d41d4c015355c",
+    "scripts/prepare_d13_experiment.py": "95d3e946516b7b3daef9e3982a14dc000df179bfef949b82de28198069817995"
+  },
+  "dataset_sha256": "63637e69c7d0b9399b1a043c8be1a01bd4be2beda32043b161e177c379458f20",
+  "folds_sha256": "d7a82ffcfc90ba86e8e640d7b33a852080153cf5e0208805133631d5193c0d18",
+  "prior_indicator_script_sha256": "94101377306abb4b08cb46fa21f5d923b7e7b602fa8e6dcc9392481eb968ad21",
+  "protected_test_policy": "No H12 or other historical test rows used for training, selection of hyperparameters, or re-scoring. H12 failure informed only the stated development hypothesis."
+}

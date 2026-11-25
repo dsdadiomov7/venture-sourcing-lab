@@ -1,0 +1,16 @@
+// Checks the standalone form's rendering, persistence, export and import validation.
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const out=path.resolve(__dirname,'../outputs/h12_review_2026-11-09');
+const html=fs.readFileSync(path.join(out,'review.html'),'utf8');const script=html.match(/<script>([\s\S]*)<\/script>/)[1];new vm.Script(script);
+function harness(blocked=false){const nodes={};class Element{constructor(tag){this.tag=tag;this.children=[];this.events={};this.value=''}set id(v){this._id=v;nodes[v]=this}get id(){return this._id}append(...v){this.children.push(...v)}replaceChildren(...v){this.children=v}addEventListener(n,f){this.events[n]=f}remove(){}click(){this.clicked=true}focus(){this.focused=true}scrollIntoView(){}}
+for(const id of ['cards','count','progress','status','download','import','next']){const n=new Element('div');n.id=id}
+const cache={};const c={document:{getElementById:id=>nodes[id],createElement:t=>new Element(t),body:new Element('body')},localStorage:{getItem:k=>{if(blocked)throw Error('blocked');return cache[k]},setItem:(k,v)=>{if(blocked)throw Error('blocked');cache[k]=v}},Blob,URL:{createObjectURL:()=> 'blob:test',revokeObjectURL:()=>{}},setTimeout:f=>f(),confirm:()=>true};vm.createContext(c);vm.runInContext(script+'\nglobalThis.api={validate,payload,packet};',c);return {c,nodes,cache}}
+const {c,nodes,cache}=harness();assert.equal(nodes.cards.children.length,28);assert.equal(c.api.payload().answers.filter(a=>a.rating!==null).length,0);
+for(const r of c.api.packet.records){const select=nodes[r.review_id+'-rating'];select.value='Medium';select.events.change()}
+assert.equal(nodes.progress.value,28);assert.equal(c.api.payload().answers.filter(a=>a.rating==='Medium').length,28);assert.equal(Object.keys(cache).length,1);
+const round=JSON.parse(JSON.stringify(c.api.payload()));assert.equal(c.api.validate(round).length,28);
+for(const bad of [ {...round,packet_sha256:'bad'}, {...round,answers:round.answers.slice(1)}, {...round,answers:round.answers.map((a,i)=>i===1?round.answers[0]:a)}, {...round,answers:round.answers.map((a,i)=>i===0?{...a,rating:'Yes'}:a)}, {...round,answers:round.answers.map((a,i)=>i===0?{...a,company:'other'}:a)}])assert.throws(()=>c.api.validate(bad));
+assert.throws(()=>c.api.validate({...round,answers:round.answers.map((a,i)=>i===0?{...a,label_track:'other'}:a)}));
+nodes.download.events.click();assert(nodes.status.textContent.includes('downloaded'));nodes.next.events.click();assert(nodes.status.textContent.includes('All 28'));
+const b=harness(true);const first=b.c.api.packet.records[0];b.nodes[first.review_id+'-rating'].value='Unknown';b.nodes[first.review_id+'-rating'].events.change();assert(b.nodes.status.textContent.includes('unavailable'));assert.equal(b.nodes.progress.value,1);
+const result={status:'passed',cards:28,blank_initial_labels:28,answer_roundtrip:true,rejects_wrong_hash_missing_duplicate_invalid_label_wrong_company:true,storage_failure_fallback:true,download_handler:true,script_syntax:true,visual_browser_check:'Not performed; headless Chromium was blocked in this environment during prior checks. DOM stub checks do not verify browser layout.'};fs.writeFileSync(path.join(out,'form-checks.json'),JSON.stringify(result,null,2)+'\n');console.log(result);

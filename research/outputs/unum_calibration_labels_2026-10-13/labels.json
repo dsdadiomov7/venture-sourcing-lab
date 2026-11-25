@@ -1,0 +1,125 @@
+{
+  "version": "unum-calibration-labels-2026-10-13-v1",
+  "rubric_version": "unum-use-cases-0.4",
+  "role": "development_only_purposive_recalibration",
+  "reviewer_count": 1,
+  "previous_labels_modified": false,
+  "reason_policy": "Verbatim reviewer judgments; may contain private organizational context not available in public model inputs.",
+  "input_sha256": {
+    "returned_workbook": "3abd9a76a8e5dc7a5562c67c68f5c4d2cf77ed6785e14c091564fab1a5de219f",
+    "original_workbook": "316b8d6a83faf942869cb1fa009d972a9d969328da6bb1d147c115a782e96af6",
+    "review_packet": "5e3d61f12f6ff6d3ac34be731fa0b4337ea704abaef634a78a222963d8fcbf29"
+  },
+  "counts": {
+    "Medium": 4,
+    "High": 5,
+    "Low": 6
+  },
+  "records": [
+    {
+      "review_id": "U4-001",
+      "original_review_id": "R2-019",
+      "company": "Artificial Labs",
+      "relevance": "Medium",
+      "reason_verbatim": "given it is mainly commercial it is not super valid but if they shift to emplopyee benefits it is"
+    },
+    {
+      "review_id": "U4-002",
+      "original_review_id": "company:d43d3f857316dc68",
+      "company": "Consint.AI",
+      "relevance": "High",
+      "reason_verbatim": "yes it would but needs to be different from internal vendors "
+    },
+    {
+      "review_id": "U4-003",
+      "original_review_id": "R2-046",
+      "company": "Corridor",
+      "relevance": "High",
+      "reason_verbatim": "could be interesting toi pair with ICHRA"
+    },
+    {
+      "review_id": "U4-004",
+      "original_review_id": "company:a265af842b594451",
+      "company": "NeuralKart",
+      "relevance": "Medium",
+      "reason_verbatim": "since it does health we would look"
+    },
+    {
+      "review_id": "U4-005",
+      "original_review_id": "R2-038",
+      "company": "Outmarket AI",
+      "relevance": "High",
+      "reason_verbatim": "seems interesting maybe something to bundle with HR connect"
+    },
+    {
+      "review_id": "U4-006",
+      "original_review_id": "company:1e553db2a5315f1e",
+      "company": "Healia",
+      "relevance": "Low",
+      "reason_verbatim": "we checked this and it was hard to do and had some legal ramifications for us"
+    },
+    {
+      "review_id": "U4-007",
+      "original_review_id": "R2-001",
+      "company": "Miter",
+      "relevance": "Low",
+      "reason_verbatim": "to focused on construction"
+    },
+    {
+      "review_id": "U4-008",
+      "original_review_id": "company:74c1e02ed1ff2c34",
+      "company": "Axle",
+      "relevance": "Low",
+      "reason_verbatim": "this is under property and casualty which unum does not do"
+    },
+    {
+      "review_id": "U4-009",
+      "original_review_id": "company:2ac0379e5d8134a9",
+      "company": "Fisent Technologies",
+      "relevance": "Low",
+      "reason_verbatim": "dco not think it would be relevant but would check with the business"
+    },
+    {
+      "review_id": "U4-010",
+      "original_review_id": "company:1d554ad3bda8e2f4",
+      "company": "Panora",
+      "relevance": "High",
+      "reason_verbatim": "wonder if tyhis is something we could help offer to brokers make us more competitive?"
+    },
+    {
+      "review_id": "U4-011",
+      "original_review_id": "R2-023",
+      "company": "EliseAI",
+      "relevance": "Low",
+      "reason_verbatim": "we have tru agents internally that could possibly do this"
+    },
+    {
+      "review_id": "U4-012",
+      "original_review_id": "company:68668bd77d7692dd",
+      "company": "Sherpa",
+      "relevance": "Medium",
+      "reason_verbatim": "woulkd be interesting for colonial life and possibly 1099 workforce"
+    },
+    {
+      "review_id": "U4-013",
+      "original_review_id": "R2-036",
+      "company": "Chamelio",
+      "relevance": "Medium",
+      "reason_verbatim": "something interesting to put infront our legal tema but doubt it goes anywhere"
+    },
+    {
+      "review_id": "U4-014",
+      "original_review_id": "R2-047",
+      "company": "Penelope Health",
+      "relevance": "Low",
+      "reason_verbatim": "not really of interest for us given we do not do healthcare really."
+    },
+    {
+      "review_id": "U4-015",
+      "original_review_id": "R2-048",
+      "company": "Kanu AI",
+      "relevance": "High",
+      "reason_verbatim": "it would be worth exploring to see if it is better than what we have today"
+    }
+  ]
+}

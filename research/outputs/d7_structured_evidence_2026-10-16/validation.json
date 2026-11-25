@@ -1,0 +1,17 @@
+{
+  "n": 24,
+  "explicit_customer_segments": 9,
+  "economic_buyers_adjudicated": 0,
+  "all_field_excerpts_verified_against_saved_descriptions": true,
+  "all_original_ratings_preserved": true,
+  "labels": {
+    "High": 5,
+    "Medium": 8,
+    "Low": 11
+  },
+  "no_training_performed": true,
+  "private_notes_in_output": false,
+  "fresh_web_verification": false,
+  "identity_notes_preserved": true,
+  "source_dates_preserved": true
+}

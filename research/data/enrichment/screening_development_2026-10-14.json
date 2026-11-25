@@ -1,0 +1,222 @@
+{
+  "version": "screening-evidence-2026-10-14-v1",
+  "retrieved_on": "2026-10-14",
+  "selection": "Purposeful small development batch selected for insurance/benefits, transferable enterprise workflows and one cross-sector comparison. Not a random sample or performance test.",
+  "source_policy": "Descriptions are concise analyst paraphrases of public company pages. Identity checks are supported matches, not independent registry validation. No full webpages stored.",
+  "profiles": [
+    {
+      "stable_company_id": "company:beb1f84b9220139d",
+      "company": "Siftwell Analytics, Inc.",
+      "website": "https://siftwell.ai/",
+      "description_url": "https://siftwell.ai/",
+      "description": "Siftwell provides analytics for community health plans. Its platform combines clinical, social and environmental information to identify member risks and recommend targeted interventions. The company describes applications in member acquisition, retention and engagement.",
+      "checked_on": "2026-10-14",
+      "analyst_checked": true,
+      "identity_evidence": [
+        {
+          "kind": "legal_name",
+          "issuer_name": "Siftwell Analytics, Inc.",
+          "url": "https://siftwell.ai/",
+          "excerpt": "Siftwell Analytics, Inc."
+        }
+      ],
+      "selection_reason": "Health-plan analytics example; selected for development, relevance unlabeled.",
+      "limitations": [
+        "SEC notice comes from the archived collector; current filing XML could not be opened by the research tool. Stage remains unknown."
+      ],
+      "funding_evidence": null
+    },
+    {
+      "stable_company_id": "company:7de59fc6ece60f75",
+      "company": "Mezisa Systems Inc.",
+      "website": "https://mezisa.com/",
+      "description_url": "https://mezisa.com/",
+      "description": "Mezisa combines AI agents with senior advisors to deliver business advisory work. It describes governed workflows that replace manual analytical processes and retain source traceability for findings and decisions.",
+      "checked_on": "2026-10-14",
+      "analyst_checked": true,
+      "identity_evidence": [
+        {
+          "kind": "legal_name",
+          "issuer_name": "Mezisa Systems Inc.",
+          "url": "https://mezisa.com/",
+          "excerpt": "Mezisa Systems Inc."
+        }
+      ],
+      "selection_reason": "Enterprise advisory automation example; insurance applicability requires reviewer judgment.",
+      "limitations": [
+        "SEC notice comes from the archived collector; filing XML was inaccessible in this research run."
+      ],
+      "funding_evidence": null
+    },
+    {
+      "stable_company_id": "company:b33783cc1da3e438",
+      "company": "Orca Advisor, Inc.",
+      "website": "https://www.orcaadvisor.com/",
+      "description_url": "https://www.orcaadvisor.com/",
+      "description": "Orca Advisor provides AI business advice to small-business owners. It analyzes financial information and supports decisions about cash, pricing, growth and business value. It also offers its advisory platform through accountants and financial institutions.",
+      "checked_on": "2026-10-14",
+      "analyst_checked": true,
+      "identity_evidence": [
+        {
+          "kind": "legal_name",
+          "issuer_name": "Orca Advisor, Inc.",
+          "url": "https://www.orcaadvisor.com/terms",
+          "excerpt": "Orca Advisor Inc."
+        }
+      ],
+      "selection_reason": "Financial-administration example; no insurer use case asserted.",
+      "limitations": [
+        "Matched operating-company terms, not the separately named Orca Advisor investment vehicle. SEC filing XML was inaccessible in this research run."
+      ],
+      "funding_evidence": null
+    },
+    {
+      "stable_company_id": "company:25a9afe1f4002cc3",
+      "company": "Oliver Software, Inc.",
+      "website": "https://getoliver.com/",
+      "description_url": "https://getoliver.com/",
+      "description": "Oliver supplies veterinary practices with online booking, automated waitlists, customer text messaging, payment collection and digital intake forms. Its website also lists an AI call assistant. These tools serve clinic front desks and client communication.",
+      "checked_on": "2026-10-14",
+      "analyst_checked": true,
+      "identity_evidence": [
+        {
+          "kind": "legal_name",
+          "issuer_name": "Oliver Software, Inc.",
+          "url": "https://getoliver.com/",
+          "excerpt": "Oliver Software, Inc."
+        }
+      ],
+      "selection_reason": "Deliberate cross-sector automation comparison, not a presumed relevant company.",
+      "limitations": [
+        "Exact legal name appears on the veterinary website. Similarly named insurance software was not substituted. SEC filing XML was inaccessible in this research run."
+      ],
+      "funding_evidence": null
+    },
+    {
+      "stable_company_id": "company:557ebc19e7340bc5",
+      "company": "VeriLeaf, Inc.",
+      "website": "https://www.riskscout.com/",
+      "description_url": "https://www.riskscout.com/",
+      "description": "RiskScout supplies banks and credit unions with software for anti-money-laundering compliance and fraud operations. Its AI assistants support investigations, regulatory filing preparation, customer onboarding and due-diligence data collection.",
+      "checked_on": "2026-10-14",
+      "analyst_checked": true,
+      "identity_evidence": [
+        {
+          "kind": "company_profile",
+          "issuer_name": "VeriLeaf, Inc.",
+          "url": "https://www.linkedin.com/company/verileaf",
+          "linked_website": "https://www.riskscout.com/",
+          "excerpt": "Verileaf has rebranded to RiskScout! Learn more at www.riskscout.com"
+        }
+      ],
+      "selection_reason": "Compliance automation example and supported SEC/news alias reconciliation.",
+      "limitations": [
+        "Company LinkedIn identifies the rebrand; archived SEC issuer has the same legal name. CIK-to-domain linkage was not independently reverified. The unrelated tea importer at verileaf.com was not used."
+      ],
+      "funding_evidence": null
+    },
+    {
+      "stable_company_id": "company:956a169c8a3a072c",
+      "company": "Palma.ai",
+      "website": "https://palma.ai/",
+      "description_url": "https://palma.ai/",
+      "description": "Palma provides an enterprise governance layer for AI agents, tools and reusable skills. It checks identity, permissions and tool-call arguments, supports human approval, and records decisions and costs across connected enterprise systems.",
+      "checked_on": "2026-10-14",
+      "analyst_checked": true,
+      "identity_evidence": [
+        {
+          "kind": "domain_name",
+          "issuer_name": "Palma.ai",
+          "url": "https://palma.ai/",
+          "excerpt": "Enterprise MCP and Skill Governance"
+        }
+      ],
+      "selection_reason": "Enterprise AI governance example; no insurance customer inferred.",
+      "limitations": [
+        "Collector name is the exact website domain. Funding headline remains unverified; no stage assigned."
+      ],
+      "funding_evidence": null
+    },
+    {
+      "stable_company_id": "company:02853977557997ed",
+      "company": "Tundr",
+      "website": "https://tundr.tech/",
+      "description_url": "https://tundr.tech/",
+      "description": "Tundr provides employee-benefits technology through a payment card, a mobile app and an HR management console. Its company announcement describes making that technology available to welfare providers, banks, insurers, employment agencies and payroll businesses.",
+      "checked_on": "2026-10-14",
+      "analyst_checked": true,
+      "identity_evidence": [
+        {
+          "kind": "primary_announcement",
+          "issuer_name": "Tundr",
+          "url": "https://tundr.tech/notizie-e-approfondimenti/tundr-chiude-un-series-a-da-11-6-milioni",
+          "matches_archived_event": true,
+          "excerpt": "Tundr chiude un Series A da 11,6 milioni"
+        }
+      ],
+      "selection_reason": "Benefits administration example; explicit AI capability is not established by these sources.",
+      "limitations": [
+        "English paraphrase of Italian company sources. Both the company announcement and product website support the description."
+      ],
+      "funding_evidence": {
+        "url": "https://tundr.tech/notizie-e-approfondimenti/tundr-chiude-un-series-a-da-11-6-milioni",
+        "stage": "Series A",
+        "announced_on": "2026-09-21",
+        "analyst_checked": true,
+        "note": "Company announcement dated September 21; archived syndicated headline dated September 29. No current-open-raise claim."
+      }
+    },
+    {
+      "stable_company_id": "company:047431f69921584a",
+      "company": "Baselayer",
+      "website": "https://baselayer.com/",
+      "description_url": "https://baselayer.com/brand-facts/",
+      "description": "Baselayer provides business identity verification, credit-risk information and fraud tools for financial institutions and other organizations. Its products automate business checks and monitoring, while its agent identity tools verify which business an AI agent represents and whether it is authorized to act.",
+      "checked_on": "2026-10-14",
+      "analyst_checked": true,
+      "identity_evidence": [
+        {
+          "kind": "primary_announcement",
+          "issuer_name": "Baselayer",
+          "url": "https://baselayer.com/resources/baselayer-series-a-agentic-identity-suite/",
+          "matches_archived_event": true,
+          "excerpt": "Baselayer Raises $35M Series A Led by M13, Launches Identity Infrastructure for AI Agents"
+        }
+      ],
+      "selection_reason": "Risk and identity automation example; applicability remains for human judgment.",
+      "limitations": [],
+      "funding_evidence": {
+        "url": "https://baselayer.com/resources/baselayer-series-a-agentic-identity-suite/",
+        "stage": "Series A",
+        "announced_on": "2026-09-22",
+        "analyst_checked": true,
+        "note": "Announcement body dateline September 22; page header September 28. Both dates preserved; event date uses the dateline. No current-open-raise claim."
+      }
+    }
+  ],
+  "merges": [
+    {
+      "member_ids": [
+        "company:557ebc19e7340bc5",
+        "company:2c2bf8c29714351b"
+      ],
+      "canonical_company": "RiskScout",
+      "evidence_url": "https://www.linkedin.com/company/verileaf",
+      "excerpt": "Verileaf has rebranded to RiskScout! Learn more at www.riskscout.com",
+      "decision": "Analyst-supported rebrand, same company for development grouping; preserve distinct SEC and news events.",
+      "analyst_checked": true
+    }
+  ],
+  "research_failures": [
+    {
+      "source": "SEC primary_doc.xml",
+      "companies": [
+        "Oliver Software, Inc.",
+        "Siftwell Analytics, Inc.",
+        "Orca Advisor, Inc.",
+        "Mezisa Systems Inc."
+      ],
+      "status": "Web tool reported not accessible; archived collector records retained; no current filing retrieval claimed."
+    }
+  ]
+}

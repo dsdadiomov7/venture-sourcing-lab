@@ -1,0 +1,27 @@
+{
+  "records": 80,
+  "capability_counts": {
+    "High": 28,
+    "Medium": 23,
+    "Low": 29
+  },
+  "explicit_priority": 60,
+  "missing_priority": 20,
+  "target_disagreements": [
+    "D7-002",
+    "D7-022",
+    "D7-024",
+    "D9-010",
+    "D9-012"
+  ],
+  "all_capability_labels_unchanged": true,
+  "all_model_texts_byte_identical": true,
+  "source_urls_present": 80,
+  "fresh_reverification_count": 4,
+  "fully_freshly_reverified_dataset": false,
+  "labels_in_model_inputs": false,
+  "notes_in_model_inputs": false,
+  "hypotheses_in_model_inputs": false,
+  "missing_inputs_outputs": 80,
+  "training_performed": false
+}

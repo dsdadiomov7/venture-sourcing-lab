@@ -1,0 +1,184 @@
+{
+  "version": "d7-development-expansion-labels-batch1-v1",
+  "purpose": "development_only",
+  "received_on": "2026-10-14",
+  "reviewer_count": 1,
+  "source_file": "d7-review-answers.json",
+  "source_sha256": "f6395bf150ce31b5d6667859b87ebbb0769b50ed112437d6b984e01a1b55534d",
+  "packet_sha256": "ef74d84b70edffca4ef3dc46ee153d7c430978e3a2c0a3f7a61ce545eb1915f5",
+  "packet_commit": "9f21294c753f8439cb24198feb0b73acf553e81b",
+  "submitted_labels_preserved": true,
+  "submitted_batch_frozen": true,
+  "full_packet_complete": false,
+  "training_authorized_by_this_import": false,
+  "records": [
+    {
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "public_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "because it works directly with insurers"
+    },
+    {
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "public_fit": "Medium",
+      "strategic_priority": "High",
+      "reviewer_note": "need to see if they have done any work with insurers"
+    },
+    {
+      "review_id": "D7-003",
+      "company": "Heron",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "commercial insurance is of no interest"
+    },
+    {
+      "review_id": "D7-004",
+      "company": "Pace",
+      "public_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "have mnet with them before really like what they do and is valid"
+    },
+    {
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "public_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "we are actually investors in nayya "
+    },
+    {
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "public_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "One of my favorite companies and actually brought them in to pilot, passed on investment though"
+    },
+    {
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "public_fit": "High",
+      "strategic_priority": "High",
+      "reviewer_note": "just signed pilot agreement with them few months ago"
+    },
+    {
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "public_fit": "Low",
+      "strategic_priority": "Low",
+      "reviewer_note": "This would only be helpful if we could have this help for proof with claims"
+    },
+    {
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "D7-024",
+      "company": "Ando",
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    }
+  ]
+}

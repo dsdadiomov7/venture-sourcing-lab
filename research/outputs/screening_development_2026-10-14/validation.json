@@ -1,0 +1,18 @@
+{
+  "regression_tests_passed": 13,
+  "preexisting_research_files_checked": 161,
+  "preexisting_files_changed": [],
+  "packet_company_count": 8,
+  "blank_human_labels": 8,
+  "feature_allowlist": [
+    "product_description"
+  ],
+  "duplicate_packet_identities": 0,
+  "input_and_output_hashes_valid": true,
+  "html_articles": 8,
+  "html_links": 28,
+  "browser_visual_render": "Not available; static structure checked",
+  "new_model_trained": false,
+  "completed_test_scoring_rerun": false,
+  "live_site_modified": false
+}

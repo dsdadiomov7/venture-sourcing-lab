@@ -1,0 +1,21 @@
+{
+  "files_sha256": {
+    "research/outputs/h14_review_2026-11-16/README.md": "33c24f4a0a45d6587f294fbabcd8f746d725a64a87f21f26015263dbe7c28f14",
+    "research/outputs/h14_review_2026-11-16/REVIEW.md": "33019c5cb8fd0e0acaa39b3e48e443a7751a3ebec79ec4908e3962f8209305de",
+    "research/outputs/h14_review_2026-11-16/before-corrections-model.json": "9d184241030a38b8f4977e87c623289a86cff95f835e1e151f09ec8685a422fc",
+    "research/outputs/h14_review_2026-11-16/candidate-model.json": "c64e88c00409acd22fc6a87849892861b3cd21a2a78baf51f812b82a49d34590",
+    "research/outputs/h14_review_2026-11-16/form-checks.json": "48cd4d576cf316b71cb83388e969087c0a538c29f71cde5fe54096ab157422c2",
+    "research/outputs/h14_review_2026-11-16/identity-audit.json": "37fda60ec0d5c4d6ab5663640a7bf2e9553f1f451d877d3f87e79178e96607b0",
+    "research/outputs/h14_review_2026-11-16/protocol.json": "b8c8093f9c9847863c1cedbe9271d6ae26b692c4163141705889aab159bb704f",
+    "research/outputs/h14_review_2026-11-16/review-packet.json": "e9825553ea88643a2aeaa294b144e0241408a195bc47cb63f66b287505431298",
+    "research/outputs/h14_review_2026-11-16/review.html": "e3dde4fd2d0604d5f6a391d706fa9587b59a98c2186cd64c8b028b775f6bb9ed",
+    "research/outputs/h14_review_2026-11-16/selection.json": "734977bce37a163e5ac1f0d6c3309ca86105333c11fbb88b7277e997f7a2288f",
+    "research/outputs/h14_review_2026-11-16/tfidf-baseline-model.json": "d771c6ddc2be9377b09e13cc99d7cf8ff5a3aeb0fbfe2cfbe03e2be34d8e6ced",
+    "research/outputs/h14_review_2026-11-16/validation.json": "76e55e5acee6118220efec646140c2d0e3820cdd7a78e3afb2f7ede90870c1d6",
+    "research/scripts/build_h14_packet.py": "7fc030212000117ebc342f7195a8accc317f76c23b9cf3b1d1a800a310070051",
+    "research/scripts/freeze_h14.py": "f61aea00e33715c5fdaf4ab954729ce0bb8878c410b9e66a2fe10c9616efefae",
+    "research/scripts/render_h14_review.py": "9d51747199803d4a583947a0b3d4fd2e14247951843d8e194dc241e23129b7b4",
+    "research/scripts/verify_h14.py": "f81cacfc4bd9675ba916ea255b85de4d97b3c4901f1cb96030c6b512f67b0f4f",
+    "research/scripts/verify_h14_form.cjs": "7dd7043a683b874d8e97d03d6afd22e34e287d8bb9e5d893da9a3fe95e777d55"
+  }
+}

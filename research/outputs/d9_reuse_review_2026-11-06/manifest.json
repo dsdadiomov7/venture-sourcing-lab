@@ -1,0 +1,11 @@
+{
+  "script_sha256": "df0f6395a4e0b8e49056da71df1b0cf76e6b6ba8ff2d9ab8cce9f1583cac7857",
+  "files_sha256": {
+    "validation.json": "aec81003b33014e389887abe3cd13ae0402ef0f13ee96d7e4221c49549867bc1",
+    "review-packet.json": "803db4cb314480c88d080ac2c73de5f5bc817ed3e4d9b372fcf410e7728d72a6",
+    "review.html": "9938276110875cd0967f1ec3bdf1052da42ed35f0bad08fc538ae7879622914c",
+    "labels-template.json": "7d4cf207c285a12e0d745383922a40107f0a1a038165e53837499301e726d24c",
+    "README.md": "8c5d56a8f0f70cde65006aaa8e7dfd4cade3a38d9d49e2365ad259e3d926af82",
+    "identity-map.json": "f202a2b772b7ff7cbaab93d94baabaad870081070197e2c337e3ab4316367e6c"
+  }
+}

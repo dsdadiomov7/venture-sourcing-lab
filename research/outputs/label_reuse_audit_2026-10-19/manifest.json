@@ -1,0 +1,10 @@
+{
+  "script_sha256": "3bcd2ec6c2b5eaf58b2fb495cc8fa7f92cb8420e27b4ee7bb4b53ff8bb7b79f9",
+  "files_sha256": {
+    "reuse_candidates.json": "384271c655d2e5e409f95f35c301c085708c585d5a4a8f485dec98d3270c2df9",
+    "report.md": "39eb739e9a7a9781ee369e3acdf9f48b6d68183114c1ced7f8d19274bcd4564f",
+    "report.html": "eb06588d84924963022165106923546072ebc5180e7395a4b6572880d5a263c9",
+    "inventory.json": "4ee95f031c72577a8755089a19fcaf729b3231d3a1fb5ace32a4da38d285e8b4"
+  },
+  "prior_files_unchanged": 254
+}

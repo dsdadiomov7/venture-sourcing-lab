@@ -1,0 +1,114 @@
+{
+  "purpose": "exploratory nested hyperparameter tuning; not a final test",
+  "input_sha256": {
+    "outputs/development36_2026-10-19/dataset.json": "a6fb63b019d40803d2412bec0dd17e4beb0ed3423bd0d5b4319b622b65b60b22",
+    "outputs/development36_setup_2026-10-21/folds.json": "5a9137a2a036648fe99f5536e12c137d6faa08010fd356595c265b9750d71997",
+    "outputs/customer_workflow_comparison_2026-11-06/predictions.json": "c4aa157b39af10498c750d9066e23a373060ab678b0447ba6bec2cd14995ad03",
+    "scripts/train_development36.py": "db14f802f837796087f8001e1815b727c08ee8a7aedfabf9f9377d71a16853fa",
+    "scripts/compare_customer_workflow36.py": "9f1f323ea1370994582bbf80334250d1590c6806e41c4b6f0a2ff4d8578ef0e1"
+  },
+  "candidates": [
+    {
+      "id": 0,
+      "C": 0.1,
+      "ngram_max": 1,
+      "class_weight": "balanced"
+    },
+    {
+      "id": 1,
+      "C": 0.1,
+      "ngram_max": 1,
+      "class_weight": null
+    },
+    {
+      "id": 2,
+      "C": 0.1,
+      "ngram_max": 2,
+      "class_weight": "balanced"
+    },
+    {
+      "id": 3,
+      "C": 0.1,
+      "ngram_max": 2,
+      "class_weight": null
+    },
+    {
+      "id": 4,
+      "C": 1.0,
+      "ngram_max": 1,
+      "class_weight": "balanced"
+    },
+    {
+      "id": 5,
+      "C": 1.0,
+      "ngram_max": 1,
+      "class_weight": null
+    },
+    {
+      "id": 6,
+      "C": 1.0,
+      "ngram_max": 2,
+      "class_weight": "balanced"
+    },
+    {
+      "id": 7,
+      "C": 1.0,
+      "ngram_max": 2,
+      "class_weight": null
+    },
+    {
+      "id": 8,
+      "C": 10.0,
+      "ngram_max": 1,
+      "class_weight": "balanced"
+    },
+    {
+      "id": 9,
+      "C": 10.0,
+      "ngram_max": 1,
+      "class_weight": null
+    },
+    {
+      "id": 10,
+      "C": 10.0,
+      "ngram_max": 2,
+      "class_weight": "balanced"
+    },
+    {
+      "id": 11,
+      "C": 10.0,
+      "ngram_max": 2,
+      "class_weight": null
+    }
+  ],
+  "selection": "maximize pooled inner out-of-fold three-class macro F1; exact tie uses first candidate in saved order (lower C, unigram, balanced)",
+  "inner_folds": 3,
+  "inner_seed": "20261107 + outer seed + fold",
+  "input": "original_description only",
+  "primary_metric": "High/Medium/Low macro F1",
+  "ranking": "expected gain 0/1/3; pooled P/R/NDCG@10/20 secondary, within-fold NDCG@3 diagnostic",
+  "reference": {
+    "C": 1.0,
+    "ngram_max": 2,
+    "class_weight": "balanced"
+  },
+  "fixed_classifier": {
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 20261021
+  },
+  "fixed_vectorizer": {
+    "min_df": 1,
+    "sublinear_tf": true,
+    "stop_words": "english",
+    "strip_accents": "unicode"
+  },
+  "scope": "Tune traditional classifier, not Qwen or MiniLM encoder. Fit vocabulary in each inner train split. Refit chosen candidate on outer training set. No threshold tuning, feature changes, website deployment or old test scoring.",
+  "limitations": [
+    "Same selected 36-company development set already inspected",
+    "Single reviewer",
+    "Repeated outer partitions are dependent",
+    "Validation reflects the selection procedure, not one universally best parameter setting",
+    "Customer/workflow experiment remains preserved; this is a separately authorized experiment"
+  ]
+}

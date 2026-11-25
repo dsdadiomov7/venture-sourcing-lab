@@ -1,0 +1,28 @@
+{
+  "status": "proposed_development_comparison_not_executed",
+  "dataset": "dataset.json",
+  "primary_target": "High or Medium versus Low",
+  "feature_allowlist": [
+    "model_input_text"
+  ],
+  "excluded_features": [
+    "reviewer_applicability",
+    "analyst_workflow_category",
+    "company",
+    "source_group",
+    "identity_note",
+    "funding",
+    "private notes",
+    "strategic priority"
+  ],
+  "candidate_comparisons": [
+    "original description + word TF-IDF logistic regression",
+    "structured text + same fixed word TF-IDF logistic regression",
+    "original description + frozen MiniLM embeddings + logistic regression",
+    "structured text + same frozen MiniLM embeddings + logistic regression"
+  ],
+  "design": "Use identical company-grouped splits, labels and preprocessing boundaries. First compare representations with fixed settings; do not claim structured fields add facts. Duplicate field text may change weighting. Embedding checkpoint identity/hash must be verified before execution. Fit any scaling only on training folds.",
+  "threshold": "Keep 0.5 for initial controlled comparison. Any later threshold search is development-only, with separately defined objective and nested validation or a separate tuning split.",
+  "test_boundary": "Exclude H8, F1, U5 and other prior protected identities from training. H8 error analysis informed this design; H8 cannot establish independent improvement of revised methods. Do not rerun it for model selection.",
+  "limits": "Only 24 companies and one reviewer. Label-informed feature design remains exploratory. This packet adds structure, not training examples or verified product facts. No new performance result claimed."
+}

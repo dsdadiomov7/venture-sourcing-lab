@@ -1,0 +1,16 @@
+{
+  "input_sha256": {
+    "outputs/development80_comparison_2026-11-11/predictions.json": "1eaa7e1872a2ab2e0082796effec5e4e6b4e1759cbcc6e71baab1b003ea91762",
+    "outputs/development80_comparison_2026-11-11/error-audit.json": "111b76bdaa8d1f9199dd0b40417fc81302b8f65ee331868380b9c5d58c83574a",
+    "outputs/development68_setup_2026-11-09/operating-dataset.json": "b18629e2ecffc015ab1883306a162a8b4ab599382c81031f699d41d4c015355c",
+    "outputs/d13_workflow_review_2026-11-11/review-packet.json": "2a9a37c4dc7fd33f257644d183e5b43b9e09e632763f563a54116f8dc107b8e9",
+    "outputs/d13_setup_2026-11-11/frozen-labels.json": "73014c64b7c3756944dbcf2564548236f6084903d733d8a7cfa0983efc8b15b1",
+    "outputs/d11_labels_2026-11-09/frozen-labels.json": "e297bbee62c4c83130fd823d68a58a0bda2bc09e4f7cbbb2bd9c48f0f2a65c70",
+    "outputs/development_expansion_labels_2026-10-14_complete/labels.json": "71e791fe68e6281d303d605c13c3d30adaf6f6b4a47109a8a904f92210d2ffd1"
+  },
+  "labels_changed": false,
+  "model_trained": false,
+  "live_site_changed": false,
+  "fresh_company_research": false,
+  "user_clarification": "Both capability and Unum priority matter; retained as distinct targets."
+}

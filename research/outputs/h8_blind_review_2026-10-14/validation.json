@@ -1,0 +1,19 @@
+{
+  "selected": 30,
+  "sourced_descriptions": 22,
+  "unverified_descriptions": 8,
+  "source_counts": {
+    "SEC-containing": 15,
+    "news-only": 15
+  },
+  "sourced_by_source": {
+    "SEC-containing": 8,
+    "news-only": 14
+  },
+  "identity_overlap_exclusions": [],
+  "substitutions": 0,
+  "labels_filled": 0,
+  "predictions_run": false,
+  "frozen_and_protected_input_hashes_verified": true,
+  "selection_limit": "October 9 reconciled archive; not live October 14 flow or a prospective temporal sample."
+}

@@ -1,0 +1,16 @@
+{
+  "labels_commit": "8e927306be2ceae73b3a641c3ae2de91837fb0f0",
+  "input_sha256": {
+    "outputs/h12_review_2026-11-09/candidate-model.json": "c6e9adf95ac900580f46dfe35deb1c9ffb2c2ab6651d20d55879848143754e3e",
+    "outputs/h12_review_2026-11-09/baseline-model.json": "0155b1ad61fd8bc0df0a477fa082a91a7441a0dfc1c7a0ee522cc25986427e4f",
+    "outputs/h12_review_2026-11-09/keyword-baseline.json": "08f9209366a4d342888448f9af6218521ed5792db7474612477d82f165924b01",
+    "outputs/h12_review_2026-11-09/protocol.json": "bd5ebd9497e8cfba49d52f16ddf21ff780671d29853fc03dd9b98c5611d0bf54",
+    "outputs/h12_review_2026-11-09/review-packet.json": "133332e6ad352ec34dd7b09e0609cf5b3ac821e1c63ecfe7e4a551925b500b44",
+    "outputs/h12_labels_2026-11-11/frozen-labels.json": "fe6c16fa55d0d42b46b665f074aed8e20836c82e5ff4b747c3547b757416fca3",
+    "scripts/evaluate_h12.py": "b48101698dcf76bd4af42f46747bc8b9782608464cd97a0841db3fc394858e13"
+  },
+  "fit_calls": 0,
+  "notes_used": false,
+  "labels_modified": false,
+  "deployed": false
+}

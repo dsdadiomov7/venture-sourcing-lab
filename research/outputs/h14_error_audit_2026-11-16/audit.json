@@ -1,0 +1,1010 @@
+{
+  "scope": "Post-H14 diagnostic only, not causal proof; no new website enrichment or scoring; no model changes",
+  "model_sha256": "c64e88c00409acd22fc6a87849892861b3cd21a2a78baf51f812b82a49d34590",
+  "packet_sha256": "e9825553ea88643a2aeaa294b144e0241408a195bc47cb63f66b287505431298",
+  "records": [
+    {
+      "review_id": "H14-003",
+      "company": "Island",
+      "official_website": "https://www.island.io/",
+      "actual": "High",
+      "predicted": "Low",
+      "probabilities": [
+        0.3891813468268341,
+        0.320454750035807,
+        0.2903639031373589
+      ],
+      "indicator_values": {
+        "insurance_buyer": 0,
+        "benefits_market": 0,
+        "provider_buyer": 0,
+        "corporate_workflow": 0,
+        "software_product": 0,
+        "investment_vehicle": 0
+      },
+      "feature_attributions": {
+        "Medium_vs_Low": {
+          "margin": -0.1943043413450533,
+          "intercept": -0.2321023538448646,
+          "strongest_positive": [
+            {
+              "feature": "enterprise",
+              "contribution": 0.12179239521838561
+            },
+            {
+              "feature": "market enterprise",
+              "contribution": 0.05018767497789169
+            },
+            {
+              "feature": "customer enterprise",
+              "contribution": 0.03447808228961583
+            },
+            {
+              "feature": "teams",
+              "contribution": 0.0292168025506691
+            },
+            {
+              "feature": "teams product",
+              "contribution": 0.013577156847470746
+            },
+            {
+              "feature": "access",
+              "contribution": 0.0030170786563807317
+            },
+            {
+              "feature": "inputs",
+              "contribution": 0.0026128339763670486
+            },
+            {
+              "feature": "customer",
+              "contribution": 0.0009849416143062125
+            }
+          ],
+          "strongest_negative": [
+            {
+              "feature": "work",
+              "contribution": -0.04403461431611531
+            },
+            {
+              "feature": "activity",
+              "contribution": -0.0364738661994669
+            },
+            {
+              "feature": "security",
+              "contribution": -0.035780369196197724
+            },
+            {
+              "feature": "workforce",
+              "contribution": -0.03284459082426271
+            },
+            {
+              "feature": "controls",
+              "contribution": -0.023193051937279132
+            },
+            {
+              "feature": "access ai",
+              "contribution": -0.02050210451795646
+            },
+            {
+              "feature": "data",
+              "contribution": -0.012629100925127238
+            },
+            {
+              "feature": "ai",
+              "contribution": -0.009747940884546441
+            }
+          ],
+          "indicator_contributions": {
+            "insurance_buyer": 0.0,
+            "benefits_market": 0.0,
+            "provider_buyer": -0.0,
+            "corporate_workflow": 0.0,
+            "software_product": 0.0,
+            "investment_vehicle": 0.0
+          }
+        },
+        "High_vs_Low": {
+          "margin": -0.29291044746895223,
+          "intercept": -0.3164916062613772,
+          "strongest_positive": [
+            {
+              "feature": "enterprise",
+              "contribution": 0.03108663243508662
+            },
+            {
+              "feature": "product enterprise",
+              "contribution": 0.0273233804596703
+            },
+            {
+              "feature": "separately",
+              "contribution": 0.02478579466967675
+            },
+            {
+              "feature": "onboard",
+              "contribution": 0.023380466682476352
+            },
+            {
+              "feature": "ai",
+              "contribution": 0.023351341974026628
+            },
+            {
+              "feature": "customer enterprise",
+              "contribution": 0.02059889847286805
+            },
+            {
+              "feature": "teams",
+              "contribution": 0.01607693216409214
+            },
+            {
+              "feature": "workforce",
+              "contribution": 0.007708893791630215
+            }
+          ],
+          "strongest_negative": [
+            {
+              "feature": "security",
+              "contribution": -0.05790100701703186
+            },
+            {
+              "feature": "activity",
+              "contribution": -0.03571878543693892
+            },
+            {
+              "feature": "access",
+              "contribution": -0.025863862310043964
+            },
+            {
+              "feature": "controls",
+              "contribution": -0.021914954163874536
+            },
+            {
+              "feature": "access ai",
+              "contribution": -0.01928105294991195
+            },
+            {
+              "feature": "work",
+              "contribution": -0.009326815166591814
+            },
+            {
+              "feature": "market",
+              "contribution": -0.0012210620648866978
+            },
+            {
+              "feature": "product",
+              "contribution": 0.0009842660873181424
+            }
+          ],
+          "indicator_contributions": {
+            "insurance_buyer": 0.0,
+            "benefits_market": 0.0,
+            "provider_buyer": -0.0,
+            "corporate_workflow": 0.0,
+            "software_product": 0.0,
+            "investment_vehicle": 0.0
+          }
+        }
+      },
+      "out_of_vocabulary": [
+        "access work",
+        "activity onboard",
+        "ai controls",
+        "application",
+        "application access",
+        "browser",
+        "browser secure",
+        "browsing",
+        "browsing threats",
+        "contractors",
+        "contractors protect",
+        "control",
+        "control application",
+        "controls workflow",
+        "data leakage",
+        "enterprise browser",
+        "enterprise security",
+        "inputs separately",
+        "leakage",
+        "leakage browsing",
+        "onboard contractors",
+        "outputs separately",
+        "productivity",
+        "protect",
+        "protect data",
+        "secure",
+        "secure access",
+        "security teams",
+        "security workforce",
+        "separately verified",
+        "threats",
+        "threats inputs",
+        "verified",
+        "verified market",
+        "verified outputs",
+        "work activity",
+        "workflow control",
+        "workforce productivity"
+      ],
+      "nearest_development": [
+        {
+          "review_id": "D11-022",
+          "label": "High",
+          "cosine": 0.1725149616734638,
+          "text": "Customer: Enterprise employees.\nProduct: Enterprise search and AI.\nWorkflow: Find information across connected applications.\nInputs: Company content and search questions.\nOutputs: Company-context answers and search results.\nMarket: Cross-industry knowledge work."
+        },
+        {
+          "review_id": "D9-006",
+          "label": "Medium",
+          "cosine": 0.1696186632649362,
+          "text": "Customer: Enterprise teams deploying AI agents.\nProduct: Agent-tool governance.\nWorkflow: Apply identity, access and argument-level policies to agent actions.\nInputs: Tool calls, identities and policy rules.\nOutputs: Governed actions, human-review requests and audit records.\nMarket: Enterprise AI governance."
+        },
+        {
+          "review_id": "D7-010",
+          "label": "Medium",
+          "cosine": 0.14980798043190352,
+          "text": "Customer: Enterprise data teams.\nProduct: Data migration platform.\nWorkflow: Profile, map, transform, reconcile and validate migration.\nInputs: Schemas, source data, files or DDL.\nOutputs: Proposed mappings, migrated records and validation results.\nMarket: Enterprise data operations."
+        },
+        {
+          "review_id": "D13-006",
+          "label": "Medium",
+          "cosine": 0.11270216774679748,
+          "text": "Customer: Security, risk and compliance teams.\nProduct: Trust-management platform.\nWorkflow: Monitor compliance, assess vendor risk, complete questionnaires and manage procurement assessments.\nInputs: Compliance evidence, questionnaires and vendor-intake requests.\nOutputs: Policies, responses, risk assessments and procurement status.\nMarket: Enterprise compliance."
+        },
+        {
+          "review_id": "D8-001",
+          "label": "High",
+          "cosine": 0.11101591039498893,
+          "text": "Customer: Hiring managers and external-workforce teams.\nProduct: Workforce AI agents.\nWorkflow: Classify engagements, source workers, onboard and coordinate payments.\nInputs: Hiring requests, supplier panels, documents and timesheets.\nOutputs: Scopes, shortlists, onboarding actions and payment workflows.\nMarket: External workforce management."
+        }
+      ],
+      "text": "Customer: Enterprise IT and security teams.\nProduct: Enterprise browser, secure access and AI controls.\nWorkflow: Control application access and work activity, onboard contractors and protect against data leakage and browsing threats.\nInputs: Not separately verified.\nOutputs: Not separately verified.\nMarket: Enterprise security and workforce productivity."
+    },
+    {
+      "review_id": "H14-006",
+      "company": "enso",
+      "official_website": "https://www.enso.bot/autonomous-marketing",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.39740130164711335,
+        0.30076428727529453,
+        0.301834411077592
+      ],
+      "indicator_values": {
+        "insurance_buyer": 0,
+        "benefits_market": 0,
+        "provider_buyer": 0,
+        "corporate_workflow": 0,
+        "software_product": 0,
+        "investment_vehicle": 0
+      },
+      "feature_attributions": {
+        "Medium_vs_Low": {
+          "margin": -0.2786197463065855,
+          "intercept": -0.2321023538448646,
+          "strongest_positive": [
+            {
+              "feature": "monitoring",
+              "contribution": 0.04202604134150517
+            },
+            {
+              "feature": "sales",
+              "contribution": 0.039319093846782165
+            },
+            {
+              "feature": "agents",
+              "contribution": 0.03279434504827741
+            },
+            {
+              "feature": "teams",
+              "contribution": 0.029145816365304122
+            },
+            {
+              "feature": "sales teams",
+              "contribution": 0.023222490223076077
+            },
+            {
+              "feature": "outreach",
+              "contribution": 0.014479300331854428
+            },
+            {
+              "feature": "teams product",
+              "contribution": 0.01354416930302496
+            },
+            {
+              "feature": "inputs",
+              "contribution": 0.0026064857417629145
+            }
+          ],
+          "strongest_negative": [
+            {
+              "feature": "business",
+              "contribution": -0.09396377804096488
+            },
+            {
+              "feature": "operations",
+              "contribution": -0.04119188931942347
+            },
+            {
+              "feature": "team",
+              "contribution": -0.034402712678863225
+            },
+            {
+              "feature": "product ai",
+              "contribution": -0.028489859019340067
+            },
+            {
+              "feature": "run",
+              "contribution": -0.018558490099222724
+            },
+            {
+              "feature": "content",
+              "contribution": -0.017403956368789553
+            },
+            {
+              "feature": "ai",
+              "contribution": -0.009724256939756206
+            },
+            {
+              "feature": "market",
+              "contribution": -0.0030733591118093833
+            }
+          ],
+          "indicator_contributions": {
+            "insurance_buyer": 0.0,
+            "benefits_market": 0.0,
+            "provider_buyer": -0.0,
+            "corporate_workflow": 0.0,
+            "software_product": 0.0,
+            "investment_vehicle": 0.0
+          }
+        },
+        "High_vs_Low": {
+          "margin": -0.27506804621114256,
+          "intercept": -0.3164916062613772,
+          "strongest_positive": [
+            {
+              "feature": "search",
+              "contribution": 0.05720186382001016
+            },
+            {
+              "feature": "community",
+              "contribution": 0.025543248695679525
+            },
+            {
+              "feature": "social",
+              "contribution": 0.025543248695679525
+            },
+            {
+              "feature": "separately",
+              "contribution": 0.024725574219071702
+            },
+            {
+              "feature": "ai",
+              "contribution": 0.02329460672084433
+            },
+            {
+              "feature": "workflow run",
+              "contribution": 0.022584371825860892
+            },
+            {
+              "feature": "teams",
+              "contribution": 0.016037871076393675
+            },
+            {
+              "feature": "teams product",
+              "contribution": 0.005359750793760586
+            }
+          ],
+          "strongest_negative": [
+            {
+              "feature": "business",
+              "contribution": -0.10393566466011216
+            },
+            {
+              "feature": "team",
+              "contribution": -0.0338036780217632
+            },
+            {
+              "feature": "operations",
+              "contribution": -0.028112530683895635
+            },
+            {
+              "feature": "outreach",
+              "contribution": -0.015502463163786498
+            },
+            {
+              "feature": "market",
+              "contribution": -0.001218095328950078
+            },
+            {
+              "feature": "agents workflow",
+              "contribution": -0.0011740053374662536
+            },
+            {
+              "feature": "agents",
+              "contribution": 0.0002258752687028039
+            },
+            {
+              "feature": "monitoring",
+              "contribution": 0.0004403679117776521
+            }
+          ],
+          "indicator_contributions": {
+            "insurance_buyer": 0.0,
+            "benefits_market": 0.0,
+            "provider_buyer": -0.0,
+            "corporate_workflow": 0.0,
+            "software_product": 0.0,
+            "investment_vehicle": 0.0
+          }
+        }
+      },
+      "out_of_vocabulary": [
+        "ai marketing",
+        "business marketing",
+        "community monitoring",
+        "content team",
+        "customer business",
+        "direction",
+        "direction inputs",
+        "inputs separately",
+        "market marketing",
+        "marketing",
+        "marketing agents",
+        "marketing sales",
+        "monitoring newsletters",
+        "newsletters",
+        "newsletters social",
+        "optimization",
+        "optimization prospect",
+        "outputs separately",
+        "outreach community",
+        "prospect",
+        "prospect outreach",
+        "run search",
+        "sales operations",
+        "search optimization",
+        "separately verified",
+        "social content",
+        "team direction",
+        "verified",
+        "verified market",
+        "verified outputs"
+      ],
+      "nearest_development": [
+        {
+          "review_id": "D11-022",
+          "label": "High",
+          "cosine": 0.1235235204488762,
+          "text": "Customer: Enterprise employees.\nProduct: Enterprise search and AI.\nWorkflow: Find information across connected applications.\nInputs: Company content and search questions.\nOutputs: Company-context answers and search results.\nMarket: Cross-industry knowledge work."
+        },
+        {
+          "review_id": "D11-014",
+          "label": "Medium",
+          "cosine": 0.1120064787806479,
+          "text": "Customer: Legal, procurement and sales teams.\nProduct: Contract lifecycle management.\nWorkflow: Create, review, sign, store and analyze agreements.\nInputs: Contracts, deal history and negotiation knowledge.\nOutputs: Managed contracts and contract intelligence.\nMarket: Corporate contracting."
+        },
+        {
+          "review_id": "D9-010",
+          "label": "Low",
+          "cosine": 0.08615461820462525,
+          "text": "Customer: Small-business owners and advisors.\nProduct: AI business advisory.\nWorkflow: Analyze business performance and support planning.\nInputs: Business financial data and owner questions.\nOutputs: Business insights, valuation and plans.\nMarket: Small-business advisory."
+        },
+        {
+          "review_id": "D8-011",
+          "label": "High",
+          "cosine": 0.08061289502192533,
+          "text": "Customer: Community health plans.\nProduct: Member intelligence.\nWorkflow: Identify member risks and recommend targeted engagement.\nInputs: Clinical, social and environmental data.\nOutputs: Member-risk insights and intervention recommendations.\nMarket: Managed care."
+        },
+        {
+          "review_id": "D7-024",
+          "label": "Low",
+          "cosine": 0.07859220994268588,
+          "text": "Customer: Engineering, research and operations teams.\nProduct: Human-agent collaboration workspace.\nWorkflow: Support collaboration and integrations with work tools.\nInputs: Team messages, requests and connected work context.\nOutputs: Agent and human messages, coordinated tasks and work products.\nMarket: Team collaboration."
+        }
+      ],
+      "text": "Customer: Business marketing and sales teams.\nProduct: AI marketing agents.\nWorkflow: Run search optimization, prospect outreach, community monitoring, newsletters and social content with team direction.\nInputs: Not separately verified.\nOutputs: Not separately verified.\nMarket: Marketing and sales operations."
+    },
+    {
+      "review_id": "H14-025",
+      "company": "Dodge AI",
+      "official_website": "https://www.getdodge.ai/",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.3551702776561688,
+        0.334222880177454,
+        0.3106068421663772
+      ],
+      "indicator_values": {
+        "insurance_buyer": 0,
+        "benefits_market": 0,
+        "provider_buyer": 0,
+        "corporate_workflow": 0,
+        "software_product": 1,
+        "investment_vehicle": 0
+      },
+      "feature_attributions": {
+        "Medium_vs_Low": {
+          "margin": -0.06078925349941422,
+          "intercept": -0.2321023538448646,
+          "strongest_positive": [
+            {
+              "feature": "enterprise",
+              "contribution": 0.13228322642789672
+            },
+            {
+              "feature": "software_product",
+              "contribution": 0.0724132185243157
+            },
+            {
+              "feature": "market enterprise",
+              "contribution": 0.054510690598421875
+            },
+            {
+              "feature": "customer enterprise",
+              "contribution": 0.03744792076827801
+            },
+            {
+              "feature": "agents",
+              "contribution": 0.035705903793997906
+            },
+            {
+              "feature": "teams",
+              "contribution": 0.031733450191033546
+            },
+            {
+              "feature": "issues",
+              "contribution": 0.03083539277367321
+            },
+            {
+              "feature": "teams product",
+              "contribution": 0.014746652369227032
+            }
+          ],
+          "strongest_negative": [
+            {
+              "feature": "business",
+              "contribution": -0.1023061022841649
+            },
+            {
+              "feature": "operations",
+              "contribution": -0.04484900170950664
+            },
+            {
+              "feature": "product ai",
+              "contribution": -0.031019255415883157
+            },
+            {
+              "feature": "support",
+              "contribution": -0.024794571393006105
+            },
+            {
+              "feature": "software",
+              "contribution": -0.02050161729726312
+            },
+            {
+              "feature": "ai",
+              "contribution": -0.010587599241512818
+            },
+            {
+              "feature": "applications",
+              "contribution": -0.006088256981512942
+            },
+            {
+              "feature": "market",
+              "contribution": -0.003346219130436235
+            }
+          ],
+          "indicator_contributions": {
+            "insurance_buyer": 0.0,
+            "benefits_market": 0.0,
+            "provider_buyer": -0.0,
+            "corporate_workflow": 0.0,
+            "software_product": 0.0724132185243157,
+            "investment_vehicle": 0.0
+          }
+        },
+        "High_vs_Low": {
+          "margin": -0.13406939050716135,
+          "intercept": -0.3164916062613772,
+          "strongest_positive": [
+            {
+              "feature": "erp",
+              "contribution": 0.04189978774917253
+            },
+            {
+              "feature": "identify",
+              "contribution": 0.04145850187762804
+            },
+            {
+              "feature": "workflow identify",
+              "contribution": 0.04145850187762804
+            },
+            {
+              "feature": "enterprise",
+              "contribution": 0.033764341607024934
+            },
+            {
+              "feature": "software_product",
+              "contribution": 0.02696230120814265
+            },
+            {
+              "feature": "separately",
+              "contribution": 0.026920768596471866
+            },
+            {
+              "feature": "ai",
+              "contribution": 0.02536275645295055
+            },
+            {
+              "feature": "support",
+              "contribution": 0.02334698577811217
+            }
+          ],
+          "strongest_negative": [
+            {
+              "feature": "business",
+              "contribution": -0.11316331634786304
+            },
+            {
+              "feature": "operations",
+              "contribution": -0.030608426987253325
+            },
+            {
+              "feature": "software",
+              "contribution": -0.018267310453630847
+            },
+            {
+              "feature": "market",
+              "contribution": -0.0013262406845869997
+            },
+            {
+              "feature": "agents",
+              "contribution": 0.0002459290039753173
+            },
+            {
+              "feature": "product",
+              "contribution": 0.0010690478125546438
+            },
+            {
+              "feature": "customer",
+              "contribution": 0.0011225675601123388
+            },
+            {
+              "feature": "ai agents",
+              "contribution": 0.001372224982477017
+            }
+          ],
+          "indicator_contributions": {
+            "insurance_buyer": 0.0,
+            "benefits_market": 0.0,
+            "provider_buyer": -0.0,
+            "corporate_workflow": 0.0,
+            "software_product": 0.02696230120814265,
+            "investment_vehicle": 0.0
+          }
+        }
+      },
+      "out_of_vocabulary": [
+        "agents enterprise",
+        "application",
+        "application maintenance",
+        "application support",
+        "applications sap",
+        "business applications",
+        "enterprise application",
+        "enterprise software",
+        "erp business",
+        "identify resolve",
+        "inputs separately",
+        "issues support",
+        "maintenance",
+        "maintenance workflow",
+        "modernization",
+        "modernization erp",
+        "oracle",
+        "oracle inputs",
+        "outputs separately",
+        "resolve",
+        "resolve issues",
+        "sap",
+        "sap oracle",
+        "separately verified",
+        "software operations",
+        "support modernization",
+        "support teams",
+        "verified",
+        "verified market",
+        "verified outputs"
+      ],
+      "nearest_development": [
+        {
+          "review_id": "D9-006",
+          "label": "Medium",
+          "cosine": 0.180959113260037,
+          "text": "Customer: Enterprise teams deploying AI agents.\nProduct: Agent-tool governance.\nWorkflow: Apply identity, access and argument-level policies to agent actions.\nInputs: Tool calls, identities and policy rules.\nOutputs: Governed actions, human-review requests and audit records.\nMarket: Enterprise AI governance."
+        },
+        {
+          "review_id": "D7-010",
+          "label": "Medium",
+          "cosine": 0.15392463175928767,
+          "text": "Customer: Enterprise data teams.\nProduct: Data migration platform.\nWorkflow: Profile, map, transform, reconcile and validate migration.\nInputs: Schemas, source data, files or DDL.\nOutputs: Proposed mappings, migrated records and validation results.\nMarket: Enterprise data operations."
+        },
+        {
+          "review_id": "D11-022",
+          "label": "High",
+          "cosine": 0.1439954869699371,
+          "text": "Customer: Enterprise employees.\nProduct: Enterprise search and AI.\nWorkflow: Find information across connected applications.\nInputs: Company content and search questions.\nOutputs: Company-context answers and search results.\nMarket: Cross-industry knowledge work."
+        },
+        {
+          "review_id": "D7-016",
+          "label": "Medium",
+          "cosine": 0.11696004668722136,
+          "text": "Customer: Product, engineering and other enterprise teams.\nProduct: Technical knowledge platform.\nWorkflow: Answer technical questions from a codebase.\nInputs: Code and questions.\nOutputs: Technical answers via web, Slack, Teams or agents.\nMarket: Software knowledge."
+        },
+        {
+          "review_id": "D9-010",
+          "label": "Low",
+          "cosine": 0.11232989017309952,
+          "text": "Customer: Small-business owners and advisors.\nProduct: AI business advisory.\nWorkflow: Analyze business performance and support planning.\nInputs: Business financial data and owner questions.\nOutputs: Business insights, valuation and plans.\nMarket: Small-business advisory."
+        }
+      ],
+      "text": "Customer: Enterprise IT and application-support teams.\nProduct: AI agents for enterprise application maintenance.\nWorkflow: Identify and resolve issues and support modernization of ERP and business applications such as SAP and Oracle.\nInputs: Not separately verified.\nOutputs: Not separately verified.\nMarket: Enterprise software operations."
+    },
+    {
+      "review_id": "H14-029",
+      "company": "HiringCafe",
+      "official_website": "https://hiringcafe.com/",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3349869196799325,
+        0.3313802804747772,
+        0.33363279984529043
+      ],
+      "indicator_values": {
+        "insurance_buyer": 0,
+        "benefits_market": 0,
+        "provider_buyer": 0,
+        "corporate_workflow": 1,
+        "software_product": 0,
+        "investment_vehicle": 0
+      },
+      "feature_attributions": {
+        "Medium_vs_Low": {
+          "margin": -0.010824885806281527,
+          "intercept": -0.2321023538448646,
+          "strongest_positive": [
+            {
+              "feature": "corporate_workflow",
+              "contribution": 0.3024819229102156
+            },
+            {
+              "feature": "recruiting",
+              "contribution": 0.03839857662872961
+            },
+            {
+              "feature": "market recruiting",
+              "contribution": 0.022678817925344628
+            },
+            {
+              "feature": "track",
+              "contribution": 0.002721065144946632
+            },
+            {
+              "feature": "inputs",
+              "contribution": 0.002648190695741335
+            },
+            {
+              "feature": "search",
+              "contribution": 0.001053008680056502
+            },
+            {
+              "feature": "customer",
+              "contribution": 0.000998269787688856
+            },
+            {
+              "feature": "product",
+              "contribution": 0.0008398759407167288
+            }
+          ],
+          "strongest_negative": [
+            {
+              "feature": "job",
+              "contribution": -0.0473579397343838
+            },
+            {
+              "feature": "tracking",
+              "contribution": -0.03274117265416838
+            },
+            {
+              "feature": "discovery",
+              "contribution": -0.024826101298749202
+            },
+            {
+              "feature": "tools",
+              "contribution": -0.020643906262600036
+            },
+            {
+              "feature": "ai",
+              "contribution": -0.009879849460999991
+            },
+            {
+              "feature": "employers",
+              "contribution": -0.006461804527236412
+            },
+            {
+              "feature": "applications",
+              "contribution": -0.00568127495999134
+            },
+            {
+              "feature": "market",
+              "contribution": -0.0031225342514479676
+            }
+          ],
+          "indicator_contributions": {
+            "insurance_buyer": 0.0,
+            "benefits_market": 0.0,
+            "provider_buyer": -0.0,
+            "corporate_workflow": 0.3024819229102156,
+            "software_product": 0.0,
+            "investment_vehicle": 0.0
+          }
+        },
+        "High_vs_Low": {
+          "margin": -0.004050498800638513,
+          "intercept": -0.3164916062613772,
+          "strongest_positive": [
+            {
+              "feature": "corporate_workflow",
+              "contribution": 0.1868234804340763
+            },
+            {
+              "feature": "search",
+              "contribution": 0.09840083716538706
+            },
+            {
+              "feature": "employers",
+              "contribution": 0.032866487679338044
+            },
+            {
+              "feature": "applications inputs",
+              "contribution": 0.027693118875508214
+            },
+            {
+              "feature": "separately",
+              "contribution": 0.02512119462027864
+            },
+            {
+              "feature": "ai",
+              "contribution": 0.02366733099309803
+            },
+            {
+              "feature": "applications",
+              "contribution": 0.017363071202982187
+            },
+            {
+              "feature": "workflow",
+              "contribution": 0.004703786862199885
+            }
+          ],
+          "strongest_negative": [
+            {
+              "feature": "job",
+              "contribution": -0.050041015372666774
+            },
+            {
+              "feature": "discovery",
+              "contribution": -0.022986593478882576
+            },
+            {
+              "feature": "tools",
+              "contribution": -0.020284445791425635
+            },
+            {
+              "feature": "tracking",
+              "contribution": -0.018661109880185857
+            },
+            {
+              "feature": "market",
+              "contribution": -0.0012375854066517243
+            },
+            {
+              "feature": "track",
+              "contribution": 0.000237997969525819
+            },
+            {
+              "feature": "market recruiting",
+              "contribution": 0.0004003759796000245
+            },
+            {
+              "feature": "recruiting",
+              "contribution": 0.0006778954610237106
+            }
+          ],
+          "indicator_contributions": {
+            "insurance_buyer": 0.0,
+            "benefits_market": 0.0,
+            "provider_buyer": -0.0,
+            "corporate_workflow": 0.1868234804340763,
+            "software_product": 0.0,
+            "investment_vehicle": 0.0
+          }
+        }
+      },
+      "out_of_vocabulary": [
+        "ai tools",
+        "customer job",
+        "employers posting",
+        "engine",
+        "engine search",
+        "filter",
+        "filter openings",
+        "filters",
+        "filters tracking",
+        "inputs separately",
+        "job discovery",
+        "job search",
+        "job seekers",
+        "jobs",
+        "jobs product",
+        "jobs track",
+        "openings",
+        "openings save",
+        "outputs separately",
+        "posting",
+        "posting jobs",
+        "product job",
+        "recruiting job",
+        "save",
+        "save jobs",
+        "search engine",
+        "search filters",
+        "seekers",
+        "seekers employers",
+        "separately verified",
+        "tools workflow",
+        "track applications",
+        "tracking ai",
+        "verified",
+        "verified market",
+        "verified outputs",
+        "workflow filter"
+      ],
+      "nearest_development": [
+        {
+          "review_id": "D11-022",
+          "label": "High",
+          "cosine": 0.20418105461027383,
+          "text": "Customer: Enterprise employees.\nProduct: Enterprise search and AI.\nWorkflow: Find information across connected applications.\nInputs: Company content and search questions.\nOutputs: Company-context answers and search results.\nMarket: Cross-industry knowledge work."
+        },
+        {
+          "review_id": "D7-014",
+          "label": "Medium",
+          "cosine": 0.12026990714477545,
+          "text": "Customer: Recruiters and hiring teams.\nProduct: Recruiting AI.\nWorkflow: Source candidates, conduct outreach, review applications, screen candidates, record interview notes and prepare reports, with hiring decisions made by people.\nInputs: Hiring requirements and candidate applications.\nOutputs: Candidate shortlists, outreach and interview reports.\nMarket: Recruiting."
+        },
+        {
+          "review_id": "D8-007",
+          "label": "Low",
+          "cosine": 0.12012742096208422,
+          "text": "Customer: Construction employers.\nProduct: Workforce management platform.\nWorkflow: Combine payroll, HR, finance and field operations.\nInputs: Time, project, employee and expense data.\nOutputs: Payroll, field reports and job-cost tracking.\nMarket: Construction workforce operations."
+        },
+        {
+          "review_id": "D13-001",
+          "label": "High",
+          "cosine": 0.05969902190238264,
+          "text": "Customer: Employer HR teams and employees.\nProduct: Leave-claims software.\nWorkflow: Identify benefits, prefill claims and track claim status.\nInputs: HRIS tenure, address and salary data.\nOutputs: Prefilled forms, guidance and claims tracking.\nMarket: Employee leave benefits."
+        },
+        {
+          "review_id": "D8-008",
+          "label": "High",
+          "cosine": 0.059361532588163686,
+          "text": "Customer: Health insurers and TPAs, general insurers, and organizations in life insurance; separate offerings serve hospitals and banks.\nProduct: Risk AI for fraud and claims adjudication, DocInsight for document digitization, AutoClaim for claims processing, and CIPHR for hospital patient journeys.\nWorkflow: Assess insurance fraud and claims; digitize contracts and claims documents; check coverage, clinical information and coding; separately support hospital care coordination.\nInputs: Documents and clinical data.\nOutputs: Risk findings and document validation.\nMarket: Health and general insurance operations, with life insurance listed among served industries; distinct hospital and banking applications."
+        }
+      ],
+      "text": "Customer: Job seekers and employers posting jobs.\nProduct: Job search engine with search filters, tracking and AI tools.\nWorkflow: Find and filter openings, save jobs and track applications.\nInputs: Not separately verified.\nOutputs: Not separately verified.\nMarket: Recruiting and job discovery."
+    }
+  ]
+}

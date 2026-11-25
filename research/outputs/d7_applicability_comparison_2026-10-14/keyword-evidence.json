@@ -1,0 +1,292 @@
+{
+  "records": [
+    {
+      "review_id": "D7-001",
+      "original_evidence": "insurer (+4); underwriting (+3)",
+      "updated_evidence": [
+        {
+          "phrase": "insurers",
+          "weight": 2
+        },
+        {
+          "phrase": "claims",
+          "weight": 2
+        },
+        {
+          "phrase": "underwriting",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "review_id": "D7-002",
+      "original_evidence": "",
+      "updated_evidence": [
+        {
+          "phrase": "insurance",
+          "weight": 2
+        },
+        {
+          "phrase": "policy servicing",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "review_id": "D7-003",
+      "original_evidence": "underwriting (+3); policy administration (+3)",
+      "updated_evidence": [
+        {
+          "phrase": "insurance",
+          "weight": 2
+        },
+        {
+          "phrase": "underwriting",
+          "weight": 1
+        },
+        {
+          "phrase": "commercial insurance",
+          "weight": -4
+        }
+      ]
+    },
+    {
+      "review_id": "D7-004",
+      "original_evidence": "",
+      "updated_evidence": [
+        {
+          "phrase": "insurance",
+          "weight": 2
+        },
+        {
+          "phrase": "policy servicing",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "review_id": "D7-005",
+      "original_evidence": "",
+      "updated_evidence": [
+        {
+          "phrase": "employee benefits",
+          "weight": 4
+        },
+        {
+          "phrase": "benefits",
+          "weight": 2
+        },
+        {
+          "phrase": "claims",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "review_id": "D7-006",
+      "original_evidence": "benefits navigation (+4)",
+      "updated_evidence": [
+        {
+          "phrase": "health benefits",
+          "weight": 4
+        },
+        {
+          "phrase": "benefits",
+          "weight": 2
+        },
+        {
+          "phrase": "claims",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "review_id": "D7-007",
+      "original_evidence": "insurance carrier (+4); employee benefits (+3)",
+      "updated_evidence": [
+        {
+          "phrase": "employee benefits",
+          "weight": 4
+        },
+        {
+          "phrase": "benefits",
+          "weight": 2
+        },
+        {
+          "phrase": "insurance",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "review_id": "D7-008",
+      "original_evidence": "health insurance (+5); insurance distribution (+4); underwriting (+3)",
+      "updated_evidence": [
+        {
+          "phrase": "health insurance",
+          "weight": 4
+        },
+        {
+          "phrase": "life and health insurance",
+          "weight": 4
+        },
+        {
+          "phrase": "insurance",
+          "weight": 2
+        },
+        {
+          "phrase": "underwriting",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "review_id": "D7-009",
+      "original_evidence": "payer (+3)",
+      "updated_evidence": []
+    },
+    {
+      "review_id": "D7-010",
+      "original_evidence": "",
+      "updated_evidence": [
+        {
+          "phrase": "data migration",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "review_id": "D7-011",
+      "original_evidence": "",
+      "updated_evidence": []
+    },
+    {
+      "review_id": "D7-012",
+      "original_evidence": "",
+      "updated_evidence": [
+        {
+          "phrase": "cryptographic",
+          "weight": -4
+        }
+      ]
+    },
+    {
+      "review_id": "D7-013",
+      "original_evidence": "",
+      "updated_evidence": [
+        {
+          "phrase": "content creators",
+          "weight": -4
+        }
+      ]
+    },
+    {
+      "review_id": "D7-014",
+      "original_evidence": "",
+      "updated_evidence": [
+        {
+          "phrase": "recruiting",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "review_id": "D7-015",
+      "original_evidence": "",
+      "updated_evidence": [
+        {
+          "phrase": "military",
+          "weight": -4
+        }
+      ]
+    },
+    {
+      "review_id": "D7-016",
+      "original_evidence": "",
+      "updated_evidence": [
+        {
+          "phrase": "technical documentation",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "review_id": "D7-017",
+      "original_evidence": "",
+      "updated_evidence": [
+        {
+          "phrase": "lending",
+          "weight": -3
+        }
+      ]
+    },
+    {
+      "review_id": "D7-018",
+      "original_evidence": "insurance broker (+4)",
+      "updated_evidence": [
+        {
+          "phrase": "insurance",
+          "weight": 2
+        },
+        {
+          "phrase": "space",
+          "weight": -4
+        }
+      ]
+    },
+    {
+      "review_id": "D7-019",
+      "original_evidence": "",
+      "updated_evidence": [
+        {
+          "phrase": "financial models",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "review_id": "D7-020",
+      "original_evidence": "",
+      "updated_evidence": [
+        {
+          "phrase": "fraud",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "review_id": "D7-021",
+      "original_evidence": "",
+      "updated_evidence": [
+        {
+          "phrase": "insurance",
+          "weight": 2
+        },
+        {
+          "phrase": "claims",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "review_id": "D7-022",
+      "original_evidence": "",
+      "updated_evidence": []
+    },
+    {
+      "review_id": "D7-023",
+      "original_evidence": "",
+      "updated_evidence": [
+        {
+          "phrase": "hospitals",
+          "weight": -4
+        }
+      ]
+    },
+    {
+      "review_id": "D7-024",
+      "original_evidence": "",
+      "updated_evidence": []
+    }
+  ]
+}

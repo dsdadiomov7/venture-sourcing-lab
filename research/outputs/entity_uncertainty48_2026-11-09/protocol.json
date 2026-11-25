@@ -1,0 +1,24 @@
+{
+  "dataset_sha256": "6623c2fd0105850d0a521b9750f1dbc3b4d9647786f3cd5635d3dcdab1566ab9",
+  "folds_sha256": "f7feaa93af0191f0026215266acf9fa5f29408cab7a705b47d55120f9bb80589",
+  "script_sha256": "5e6e573664e7a9d9969a7f614960b207c9709f3c571463e59eda1db36faa778d",
+  "features": {
+    "insurance_buyer": "\\b(insurers?|insurance carriers?|insurance companies|brokers?|brokerages?|tpas?|health plans)\\b",
+    "benefits_market": "\\b(employee benefits|employer health benefits|health reimbursement|workplace benefits)\\b",
+    "provider_buyer": "\\b(hospitals?|healthcare providers?|care teams|practices)\\b",
+    "corporate_workflow": "\\b(recruiting|procurement|legal|data migration|workplace collaboration|business verification|identity|document|documents)\\b",
+    "software_product": "\\b(software|platform|api|apis|automation|analytics|intelligence)\\b",
+    "investment_vehicle": "\\b(investment entity|investment vehicle|mortgage note|real estate offering|property investment entity)\\b"
+  },
+  "thresholds": [
+    0,
+    0.05,
+    0.1,
+    0.15
+  ],
+  "uncertainty_rule": "Defer if difference between largest and second largest class probability is below threshold. Scores are not calibrated confidence.",
+  "feature_weight": 1,
+  "selection": "Fixed ablation and tradeoff table; no best threshold selected",
+  "scope": "48 development companies only; H10 and all historical tests excluded; post-H10 hypothesis, not an independent validation; no deployment; no hard entity exclusion",
+  "training": "TFIDF English stopwords, unicode accents, sublinear TF, ngrams 1-2; LR C=1 balanced lbfgs max_iter=2000 random_state=20261021. Fit vocabulary on each training fold only."
+}

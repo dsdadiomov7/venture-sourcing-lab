@@ -1,0 +1,11 @@
+{
+  "script_sha256": "1f8c1cbf64a1f5adf6357035c4740d2d730a114c7c8c6371fab2b5ba0b6f1e9b",
+  "files_sha256": {
+    "identity-map.json": "1913e08fe417948e7145acd3c7f4312d0a28f8379b37f573a5f946206f03f6e0",
+    "validation.json": "4275eee11818a1812ac47e4f2fb32aff0e3283e706948752eaae54663a6354e1",
+    "labels-template.json": "c2c08962269130e3dcb8e308a2aa5cb796f14f9f07a0ade1d3b743a0a38a40db",
+    "review-packet.json": "dd93bbb3369323f95c014c278567876e767281e3250d33365b7eacecc4bdb8e6",
+    "review.html": "a854e9c9a0fa49864c855d65a2d3a09957ea34121938f4701c621b15cd635842",
+    "README.md": "7d957789a89fba9fbf4097397c438583e44ca870362eb2cae919e115e66cc362"
+  }
+}

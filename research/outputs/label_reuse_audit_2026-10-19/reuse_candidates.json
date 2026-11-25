@@ -1,0 +1,1196 @@
+{
+  "purpose": "Audit queue only, not new labels or training approval",
+  "records": [
+    {
+      "group_id": "REUSE-001",
+      "companies": [
+        "Miter"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://www.miter.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-002",
+      "companies": [
+        "McAllen Digestive Surgery Center, LLC"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "",
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-003",
+      "companies": [
+        "STARTRADER"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.startrader.com/global/company/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-004",
+      "companies": [
+        "Sunflower Labs"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://sunflower-labs.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-005",
+      "companies": [
+        "Endovia Health Sciences"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://endoviasciences.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-006",
+      "companies": [
+        "ARTBnk / ARTDAI"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.artd.ai/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-007",
+      "companies": [
+        "Upstream Metabolics, Inc."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "",
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-008",
+      "companies": [
+        "Frequency Exchange"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://frequencyexchangecorp.com/investor-deck/press-releases/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-009",
+      "companies": [
+        "Celaid Therapeutics"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://celaidtx.com/en/business/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-010",
+      "companies": [
+        "Advantage Insurance"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://advantagelife.com/about/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-011",
+      "companies": [
+        "Longtail Insurance Holdings Ltd."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "",
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-012",
+      "companies": [
+        "Numerant, Inc."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "",
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-013",
+      "companies": [
+        "Westport Fuel Systems"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.westport.com/about-us/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-014",
+      "companies": [
+        "Ser\u00e1n Bioscience"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.seranbio.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-015",
+      "companies": [
+        "Tiny Health"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.tinyhealth.com/about",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-016",
+      "companies": [
+        "Sironin"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "",
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-017",
+      "companies": [
+        "Precision Neuroscience"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.precisionneuro.io/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-018",
+      "companies": [
+        "mutex"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://recruit.mutex-inc.dev/reze/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-019",
+      "companies": [
+        "Artificial Labs"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://artificial.io/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-020",
+      "companies": [
+        "Zenflow"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.zenflow.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-021",
+      "companies": [
+        "Circlz Labs, Inc."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "",
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-022",
+      "companies": [
+        "First Atlantic Nickel & Cobalt"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.firstatlanticnickel.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-023",
+      "companies": [
+        "EliseAI"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://health.eliseai.com/voiceai",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-024",
+      "companies": [
+        "Aptadir Therapeutics"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://aptadir.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-025",
+      "companies": [
+        "PFARADIGM Health, Inc."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "",
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-026",
+      "companies": [
+        "Parakeet Health"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://parakeethealth.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-027",
+      "companies": [
+        "Usawa Care"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://usawacare.com/about",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-028",
+      "companies": [
+        "OptoVista Holdings, LLC"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "",
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-029",
+      "companies": [
+        "Cargo Produce"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://cargoproduce.com/en/international-supply-chain-management-platform-cargo-produce/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-030",
+      "companies": [
+        "Tandem Health"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://tandemhealth.ai/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-031",
+      "companies": [
+        "Pocket Bard"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.pocketbard.app/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-032",
+      "companies": [
+        "Kasvu Therapeutics"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.kasvutx.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-033",
+      "companies": [
+        "Yerk, Inc."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "",
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-034",
+      "companies": [
+        "ALTHEA TECHNOLOGIES PBC"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "",
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-035",
+      "companies": [
+        "Xisiid Intelligence"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.linkedin.com/company/xisiidintelligence/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-036",
+      "companies": [
+        "Chamelio"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://www.chamelio.ai/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-037",
+      "companies": [
+        "p\u00b0Motion"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.linkedin.com/company/pmotiontech",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-038",
+      "companies": [
+        "Outmarket AI"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://outmarket.ai/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-039",
+      "companies": [
+        "Iovance Biotherapeutics"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.iovance.com/culture/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-040",
+      "companies": [
+        "Audivi AI"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://audivi.ai/audivi-ais-drive-thru-system-going-to-market-with-national-chains/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-041",
+      "companies": [
+        "Destro AI"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.destroai.com/mothership-os",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-042",
+      "companies": [
+        "Spott"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://spott.io/press",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-043",
+      "companies": [
+        "Aligator"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.linkedin.com/company/aligator-ai",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-044",
+      "companies": [
+        "YYForce"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://yyforce.ai/about-us/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-045",
+      "companies": [
+        "Niobium Microsystems"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://niobium.co/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-046",
+      "companies": [
+        "Corridor"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://corridoradvisors.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-047",
+      "companies": [
+        "Penelope Health"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://penelope.health/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-048",
+      "companies": [
+        "Kanu AI"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://www.getkanu.com/industries/insurance",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-049",
+      "companies": [
+        "Acuitive Technologies"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.acuitivetech.com/about-us",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-050",
+      "companies": [
+        "BigHat Biosciences"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.bighatbio.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-051",
+      "companies": [
+        "410 Medical, Inc."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.linkedin.com/company/410-medical",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-052",
+      "companies": [
+        "Health Professionals Alliance Inc."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.linkedin.com/company/health-professionals-alliance",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-053",
+      "companies": [
+        "French insurtech Panora",
+        "Panora"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://www.panora.co/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-054",
+      "companies": [
+        "Healia"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://healiahealth.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-055",
+      "companies": [
+        "PACIFIC LIFE INSURANCE CO"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.pacificlife.com/home/about.html",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-056",
+      "companies": [
+        "Startup Energetics Manufacturer CMG"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.critmatgroup.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-057",
+      "companies": [
+        "Fisent Technologies"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://fisent.com/use-cases-insurance/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-058",
+      "companies": [
+        "Athene"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://ir.athene.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-059",
+      "companies": [
+        "Temasek-backed agritech startup Rize"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.rize.farm/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-060",
+      "companies": [
+        "Fresenius Medical Care North Dallas, LLC"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": null,
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-061",
+      "companies": [
+        "Glycotest Inc."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.glycotest.com/glycotest-hcc-panel-completes-successful-clinical-product-evaluation/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-062",
+      "companies": [
+        "CollPlant Biotechnologies Ltd"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://collplant.com/about-us/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-063",
+      "companies": [
+        "DeFi protection layer Firelight"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://firelight.finance/articles/introducing-firelight-protocol",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-064",
+      "companies": [
+        "CORGI INSURANCE SERVICES, INC."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.corgi.insure/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-065",
+      "companies": [
+        "Integral"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.integral.de/en",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-066",
+      "companies": [
+        "Cloverleaf Bio"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://cloverleafbio.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-067",
+      "companies": [
+        "EnTrust Global\u2019s Blue Ocean"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://entrustglobal.com/blue-ocean-fund/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-068",
+      "companies": [
+        "Huskeys"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.huskeys.io/product",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-069",
+      "companies": [
+        "METROPOLITAN TOWER LIFE INSURANCE CO"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.metlife.com/retirement-and-income-solutions/structured-settlements/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-070",
+      "companies": [
+        "KALEIDOSCOPE VENTURES, INC."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": null,
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-071",
+      "companies": [
+        "Teal Health"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.getteal.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-072",
+      "companies": [
+        "Mycelia Movement, LLC"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": null,
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-073",
+      "companies": [
+        "Baylor Genetics Holdings, Inc."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.linkedin.com/company/baylorgenetics",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-074",
+      "companies": [
+        "Sherpa"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://sherpahq.ai/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-075",
+      "companies": [
+        "Kontext"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://kontext.security/about",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-076",
+      "companies": [
+        "Primero"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://primero.com/about",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-077",
+      "companies": [
+        "LYNCH REGENERATIVE MEDICINE, LLC"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.lynchregen.com/about/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-078",
+      "companies": [
+        "AI insurance startup Axle",
+        "Axle"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://www.axle.insure/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-079",
+      "companies": [
+        "Piedmont Stone Center PLLC"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.piedmontstonecenter.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-080",
+      "companies": [
+        "Precision Digital Health, Inc."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://precisiondigitalhealth.com/about/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-081",
+      "companies": [
+        "Cancer MRD Testing Startup Pairidex"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://pairidex.com/contact/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-082",
+      "companies": [
+        "Flourish Health"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.flourish.health/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-083",
+      "companies": [
+        "SoundHealth"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://soundhealth.life/blogs/press/soundhealth-raises-12-25m-to-accelerate-growth-of-its-ai-enabled-non-invasive-devices-for-breathing-and-sleep-disorders",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-084",
+      "companies": [
+        "AI-Insurtech NeuralKart",
+        "NeuralKart"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://www.neuralkart.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-085",
+      "companies": [
+        "TSMC"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.tsmc.com/download/careers/Company_Info_EN.pdf",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-086",
+      "companies": [
+        "Venus Aerospace"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.venusaero.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-087",
+      "companies": [
+        "Endoscopy Center of West Central Ohio, LLC"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": null,
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-088",
+      "companies": [
+        "5th Medical, Inc."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": null,
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-089",
+      "companies": [
+        "Cherub"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.investwithcherub.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-090",
+      "companies": [
+        "Swift Ride"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://swiftride.net/services",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-091",
+      "companies": [
+        "Strucvue Medical, Inc."
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": null,
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-092",
+      "companies": [
+        "Consint.AI"
+      ],
+      "latest_review_batch": "U4",
+      "source_url": "https://consint.ai/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-093",
+      "companies": [
+        "TrucksUp"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://trucksup.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-094",
+      "companies": [
+        "Handspring"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://handspring-new.webflow.io/faq",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-095",
+      "companies": [
+        "Convex"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://news.convex.dev/convex-raises-57m/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-096",
+      "companies": [
+        "AAI Management Aggregator LLC"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": null,
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-097",
+      "companies": [
+        "Elevationshot Inc"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": null,
+      "description_available": false,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-098",
+      "companies": [
+        "Morgan Stanley"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.morganstanley.com/about-us",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-099",
+      "companies": [
+        "Encore AI"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.gainencore.ai/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-100",
+      "companies": [
+        "REGENT Craft"
+      ],
+      "latest_review_batch": "legacy",
+      "source_url": "https://www.regentcraft.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-101",
+      "companies": [
+        "Tundr"
+      ],
+      "latest_review_batch": "D6",
+      "source_url": "https://tundr.tech/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-102",
+      "companies": [
+        "Mezisa Systems Inc."
+      ],
+      "latest_review_batch": "D6",
+      "source_url": "https://mezisa.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-103",
+      "companies": [
+        "Baselayer"
+      ],
+      "latest_review_batch": "D6",
+      "source_url": "https://baselayer.com/brand-facts/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-104",
+      "companies": [
+        "Palma.ai"
+      ],
+      "latest_review_batch": "D6",
+      "source_url": "https://palma.ai/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-105",
+      "companies": [
+        "RiskScout"
+      ],
+      "latest_review_batch": "D6",
+      "source_url": "https://www.riskscout.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-106",
+      "companies": [
+        "Siftwell Analytics, Inc."
+      ],
+      "latest_review_batch": "D6",
+      "source_url": "https://siftwell.ai/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-107",
+      "companies": [
+        "Oliver Software, Inc."
+      ],
+      "latest_review_batch": "D6",
+      "source_url": "https://getoliver.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    },
+    {
+      "group_id": "REUSE-108",
+      "companies": [
+        "Orca Advisor, Inc."
+      ],
+      "latest_review_batch": "D6",
+      "source_url": "https://www.orcaadvisor.com/",
+      "description_available": true,
+      "required_action": "Confirm applicability under the current D7 rubric; verify product/customer/workflow evidence before any new training. Preserve historical label separately.",
+      "new_rating": null
+    }
+  ]
+}

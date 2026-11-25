@@ -1,0 +1,1571 @@
+{
+  "version": "h8-blind-applicability-v1",
+  "purpose": "blind_test_not_training",
+  "created_on": "2026-10-14",
+  "selection_frozen_commit": "5747b674eccbf42110186165ff320a0ea0d8c906",
+  "protocol_sha256": "4e917cc25d7673cf723ec720a1495a23326eea3552df3b1db80fc3266a2da8ad",
+  "selection_sha256": "b3c2dd30b70bdd0f5a16124feb3b3511a65987f2a5d3a14b37f45e6dc94694cd",
+  "enrichment_sha256": "e461c62773049a0581bf724c5c9e7275016e3360fb7dadb49414fd5341684345",
+  "labels_frozen": false,
+  "prediction_status": "Not run. Human labels must be frozen first.",
+  "scope_version": "unum-applicability-d7-0.5",
+  "sampling_note": "Previously reconciled October 9 archive, not newly collected October 14 funding. Unseen to prior human review/training; not a prospective temporal test.",
+  "rubric": {
+    "High": "Strong supported fit to life/health insurance, employee benefits or their operations.",
+    "Medium": "Plausible, specific transferable corporate workflow, including claims, recruiting, technology or financial/M&A operations; further diligence needed.",
+    "Low": "No supported organizational use case; commercial insurance, hospitals, lending or generic AI alone are not sufficient.",
+    "Unknown": "Insufficient evidence or uncertain company identity; do not guess from the name or financing headline."
+  },
+  "label_guidance": "Use the evidenced business and workflow. Keep existing internal tools, prior relationships and willingness to buy in the separate optional strategic-interest field. Proposed uses are reviewer hypotheses, not product facts.",
+  "records": [
+    {
+      "review_id": "H8-001",
+      "company": "Lateral Care Inc.",
+      "stable_company_id": "company:d5a2ad9c2d932acb",
+      "aliases": [
+        "Lateral Care Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2030828/000203082826000003/0002030828-26-000003-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0002030828-26-000003",
+          "company": "Lateral Care Inc.",
+          "companyKey": "sec:2030828",
+          "date": "2026-10-06",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-10-06. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 11.305,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2030828/000203082826000003/0002030828-26-000003-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2025-08-18",
+          "offeringAmount": 11305000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": ""
+      },
+      "text": "",
+      "description_sourced": false,
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "Exact-name searches in two search engines found filing records but no confidently matched company website or company LinkedIn description.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-002",
+      "company": "Steward Holdings (US), Inc.",
+      "stable_company_id": "company:b84666b5319de7eb",
+      "aliases": [
+        "Steward Holdings (US), Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1826666/000182666626000001/0001826666-26-000001-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0001826666-26-000001",
+          "company": "Steward Holdings (US), Inc.",
+          "companyKey": "sec:1826666",
+          "date": "2026-10-01",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Other Banking and Financial Services. New Form D notice filed 2026-10-01. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Banking and Financial Services",
+          "amount_millions": 0.5,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1826666/000182666626000001/0001826666-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-06-05",
+          "offeringAmount": 500000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": "Steward provides financing and support services for regenerative farms, ranchers and food producers. Its online lending platform enables individuals to participate in financing agricultural businesses."
+      },
+      "text": "Steward provides financing and support services for regenerative farms, ranchers and food producers. Its online lending platform enables individuals to participate in financing agricultural businesses.",
+      "description_sourced": true,
+      "description": "Steward provides financing and support services for regenerative farms, ranchers and food producers. Its online lending platform enables individuals to participate in financing agricultural businesses.",
+      "description_url": "https://www.linkedin.com/company/go-steward",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "B Lab identifies the exact Steward Holdings (US) legal entity and links gosteward.com; the company LinkedIn links the same domain.",
+      "additional_source_urls": [
+        "https://www.bcorporation.net/en-us/find-a-b-corp/company/steward-holdings-us-inc-a-public-benefit-corporation/"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-003",
+      "company": "VPP WHS LLC",
+      "stable_company_id": "company:364a1212376a38dd",
+      "aliases": [
+        "VPP WHS LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2155886/000215588626000001/0002155886-26-000001-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0002155886-26-000001",
+          "company": "VPP WHS LLC",
+          "companyKey": "sec:2155886",
+          "date": "2026-09-28",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Other. New Form D notice filed 2026-09-28. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other",
+          "amount_millions": 0.2,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2155886/000215588626000001/0002155886-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-08-31",
+          "offeringAmount": 200000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": ""
+      },
+      "text": "",
+      "description_sourced": false,
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "Exact-name searches in two search engines found SEC and filing aggregators; no confidently matched operating-company description.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-004",
+      "company": "Superhuman Platform Inc.",
+      "stable_company_id": "company:d07063c9b1e6ef61",
+      "aliases": [
+        "Superhuman Platform Inc.",
+        "Grammarly",
+        "Grammarly Inc.",
+        "Coda Project LLC",
+        "Superhuman Labs LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2033975/000203397526000005/0002033975-26-000005-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0002033975-26-000005",
+          "company": "Superhuman Platform Inc.",
+          "companyKey": "sec:2033975",
+          "date": "2026-09-28",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-28. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 335.17552,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2033975/000203397526000005/0002033975-26-000005-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-14",
+          "offeringAmount": 335175520,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": "Superhuman provides workplace software including an AI assistant, email tools, collaborative documents and Grammarly writing assistance. Its described workflows include drafting and organizing email, preparing meetings, summarizing notes and building agents that operate across business applications."
+      },
+      "text": "Superhuman provides workplace software including an AI assistant, email tools, collaborative documents and Grammarly writing assistance. Its described workflows include drafting and organizing email, preparing meetings, summarizing notes and building agents that operate across business applications.",
+      "description_sourced": true,
+      "description": "Superhuman provides workplace software including an AI assistant, email tools, collaborative documents and Grammarly writing assistance. Its described workflows include drafting and organizing email, preparing meetings, summarizing notes and building agents that operate across business applications.",
+      "description_url": "https://superhuman.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official privacy policy names Superhuman Platform Inc., formerly Grammarly, and its product subsidiaries.",
+      "additional_source_urls": [
+        "https://superhuman.com/legal/privacy-policy"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-005",
+      "company": "Notes Frequencies, Inc.",
+      "stable_company_id": "company:3df82f3607285be0",
+      "aliases": [
+        "Notes Frequencies, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2158706/000215870626000001/0002158706-26-000001-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0002158706-26-000001",
+          "company": "Notes Frequencies, Inc.",
+          "companyKey": "sec:2158706",
+          "date": "2026-10-05",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-10-05. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 5.136107,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2158706/000215870626000001/0002158706-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-07-01",
+          "offeringAmount": 6209868,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": "Notes provides music distribution, publishing administration and royalty collection in one account. It distributes recordings, registers compositions and helps musicians, managers, labels and publishers manage rights and collect payments."
+      },
+      "text": "Notes provides music distribution, publishing administration and royalty collection in one account. It distributes recordings, registers compositions and helps musicians, managers, labels and publishers manage rights and collect payments.",
+      "description_sourced": true,
+      "description": "Notes provides music distribution, publishing administration and royalty collection in one account. It distributes recordings, registers compositions and helps musicians, managers, labels and publishers manage rights and collect payments.",
+      "description_url": "https://notes.fm/ai-info/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official company information names Notes Frequencies, Inc. as its legal entity.",
+      "additional_source_urls": [
+        "https://notes.fm/legal/privacy/"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-006",
+      "company": "Fortem Technologies",
+      "stable_company_id": "company:c761c63a8e9af3de",
+      "aliases": [
+        "Fortem Technologies"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSE5hVE13OFphN3ZucFlLcVhZbFh1c3dYLWptSVhodGptZXFGcHl4U2FDOG1YbmNiamF4RFhxUEU0bU9XdWNlQVBaY0liMHFDbHhVWUE1LWRFZk5YV0ZsaDBmTFY1OFlrTFJ4bmw1dVU1dDVsV0NiRklpbXJERE5fcWpGemN2aTA0ekNXYTBPTS0"
+      ],
+      "archived_events": [
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMikAFBVV95cUxQSE5hVE13OFphN3ZucFlLcVhZbFh1c3dYLWptSVhodGptZXFGcHl4U2FDOG1YbmNiamF4RFhxUEU0bU9XdWNlQVBaY0liMHFDbHhVWUE1LWRFZk5YV0ZsaDBmTFY1OFlrTFJ4bmw1dVU1dDVsV0NiRklpbXJERE5fcWpGemN2aTA0ekNXYTBPTS0",
+          "company": "Fortem Technologies",
+          "companyKey": "news:fortem technologies",
+          "date": "2026-10-01",
+          "stage": "Series B",
+          "sector": "Other / unclassified",
+          "summary": "Fortem Technologies Raises $50M in Series B Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "Fortem Technologies Raises $50M in Series B Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSE5hVE13OFphN3ZucFlLcVhZbFh1c3dYLWptSVhodGptZXFGcHl4U2FDOG1YbmNiamF4RFhxUEU0bU9XdWNlQVBaY0liMHFDbHhVWUE1LWRFZk5YV0ZsaDBmTFY1OFlrTFJ4bmw1dVU1dDVsV0NiRklpbXJERE5fcWpGemN2aTA0ekNXYTBPTS0",
+          "title": "Fortem Technologies Raises $50M in Series B Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": "Fortem Technologies develops counter-drone systems combining radar sensors, command-and-control software and autonomous interceptors. Its systems detect and respond to unauthorized or hostile drones for military, government and commercial operations."
+      },
+      "text": "Fortem Technologies develops counter-drone systems combining radar sensors, command-and-control software and autonomous interceptors. Its systems detect and respond to unauthorized or hostile drones for military, government and commercial operations.",
+      "description_sourced": true,
+      "description": "Fortem Technologies develops counter-drone systems combining radar sensors, command-and-control software and autonomous interceptors. Its systems detect and respond to unauthorized or hostile drones for military, government and commercial operations.",
+      "description_url": "https://fortemtech.com/about/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Distinctive company name and counter-drone business on its official site.",
+      "additional_source_urls": [
+        "https://fortemtech.com/press-releases/"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-007",
+      "company": "NDD on State Street LLC",
+      "stable_company_id": "company:4f4fff000ed490f9",
+      "aliases": [
+        "NDD on State Street LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157298/000215729826000001/0002157298-26-000001-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0002157298-26-000001",
+          "company": "NDD on State Street LLC",
+          "companyKey": "sec:2157298",
+          "date": "2026-09-28",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Commercial. New Form D notice filed 2026-09-28. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Commercial",
+          "amount_millions": 0,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157298/000215729826000001/0002157298-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": null,
+          "offeringAmount": 6281000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": ""
+      },
+      "text": "",
+      "description_sourced": false,
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "Exact-name searches found filing records and real-estate references, but no exact issuer website or LinkedIn business description was verified.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-008",
+      "company": "Maase Inc.",
+      "stable_company_id": "company:14ee50420c9669c7",
+      "aliases": [
+        "Maase Inc."
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNU3NMR28yVS1iQVNrc1FpRE1mNVdYS3kyYmxqb0lGaC1vTmdMZGwyWXQxMHF5MWZWWEhWWHVXODRCcmRCc2lmOEZZVUZ3SnEtQmhEb2JGTTQtT0tqV21TNFA2SGY0eGRpc3ZfY2JMVkVhMHhvcUM5UEh5OXM5bVItWGttWlBhdlJaOXZ1Rk1tVEczN2ZkQ25EclJGTGtpUTd6TjlxRUR5bDFpN3l0czM3ZmZHUDhvMW9feDNKWFR0ZXN3YmFON1Vxd2EwM3BRYkxLX3AxY2tuQkRROE05b2tLaDBmLUQ4OWp0NU5xeWtfWDJIWXhBZ3FmeEFaN0V0UkE4a1A0NU1pdjYtYkw5MkZGX0RnZVlVYWpvVkloemoxYUpqMmU0YnNjOWVvaU5fTzlkN2o4LTNmN0JSdEIzc1hNZ0VPalRrUzM0R2RpSlJBS3drSkFXOTRLSXBoRER0eW1fcGJrWVlSeFRLRzFp"
+      ],
+      "archived_events": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMi7AJBVV95cUxNU3NMR28yVS1iQVNrc1FpRE1mNVdYS3kyYmxqb0lGaC1vTmdMZGwyWXQxMHF5MWZWWEhWWHVXODRCcmRCc2lmOEZZVUZ3SnEtQmhEb2JGTTQtT0tqV21TNFA2SGY0eGRpc3ZfY2JMVkVhMHhvcUM5UEh5OXM5bVItWGttWlBhdlJaOXZ1Rk1tVEczN2ZkQ25EclJGTGtpUTd6TjlxRUR5bDFpN3l0czM3ZmZHUDhvMW9feDNKWFR0ZXN3YmFON1Vxd2EwM3BRYkxLX3AxY2tuQkRROE05b2tLaDBmLUQ4OWp0NU5xeWtfWDJIWXhBZ3FmeEFaN0V0UkE4a1A0NU1pdjYtYkw5MkZGX0RnZVlVYWpvVkloemoxYUpqMmU0YnNjOWVvaU5fTzlkN2o4LTNmN0JSdEIzc1hNZ0VPalRrUzM0R2RpSlJBS3drSkFXOTRLSXBoRER0eW1fcGJrWVlSeFRLRzFp",
+          "company": "Maase Inc.",
+          "companyKey": "news:maase inc",
+          "date": "2026-09-23",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Maase Inc. Announces $50 Million PIPE Financing to &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "Maase Inc. Announces $50 Million PIPE Financing to &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNU3NMR28yVS1iQVNrc1FpRE1mNVdYS3kyYmxqb0lGaC1vTmdMZGwyWXQxMHF5MWZWWEhWWHVXODRCcmRCc2lmOEZZVUZ3SnEtQmhEb2JGTTQtT0tqV21TNFA2SGY0eGRpc3ZfY2JMVkVhMHhvcUM5UEh5OXM5bVItWGttWlBhdlJaOXZ1Rk1tVEczN2ZkQ25EclJGTGtpUTd6TjlxRUR5bDFpN3l0czM3ZmZHUDhvMW9feDNKWFR0ZXN3YmFON1Vxd2EwM3BRYkxLX3AxY2tuQkRROE05b2tLaDBmLUQ4OWp0NU5xeWtfWDJIWXhBZ3FmeEFaN0V0UkE4a1A0NU1pdjYtYkw5MkZGX0RnZVlVYWpvVkloemoxYUpqMmU0YnNjOWVvaU5fTzlkN2o4LTNmN0JSdEIzc1hNZ0VPalRrUzM0R2RpSlJBS3drSkFXOTRLSXBoRER0eW1fcGJrWVlSeFRLRzFp",
+          "title": "Maase Inc. Announces $50 Million PIPE Financing to - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": "Maase provides and operates AI-focused digital systems. Its business description covers computing infrastructure, smart hardware, energy deployment and commercial network operations, with an aim to deploy AI systems across industries."
+      },
+      "text": "Maase provides and operates AI-focused digital systems. Its business description covers computing infrastructure, smart hardware, energy deployment and commercial network operations, with an aim to deploy AI systems across industries.",
+      "description_sourced": true,
+      "description": "Maase provides and operates AI-focused digital systems. Its business description covers computing infrastructure, smart hardware, energy deployment and commercial network operations, with an aim to deploy AI systems across industries.",
+      "description_url": "https://ir.maaseai.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official investor-relations site identifies Maase Inc. and lists the matching $50 million PIPE announcement.",
+      "additional_source_urls": [],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-009",
+      "company": "Jellicle Cast Album Ltd Liability Co",
+      "stable_company_id": "company:1aa328099f65fe36",
+      "aliases": [
+        "Jellicle Cast Album Ltd Liability Co"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2155274/000215527426000001/0002155274-26-000001-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0002155274-26-000001",
+          "company": "Jellicle Cast Album Ltd Liability Co",
+          "companyKey": "sec:2155274",
+          "date": "2026-09-25",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Other. New Form D notice filed 2026-09-25. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other",
+          "amount_millions": 0,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2155274/000215527426000001/0002155274-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": null,
+          "offeringAmount": 600000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": ""
+      },
+      "text": "",
+      "description_sourced": false,
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "Exact-name searches found filing records and similarly named cast-album material. An exact issuer-owned website or company LinkedIn description was not verified; no business description inferred from its name.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-010",
+      "company": "VBG XLIII GLOBAL REIT LLC",
+      "stable_company_id": "company:753e0f5b5062fe6f",
+      "aliases": [
+        "VBG XLIII GLOBAL REIT LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2156717/000215671726000001/0002156717-26-000001-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0002156717-26-000001",
+          "company": "VBG XLIII GLOBAL REIT LLC",
+          "companyKey": "sec:2156717",
+          "date": "2026-10-01",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: REITS and Finance. New Form D notice filed 2026-10-01. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "REITS and Finance",
+          "amount_millions": 0.125,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2156717/000215671726000001/0002156717-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-10-01",
+          "offeringAmount": 125000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": ""
+      },
+      "text": "",
+      "description_sourced": false,
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "Exact-name searches found filings and property references, but no exact issuer website or company LinkedIn description was verified.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-011",
+      "company": "Swarm Defense Technologies, Inc.",
+      "stable_company_id": "company:7d3a51947a098071",
+      "aliases": [
+        "Swarm Defense Technologies, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2130440/000213044026000002/0002130440-26-000002-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0002130440-26-000002",
+          "company": "Swarm Defense Technologies, Inc.",
+          "companyKey": "sec:2130440",
+          "date": "2026-10-05",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-10-05. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 2,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2130440/000213044026000002/0002130440-26-000002-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-24",
+          "offeringAmount": 2000000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": "Swarm Defense Technologies develops drone hardware and software for coordinated military drone operations. Its product descriptions include mission planning, training systems, fleet coordination and systems enabling one operator to manage multiple aircraft."
+      },
+      "text": "Swarm Defense Technologies develops drone hardware and software for coordinated military drone operations. Its product descriptions include mission planning, training systems, fleet coordination and systems enabling one operator to manage multiple aircraft.",
+      "description_sourced": true,
+      "description": "Swarm Defense Technologies develops drone hardware and software for coordinated military drone operations. Its product descriptions include mission planning, training systems, fleet coordination and systems enabling one operator to manage multiple aircraft.",
+      "description_url": "https://www.swarmdefense.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official website uses the distinctive Swarm Defense Technologies name; business description is company-reported.",
+      "additional_source_urls": [
+        "https://www.swarmdefense.com/software"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-012",
+      "company": "Erad",
+      "stable_company_id": "company:921f2c8154189f5c",
+      "aliases": [
+        "Erad"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQkgtR3Y4NF9XWWl5TTlHeG5oMDVuaTFSN1h5dnR3TmhteFpwY2JfTjZZZzRBRW84RnRvQ3BicHV1Tl8zX1NtdGg3R0hiWDhfTXctS3VMYWxHaDRGUFZod3NaRjd2MXhGSVZRR3RPOEpicFFJdnF6QWVKUERPWG5YYw"
+      ],
+      "archived_events": [
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMigAFBVV95cUxNQkgtR3Y4NF9XWWl5TTlHeG5oMDVuaTFSN1h5dnR3TmhteFpwY2JfTjZZZzRBRW84RnRvQ3BicHV1Tl8zX1NtdGg3R0hiWDhfTXctS3VMYWxHaDRGUFZod3NaRjd2MXhGSVZRR3RPOEpicFFJdnF6QWVKUERPWG5YYw",
+          "company": "Erad",
+          "companyKey": "news:erad",
+          "date": "2026-09-28",
+          "stage": "Series A",
+          "sector": "Other / unclassified",
+          "summary": "Erad Raises USD22M in Series A Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "Erad Raises USD22M in Series A Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": 22,
+          "currency": "USD",
+          "amount_basis": "round",
+          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQkgtR3Y4NF9XWWl5TTlHeG5oMDVuaTFSN1h5dnR3TmhteFpwY2JfTjZZZzRBRW84RnRvQ3BicHV1Tl8zX1NtdGg3R0hiWDhfTXctS3VMYWxHaDRGUFZod3NaRjd2MXhGSVZRR3RPOEpicFFJdnF6QWVKUERPWG5YYw",
+          "title": "Erad Raises USD22M in Series A Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": "Erad provides financing solutions for small and medium-sized businesses in the Middle East. Its offerings include working-capital and revenue-based financing, with an online platform intended to make business funding easier to access."
+      },
+      "text": "Erad provides financing solutions for small and medium-sized businesses in the Middle East. Its offerings include working-capital and revenue-based financing, with an online platform intended to make business funding easier to access.",
+      "description_sourced": true,
+      "description": "Erad provides financing solutions for small and medium-sized businesses in the Middle East. Its offerings include working-capital and revenue-based financing, with an online platform intended to make business funding easier to access.",
+      "description_url": "https://www.linkedin.com/company/eradco",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Company LinkedIn links erad.co and its own $22 million Series A announcement, matching the archived headline.",
+      "additional_source_urls": [
+        "https://erad.co/en/stories/"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-013",
+      "company": "Evolution Metals & Technologies Corp.",
+      "stable_company_id": "company:ce9cf27b4b144df9",
+      "aliases": [
+        "Evolution Metals & Technologies Corp."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1866226/000121390026106477/0001213900-26-106477-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0001213900-26-106477",
+          "company": "Evolution Metals & Technologies Corp.",
+          "companyKey": "sec:1866226",
+          "date": "2026-10-02",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Other. New Form D notice filed 2026-10-02. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other",
+          "amount_millions": 22,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1866226/000121390026106477/0001213900-26-106477-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-17",
+          "offeringAmount": 30927835,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": "Evolution Metals & Technologies manufactures rare-earth magnets for industrial customers. It describes commercial-scale production in South Korea using non-China metal supplies and a focus on traceable supply chains for electronics and other manufacturers."
+      },
+      "text": "Evolution Metals & Technologies manufactures rare-earth magnets for industrial customers. It describes commercial-scale production in South Korea using non-China metal supplies and a focus on traceable supply chains for electronics and other manufacturers.",
+      "description_sourced": true,
+      "description": "Evolution Metals & Technologies manufactures rare-earth magnets for industrial customers. It describes commercial-scale production in South Korea using non-China metal supplies and a focus on traceable supply chains for electronics and other manufacturers.",
+      "description_url": "https://evolution-metals.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official company and investor pages name Evolution Metals & Technologies Corp.",
+      "additional_source_urls": [
+        "https://evolution-metals.com/leadership"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-014",
+      "company": "Varda Space Industries",
+      "stable_company_id": "company:3780bd37f8c85a95",
+      "aliases": [
+        "Varda",
+        "Varda Space Industries"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU0hWY3dJRy1QcDNobkJFLTdOZE5hMjQ2LTlXZDNvSTJjYjZaM1BJSDRLZmcxUnFlMjA5UllrR2N6RTNqTUNNZHZWWEt3NDltMGNvYmc2Z2R1VGt0Vkp6R2ttejcwSXJ0R2QzTDFXaEJhTXNpV083M0FqcVlZM3Q2ZHp3R3BOek5qY2t5V2NVRFZhLTBpZkE",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQVBqZXRfWVE1VlhncGRqY0xKaEFQemZoa1VRX2p3dzlaMXZUSFcyeFQ2RDI3b3hLRW84bWJZMXU0S0VQSnN6dmpUOFNORWxpVXQwMy1WZ0dadmdqa0RuSWxtcmw4VzJGY3Y5REJzaG1hUFB2c2g0dkZiWmZrNWwtMVVYVEJoVk4zZk9UYkM4TF9pVTVTeVgzSnByX3hjeTc1elhBT0FEOEZPQ2RyT2tQQXh3"
+      ],
+      "archived_events": [
+        {
+          "id": "techfundingnews-indexed:https://news.google.com/rss/articles/CBMisgFBVV95cUxOQVBqZXRfWVE1VlhncGRqY0xKaEFQemZoa1VRX2p3dzlaMXZUSFcyeFQ2RDI3b3hLRW84bWJZMXU0S0VQSnN6dmpUOFNORWxpVXQwMy1WZ0dadmdqa0RuSWxtcmw4VzJGY3Y5REJzaG1hUFB2c2g0dkZiWmZrNWwtMVVYVEJoVk4zZk9UYkM4TF9pVTVTeVgzSnByX3hjeTc1elhBT0FEOEZPQ2RyT2tQQXh3",
+          "company": "Varda",
+          "companyKey": "news:varda",
+          "date": "2026-10-01",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Varda raises $251M led by Lux Capital and Natural Capital to make medicines in orbit &nbsp;&nbsp; Tech Funding News",
+          "capabilityText": "Varda raises $251M led by Lux Capital and Natural Capital to make medicines in orbit &nbsp;&nbsp; Tech Funding News",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQVBqZXRfWVE1VlhncGRqY0xKaEFQemZoa1VRX2p3dzlaMXZUSFcyeFQ2RDI3b3hLRW84bWJZMXU0S0VQSnN6dmpUOFNORWxpVXQwMy1WZ0dadmdqa0RuSWxtcmw4VzJGY3Y5REJzaG1hUFB2c2g0dkZiWmZrNWwtMVVYVEJoVk4zZk9UYkM4TF9pVTVTeVgzSnByX3hjeTc1elhBT0FEOEZPQ2RyT2tQQXh3",
+          "title": "Varda raises $251M led by Lux Capital and Natural Capital to make medicines in orbit",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of Tech Funding News; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        },
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMilgFBVV95cUxOU0hWY3dJRy1QcDNobkJFLTdOZE5hMjQ2LTlXZDNvSTJjYjZaM1BJSDRLZmcxUnFlMjA5UllrR2N6RTNqTUNNZHZWWEt3NDltMGNvYmc2Z2R1VGt0Vkp6R2ttejcwSXJ0R2QzTDFXaEJhTXNpV083M0FqcVlZM3Q2ZHp3R3BOek5qY2t5V2NVRFZhLTBpZkE",
+          "company": "Varda Space Industries",
+          "companyKey": "news:varda space industries",
+          "date": "2026-09-30",
+          "stage": "Series D",
+          "sector": "Other / unclassified",
+          "summary": "Varda Space Industries Raises $251M in Series D Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "Varda Space Industries Raises $251M in Series D Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU0hWY3dJRy1QcDNobkJFLTdOZE5hMjQ2LTlXZDNvSTJjYjZaM1BJSDRLZmcxUnFlMjA5UllrR2N6RTNqTUNNZHZWWEt3NDltMGNvYmc2Z2R1VGt0Vkp6R2ttejcwSXJ0R2QzTDFXaEJhTXNpV083M0FqcVlZM3Q2ZHp3R3BOek5qY2t5V2NVRFZhLTBpZkE",
+          "title": "Varda Space Industries Raises $251M in Series D Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": "Varda Space Industries develops systems for processing materials in orbit and returning them to Earth. Its life-sciences work uses microgravity and terrestrial laboratory screening to support pharmaceutical material development."
+      },
+      "text": "Varda Space Industries develops systems for processing materials in orbit and returning them to Earth. Its life-sciences work uses microgravity and terrestrial laboratory screening to support pharmaceutical material development.",
+      "description_sourced": true,
+      "description": "Varda Space Industries develops systems for processing materials in orbit and returning them to Earth. Its life-sciences work uses microgravity and terrestrial laboratory screening to support pharmaceutical material development.",
+      "description_url": "https://www.varda.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official website and media page identify Varda Space Industries and the matching $251 million Series D announcement.",
+      "additional_source_urls": [
+        "https://www.varda.com/media"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-015",
+      "company": "Mangoceuticals",
+      "stable_company_id": "company:02070a8a173cc5e3",
+      "aliases": [
+        "Mangoceuticals"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilwJBVV95cUxPLWpmX21Wb0FMWXhlUS1aTG1nRTNrUXFGWTJoejFvZ1dyc2tqODgxX19iSnQyYVA2X0hpZGVOaXVZTTZra1NOb3pfWmVpOEhLVmFSU2hKNEhWMHkyOEFjQmRLQXdyaGVlenlldUR4XzMxVFphV1lpbzA3RnJ1SWtIaHZ3eC1saWNjd1lPcHJXV240UGQ4YTBtQ0FaZ2F4QTVqVm10ZkRzUE9PVkZITWx4VktzZXVTNUNiYnBNckxMc0xyRUVScTlhakEwTUhxTjI2MmVILU5fbmxIU2tXWlZPRlgzM1FyLWJBay0tdEJzcXBUUFY5U2hheVZJaWxHWVUtRFJsRzF6S0pscDY5dzMwWTV0aWozSlk"
+      ],
+      "archived_events": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMilwJBVV95cUxPLWpmX21Wb0FMWXhlUS1aTG1nRTNrUXFGWTJoejFvZ1dyc2tqODgxX19iSnQyYVA2X0hpZGVOaXVZTTZra1NOb3pfWmVpOEhLVmFSU2hKNEhWMHkyOEFjQmRLQXdyaGVlenlldUR4XzMxVFphV1lpbzA3RnJ1SWtIaHZ3eC1saWNjd1lPcHJXV240UGQ4YTBtQ0FaZ2F4QTVqVm10ZkRzUE9PVkZITWx4VktzZXVTNUNiYnBNckxMc0xyRUVScTlhakEwTUhxTjI2MmVILU5fbmxIU2tXWlZPRlgzM1FyLWJBay0tdEJzcXBUUFY5U2hheVZJaWxHWVUtRFJsRzF6S0pscDY5dzMwWTV0aWozSlk",
+          "company": "Mangoceuticals",
+          "companyKey": "news:mangoceuticals",
+          "date": "2026-10-01",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Mangoceuticals Secures $2.5 Million Strategic Investment in &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "Mangoceuticals Secures $2.5 Million Strategic Investment in &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPLWpmX21Wb0FMWXhlUS1aTG1nRTNrUXFGWTJoejFvZ1dyc2tqODgxX19iSnQyYVA2X0hpZGVOaXVZTTZra1NOb3pfWmVpOEhLVmFSU2hKNEhWMHkyOEFjQmRLQXdyaGVlenlldUR4XzMxVFphV1lpbzA3RnJ1SWtIaHZ3eC1saWNjd1lPcHJXV240UGQ4YTBtQ0FaZ2F4QTVqVm10ZkRzUE9PVkZITWx4VktzZXVTNUNiYnBNckxMc0xyRUVScTlhakEwTUhxTjI2MmVILU5fbmxIU2tXWlZPRlgzM1FyLWJBay0tdEJzcXBUUFY5U2hheVZJaWxHWVUtRFJsRzF6S0pscDY5dzMwWTV0aWozSlk",
+          "title": "Mangoceuticals Secures $2.5 Million Strategic Investment in - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": "Mangoceuticals develops men’s wellness products and telemedicine services. Its company overview identifies erectile-dysfunction treatments, hair-growth products and hormone-replacement therapies as focus areas."
+      },
+      "text": "Mangoceuticals develops men’s wellness products and telemedicine services. Its company overview identifies erectile-dysfunction treatments, hair-growth products and hormone-replacement therapies as focus areas.",
+      "description_sourced": true,
+      "description": "Mangoceuticals develops men’s wellness products and telemedicine services. Its company overview identifies erectile-dysfunction treatments, hair-growth products and hormone-replacement therapies as focus areas.",
+      "description_url": "https://www.mangoceuticals.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official corporate website identifies Mangoceuticals, Inc.",
+      "additional_source_urls": [],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-016",
+      "company": "Apogee Semiconductor, Inc.",
+      "stable_company_id": "company:54c2affae3920097",
+      "aliases": [
+        "Apogee Semiconductor, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1938088/000193808826000002/0001938088-26-000002-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0001938088-26-000002",
+          "company": "Apogee Semiconductor, Inc.",
+          "companyKey": "sec:1938088",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 1.5,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1938088/000193808826000002/0001938088-26-000002-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": null,
+          "offeringAmount": 1500000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": "Apogee Semiconductor develops radiation-hardened and radiation-tolerant semiconductor products for space, defense and other demanding environments. Its products include logic components and power-management devices for mission-critical electronics."
+      },
+      "text": "Apogee Semiconductor develops radiation-hardened and radiation-tolerant semiconductor products for space, defense and other demanding environments. Its products include logic components and power-management devices for mission-critical electronics.",
+      "description_sourced": true,
+      "description": "Apogee Semiconductor develops radiation-hardened and radiation-tolerant semiconductor products for space, defense and other demanding environments. Its products include logic components and power-management devices for mission-critical electronics.",
+      "description_url": "https://apogeesemi.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official terms of sale name Apogee Semiconductor, Inc.",
+      "additional_source_urls": [
+        "https://apogeesemi.com/terms-of-sale/"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-017",
+      "company": "Pictura Bio US, Inc.",
+      "stable_company_id": "company:8e89a09ea62798db",
+      "aliases": [
+        "Pictura Bio US, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2152538/000215253826000001/0002152538-26-000001-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0002152538-26-000001",
+          "company": "Pictura Bio US, Inc.",
+          "companyKey": "sec:2152538",
+          "date": "2026-09-28",
+          "stage": "Unspecified",
+          "sector": "Healthcare",
+          "summary": "Issuer-reported industry: Biotechnology. New Form D notice filed 2026-09-28. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Biotechnology",
+          "amount_millions": 15,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2152538/000215253826000001/0002152538-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-08-12",
+          "offeringAmount": 15000000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": ""
+      },
+      "text": "",
+      "description_sourced": false,
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "A possible Pictura Bio website describes diagnostics and lists an address consistent with filing mirrors. The exact Pictura Bio US, Inc. relationship was not independently verified from an accessible primary issuer document; description withheld pending identity confirmation.",
+      "candidate_urls": [
+        "https://pictura.bio/about",
+        "https://pictura.bio/contact"
+      ],
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-018",
+      "company": "UNLOKD, INC",
+      "stable_company_id": "company:753a4e8a5abaf338",
+      "aliases": [
+        "UNLOKD, INC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157875/000215787526000001/0002157875-26-000001-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0002157875-26-000001",
+          "company": "UNLOKD, INC",
+          "companyKey": "sec:2157875",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Other Real Estate. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Real Estate",
+          "amount_millions": 0.05,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157875/000215787526000001/0002157875-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-15",
+          "offeringAmount": null,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": ""
+      },
+      "text": "",
+      "description_sourced": false,
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "A possible unlokd.app site was found but returned a gateway error. Its relationship to the exact SEC issuer was not confirmed; similarly named companies exist.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-019",
+      "company": "South Pacific Metals Corp.",
+      "stable_company_id": "company:bf0b45f1871e5a17",
+      "aliases": [
+        "South Pacific Metals Corp.",
+        "Kainantu Resources Ltd."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2056030/000205603026000001/0002056030-26-000001-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0002056030-26-000001",
+          "company": "South Pacific Metals Corp.",
+          "companyKey": "sec:2056030",
+          "date": "2026-10-02",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Other. New Form D notice filed 2026-10-02. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other",
+          "amount_millions": 1.895513,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2056030/000205603026000001/0002056030-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-23",
+          "offeringAmount": 25838334,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": "South Pacific Metals explores for gold and copper in Papua New Guinea through its subsidiary Kainantu Resources. Its portfolio comprises exploration projects in several mineral districts."
+      },
+      "text": "South Pacific Metals explores for gold and copper in Papua New Guinea through its subsidiary Kainantu Resources. Its portfolio comprises exploration projects in several mineral districts.",
+      "description_sourced": true,
+      "description": "South Pacific Metals explores for gold and copper in Papua New Guinea through its subsidiary Kainantu Resources. Its portfolio comprises exploration projects in several mineral districts.",
+      "description_url": "https://southpacificmetals.ca/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official site names South Pacific Metals Corp. and its subsidiary.",
+      "additional_source_urls": [],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-020",
+      "company": "Series 96-1 a series of StartEngine Private LLC",
+      "stable_company_id": "company:d6e0fb7ca6f1d5f9",
+      "aliases": [
+        "Series 96-1 a series of StartEngine Private LLC"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2108541/000210854126000001/0002108541-26-000001-index.htm"
+      ],
+      "archived_events": [
+        {
+          "id": "sec:0002108541-26-000001",
+          "company": "Series 96-1 a series of StartEngine Private LLC",
+          "companyKey": "sec:2108541",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Issuer-reported industry: Other. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other",
+          "amount_millions": 0.54405,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2108541/000210854126000001/0002108541-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-18",
+          "offeringAmount": 579420,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "features": {
+        "product_description": "Series 96-1 is a series of StartEngine Private LLC offered as an investment vehicle. StartEngine describes the series as providing an interest that may hold Vulcan Elements shares directly or through another special-purpose vehicle, rather than purchasing that company’s stock directly."
+      },
+      "text": "Series 96-1 is a series of StartEngine Private LLC offered as an investment vehicle. StartEngine describes the series as providing an interest that may hold Vulcan Elements shares directly or through another special-purpose vehicle, rather than purchasing that company’s stock directly.",
+      "description_sourced": true,
+      "description": "Series 96-1 is a series of StartEngine Private LLC offered as an investment vehicle. StartEngine describes the series as providing an interest that may hold Vulcan Elements shares directly or through another special-purpose vehicle, rather than purchasing that company’s stock directly.",
+      "description_url": "https://www.linkedin.com/company/startengined",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "StartEngine company post explicitly identifies Series 96-1 as Series Vulcan Elements. The sampled issuer is the vehicle, not the underlying operating company.",
+      "additional_source_urls": [
+        "https://www.startengine.com/"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-021",
+      "company": "Serco",
+      "stable_company_id": "company:bb8fec9419fabda6",
+      "aliases": [
+        "Serco"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcHVDYTdJcmpHNVZDMUpoemc0YzZmTVkyWGlSMkoya3N2dkNtLWJaMGRCNm5GMzQ0ZFEtNEZlZG5zX2xsdFhyXzc2RjdtZHFOSmlfYmZfSllTMDlyQndROVRPVzZpMnFYWENndk4yR1JvNjFvUUhXMjctRWZWell6Sk9rV1FjLV9kb0RSNkxCRnRZMWNPbE9YZHN2TXJnZjQ3djVaLWFvRk9qU2JjM01kS0dkcGJLSG0tVFVnRWRlQlcyRkV6c1pDcjNjVkVqdFpOdmpRY3I3SEdMcUNScVl5elV6TllHdkFJV2tnS2dGQmJoS0VncGlRNHFJd3dfZG96"
+      ],
+      "archived_events": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMigAJBVV95cUxQcHVDYTdJcmpHNVZDMUpoemc0YzZmTVkyWGlSMkoya3N2dkNtLWJaMGRCNm5GMzQ0ZFEtNEZlZG5zX2xsdFhyXzc2RjdtZHFOSmlfYmZfSllTMDlyQndROVRPVzZpMnFYWENndk4yR1JvNjFvUUhXMjctRWZWell6Sk9rV1FjLV9kb0RSNkxCRnRZMWNPbE9YZHN2TXJnZjQ3djVaLWFvRk9qU2JjM01kS0dkcGJLSG0tVFVnRWRlQlcyRkV6c1pDcjNjVkVqdFpOdmpRY3I3SEdMcUNScVl5elV6TllHdkFJV2tnS2dGQmJoS0VncGlRNHFJd3dfZG96",
+          "company": "Serco",
+          "companyKey": "news:serco",
+          "date": "2026-09-29",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Serco Secures $199 Million Prime Contract to Support Navy Surface Ship Modernization and Sustainment &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "Serco Secures $199 Million Prime Contract to Support Navy Surface Ship Modernization and Sustainment &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcHVDYTdJcmpHNVZDMUpoemc0YzZmTVkyWGlSMkoya3N2dkNtLWJaMGRCNm5GMzQ0ZFEtNEZlZG5zX2xsdFhyXzc2RjdtZHFOSmlfYmZfSllTMDlyQndROVRPVzZpMnFYWENndk4yR1JvNjFvUUhXMjctRWZWell6Sk9rV1FjLV9kb0RSNkxCRnRZMWNPbE9YZHN2TXJnZjQ3djVaLWFvRk9qU2JjM01kS0dkcGJLSG0tVFVnRWRlQlcyRkV6c1pDcjNjVkVqdFpOdmpRY3I3SEdMcUNScVl5elV6TllHdkFJV2tnS2dGQmJoS0VncGlRNHFJd3dfZG96",
+          "title": "Serco Secures $199 Million Prime Contract to Support Navy Surface Ship Modernization and Sustainment - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": "Serco North America provides services for government and commercial clients. It supports the delivery and operation of public services and programs, including work for federal, state and local governments in the United States and Canada."
+      },
+      "text": "Serco North America provides services for government and commercial clients. It supports the delivery and operation of public services and programs, including work for federal, state and local governments in the United States and Canada.",
+      "description_sourced": true,
+      "description": "Serco North America provides services for government and commercial clients. It supports the delivery and operation of public services and programs, including work for federal, state and local governments in the United States and Canada.",
+      "description_url": "https://www.serco.com/na/about-serco-north-america",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official Serco page identifies Serco Inc. as the Americas division of Serco Group. The archived event is a Navy services contract, not a venture round.",
+      "additional_source_urls": [
+        "https://www.serco.com/about"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-022",
+      "company": "Relay",
+      "stable_company_id": "company:682fbae20f3428bc",
+      "aliases": [
+        "Relay"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5Ymo5NWt4T2l4c0JJNG9oZi0yT0dMby1QU3pBQVZReHRHc1pfLVBfUmFNUDhPY0hzNDQ2ZmUybFRKT1NyeVJsZkEzTlJrREQ3elEwazhTTHFTUVFta21YbERLa0lqUGdQdVUxTXExeDFpRlVGS09r"
+      ],
+      "archived_events": [
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMid0FVX3lxTFB5Ymo5NWt4T2l4c0JJNG9oZi0yT0dMby1QU3pBQVZReHRHc1pfLVBfUmFNUDhPY0hzNDQ2ZmUybFRKT1NyeVJsZkEzTlJrREQ3elEwazhTTHFTUVFta21YbERLa0lqUGdQdVUxTXExeDFpRlVGS09r",
+          "company": "Relay",
+          "companyKey": "news:relay",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Relay Raises $36M in Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "Relay Raises $36M in Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5Ymo5NWt4T2l4c0JJNG9oZi0yT0dMby1QU3pBQVZReHRHc1pfLVBfUmFNUDhPY0hzNDQ2ZmUybFRKT1NyeVJsZkEzTlJrREQ3elEwazhTTHFTUVFta21YbERLa0lqUGdQdVUxTXExeDFpRlVGS09r",
+          "title": "Relay Raises $36M in Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": "Relay provides voice-based communication and operational tools for frontline workers. Its platform converts workplace conversations into structured, searchable information and supports safety, productivity and operational coordination."
+      },
+      "text": "Relay provides voice-based communication and operational tools for frontline workers. Its platform converts workplace conversations into structured, searchable information and supports safety, productivity and operational coordination.",
+      "description_sourced": true,
+      "description": "Relay provides voice-based communication and operational tools for frontline workers. Its platform converts workplace conversations into structured, searchable information and supports safety, productivity and operational coordination.",
+      "description_url": "https://relaypro.com/press-releases/relay-raises-36-million-in-new-funding-from-industry-leaders-to-drive-frontline-safety-productivity-and-operational-intelligence/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Company-issued $36 million announcement matches the archived headline. This is Relay at relaypro.com, not the small-business banking company at relayfi.com.",
+      "additional_source_urls": [
+        "https://relaypro.com/about-us/"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-023",
+      "company": "Nscale",
+      "stable_company_id": "company:eb6cf0bb179ca6ed",
+      "aliases": [
+        "Nscale"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUFFyMVRPZmtoUHc4S1BSc0dFWjBfdWZVVGJqbllTc3JCbm9sNV9WZ1ZqSHluQjFOdUo3bWd0TXl1T0NpYTRrSjgxem91dEYwb0psX3Q1MzBOU1RtNW9LYU5mZUFKNUtrRVppVXhWZEVfWUV6ZFJCMnRxYjJTZHpjQjR5b0FGU3J1Y3c"
+      ],
+      "archived_events": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMiigFBVV95cUxPUFFyMVRPZmtoUHc4S1BSc0dFWjBfdWZVVGJqbllTc3JCbm9sNV9WZ1ZqSHluQjFOdUo3bWd0TXl1T0NpYTRrSjgxem91dEYwb0psX3Q1MzBOU1RtNW9LYU5mZUFKNUtrRVppVXhWZEVfWUV6ZFJCMnRxYjJTZHpjQjR5b0FGU3J1Y3c",
+          "company": "Nscale",
+          "companyKey": "news:nscale",
+          "date": "2026-09-28",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Nscale raises $3.36bn in funding as AI infrastructure demand grows &nbsp;&nbsp; W.Media",
+          "capabilityText": "Nscale raises $3.36bn in funding as AI infrastructure demand grows &nbsp;&nbsp; W.Media",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUFFyMVRPZmtoUHc4S1BSc0dFWjBfdWZVVGJqbllTc3JCbm9sNV9WZ1ZqSHluQjFOdUo3bWd0TXl1T0NpYTRrSjgxem91dEYwb0psX3Q1MzBOU1RtNW9LYU5mZUFKNUtrRVppVXhWZEVfWUV6ZFJCMnRxYjJTZHpjQjR5b0FGU3J1Y3c",
+          "title": "Nscale raises $3.36bn in funding as AI infrastructure demand grows - W.Media",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": "Nscale develops infrastructure and systems for training, deploying and scaling AI. It serves practitioners, enterprises and governments with computing infrastructure intended to support large AI workloads."
+      },
+      "text": "Nscale develops infrastructure and systems for training, deploying and scaling AI. It serves practitioners, enterprises and governments with computing infrastructure intended to support large AI workloads.",
+      "description_sourced": true,
+      "description": "Nscale develops infrastructure and systems for training, deploying and scaling AI. It serves practitioners, enterprises and governments with computing infrastructure intended to support large AI workloads.",
+      "description_url": "https://www.nscale.com/about",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official company page matches the AI-infrastructure business in the archived headline.",
+      "additional_source_urls": [],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-024",
+      "company": "Global Uranium Corp.",
+      "stable_company_id": "company:28f220797a9943a3",
+      "aliases": [
+        "Global Uranium Corp."
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOXQ5MHNDQVY1ZXJqdlVabC1vT3M3al9jdzNCVFp1M3dPNVQ5ZmZWRVppUVRoeTJHVjR0cGlGNU1tQ2VJOUJqcG9XS2REOHl2OFRhbHRrMmc2Z3Bzb1g4anBVRklrOWU4OEJ3emQzOTV4dTJpYVFpcDhzelcyNUVGcldtOVdlVE9JU0l0YU9ncHVmX1ZQZHl5cmJ3U21SM1B0ZFJuckVBb2JrXzQtdXJwYWo0U0VnRmM"
+      ],
+      "archived_events": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMitwFBVV95cUxOOXQ5MHNDQVY1ZXJqdlVabC1vT3M3al9jdzNCVFp1M3dPNVQ5ZmZWRVppUVRoeTJHVjR0cGlGNU1tQ2VJOUJqcG9XS2REOHl2OFRhbHRrMmc2Z3Bzb1g4anBVRklrOWU4OEJ3emQzOTV4dTJpYVFpcDhzelcyNUVGcldtOVdlVE9JU0l0YU9ncHVmX1ZQZHl5cmJ3U21SM1B0ZFJuckVBb2JrXzQtdXJwYWo0U0VnRmM",
+          "company": "Global Uranium Corp.",
+          "companyKey": "news:global uranium corp",
+          "date": "2026-09-23",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "Global Uranium Corp. Announces Life Financing &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "Global Uranium Corp. Announces Life Financing &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOXQ5MHNDQVY1ZXJqdlVabC1vT3M3al9jdzNCVFp1M3dPNVQ5ZmZWRVppUVRoeTJHVjR0cGlGNU1tQ2VJOUJqcG9XS2REOHl2OFRhbHRrMmc2Z3Bzb1g4anBVRklrOWU4OEJ3emQzOTV4dTJpYVFpcDhzelcyNUVGcldtOVdlVE9JU0l0YU9ncHVmX1ZQZHl5cmJ3U21SM1B0ZFJuckVBb2JrXzQtdXJwYWo0U0VnRmM",
+          "title": "Global Uranium Corp. Announces Life Financing - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": "Global Uranium is a mineral-exploration company focused on uranium assets. It develops and evaluates exploration projects intended to provide exposure to uranium resources in North American and international markets."
+      },
+      "text": "Global Uranium is a mineral-exploration company focused on uranium assets. It develops and evaluates exploration projects intended to provide exposure to uranium resources in North American and international markets.",
+      "description_sourced": true,
+      "description": "Global Uranium is a mineral-exploration company focused on uranium assets. It develops and evaluates exploration projects intended to provide exposure to uranium resources in North American and international markets.",
+      "description_url": "https://www.globaluranium.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official Global Uranium corporate site matches the issuer name; LIFE in a financing headline is not evidence of a life-insurance product.",
+      "additional_source_urls": [
+        "https://www.globaluranium.com/company/"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-025",
+      "company": "EUCLYD",
+      "stable_company_id": "company:0ab04bcfc3de286b",
+      "aliases": [
+        "EUCLYD"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaLVpDVDM2NnNfYlZVZTZJOG53YlJUNmJzbV9hWnVYb2pVVVlTNV9XWW9TTVFLSjQ4Q08zb1ZoMzk5eU9wRC1qTktMNzBUbkJTSDlId29UTjhFeU5NT1BvQnRqNDZKaHdGS1hQVlhUZmw3dklLRG53MWdFb9IBgAFBVV95cUxOVTZiRnZwWjI0UV9URy1YbFhvWW5STjIyRkk4Yjk3SGlQVkstUmhhVktNU19jRVZrUVc5UEFEMkJZd2dSb3Jic0pmYkF1bDF0UklzOTlrV3hUYkcyaVc5NmdNSWlsVWJrb3ZOYTdNQkszRmpWazhXaHVQcGtvZ3YtRw"
+      ],
+      "archived_events": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMie0FVX3lxTFBaLVpDVDM2NnNfYlZVZTZJOG53YlJUNmJzbV9hWnVYb2pVVVlTNV9XWW9TTVFLSjQ4Q08zb1ZoMzk5eU9wRC1qTktMNzBUbkJTSDlId29UTjhFeU5NT1BvQnRqNDZKaHdGS1hQVlhUZmw3dklLRG53MWdFb9IBgAFBVV95cUxOVTZiRnZwWjI0UV9URy1YbFhvWW5STjIyRkk4Yjk3SGlQVkstUmhhVktNU19jRVZrUVc5UEFEMkJZd2dSb3Jic0pmYkF1bDF0UklzOTlrV3hUYkcyaVc5NmdNSWlsVWJrb3ZOYTdNQkszRmpWazhXaHVQcGtvZ3YtRw",
+          "company": "EUCLYD",
+          "companyKey": "news:euclyd",
+          "date": "2026-09-23",
+          "stage": "Series A",
+          "sector": "Enterprise software",
+          "summary": "EUCLYD Raises Over €200 Million In Series A Funding For AI Infrastructure &nbsp;&nbsp; Pulse 2.0",
+          "capabilityText": "EUCLYD Raises Over €200 Million In Series A Funding For AI Infrastructure &nbsp;&nbsp; Pulse 2.0",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaLVpDVDM2NnNfYlZVZTZJOG53YlJUNmJzbV9hWnVYb2pVVVlTNV9XWW9TTVFLSjQ4Q08zb1ZoMzk5eU9wRC1qTktMNzBUbkJTSDlId29UTjhFeU5NT1BvQnRqNDZKaHdGS1hQVlhUZmw3dklLRG53MWdFb9IBgAFBVV95cUxOVTZiRnZwWjI0UV9URy1YbFhvWW5STjIyRkk4Yjk3SGlQVkstUmhhVktNU19jRVZrUVc5UEFEMkJZd2dSb3Jic0pmYkF1bDF0UklzOTlrV3hUYkcyaVc5NmdNSWlsVWJrb3ZOYTdNQkszRmpWazhXaHVQcGtvZ3YtRw",
+          "title": "EUCLYD Raises Over €200 Million In Series A Funding For AI Infrastructure - Pulse 2.0",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": "EUCLYD develops processors, memory architecture and data-center systems for AI models. Its business is semiconductor and computing infrastructure designed to reduce the power and cost required to run advanced AI."
+      },
+      "text": "EUCLYD develops processors, memory architecture and data-center systems for AI models. Its business is semiconductor and computing infrastructure designed to reduce the power and cost required to run advanced AI.",
+      "description_sourced": true,
+      "description": "EUCLYD develops processors, memory architecture and data-center systems for AI models. Its business is semiconductor and computing infrastructure designed to reduce the power and cost required to run advanced AI.",
+      "description_url": "https://www.linkedin.com/company/euclyd-ai",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official company LinkedIn links euclyd.ai and discusses the matching Series A announcement.",
+      "additional_source_urls": [
+        "https://euclyd.ai/"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-026",
+      "company": "newcleo",
+      "stable_company_id": "company:06d2aa137a09366d",
+      "aliases": [
+        "newcleo Completes Business Combination"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMisgJBVV95cUxNV0tadDdRaFZjU1R5VmVtVEpoQm8zZEhiRHdMUmRlVTdJa0dQek1EVE91aS0taFA0SjFtcEI4T2Z0Ymo1Y0VncEpvQTRSYm0xWVdjSzgwYXFYMDRoNlVZSGF0Z3U0NHV5MTlwTTc2aG1tN3NWRU1kUTBlQjZhWXg1VkJDa1hOZ2V6a1QzczdSV1JQSFpvXzRxXy1NRllXcVRjNURfWktHaDdQckQxRHgwWExCWW1rSndTc2VFbFNuaWJTZ3Z0ZFZWZ1hzNmJ1SjV0UjlEejd1TE9qaDVNajRSeDhSOFZhN3dPbXVkTnpFNUEyY2N1cjFFNTdVVU9ES0RKc2Q3U29Pb0E1bExTN0FGNHNnZTVnY0ZqNTgzMElMRDBZb1dJLU82NGp3enRKSEZNaVE"
+      ],
+      "archived_events": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMisgJBVV95cUxNV0tadDdRaFZjU1R5VmVtVEpoQm8zZEhiRHdMUmRlVTdJa0dQek1EVE91aS0taFA0SjFtcEI4T2Z0Ymo1Y0VncEpvQTRSYm0xWVdjSzgwYXFYMDRoNlVZSGF0Z3U0NHV5MTlwTTc2aG1tN3NWRU1kUTBlQjZhWXg1VkJDa1hOZ2V6a1QzczdSV1JQSFpvXzRxXy1NRllXcVRjNURfWktHaDdQckQxRHgwWExCWW1rSndTc2VFbFNuaWJTZ3Z0ZFZWZ1hzNmJ1SjV0UjlEejd1TE9qaDVNajRSeDhSOFZhN3dPbXVkTnpFNUEyY2N1cjFFNTdVVU9ES0RKc2Q3U29Pb0E1bExTN0FGNHNnZTVnY0ZqNTgzMElMRDBZb1dJLU82NGp3enRKSEZNaVE",
+          "company": "newcleo Completes Business Combination",
+          "companyKey": "news:newcleo completes business combination",
+          "date": "2026-09-21",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "newcleo Completes Business Combination, Raises $247 Million &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "newcleo Completes Business Combination, Raises $247 Million &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNV0tadDdRaFZjU1R5VmVtVEpoQm8zZEhiRHdMUmRlVTdJa0dQek1EVE91aS0taFA0SjFtcEI4T2Z0Ymo1Y0VncEpvQTRSYm0xWVdjSzgwYXFYMDRoNlVZSGF0Z3U0NHV5MTlwTTc2aG1tN3NWRU1kUTBlQjZhWXg1VkJDa1hOZ2V6a1QzczdSV1JQSFpvXzRxXy1NRllXcVRjNURfWktHaDdQckQxRHgwWExCWW1rSndTc2VFbFNuaWJTZ3Z0ZFZWZ1hzNmJ1SjV0UjlEejd1TE9qaDVNajRSeDhSOFZhN3dPbXVkTnpFNUEyY2N1cjFFNTdVVU9ES0RKc2Q3U29Pb0E1bExTN0FGNHNnZTVnY0ZqNTgzMElMRDBZb1dJLU82NGp3enRKSEZNaVE",
+          "title": "newcleo Completes Business Combination, Raises $247 Million - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": "Newcleo develops lead-cooled fast nuclear reactors and associated fuel technologies. Its stated approach is to use existing nuclear material in next-generation energy systems."
+      },
+      "text": "Newcleo develops lead-cooled fast nuclear reactors and associated fuel technologies. Its stated approach is to use existing nuclear material in next-generation energy systems.",
+      "description_sourced": true,
+      "description": "Newcleo develops lead-cooled fast nuclear reactors and associated fuel technologies. Its stated approach is to use existing nuclear material in next-generation energy systems.",
+      "description_url": "https://investors.newcleo.com/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official investor-relations site identifies the nuclear-energy business. The archived signal concerns a business combination.",
+      "additional_source_urls": [],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-027",
+      "company": "Voltaback",
+      "stable_company_id": "company:fc698375a56411a7",
+      "aliases": [
+        "Voltaback"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVHdVLVFlS0laeV9qLVhmZWJscFU2Z1hlSXJzRlQ3SjBHNnNWQ0x1V295RHU4dWtRWnBSNFZXdEZYLTFCS0U1OXhpbzNob2ZSckdaMlczc0xZUzVFN09KVE4tVGRwUHZhRWNxOEdJdWJwcHUyRk93SjMxTnM0aU9qVQ"
+      ],
+      "archived_events": [
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMigAFBVV95cUxQVHdVLVFlS0laeV9qLVhmZWJscFU2Z1hlSXJzRlQ3SjBHNnNWQ0x1V295RHU4dWtRWnBSNFZXdEZYLTFCS0U1OXhpbzNob2ZSckdaMlczc0xZUzVFN09KVE4tVGRwUHZhRWNxOEdJdWJwcHUyRk93SjMxTnM0aU9qVQ",
+          "company": "Voltaback",
+          "companyKey": "news:voltaback",
+          "date": "2026-10-05",
+          "stage": "Seed",
+          "sector": "Other / unclassified",
+          "summary": "Voltaback Raises €2.8M in Seed Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "Voltaback Raises €2.8M in Seed Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVHdVLVFlS0laeV9qLVhmZWJscFU2Z1hlSXJzRlQ3SjBHNnNWQ0x1V295RHU4dWtRWnBSNFZXdEZYLTFCS0U1OXhpbzNob2ZSckdaMlczc0xZUzVFN09KVE4tVGRwUHZhRWNxOEdJdWJwcHUyRk93SjMxTnM0aU9qVQ",
+          "title": "Voltaback Raises €2.8M in Seed Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": "VoltaBack provides software for tracking home charging of company electric vehicles and preparing reimbursement records. It measures charging sessions, associates them with vehicles and automatically generates expense reports for employees and fleet management."
+      },
+      "text": "VoltaBack provides software for tracking home charging of company electric vehicles and preparing reimbursement records. It measures charging sessions, associates them with vehicles and automatically generates expense reports for employees and fleet management.",
+      "description_sourced": true,
+      "description": "VoltaBack provides software for tracking home charging of company electric vehicles and preparing reimbursement records. It measures charging sessions, associates them with vehicles and automatically generates expense reports for employees and fleet management.",
+      "description_url": "https://www.voltaback.com/en/driver/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official company product page and company LinkedIn identify the VoltaBack brand and domain.",
+      "additional_source_urls": [
+        "https://www.linkedin.com/company/voltaback/"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-028",
+      "company": "SafeSpace Global",
+      "stable_company_id": "company:8b74e0ecc93c0ac8",
+      "aliases": [
+        "SafeSpace Global",
+        "Healthcare Integrated Technologies",
+        "HiTC"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTTM5UEYzTEZKTWFjbUdXY1JUb3pDdktoUFI3bzMzWERMaUNVLUZnX05TSnJJdTltRmlzR19ZTjBmVXFwMzI4ZkctQ0VXYlNIbVNSUlFwLXFPNTh6aEhZM0lDaTdPVlhDUE11cjQwMTRpazdfdy13MmhpSmtpMFNSZ1VVQkVhTkxYOWtBZUVMaENTWVVNRHVYSXFHelpPV0FZUzNjUFlxTElrdVY3bk1RcW8tMkNwVHRtNUV5REFBSUh1R3dpNXJPZVhoeHBDbkE0YmVHNHNGTFdXMjUyWnJlV2hBMmtVSlh1ejl2Z1ZDc0NPTmZ6UEpKb1ZNZw"
+      ],
+      "archived_events": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTTM5UEYzTEZKTWFjbUdXY1JUb3pDdktoUFI3bzMzWERMaUNVLUZnX05TSnJJdTltRmlzR19ZTjBmVXFwMzI4ZkctQ0VXYlNIbVNSUlFwLXFPNTh6aEhZM0lDaTdPVlhDUE11cjQwMTRpazdfdy13MmhpSmtpMFNSZ1VVQkVhTkxYOWtBZUVMaENTWVVNRHVYSXFHelpPV0FZUzNjUFlxTElrdVY3bk1RcW8tMkNwVHRtNUV5REFBSUh1R3dpNXJPZVhoeHBDbkE0YmVHNHNGTFdXMjUyWnJlV2hBMmtVSlh1ejl2Z1ZDc0NPTmZ6UEpKb1ZNZw",
+          "company": "SafeSpace Global",
+          "companyKey": "news:safespace global",
+          "date": "2026-09-22",
+          "stage": "Unspecified",
+          "sector": "Other / unclassified",
+          "summary": "SafeSpace Global Secures Up to $11 Million in Financing Capacity to Support Next Phase of Growth &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "SafeSpace Global Secures Up to $11 Million in Financing Capacity to Support Next Phase of Growth &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTTM5UEYzTEZKTWFjbUdXY1JUb3pDdktoUFI3bzMzWERMaUNVLUZnX05TSnJJdTltRmlzR19ZTjBmVXFwMzI4ZkctQ0VXYlNIbVNSUlFwLXFPNTh6aEhZM0lDaTdPVlhDUE11cjQwMTRpazdfdy13MmhpSmtpMFNSZ1VVQkVhTkxYOWtBZUVMaENTWVVNRHVYSXFHelpPV0FZUzNjUFlxTElrdVY3bk1RcW8tMkNwVHRtNUV5REFBSUh1R3dpNXJPZVhoeHBDbkE0YmVHNHNGTFdXMjUyWnJlV2hBMmtVSlh1ejl2Z1ZDc0NPTmZ6UEpKb1ZNZw",
+          "title": "SafeSpace Global Secures Up to $11 Million in Financing Capacity to Support Next Phase of Growth - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": "SafeSpace Global develops AI-powered physical-safety and monitoring software. Its products support threat detection, investigations and monitoring of people at risk of wandering, with applications in schools, senior living and other facilities."
+      },
+      "text": "SafeSpace Global develops AI-powered physical-safety and monitoring software. Its products support threat detection, investigations and monitoring of people at risk of wandering, with applications in schools, senior living and other facilities.",
+      "description_sourced": true,
+      "description": "SafeSpace Global develops AI-powered physical-safety and monitoring software. Its products support threat detection, investigations and monitoring of people at risk of wandering, with applications in schools, senior living and other facilities.",
+      "description_url": "https://safespaceglobal.ai/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official site identifies SafeSpace Global and its former HiTC brand.",
+      "additional_source_urls": [
+        "https://www.linkedin.com/company/safespaceglobal-ssgc"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-029",
+      "company": "Xirang Kaiwu",
+      "stable_company_id": "company:4438d82142523f5b",
+      "aliases": [
+        "Physical AI startup Xirang Kaiwu"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQek5WUHljRzlCVHN6V0lCQWpTUHNYTXBmMVJSUUtCLW1aNEJrMW1UbjBvQXdxREN3R1phRWxUX0VaV3dPV2ZzbXkxemdBQUxyeUdFdjh0djNQS2VlQllNRmJkM1Zhei12S1JMU3lUVjBLbHVPM2h2ajBJSGc0X2QzaWFRTWh4dkV5Ykl2QUdPaTFOQlJoRFEwa0p1Sm0yLU8yZG9tdQ"
+      ],
+      "archived_events": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMipAFBVV95cUxQek5WUHljRzlCVHN6V0lCQWpTUHNYTXBmMVJSUUtCLW1aNEJrMW1UbjBvQXdxREN3R1phRWxUX0VaV3dPV2ZzbXkxemdBQUxyeUdFdjh0djNQS2VlQllNRmJkM1Zhei12S1JMU3lUVjBLbHVPM2h2ajBJSGc0X2QzaWFRTWh4dkV5Ykl2QUdPaTFOQlJoRFEwa0p1Sm0yLU8yZG9tdQ",
+          "company": "Physical AI startup Xirang Kaiwu",
+          "companyKey": "news:physical ai startup xirang kaiwu",
+          "date": "2026-09-23",
+          "stage": "Seed",
+          "sector": "Enterprise software",
+          "summary": "Physical AI startup Xirang Kaiwu raises seed round at $500M valuation &nbsp;&nbsp; Dealroom",
+          "capabilityText": "Physical AI startup Xirang Kaiwu raises seed round at $500M valuation &nbsp;&nbsp; Dealroom",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQek5WUHljRzlCVHN6V0lCQWpTUHNYTXBmMVJSUUtCLW1aNEJrMW1UbjBvQXdxREN3R1phRWxUX0VaV3dPV2ZzbXkxemdBQUxyeUdFdjh0djNQS2VlQllNRmJkM1Zhei12S1JMU3lUVjBLbHVPM2h2ajBJSGc0X2QzaWFRTWh4dkV5Ykl2QUdPaTFOQlJoRFEwa0p1Sm0yLU8yZG9tdQ",
+          "title": "Physical AI startup Xirang Kaiwu raises seed round at $500M valuation - Dealroom",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": ""
+      },
+      "text": "",
+      "description_sourced": false,
+      "description": "",
+      "description_url": null,
+      "description_status": "unverified",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": null,
+      "additional_source_urls": [],
+      "description_gap": "Searches found third-party reporting for Xirang Kaiwu/XIRRA but no verified company website or company LinkedIn description. Third-party reporting was not substituted for the required primary company description.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    },
+    {
+      "review_id": "H8-030",
+      "company": "Dialybrid",
+      "stable_company_id": "company:f27e19fb918594f3",
+      "aliases": [
+        "Dialybrid"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNcWlFRTd0VV82QzBLOG0temVrQ3p3b09qS0Y4YzlXdDc2SlE0dThKWU5ZNTYxc1JaNExBN0ZjRnV5bUoxaXUwNTVzTjg4dHJUZFJiOTltRHVvdlYzVWxWaFpxZGZGeE12YXIxMzQ2V2d3NlpDS3ROMUlqWlpwRHRBMlpOVkF0YjhSM3htLTR5ZXVRTTlqcXE1dlFiZHJDdVNyLVZjTk5RRGM3TF9CbmZnbU8wSzRUdXJ4c1NFdkhrUTRjelpEM3dyTVktRzY4QUduR3FCQzZpQWhpRDBWeFlXZGE5RjFTbzlCS0QyaFp2dFZhb1ZsNHhCQlJHZXQxY0JMMzd0QnFZQzRuSVlsTmYwTWM0UFhkUmp1elM5OUZKOTJtVkxaTU1BQWgzRlNNNnZNaUpycENVdXFLRDJqN2txUUVzYUh2N2JoME00QzBKVXByS2RyRWJsUUNneXRhV2c"
+      ],
+      "archived_events": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMi3wJBVV95cUxNcWlFRTd0VV82QzBLOG0temVrQ3p3b09qS0Y4YzlXdDc2SlE0dThKWU5ZNTYxc1JaNExBN0ZjRnV5bUoxaXUwNTVzTjg4dHJUZFJiOTltRHVvdlYzVWxWaFpxZGZGeE12YXIxMzQ2V2d3NlpDS3ROMUlqWlpwRHRBMlpOVkF0YjhSM3htLTR5ZXVRTTlqcXE1dlFiZHJDdVNyLVZjTk5RRGM3TF9CbmZnbU8wSzRUdXJ4c1NFdkhrUTRjelpEM3dyTVktRzY4QUduR3FCQzZpQWhpRDBWeFlXZGE5RjFTbzlCS0QyaFp2dFZhb1ZsNHhCQlJHZXQxY0JMMzd0QnFZQzRuSVlsTmYwTWM0UFhkUmp1elM5OUZKOTJtVkxaTU1BQWgzRlNNNnZNaUpycENVdXFLRDJqN2txUUVzYUh2N2JoME00QzBKVXByS2RyRWJsUUNneXRhV2c",
+          "company": "Dialybrid",
+          "companyKey": "news:dialybrid",
+          "date": "2026-09-22",
+          "stage": "Series A",
+          "sector": "Other / unclassified",
+          "summary": "Dialybrid secures €15 million series A round and announces &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "Dialybrid secures €15 million series A round and announces &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNcWlFRTd0VV82QzBLOG0temVrQ3p3b09qS0Y4YzlXdDc2SlE0dThKWU5ZNTYxc1JaNExBN0ZjRnV5bUoxaXUwNTVzTjg4dHJUZFJiOTltRHVvdlYzVWxWaFpxZGZGeE12YXIxMzQ2V2d3NlpDS3ROMUlqWlpwRHRBMlpOVkF0YjhSM3htLTR5ZXVRTTlqcXE1dlFiZHJDdVNyLVZjTk5RRGM3TF9CbmZnbU8wSzRUdXJ4c1NFdkhrUTRjelpEM3dyTVktRzY4QUduR3FCQzZpQWhpRDBWeFlXZGE5RjFTbzlCS0QyaFp2dFZhb1ZsNHhCQlJHZXQxY0JMMzd0QnFZQzRuSVlsTmYwTWM0UFhkUmp1elM5OUZKOTJtVkxaTU1BQWgzRlNNNnZNaUpycENVdXFLRDJqN2txUUVzYUh2N2JoME00QzBKVXByS2RyRWJsUUNneXRhV2c",
+          "title": "Dialybrid secures €15 million series A round and announces - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "features": {
+        "product_description": "Dialybrid develops vascular-access devices for hemodialysis. Its Silkothane graft combines silk fibroin and polyurethane, and the company describes clinical validation of that device alongside development of other vascular applications."
+      },
+      "text": "Dialybrid develops vascular-access devices for hemodialysis. Its Silkothane graft combines silk fibroin and polyurethane, and the company describes clinical validation of that device alongside development of other vascular applications.",
+      "description_sourced": true,
+      "description": "Dialybrid develops vascular-access devices for hemodialysis. Its Silkothane graft combines silk fibroin and polyurethane, and the company describes clinical validation of that device alongside development of other vascular applications.",
+      "description_url": "https://dialybrid.com/company/",
+      "description_status": "sourced",
+      "description_accessed_on": "2026-10-14",
+      "identity_note": "Official company page identifies the business and matching €15 million Series A; the sampled company is Dialybrid S.r.l.",
+      "additional_source_urls": [
+        "https://dialybrid.com/contacts/"
+      ],
+      "description_gap": null,
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "eligible_for_test": true,
+      "funding_status": "Not adjudicated; archived events are source assertions, not confirmed early-stage funding or current open raises."
+    }
+  ]
+}

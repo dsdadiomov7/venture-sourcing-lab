@@ -1,0 +1,31 @@
+{
+  "protocol_commit_before_run": "8cfe637abc611cd9d0a603548bc58846ee75d245",
+  "input_sha256": {
+    "config/unum_applicability_d7_v0_5.json": "07d4b389b626139944936e47dceaedf30558aa16e2798048873170edde9f170b",
+    "outputs/development_expansion_2026-10-14/review-packet.json": "ef74d84b70edffca4ef3dc46ee153d7c430978e3a2c0a3f7a61ce545eb1915f5",
+    "outputs/development_expansion_labels_2026-10-14_complete/labels.json": "71e791fe68e6281d303d605c13c3d30adaf6f6b4a47109a8a904f92210d2ffd1",
+    "config/life_health_thesis.json": "441ceb722d98b7ae55709df6cea2dc589a90beab889ccd8b4ff1bf83c16f9c9c",
+    "outputs/final_test_boundary_2026-10-06/registry.json": "1d55e252337016ec49664e731e95a238c0ebd6326da52116b7884e9272217109",
+    "outputs/final_review_2026-10-09/review-packet.json": "44cc9ce9c89737bf11e5c0cdff8a99e05c3a6ee4e70a706ed41cc463cd30be5e",
+    "outputs/unum_fresh_review_2026-10-13/review-packet.json": "8aa96d4947f43606fbe7bdbf0b264d662194dbf92790dea080dcd7b124b3f68d",
+    "outputs/screening_development_2026-10-14/development-packet.json": "ffddecaf096d7dfeae2f060571f3ea8d0ff680bd72a6c3b87f7de7bcada3e138"
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "method": "All TF-IDF vocabulary and IDF are fitted only inside each training fold. No held-out company enters that fold training. Fixed hyperparameters; no tuning. Analyst scope/keyword design had prior access to D7 labels.",
+  "validation": {
+    "identity_groups": 24,
+    "protected_overlap_count": 0,
+    "all_40_folds_company_disjoint": true,
+    "one_prediction_per_company_per_seed": true,
+    "model_parameter_roundtrip": "passed",
+    "tie_metric_checks": "passed",
+    "reviewer_notes_in_model_input": false,
+    "old_tests_scored": false,
+    "model_deployed": false
+  }
+}

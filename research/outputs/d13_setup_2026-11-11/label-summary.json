@@ -1,0 +1,16 @@
+{
+  "n": 12,
+  "capability": {
+    "High": 5,
+    "Low": 5,
+    "Medium": 2
+  },
+  "priority": {
+    "High": 5,
+    "Low": 5,
+    "Medium": 2
+  },
+  "agreements": 12,
+  "labels_changed": false,
+  "notes_used_as_features": false
+}

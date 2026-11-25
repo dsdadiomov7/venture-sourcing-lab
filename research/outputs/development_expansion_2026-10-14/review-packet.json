@@ -1,0 +1,1403 @@
+{
+  "version": "d7-development-expansion-v1",
+  "created_on": "2026-10-14",
+  "purpose": "purposeful_development_only_not_holdout",
+  "labels_frozen": false,
+  "selection": "24 manually selected examples: 8 SEC-containing, 8 news-only from the archived October 9 frame, and 8 targeted discovery examples. Not random, representative or a performance test.",
+  "model_input_allowlist": [
+    "features.product_description"
+  ],
+  "funding_caution": "Archived SEC amounts sold are issuer-reported securities amounts, not verified round sizes. Filing dates are not financing close dates. No current open raises are confirmed. News headlines remain assertions unless separately corroborated.",
+  "label_contract": {
+    "public_fit": "High/Medium/Low/Unknown based on evidenced capability for insurance back-office automation, related insurtech or AI employee benefits. Ignore funding, existing internal tools and current purchasing interest.",
+    "strategic_priority": "Optional High/Medium/Low/Unknown for personal organizational interest. Never an input or target for the public-capability model.",
+    "reviewer_count": 1,
+    "prior_d6_labels": "Preserved unchanged; mixed strategic/public semantics must be resolved before public-capability training."
+  },
+  "records": [
+    {
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "archived_company_id": null,
+      "website": "https://www.furtherai.com/",
+      "description": "FurtherAI develops AI software for insurers, managing general agents and brokers. Its workflows include submission processing, policy comparison, underwriting audits and claims intake.",
+      "identity_note": "Official company site; commercial insurance emphasis. Life/health applicability requires product diligence.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "discovery:45226a001cf34b1c",
+      "aliases": [
+        "FurtherAI"
+      ],
+      "source_group": "targeted-discovery",
+      "source_urls": [],
+      "description_url": "https://www.furtherai.com/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "FurtherAI develops AI software for insurers, managing general agents and brokers. Its workflows include submission processing, policy comparison, underwriting audits and claims intake."
+      },
+      "archived_events": [],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "not_assessed_discovery"
+      },
+      "text": "FurtherAI develops AI software for insurers, managing general agents and brokers. Its workflows include submission processing, policy comparison, underwriting audits and claims intake.",
+      "text_sha256": "375039b36447d44372d8839d3cb3b886c188824057c810f63b413e01df25d4ac",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "archived_company_id": null,
+      "website": "https://www.bevaya.ai/platform/ai-agents/policy-servicing-automation",
+      "description": "Bevaya, the brand of Roots Automation, provides AI agents for insurance operations. Its policy-servicing tools process certificates of insurance, endorsements, billing inquiries and premium audits, with approval routing and connections to policy and agency systems.",
+      "identity_note": "Roots Automation remains the legal entity; its company-issued May 28, 2026 announcement establishes the Bevaya brand.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [
+        "https://www.prnewswire.com/news-releases/roots-automation-inc-launches-bevaya-its-new-flagship-ai-agent-platform-for-insurance-302783940.html",
+        "https://www.roots.ai/"
+      ],
+      "aliases": [
+        "Bevaya",
+        "Bevaya / Roots Automation",
+        "Roots Automation",
+        "Roots Automation Inc."
+      ],
+      "stable_company_id": "discovery:2ca0b302b885c506",
+      "source_group": "targeted-discovery",
+      "source_urls": [],
+      "description_url": "https://www.bevaya.ai/platform/ai-agents/policy-servicing-automation",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Bevaya, the brand of Roots Automation, provides AI agents for insurance operations. Its policy-servicing tools process certificates of insurance, endorsements, billing inquiries and premium audits, with approval routing and connections to policy and agency systems."
+      },
+      "archived_events": [],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "not_assessed_discovery"
+      },
+      "text": "Bevaya, the brand of Roots Automation, provides AI agents for insurance operations. Its policy-servicing tools process certificates of insurance, endorsements, billing inquiries and premium audits, with approval routing and connections to policy and agency systems.",
+      "text_sha256": "f52cf79a33dd336973d7aa2256db231d3f67f3e75fc0457ca7ade7348216da64",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-003",
+      "company": "Heron",
+      "archived_company_id": null,
+      "website": "https://www.herondata.io/insurance/email-submission-clearance",
+      "description": "Heron processes commercial insurance submission emails and attachments, including ACORD forms, supplemental forms and loss runs. It extracts structured risk information, checks underwriting appetite and synchronizes information with policy administration systems.",
+      "identity_note": "Official insurance product page; commercial MGA/carrier workflow, not evidence of life-insurance deployment.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "aliases": [
+        "Heron",
+        "Heron Data",
+        "Open Credit Technologies, Inc."
+      ],
+      "stable_company_id": "discovery:0a1bacb2c5edcda4",
+      "source_group": "targeted-discovery",
+      "source_urls": [],
+      "description_url": "https://www.herondata.io/insurance/email-submission-clearance",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Heron processes commercial insurance submission emails and attachments, including ACORD forms, supplemental forms and loss runs. It extracts structured risk information, checks underwriting appetite and synchronizes information with policy administration systems."
+      },
+      "archived_events": [],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "not_assessed_discovery"
+      },
+      "text": "Heron processes commercial insurance submission emails and attachments, including ACORD forms, supplemental forms and loss runs. It extracts structured risk information, checks underwriting appetite and synchronizes information with policy administration systems.",
+      "text_sha256": "6411ab7e5f149c7ccccf57fbca9dad10d36ef31658ebc0845b5d6d16d3ef5cad",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-004",
+      "company": "Pace",
+      "archived_company_id": null,
+      "website": "https://withpace.com/",
+      "description": "Pace provides AI agents for insurance operations. Described workflows include application intake, resolving incomplete applications, policy servicing, first notice of loss and life-claim support. Agents extract documents, communicate with applicants or advisers and work within existing administration systems.",
+      "identity_note": "Official product site with explicit life-claim support; do not confuse with similarly named pharmaceutical companies.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "discovery:0244e83155065b84",
+      "aliases": [
+        "Pace"
+      ],
+      "source_group": "targeted-discovery",
+      "source_urls": [],
+      "description_url": "https://withpace.com/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Pace provides AI agents for insurance operations. Described workflows include application intake, resolving incomplete applications, policy servicing, first notice of loss and life-claim support. Agents extract documents, communicate with applicants or advisers and work within existing administration systems."
+      },
+      "archived_events": [],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "not_assessed_discovery"
+      },
+      "text": "Pace provides AI agents for insurance operations. Described workflows include application intake, resolving incomplete applications, policy servicing, first notice of loss and life-claim support. Agents extract documents, communicate with applicants or advisers and work within existing administration systems.",
+      "text_sha256": "641550b689e37086bb57477615ef4b967877c6c4a4d1ec354fcda7e8d0e8d48d",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "archived_company_id": null,
+      "website": "https://www.nayya.com/platform",
+      "description": "Nayya provides AI-powered employee-benefits guidance. Its platform describes personalized benefit decisions, claims filing, program enrollment and appeals assistance, with integrations into HR and benefits systems and workplace communication tools.",
+      "identity_note": "Official platform page names Nayya Health, Inc. Recent funding and stage were not assessed for this discovery example.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "aliases": [
+        "Nayya",
+        "Nayya Health, Inc."
+      ],
+      "stable_company_id": "discovery:572abb02bf77ffe2",
+      "source_group": "targeted-discovery",
+      "source_urls": [],
+      "description_url": "https://www.nayya.com/platform",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Nayya provides AI-powered employee-benefits guidance. Its platform describes personalized benefit decisions, claims filing, program enrollment and appeals assistance, with integrations into HR and benefits systems and workplace communication tools."
+      },
+      "archived_events": [],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "not_assessed_discovery"
+      },
+      "text": "Nayya provides AI-powered employee-benefits guidance. Its platform describes personalized benefit decisions, claims filing, program enrollment and appeals assistance, with integrations into HR and benefits systems and workplace communication tools.",
+      "text_sha256": "45887aafa8407087a2eeaf8965312351c0468da3487ad04e312e8ddfffa6eae2",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "archived_company_id": null,
+      "website": "https://healthee.com/faqs/",
+      "description": "Healthee provides AI-powered health-benefits navigation. Its assistant answers questions about coverage, providers and costs; plan-comparison tools support enrollment decisions. It connects with existing employer plans and HR systems and provides claims analytics for employers and plan sponsors.",
+      "identity_note": "Official FAQ; company-described capabilities, not independently measured effectiveness.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "discovery:dee7a7a4cb417b25",
+      "aliases": [
+        "Healthee"
+      ],
+      "source_group": "targeted-discovery",
+      "source_urls": [],
+      "description_url": "https://healthee.com/faqs/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Healthee provides AI-powered health-benefits navigation. Its assistant answers questions about coverage, providers and costs; plan-comparison tools support enrollment decisions. It connects with existing employer plans and HR systems and provides claims analytics for employers and plan sponsors."
+      },
+      "archived_events": [],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "not_assessed_discovery"
+      },
+      "text": "Healthee provides AI-powered health-benefits navigation. Its assistant answers questions about coverage, providers and costs; plan-comparison tools support enrollment decisions. It connects with existing employer plans and HR systems and provides claims analytics for employers and plan sponsors.",
+      "text_sha256": "704cdf5ee073fc6f539bccf6df31f61f307b9b73f7ac7bd641b16a555d2ff106",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "archived_company_id": null,
+      "website": "https://pasito.ai/what-we-do",
+      "description": "Pasito provides an AI workspace for employee benefits. It structures plan information from documents, generates benefit guides and microsites, supports communication campaigns and answers employee questions using plan-specific information. It serves benefits consultants, insurance carriers and employers.",
+      "identity_note": "Official platform page identifies benefits workflows. Recent funding and stage not established in this packet.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "discovery:59b5b21d5d23f118",
+      "aliases": [
+        "Pasito"
+      ],
+      "source_group": "targeted-discovery",
+      "source_urls": [],
+      "description_url": "https://pasito.ai/what-we-do",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Pasito provides an AI workspace for employee benefits. It structures plan information from documents, generates benefit guides and microsites, supports communication campaigns and answers employee questions using plan-specific information. It serves benefits consultants, insurance carriers and employers."
+      },
+      "archived_events": [],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "not_assessed_discovery"
+      },
+      "text": "Pasito provides an AI workspace for employee benefits. It structures plan information from documents, generates benefit guides and microsites, supports communication campaigns and answers employee questions using plan-specific information. It serves benefits consultants, insurance carriers and employers.",
+      "text_sha256": "b115061333809b852e31d41f27617c2548e035531df028352567506d96cef2b5",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "archived_company_id": null,
+      "website": "https://www.pathwork.com/ai-life-insurance-underwriting",
+      "description": "Pathwork provides AI software for life and health insurance distribution. It summarizes attending-physician statements with source links, supports preliminary underwriting and quotes, and helps match cases with carriers and progress case placement.",
+      "identity_note": "Official life-insurance product page. Performance claims and customer testimonials are not treated as measured study results.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "discovery:dab85c987b7632ee",
+      "aliases": [
+        "Pathwork"
+      ],
+      "source_group": "targeted-discovery",
+      "source_urls": [],
+      "description_url": "https://www.pathwork.com/ai-life-insurance-underwriting",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Pathwork provides AI software for life and health insurance distribution. It summarizes attending-physician statements with source links, supports preliminary underwriting and quotes, and helps match cases with carriers and progress case placement."
+      },
+      "archived_events": [],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "not_assessed_discovery"
+      },
+      "text": "Pathwork provides AI software for life and health insurance distribution. It summarizes attending-physician statements with source links, supports preliminary underwriting and quotes, and helps match cases with carriers and progress case placement.",
+      "text_sha256": "a71e13ada76f6131526e61047df44fd8fbfacd64d196894be30ab4c03eea873b",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "archived_company_id": "company:5b355841bb84eb8c",
+      "website": "https://www.converus.ai/",
+      "description": "Converus provides reimbursement-operations software for genetic-testing and diagnostics businesses. It organizes payer policies, coverage requirements, contracts and mandates, then translates changes into rules that teams can review and use in billing systems or AI workflows.",
+      "identity_note": "Official footer identifies Converus AI, Inc.; distinct from the lie-detection business at converus.com.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "company:5b355841bb84eb8c",
+      "aliases": [
+        "Converus AI, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2156771/000215677126000001/0002156771-26-000001-index.htm"
+      ],
+      "description_url": "https://www.converus.ai/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Converus provides reimbursement-operations software for genetic-testing and diagnostics businesses. It organizes payer policies, coverage requirements, contracts and mandates, then translates changes into rules that teams can review and use in billing systems or AI workflows."
+      },
+      "archived_events": [
+        {
+          "id": "sec:0002156771-26-000001",
+          "company": "Converus AI, Inc.",
+          "companyKey": "sec:2156771",
+          "date": "2026-09-25",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-25. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 0.02,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2156771/000215677126000001/0002156771-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-11",
+          "offeringAmount": 50000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "Converus provides reimbursement-operations software for genetic-testing and diagnostics businesses. It organizes payer policies, coverage requirements, contracts and mandates, then translates changes into rules that teams can review and use in billing systems or AI workflows.",
+      "text_sha256": "5f6d58f00a1c34dc47b57e484ae3adaf198c6ac592b6bf0e2aa869a8b3ea775f",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "archived_company_id": "company:13a819c9de4fe923",
+      "website": "https://www.settledata.ai/",
+      "description": "Settle Data provides enterprise data-migration software. It maps schemas, transforms and loads data and validates migrated records, with integrations for business systems such as CRM and ERP platforms.",
+      "identity_note": "Official site footer names Settle Data, Inc.; distinct from similarly named working-capital and proposal-software companies.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "company:13a819c9de4fe923",
+      "aliases": [
+        "Settle Data, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157301/000215406726000001/0002154067-26-000001-index.htm"
+      ],
+      "description_url": "https://www.settledata.ai/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Settle Data provides enterprise data-migration software. It maps schemas, transforms and loads data and validates migrated records, with integrations for business systems such as CRM and ERP platforms."
+      },
+      "archived_events": [
+        {
+          "id": "sec:0002154067-26-000001",
+          "company": "Settle Data, Inc.",
+          "companyKey": "sec:2157301",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 0.015,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157301/000215406726000001/0002154067-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-08-19",
+          "offeringAmount": 2000000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "Settle Data provides enterprise data-migration software. It maps schemas, transforms and loads data and validates migrated records, with integrations for business systems such as CRM and ERP platforms.",
+      "text_sha256": "fa9c70a9fadc0f6a8c1b018721179282b91a9f1d859c25da159c76392feb4e42",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "archived_company_id": "company:b54696a811b74166",
+      "website": "https://www.clearofficehub.com/",
+      "description": "ClearOffice provides a local automation platform for business workflows. Its tools organize email and PDFs, categorize incoming requests, prepare summaries, notify staff and automate repetitive data and document tasks, including professional-services workflows.",
+      "identity_note": "ClearOffice company LinkedIn links to this product domain. Brand/product match supported; exact SEC issuer-to-website relationship is not independently established.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "candidate_issuer_match",
+      "additional_source_urls": [
+        "https://www.linkedin.com/company/clearoffice-inc"
+      ],
+      "stable_company_id": "company:b54696a811b74166",
+      "aliases": [
+        "ClearOffice Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157561/000215756126000001/0002157561-26-000001-index.htm"
+      ],
+      "description_url": "https://www.clearofficehub.com/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "ClearOffice provides a local automation platform for business workflows. Its tools organize email and PDFs, categorize incoming requests, prepare summaries, notify staff and automate repetitive data and document tasks, including professional-services workflows."
+      },
+      "archived_events": [
+        {
+          "id": "sec:0002157561-26-000001",
+          "company": "ClearOffice Inc.",
+          "companyKey": "sec:2157561",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 0.0525,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157561/000215756126000001/0002157561-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-14",
+          "offeringAmount": 1000000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "ClearOffice provides a local automation platform for business workflows. Its tools organize email and PDFs, categorize incoming requests, prepare summaries, notify staff and automate repetitive data and document tasks, including professional-services workflows.",
+      "text_sha256": "51992b3d727585f6b18e7593d23e8555eafe6000292c8582915885b39be00b89",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "archived_company_id": "company:c24254b582290c7f",
+      "website": "https://enquanta.com/company",
+      "description": "EnQuanta provides cryptographic discovery, protection and identity-verification technology. Its QuantaView platform inventories cryptography, assesses associated risks and supports remediation and post-quantum migration planning.",
+      "identity_note": "Archived issuer name explicitly includes the EnQuanta brand; official company site and VoiceIt repositories on its domain support brand continuity.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [
+        "https://git.enquanta.com/voiceit",
+        "https://enquanta.com/press/enquanta-launches-quantaview-cryptographic-intelligence-platform"
+      ],
+      "stable_company_id": "company:c24254b582290c7f",
+      "aliases": [
+        "VoiceIt Technologies, Inc dba EnQuanta"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2156635/000215663526000002/0002156635-26-000002-index.htm"
+      ],
+      "description_url": "https://enquanta.com/company",
+      "description_sourced": true,
+      "features": {
+        "product_description": "EnQuanta provides cryptographic discovery, protection and identity-verification technology. Its QuantaView platform inventories cryptography, assesses associated risks and supports remediation and post-quantum migration planning."
+      },
+      "archived_events": [
+        {
+          "id": "sec:0002156635-26-000002",
+          "company": "VoiceIt Technologies, Inc dba EnQuanta",
+          "companyKey": "sec:2156635",
+          "date": "2026-09-24",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-24. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 0.585,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2156635/000215663526000002/0002156635-26-000002-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2025-12-16",
+          "offeringAmount": 5000000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "EnQuanta provides cryptographic discovery, protection and identity-verification technology. Its QuantaView platform inventories cryptography, assesses associated risks and supports remediation and post-quantum migration planning.",
+      "text_sha256": "c8533d12357831047dc3eee92a7c0f07a38030d94320aa91087801655f86116c",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "archived_company_id": "company:0eb566dd1cd3d02b",
+      "website": "https://cookiefinance.co/about-us",
+      "description": "Cookie Finance provides tax, bookkeeping and financial support for content creators. It describes a human-led service tailored to creators earning income through platforms such as YouTube, Instagram, Twitch and TikTok.",
+      "identity_note": "Official page names Cookie Finance Inc.; no insurer-specific workflow or AI automation inferred.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "company:0eb566dd1cd3d02b",
+      "aliases": [
+        "Cookie Finance, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2045506/000204550626000002/0002045506-26-000002-index.htm"
+      ],
+      "description_url": "https://cookiefinance.co/about-us",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Cookie Finance provides tax, bookkeeping and financial support for content creators. It describes a human-led service tailored to creators earning income through platforms such as YouTube, Instagram, Twitch and TikTok."
+      },
+      "archived_events": [
+        {
+          "id": "sec:0002045506-26-000002",
+          "company": "Cookie Finance, Inc.",
+          "companyKey": "sec:2045506",
+          "date": "2026-10-01",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-10-01. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 0.75,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2045506/000204550626000002/0002045506-26-000002-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-09-22",
+          "offeringAmount": 1500000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "Cookie Finance provides tax, bookkeeping and financial support for content creators. It describes a human-led service tailored to creators earning income through platforms such as YouTube, Instagram, Twitch and TikTok.",
+      "text_sha256": "b59fc1ba3732113a5e406dff607ea41e9d215de54e33c0392762179651ebdd82",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "archived_company_id": "company:0620dd017a853ccd",
+      "website": "https://www.metaview.ai/about",
+      "description": "Metaview provides AI agents for recruiting. It supports candidate sourcing, outreach, application review, screening, interview notes and reporting, with integrations into applicant-tracking and workplace systems and human oversight of hiring decisions.",
+      "identity_note": "Company LinkedIn links to metaview.ai. Archived records combine a Metaview Technologies Inc. filing with Metaview news; legal issuer mapping remains a candidate association.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "candidate_issuer_match",
+      "additional_source_urls": [
+        "https://www.linkedin.com/company/metaview-technologies"
+      ],
+      "stable_company_id": "company:0620dd017a853ccd",
+      "aliases": [
+        "Metaview",
+        "Metaview Technologies Inc.",
+        "‘Recruiting is next’: Metaview"
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeWkycllKZkFIOEN0UWNrWUNVRnA1QU9DNWlqb0Q3bmg2TGpLY0VxRHZKNGQ0SURDOFN0OHlGRU1FQVJIMVR3WXN4YkhCZTVVYzdnUGYxQlJfdm44ejZFS3g2MGtTLTlyTTZ1ZjJrM2x2ODNzTjJBZTFkYWZySTQ0Smln",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLVkyZDN0VG5PWkh2YXVxZDRJZWZ6ZXhtZWs5Qng0RlVEcUVxMGpyVTBRYzJEa29YcElQRmhQTUJ4TU5KUUpFcDh1SjhwTnBwUmVvM1VVei1oU0NDdWNxSXprT0x2MjdHcFZPSTk0eC1HWjZlbmQzVHVfdExMcFVEMVN0SEQ4YWM",
+        "https://www.sec.gov/Archives/edgar/data/1894764/000189476426000002/0001894764-26-000002-index.htm"
+      ],
+      "description_url": "https://www.metaview.ai/about",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Metaview provides AI agents for recruiting. It supports candidate sourcing, outreach, application review, screening, interview notes and reporting, with integrations into applicant-tracking and workplace systems and human oversight of hiring decisions."
+      },
+      "archived_events": [
+        {
+          "id": "sec:0001894764-26-000002",
+          "company": "Metaview Technologies Inc.",
+          "companyKey": "sec:1894764",
+          "date": "2026-10-05",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-10-05. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 59.999954,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1894764/000189476426000002/0001894764-26-000002-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-07-24",
+          "offeringAmount": 59999954,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        },
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMiggFBVV95cUxPeWkycllKZkFIOEN0UWNrWUNVRnA1QU9DNWlqb0Q3bmg2TGpLY0VxRHZKNGQ0SURDOFN0OHlGRU1FQVJIMVR3WXN4YkhCZTVVYzdnUGYxQlJfdm44ejZFS3g2MGtTLTlyTTZ1ZjJrM2x2ODNzTjJBZTFkYWZySTQ0Smln",
+          "company": "Metaview",
+          "companyKey": "news:metaview",
+          "date": "2026-09-30",
+          "stage": "Series C",
+          "sector": "Other / unclassified",
+          "summary": "Metaview Raises $60M in Series C Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "Metaview Raises $60M in Series C Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeWkycllKZkFIOEN0UWNrWUNVRnA1QU9DNWlqb0Q3bmg2TGpLY0VxRHZKNGQ0SURDOFN0OHlGRU1FQVJIMVR3WXN4YkhCZTVVYzdnUGYxQlJfdm44ejZFS3g2MGtTLTlyTTZ1ZjJrM2x2ODNzTjJBZTFkYWZySTQ0Smln",
+          "title": "Metaview Raises $60M in Series C Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        },
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMihwFBVV95cUxQLVkyZDN0VG5PWkh2YXVxZDRJZWZ6ZXhtZWs5Qng0RlVEcUVxMGpyVTBRYzJEa29YcElQRmhQTUJ4TU5KUUpFcDh1SjhwTnBwUmVvM1VVei1oU0NDdWNxSXprT0x2MjdHcFZPSTk0eC1HWjZlbmQzVHVfdExMcFVEMVN0SEQ4YWM",
+          "company": "‘Recruiting is next’: Metaview",
+          "companyKey": "news:recruiting is next metaview",
+          "date": "2026-10-01",
+          "stage": "Unspecified",
+          "sector": "Workforce software",
+          "summary": "‘Recruiting is next’: Metaview raises $60m for AI hiring agents &nbsp;&nbsp; thenextweb.com",
+          "capabilityText": "‘Recruiting is next’: Metaview raises $60m for AI hiring agents &nbsp;&nbsp; thenextweb.com",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLVkyZDN0VG5PWkh2YXVxZDRJZWZ6ZXhtZWs5Qng0RlVEcUVxMGpyVTBRYzJEa29YcElQRmhQTUJ4TU5KUUpFcDh1SjhwTnBwUmVvM1VVei1oU0NDdWNxSXprT0x2MjdHcFZPSTk0eC1HWjZlbmQzVHVfdExMcFVEMVN0SEQ4YWM",
+          "title": "‘Recruiting is next’: Metaview raises $60m for AI hiring agents - thenextweb.com",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "Metaview provides AI agents for recruiting. It supports candidate sourcing, outreach, application review, screening, interview notes and reporting, with integrations into applicant-tracking and workplace systems and human oversight of hiring decisions.",
+      "text_sha256": "1f71a7d992aae9663ae9e981a534e68ddf48f73b1ae562041fef0c7c1cbf4e02",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "archived_company_id": "company:ead520c1f68be60e",
+      "website": "https://twenty.io/",
+      "description": "Twenty develops software for cyber operations serving United States and allied national-security missions. Its stated focus is scaling cyber capabilities and automating operational workflows for military and government use.",
+      "identity_note": "Official footer names Twenty Technologies, Inc.; not the unrelated Twenty CRM at twenty.com.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "company:ead520c1f68be60e",
+      "aliases": [
+        "Twenty Technologies, Inc."
+      ],
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2156358/000215635826000001/0002156358-26-000001-index.htm"
+      ],
+      "description_url": "https://twenty.io/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Twenty develops software for cyber operations serving United States and allied national-security missions. Its stated focus is scaling cyber capabilities and automating operational workflows for military and government use."
+      },
+      "archived_events": [
+        {
+          "id": "sec:0002156358-26-000001",
+          "company": "Twenty Technologies, Inc.",
+          "companyKey": "sec:2156358",
+          "date": "2026-09-25",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-25. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 131.314503,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2156358/000215635826000001/0002156358-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-05-04",
+          "offeringAmount": 131499718,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "Twenty develops software for cyber operations serving United States and allied national-security missions. Its stated focus is scaling cyber capabilities and automating operational workflows for military and government use.",
+      "text_sha256": "01197a5f641d82721a9898ae35214d419add5c4878f075712f9a8d71f73f0aea",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "archived_company_id": "company:9c1376cb4600cae8",
+      "website": "https://prode.ai/",
+      "description": "ProdE provides software-planning tools that analyze codebases, generate technical documentation and requirements, map dependencies and prepare plans for coding agents. It integrates with source repositories and project-management systems.",
+      "identity_note": "Official ProdE footer names CuriousBox AI Inc., matching the archived SEC issuer.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "aliases": [
+        "CuriousBox AI Inc.",
+        "CuriousBox AI Inc. / ProdE",
+        "ProdE"
+      ],
+      "stable_company_id": "company:9c1376cb4600cae8",
+      "source_group": "SEC-containing",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2157297/000215729726000001/0002157297-26-000001-index.htm"
+      ],
+      "description_url": "https://prode.ai/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "ProdE provides software-planning tools that analyze codebases, generate technical documentation and requirements, map dependencies and prepare plans for coding agents. It integrates with source repositories and project-management systems."
+      },
+      "archived_events": [
+        {
+          "id": "sec:0002157297-26-000001",
+          "company": "CuriousBox AI Inc.",
+          "companyKey": "sec:2157297",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Issuer-reported industry: Other Technology. New Form D notice filed 2026-09-30. A detailed business description and funding stage are not established by this filing.",
+          "capabilityText": "Other Technology",
+          "amount_millions": 0.505,
+          "currency": "USD",
+          "amount_basis": "sec_amount_sold",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2157297/000215729726000001/0002157297-26-000001-index.htm",
+          "kind": "sec_filing",
+          "title": "Form D",
+          "amendment": false,
+          "firstSaleDate": "2026-02-06",
+          "offeringAmount": 6000000,
+          "extractionNote": "Amount sold is cumulative and issuer-reported, not a verified round size. Offering targets, amendments and prior sales are not new capital raised. Current fundraising is unconfirmed."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "ProdE provides software-planning tools that analyze codebases, generate technical documentation and requirements, map dependencies and prepare plans for coding agents. It integrates with source repositories and project-management systems.",
+      "text_sha256": "3e08e9ee77a2fd074a6c0bc95af666a11f456c20d4f3afcb60faa8a6fe5f2f48",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "archived_company_id": "company:875cee4ea7e0ee8b",
+      "website": "https://www.kastle.ai/",
+      "description": "Kastle provides AI agents for lending and loan servicing. Its platform supports borrower communication, payment reminders, collections and operational requests across the loan lifecycle.",
+      "identity_note": "Official home page corroborates the archived $24 million Series A headline. Announcement date not independently confirmed in this pass.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "supported_stage": "Series A",
+      "stage_source_url": "https://www.kastle.ai/",
+      "stable_company_id": "company:875cee4ea7e0ee8b",
+      "aliases": [
+        "Kastle"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxORG9FZmVud0Y2clczUktxMUdidnNrNmtLMHFIOFBmamdfM0l5ZFFhOUhYbDM2QjhydWRxRmRkZ3JTeGFSRkpSaXFQWDRubzE4NWJmUHRYU1dYS3R5Vnk3d3JaS2F3bEVpOWtlWWtKZUwxTkJ3NzNlclp6YUJ4ZnFUTk1DS29LNVE"
+      ],
+      "description_url": "https://www.kastle.ai/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Kastle provides AI agents for lending and loan servicing. Its platform supports borrower communication, payment reminders, collections and operational requests across the loan lifecycle."
+      },
+      "archived_events": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMihwFBVV95cUxORG9FZmVud0Y2clczUktxMUdidnNrNmtLMHFIOFBmamdfM0l5ZFFhOUhYbDM2QjhydWRxRmRkZ3JTeGFSRkpSaXFQWDRubzE4NWJmUHRYU1dYS3R5Vnk3d3JaS2F3bEVpOWtlWWtKZUwxTkJ3NzNlclp6YUJ4ZnFUTk1DS29LNVE",
+          "company": "Kastle",
+          "companyKey": "news:kastle",
+          "date": "2026-09-23",
+          "stage": "Series A",
+          "sector": "Workforce software",
+          "summary": "Kastle raises $24 mn Series A for AI lending workforce &nbsp;&nbsp; Beinsure",
+          "capabilityText": "Kastle raises $24 mn Series A for AI lending workforce &nbsp;&nbsp; Beinsure",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORG9FZmVud0Y2clczUktxMUdidnNrNmtLMHFIOFBmamdfM0l5ZFFhOUhYbDM2QjhydWRxRmRkZ3JTeGFSRkpSaXFQWDRubzE4NWJmUHRYU1dYS3R5Vnk3d3JaS2F3bEVpOWtlWWtKZUwxTkJ3NzNlclp6YUJ4ZnFUTk1DS29LNVE",
+          "title": "Kastle raises $24 mn Series A for AI lending workforce - Beinsure",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Series A",
+        "stage_source_url": "https://www.kastle.ai/",
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "Kastle provides AI agents for lending and loan servicing. Its platform supports borrower communication, payment reminders, collections and operational requests across the loan lifecycle.",
+      "text_sha256": "c082b6046670980026c12d4536606ecf71f44a8c330cbe0f36fb28bae888906f",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "archived_company_id": "company:386d1c91f44e045f",
+      "website": "https://www.charter.space/news",
+      "description": "Charter Space provides insurance for companies operating in the space economy. Its company announcement describes an insurance brokerage serving space businesses and technology intended to improve access to insurance for missions and related operations.",
+      "identity_note": "Official September 30, 2026 seed announcement corroborates company identity and the archived funding headline.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [
+        "https://www.charter.space/news/seed-round-2026"
+      ],
+      "supported_stage": "Seed",
+      "stage_source_url": "https://www.charter.space/news/seed-round-2026",
+      "announcement_date": "2026-09-30",
+      "announced_amount_millions": 5,
+      "announced_currency": "USD",
+      "stable_company_id": "company:386d1c91f44e045f",
+      "aliases": [
+        "Charter Space",
+        "Space Insurer Charter Space"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0Z0MUw0MjB4SEpKWTJrb1VxeUtNWTVmMjkzaHUzZ3NZdVBWSmF6WnRCN2JVUWhoZjlPVE9UYmVmNjl6UVI1aFV5NVVjRk83WmVRajVhUVJqMlJBUWlhQklGSXpUZ2tTSVBBLXl6MzJEcmMzUC0zVVlFckN6eThoQ3FRMA",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQVBwRVc4ZjFldXBUeVZZazJjY2t2SVVaSktmOXNCWlllc21LMW9GNVQ2ZkdNMTZyTGFpOUpNcjdOT1RZUV9id3F5RXc1YXlFMGt0YkVKMDVCTnV2WnJjT244UmFFWVVabW1GSl9ZZ0JXY2RaX1l6WHpDMmQ2Wk1HV2VoRXpMUQ"
+      ],
+      "description_url": "https://www.charter.space/news",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Charter Space provides insurance for companies operating in the space economy. Its company announcement describes an insurance brokerage serving space businesses and technology intended to improve access to insurance for missions and related operations."
+      },
+      "archived_events": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0Z0MUw0MjB4SEpKWTJrb1VxeUtNWTVmMjkzaHUzZ3NZdVBWSmF6WnRCN2JVUWhoZjlPVE9UYmVmNjl6UVI1aFV5NVVjRk83WmVRajVhUVJqMlJBUWlhQklGSXpUZ2tTSVBBLXl6MzJEcmMzUC0zVVlFckN6eThoQ3FRMA",
+          "company": "Space Insurer Charter Space",
+          "companyKey": "news:space insurer charter space",
+          "date": "2026-10-01",
+          "stage": "Seed",
+          "sector": "Other / unclassified",
+          "summary": "Space Insurer Charter Space Raises $5M Seed Round &nbsp;&nbsp; Payload Space",
+          "capabilityText": "Space Insurer Charter Space Raises $5M Seed Round &nbsp;&nbsp; Payload Space",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0Z0MUw0MjB4SEpKWTJrb1VxeUtNWTVmMjkzaHUzZ3NZdVBWSmF6WnRCN2JVUWhoZjlPVE9UYmVmNjl6UVI1aFV5NVVjRk83WmVRajVhUVJqMlJBUWlhQklGSXpUZ2tTSVBBLXl6MzJEcmMzUC0zVVlFckN6eThoQ3FRMA",
+          "title": "Space Insurer Charter Space Raises $5M Seed Round - Payload Space",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        },
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMihgFBVV95cUxPQVBwRVc4ZjFldXBUeVZZazJjY2t2SVVaSktmOXNCWlllc21LMW9GNVQ2ZkdNMTZyTGFpOUpNcjdOT1RZUV9id3F5RXc1YXlFMGt0YkVKMDVCTnV2WnJjT244UmFFWVVabW1GSl9ZZ0JXY2RaX1l6WHpDMmQ2Wk1HV2VoRXpMUQ",
+          "company": "Charter Space",
+          "companyKey": "news:charter space",
+          "date": "2026-10-01",
+          "stage": "Seed",
+          "sector": "Other / unclassified",
+          "summary": "Charter Space Raises USD5M in Seed Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "Charter Space Raises USD5M in Seed Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": 5,
+          "currency": "USD",
+          "amount_basis": "round",
+          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQVBwRVc4ZjFldXBUeVZZazJjY2t2SVVaSktmOXNCWlllc21LMW9GNVQ2ZkdNMTZyTGFpOUpNcjdOT1RZUV9id3F5RXc1YXlFMGt0YkVKMDVCTnV2WnJjT244UmFFWVVabW1GSl9ZZ0JXY2RaX1l6WHpDMmQ2Wk1HV2VoRXpMUQ",
+          "title": "Charter Space Raises USD5M in Seed Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Seed",
+        "stage_source_url": "https://www.charter.space/news/seed-round-2026",
+        "announcement_date": "2026-09-30",
+        "announced_amount_millions": 5,
+        "currency": "USD",
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": true,
+        "status": "company_announced_recent_seed"
+      },
+      "text": "Charter Space provides insurance for companies operating in the space economy. Its company announcement describes an insurance brokerage serving space businesses and technology intended to improve access to insurance for missions and related operations.",
+      "text_sha256": "a10ffb94b8d01eb55ac9091929b63a59d62094bfa3b0bb13bac6b6bdb2ef97b9",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "archived_company_id": "company:cb3a9e70e51c2f47",
+      "website": "https://modelml.com/product/workflows",
+      "description": "Model ML automates financial-services workflows that produce documents, presentation decks and financial models. It combines internal and external information sources, applies firm-specific templates and supports scheduled or event-triggered tasks.",
+      "identity_note": "Official product page supports brand and business description; archived financing headline has not been independently confirmed here.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "company:cb3a9e70e51c2f47",
+      "aliases": [
+        "Model ML"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNVJfLUpSUlRocVptaW1TaVhMWWozb0dlWkFMZnNPamhyRlhDZ2FjanViQ0xDTVVESHEtdHdObkFpUFVGSTQwNE5TMzgyVE9XWkVZaVZ3YVRFWTlGM2xQQ1JzLUtfUVJHLThrdzg3XzA4V2hrTnk3WVNKcVpoZm9yTVc4WTFKalBldmlKdHhB"
+      ],
+      "description_url": "https://modelml.com/product/workflows",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Model ML automates financial-services workflows that produce documents, presentation decks and financial models. It combines internal and external information sources, applies firm-specific templates and supports scheduled or event-triggered tasks."
+      },
+      "archived_events": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMijgFBVV95cUxPNVJfLUpSUlRocVptaW1TaVhMWWozb0dlWkFMZnNPamhyRlhDZ2FjanViQ0xDTVVESHEtdHdObkFpUFVGSTQwNE5TMzgyVE9XWkVZaVZ3YVRFWTlGM2xQQ1JzLUtfUVJHLThrdzg3XzA4V2hrTnk3WVNKcVpoZm9yTVc4WTFKalBldmlKdHhB",
+          "company": "Model ML",
+          "companyKey": "news:model ml",
+          "date": "2026-10-03",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Model ML secures HSBC backing in $100m AI funding round &nbsp;&nbsp; Business Chief",
+          "capabilityText": "Model ML secures HSBC backing in $100m AI funding round &nbsp;&nbsp; Business Chief",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNVJfLUpSUlRocVptaW1TaVhMWWozb0dlWkFMZnNPamhyRlhDZ2FjanViQ0xDTVVESHEtdHdObkFpUFVGSTQwNE5TMzgyVE9XWkVZaVZ3YVRFWTlGM2xQQ1JzLUtfUVJHLThrdzg3XzA4V2hrTnk3WVNKcVpoZm9yTVc4WTFKalBldmlKdHhB",
+          "title": "Model ML secures HSBC backing in $100m AI funding round - Business Chief",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "Model ML automates financial-services workflows that produce documents, presentation decks and financial models. It combines internal and external information sources, applies firm-specific templates and supports scheduled or event-triggered tasks.",
+      "text_sha256": "0e65291d017df3f5fae3a7c25789350b4855b6fb21693a4c71af17493248d2bc",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "archived_company_id": "company:40a9543b0f7b0cf9",
+      "website": "https://www.modulate.ai/",
+      "description": "Modulate provides voice-intelligence software and APIs. Its tools analyze conversations for fraud, compliance issues and abuse, and include transcription, redaction, audio classification and detection of AI-generated or cloned voices.",
+      "identity_note": "Official voice-AI product page matches the archived company and product category; funding details remain unverified here.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "company:40a9543b0f7b0cf9",
+      "aliases": [
+        "'Frontier Audio AI Company' Modulate",
+        "Modulate"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE9KUXhaeUd4X0dGTGNhOUdqUUtHU3JJd19EQzFOZFk4U0QtbDJpZkd1SF9DZTFBdElfWVZGeDRzcDVhMUQ0aHpBX3V3LWRaSk1HUWtsaDZ3Qk8tUHdGOHFFek5qcHJMNFF1bG4telNxblQ4dw",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1bkxRS3NmNUFZUWFVTHpkQUFLVEZzczU2MHVjTGJGQkZkTDhHODBCSmVUcExCZDlDRUZCcnVDS0pSeURWb05XY3FJejROVV9kbVg3RzRKbXJYVk91dTNIaUNqcDcyTFR1blB2X1lJLVdNa1U0Snc"
+      ],
+      "description_url": "https://www.modulate.ai/",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Modulate provides voice-intelligence software and APIs. Its tools analyze conversations for fraud, compliance issues and abuse, and include transcription, redaction, audio classification and detection of AI-generated or cloned voices."
+      },
+      "archived_events": [
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMidkFVX3lxTFA1bkxRS3NmNUFZUWFVTHpkQUFLVEZzczU2MHVjTGJGQkZkTDhHODBCSmVUcExCZDlDRUZCcnVDS0pSeURWb05XY3FJejROVV9kbVg3RzRKbXJYVk91dTNIaUNqcDcyTFR1blB2X1lJLVdNa1U0Snc",
+          "company": "'Frontier Audio AI Company' Modulate",
+          "companyKey": "news:frontier audio ai company modulate",
+          "date": "2026-09-30",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "'Frontier Audio AI Company' Modulate Announces $25M Raise &nbsp;&nbsp; Digital Music News",
+          "capabilityText": "'Frontier Audio AI Company' Modulate Announces $25M Raise &nbsp;&nbsp; Digital Music News",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1bkxRS3NmNUFZUWFVTHpkQUFLVEZzczU2MHVjTGJGQkZkTDhHODBCSmVUcExCZDlDRUZCcnVDS0pSeURWb05XY3FJejROVV9kbVg3RzRKbXJYVk91dTNIaUNqcDcyTFR1blB2X1lJLVdNa1U0Snc",
+          "title": "'Frontier Audio AI Company' Modulate Announces $25M Raise - Digital Music News",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        },
+        {
+          "id": "google-news:https://news.google.com/rss/articles/CBMickFVX3lxTE9KUXhaeUd4X0dGTGNhOUdqUUtHU3JJd19EQzFOZFk4U0QtbDJpZkd1SF9DZTFBdElfWVZGeDRzcDVhMUQ0aHpBX3V3LWRaSk1HUWtsaDZ3Qk8tUHdGOHFFek5qcHJMNFF1bG4telNxblQ4dw",
+          "company": "Modulate",
+          "companyKey": "news:modulate",
+          "date": "2026-09-28",
+          "stage": "Unspecified",
+          "sector": "Enterprise software",
+          "summary": "Modulate raises $25M to sell AI that listens to voice calls, not just transcripts &nbsp;&nbsp; thenextweb.com",
+          "capabilityText": "Modulate raises $25M to sell AI that listens to voice calls, not just transcripts &nbsp;&nbsp; thenextweb.com",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KUXhaeUd4X0dGTGNhOUdqUUtHU3JJd19EQzFOZFk4U0QtbDJpZkd1SF9DZTFBdElfWVZGeDRzcDVhMUQ0aHpBX3V3LWRaSk1HUWtsaDZ3Qk8tUHdGOHFFek5qcHJMNFF1bG4telNxblQ4dw",
+          "title": "Modulate raises $25M to sell AI that listens to voice calls, not just transcripts - thenextweb.com",
+          "kind": "announcement",
+          "extractionNote": "Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "Modulate provides voice-intelligence software and APIs. Its tools analyze conversations for fraud, compliance issues and abuse, and include transcription, redaction, audio classification and detection of AI-generated or cloned voices.",
+      "text_sha256": "297b1d9256c1bb3ad6d1206e7ac5b17df2fd2dd800c3aa616034071895d91966",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "archived_company_id": "company:bb84dd8999b353a3",
+      "website": "https://deepslate.eu/solutions/insurance",
+      "description": "Deepslate provides speech-to-speech AI infrastructure and describes an insurance offering for European organizations. Workflows include first notice of loss, policy inquiries and renewal calls, with connections to claims, policy and telephony systems and self-hosting options.",
+      "identity_note": "Official insurance page supports product description. Geographic deployment and funding eligibility require separate diligence.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "company:bb84dd8999b353a3",
+      "aliases": [
+        "Deepslate"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX0dfdTdIMGI2cW0xYVVRc0k4TlJIWDVGODhheFUyeVlPbTcweDQweXY5MnBmMXp1Mm4yTFN6emxTc3BZc25uSDFfYXczdV94S2R4TGVMXzhha0lfdUJBRnZIc1o4VDlUSnJsWjVQYVZqaTZvZWU4VkpmZUJ1RW9ZWg"
+      ],
+      "description_url": "https://deepslate.eu/solutions/insurance",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Deepslate provides speech-to-speech AI infrastructure and describes an insurance offering for European organizations. Workflows include first notice of loss, policy inquiries and renewal calls, with connections to claims, policy and telephony systems and self-hosting options."
+      },
+      "archived_events": [
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMigAFBVV95cUxQX0dfdTdIMGI2cW0xYVVRc0k4TlJIWDVGODhheFUyeVlPbTcweDQweXY5MnBmMXp1Mm4yTFN6emxTc3BZc25uSDFfYXczdV94S2R4TGVMXzhha0lfdUJBRnZIc1o4VDlUSnJsWjVQYVZqaTZvZWU4VkpmZUJ1RW9ZWg",
+          "company": "Deepslate",
+          "companyKey": "news:deepslate",
+          "date": "2026-10-01",
+          "stage": "Seed",
+          "sector": "Other / unclassified",
+          "summary": "Deepslate Raises €7.7M in Seed Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "Deepslate Raises €7.7M in Seed Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX0dfdTdIMGI2cW0xYVVRc0k4TlJIWDVGODhheFUyeVlPbTcweDQweXY5MnBmMXp1Mm4yTFN6emxTc3BZc25uSDFfYXczdV94S2R4TGVMXzhha0lfdUJBRnZIc1o4VDlUSnJsWjVQYVZqaTZvZWU4VkpmZUJ1RW9ZWg",
+          "title": "Deepslate Raises €7.7M in Seed Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "Deepslate provides speech-to-speech AI infrastructure and describes an insurance offering for European organizations. Workflows include first notice of loss, policy inquiries and renewal calls, with connections to claims, policy and telephony systems and self-hosting options.",
+      "text_sha256": "6a421b8e7811836736fa4fc2996cac46d44273d29fe1a198e41c837c095f433e",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "archived_company_id": "company:1af095e545cb5dee",
+      "website": "https://www.complaion.com/platform",
+      "description": "Complaion provides software and auditor support for managing ISO certification and compliance. Its platform tracks gap analysis, implementation of controls and ongoing certification tasks.",
+      "identity_note": "Official platform page supports brand and description. Do not infer insurer-specific capabilities or AI from the financing headline.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "company:1af095e545cb5dee",
+      "aliases": [
+        "Complaion"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbHNMMzN0bnktV1o0eVVWOXQyTTFzcHZ2d0cyS2M3RzhCdjZrNjJXNHNFMGlXSXRiWmdnUkttU2FTelJzV3VCa3BmeEh4YUFONWd0N3Y3RG10WV9ncDROd1lITkRwbWFfMFBUYTBYZUFUYW9CSktpTFoySElwb2tZQ1l3"
+      ],
+      "description_url": "https://www.complaion.com/platform",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Complaion provides software and auditor support for managing ISO certification and compliance. Its platform tracks gap analysis, implementation of controls and ongoing certification tasks."
+      },
+      "archived_events": [
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMiggFBVV95cUxQbHNMMzN0bnktV1o0eVVWOXQyTTFzcHZ2d0cyS2M3RzhCdjZrNjJXNHNFMGlXSXRiWmdnUkttU2FTelJzV3VCa3BmeEh4YUFONWd0N3Y3RG10WV9ncDROd1lITkRwbWFfMFBUYTBYZUFUYW9CSktpTFoySElwb2tZQ1l3",
+          "company": "Complaion",
+          "companyKey": "news:complaion",
+          "date": "2026-09-28",
+          "stage": "Seed",
+          "sector": "Other / unclassified",
+          "summary": "Complaion Raises €13.5M in Seed Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "Complaion Raises €13.5M in Seed Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbHNMMzN0bnktV1o0eVVWOXQyTTFzcHZ2d0cyS2M3RzhCdjZrNjJXNHNFMGlXSXRiWmdnUkttU2FTelJzV3VCa3BmeEh4YUFONWd0N3Y3RG10WV9ncDROd1lITkRwbWFfMFBUYTBYZUFUYW9CSktpTFoySElwb2tZQ1l3",
+          "title": "Complaion Raises €13.5M in Seed Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "Complaion provides software and auditor support for managing ISO certification and compliance. Its platform tracks gap analysis, implementation of controls and ongoing certification tasks.",
+      "text_sha256": "c6e6a8edebad3a611b628cbdb5e16231656029b8b8cbe3aa46bf24ea62e9dfc6",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "archived_company_id": "company:0ba89a138d533c1c",
+      "website": "https://www.prodoc.ai/about",
+      "description": "Prodoc AI provides a patient-journey platform for hospitals. AI agents coordinate acquisition, outpatient and inpatient workflows and post-discharge engagement, working with existing hospital, clinical, billing and communication systems.",
+      "identity_note": "Official company page also links its seed-funding announcement. Hospital workflow is stated explicitly; no insurer deployment inferred.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "company:0ba89a138d533c1c",
+      "aliases": [
+        "Prodoc AI"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CZEtiZk1GSFBZQmhJS3gtRmo1T0E5Mkk2WTd2eENVT1NWM2hLSnpNZnAyRkVkR3dadktYTktEcjdxckdidktfZzFBV0VILVdJdWVyaVVhTFNDNVF4UVdFRTdfNUdVZ1FiYzZiUnlzUlZtcTdZ"
+      ],
+      "description_url": "https://www.prodoc.ai/about",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Prodoc AI provides a patient-journey platform for hospitals. AI agents coordinate acquisition, outpatient and inpatient workflows and post-discharge engagement, working with existing hospital, clinical, billing and communication systems."
+      },
+      "archived_events": [
+        {
+          "id": "finsmes-indexed:https://news.google.com/rss/articles/CBMidEFVX3lxTE1CZEtiZk1GSFBZQmhJS3gtRmo1T0E5Mkk2WTd2eENVT1NWM2hLSnpNZnAyRkVkR3dadktYTktEcjdxckdidktfZzFBV0VILVdJdWVyaVVhTFNDNVF4UVdFRTdfNUdVZ1FiYzZiUnlzUlZtcTdZ",
+          "company": "Prodoc AI",
+          "companyKey": "news:prodoc ai",
+          "date": "2026-09-30",
+          "stage": "Seed",
+          "sector": "Enterprise software",
+          "summary": "Prodoc AI Raises Seed Funding &nbsp;&nbsp; FinSMEs",
+          "capabilityText": "Prodoc AI Raises Seed Funding &nbsp;&nbsp; FinSMEs",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CZEtiZk1GSFBZQmhJS3gtRmo1T0E5Mkk2WTd2eENVT1NWM2hLSnpNZnAyRkVkR3dadktYTktEcjdxckdidktfZzFBV0VILVdJdWVyaVVhTFNDNVF4UVdFRTdfNUdVZ1FiYzZiUnlzUlZtcTdZ",
+          "title": "Prodoc AI Raises Seed Funding",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of FinSMEs; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "Prodoc AI provides a patient-journey platform for hospitals. AI agents coordinate acquisition, outpatient and inpatient workflows and post-discharge engagement, working with existing hospital, clinical, billing and communication systems.",
+      "text_sha256": "1a2da82572235107cf3b023a9d10337ab3b6a533490b2a7ae60d452e12af031a",
+      "training_eligible": false
+    },
+    {
+      "review_id": "D7-024",
+      "company": "Ando",
+      "archived_company_id": "company:7496647d73e07322",
+      "website": "https://www.ando.so/blog/introducing-ando",
+      "description": "Ando provides team messaging in which people and AI agents collaborate through channels, direct messages and calls. It supports agents built on different systems and a hosted agent framework, giving agents shared workplace context.",
+      "identity_note": "Founder-authored product announcement corroborates the distinctive agent-messaging business and a $20 million raise; stage/date not independently established here.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "stable_company_id": "company:7496647d73e07322",
+      "aliases": [
+        "Ando",
+        "Ando Launches Agent-Native Messaging Platform"
+      ],
+      "source_group": "news-only",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRWl0aEl6eFp2SXcwbUxoZ1lOTEpJeVdnTFJNT0tuNGxlWi1odlZjWEZ2RWRfdEdnWTBhRnc4TkdHZ2NoRGlhZFVUenBsd2FlRXEwM2xnYkZhMVVlcnNUUnhHa2lnUkZNcGVsanRMT1JweXBxQXdFY2tZbm1YWC1DTWlRMmQ5ZG1vbENKb2tXdmd2M3ZiVjFyLTZva3lnRHNUZVgxT2dnRHVRampUb2diQTJoeGNfMkhhcVB4OGVSRUxJd2xVSVZyQ0dlOTcwbFFaNlJ5MTQ5RE1ZYzg"
+      ],
+      "description_url": "https://www.ando.so/blog/introducing-ando",
+      "description_sourced": true,
+      "features": {
+        "product_description": "Ando provides team messaging in which people and AI agents collaborate through channels, direct messages and calls. It supports agents built on different systems and a hosted agent framework, giving agents shared workplace context."
+      },
+      "archived_events": [
+        {
+          "id": "globenewswire-indexed:https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRWl0aEl6eFp2SXcwbUxoZ1lOTEpJeVdnTFJNT0tuNGxlWi1odlZjWEZ2RWRfdEdnWTBhRnc4TkdHZ2NoRGlhZFVUenBsd2FlRXEwM2xnYkZhMVVlcnNUUnhHa2lnUkZNcGVsanRMT1JweXBxQXdFY2tZbm1YWC1DTWlRMmQ5ZG1vbENKb2tXdmd2M3ZiVjFyLTZva3lnRHNUZVgxT2dnRHVRampUb2diQTJoeGNfMkhhcVB4OGVSRUxJd2xVSVZyQ0dlOTcwbFFaNlJ5MTQ5RE1ZYzg",
+          "company": "Ando Launches Agent-Native Messaging Platform",
+          "companyKey": "news:ando launches agent native messaging platform",
+          "date": "2026-09-24",
+          "stage": "Seed",
+          "sector": "Other / unclassified",
+          "summary": "Ando Launches Agent-Native Messaging Platform, Announces $20 Million Seed &nbsp;&nbsp; GlobeNewswire",
+          "capabilityText": "Ando Launches Agent-Native Messaging Platform, Announces $20 Million Seed &nbsp;&nbsp; GlobeNewswire",
+          "amount_millions": null,
+          "currency": null,
+          "amount_basis": "undisclosed",
+          "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRWl0aEl6eFp2SXcwbUxoZ1lOTEpJeVdnTFJNT0tuNGxlWi1odlZjWEZ2RWRfdEdnWTBhRnc4TkdHZ2NoRGlhZFVUenBsd2FlRXEwM2xnYkZhMVVlcnNUUnhHa2lnUkZNcGVsanRMT1JweXBxQXdFY2tZbm1YWC1DTWlRMmQ5ZG1vbENKb2tXdmd2M3ZiVjFyLTZva3lnRHNUZVgxT2dnRHVRampUb2diQTJoeGNfMkhhcVB4OGVSRUxJd2xVSVZyQ0dlOTcwbFFaNlJ5MTQ5RE1ZYzg",
+          "title": "Ando Launches Agent-Native Messaging Platform, Announces $20 Million Seed - GlobeNewswire",
+          "kind": "announcement",
+          "extractionNote": "Discovered through Google News's index of GlobeNewswire; direct publisher feed unavailable. Coverage and excerpts may be incomplete. Automatically extracted announcement candidate; stage and sector tags require review. Amounts are shown only when explicitly identified as USD."
+        }
+      ],
+      "public_fit": null,
+      "strategic_priority": null,
+      "reviewer_note": null,
+      "funding": {
+        "stage": "Unknown",
+        "stage_source_url": null,
+        "announcement_date": null,
+        "announced_amount_millions": null,
+        "currency": null,
+        "current_open_raise": null,
+        "recent_90_day_early_stage_verified": null,
+        "status": "incomplete_funding_verification"
+      },
+      "text": "Ando provides team messaging in which people and AI agents collaborate through channels, direct messages and calls. It supports agents built on different systems and a hosted agent framework, giving agents shared workplace context.",
+      "text_sha256": "c570f4b30e5e971e8eb897b35f4a9ab8c14cf32dfcc5f49370c975fd91e440ff",
+      "training_eligible": false
+    }
+  ]
+}

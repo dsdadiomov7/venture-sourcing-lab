@@ -1,0 +1,22 @@
+{
+  "records_expected": 8,
+  "records_received": 8,
+  "unique_ids": 8,
+  "company_and_order_match": true,
+  "label_counts": {
+    "High": 1,
+    "Medium": 4,
+    "Low": 3
+  },
+  "unknown": 0,
+  "missing_notes": 1,
+  "labels_reassigned": 0,
+  "typo_normalizations": 4,
+  "case_normalizations": 2,
+  "packet_sha256": "ffddecaf096d7dfeae2f060571f3ea8d0ff680bd72a6c3b87f7de7bcada3e138",
+  "labels_sha256": "64294293ae4be1788819746d224e27ba1c72ea29cbf8755acfbe720fac7eb958",
+  "source_packet_modified": false,
+  "model_training_run": false,
+  "new_performance_metrics_computed": false,
+  "site_modified": false
+}

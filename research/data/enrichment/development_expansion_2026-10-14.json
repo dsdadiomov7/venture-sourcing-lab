@@ -1,0 +1,308 @@
+{
+  "version": "d7-development-expansion-v1",
+  "accessed_on": "2026-10-14",
+  "description_basis": "Analyst paraphrases of company websites; company claims are not independent validation.",
+  "records": [
+    {
+      "review_id": "D7-001",
+      "company": "FurtherAI",
+      "archived_company_id": null,
+      "website": "https://www.furtherai.com/",
+      "description": "FurtherAI develops AI software for insurers, managing general agents and brokers. Its workflows include submission processing, policy comparison, underwriting audits and claims intake.",
+      "identity_note": "Official company site; commercial insurance emphasis. Life/health applicability requires product diligence.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    },
+    {
+      "review_id": "D7-002",
+      "company": "Bevaya / Roots Automation",
+      "archived_company_id": null,
+      "website": "https://www.bevaya.ai/platform/ai-agents/policy-servicing-automation",
+      "description": "Bevaya, the brand of Roots Automation, provides AI agents for insurance operations. Its policy-servicing tools process certificates of insurance, endorsements, billing inquiries and premium audits, with approval routing and connections to policy and agency systems.",
+      "identity_note": "Roots Automation remains the legal entity; its company-issued May 28, 2026 announcement establishes the Bevaya brand.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [
+        "https://www.prnewswire.com/news-releases/roots-automation-inc-launches-bevaya-its-new-flagship-ai-agent-platform-for-insurance-302783940.html",
+        "https://www.roots.ai/"
+      ],
+      "aliases": [
+        "Roots Automation",
+        "Roots Automation Inc.",
+        "Bevaya"
+      ]
+    },
+    {
+      "review_id": "D7-003",
+      "company": "Heron",
+      "archived_company_id": null,
+      "website": "https://www.herondata.io/insurance/email-submission-clearance",
+      "description": "Heron processes commercial insurance submission emails and attachments, including ACORD forms, supplemental forms and loss runs. It extracts structured risk information, checks underwriting appetite and synchronizes information with policy administration systems.",
+      "identity_note": "Official insurance product page; commercial MGA/carrier workflow, not evidence of life-insurance deployment.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "aliases": [
+        "Heron",
+        "Heron Data",
+        "Open Credit Technologies, Inc."
+      ]
+    },
+    {
+      "review_id": "D7-004",
+      "company": "Pace",
+      "archived_company_id": null,
+      "website": "https://withpace.com/",
+      "description": "Pace provides AI agents for insurance operations. Described workflows include application intake, resolving incomplete applications, policy servicing, first notice of loss and life-claim support. Agents extract documents, communicate with applicants or advisers and work within existing administration systems.",
+      "identity_note": "Official product site with explicit life-claim support; do not confuse with similarly named pharmaceutical companies.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    },
+    {
+      "review_id": "D7-005",
+      "company": "Nayya",
+      "archived_company_id": null,
+      "website": "https://www.nayya.com/platform",
+      "description": "Nayya provides AI-powered employee-benefits guidance. Its platform describes personalized benefit decisions, claims filing, program enrollment and appeals assistance, with integrations into HR and benefits systems and workplace communication tools.",
+      "identity_note": "Official platform page names Nayya Health, Inc. Recent funding and stage were not assessed for this discovery example.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "aliases": [
+        "Nayya",
+        "Nayya Health, Inc."
+      ]
+    },
+    {
+      "review_id": "D7-006",
+      "company": "Healthee",
+      "archived_company_id": null,
+      "website": "https://healthee.com/faqs/",
+      "description": "Healthee provides AI-powered health-benefits navigation. Its assistant answers questions about coverage, providers and costs; plan-comparison tools support enrollment decisions. It connects with existing employer plans and HR systems and provides claims analytics for employers and plan sponsors.",
+      "identity_note": "Official FAQ; company-described capabilities, not independently measured effectiveness.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    },
+    {
+      "review_id": "D7-007",
+      "company": "Pasito",
+      "archived_company_id": null,
+      "website": "https://pasito.ai/what-we-do",
+      "description": "Pasito provides an AI workspace for employee benefits. It structures plan information from documents, generates benefit guides and microsites, supports communication campaigns and answers employee questions using plan-specific information. It serves benefits consultants, insurance carriers and employers.",
+      "identity_note": "Official platform page identifies benefits workflows. Recent funding and stage not established in this packet.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    },
+    {
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "archived_company_id": null,
+      "website": "https://www.pathwork.com/ai-life-insurance-underwriting",
+      "description": "Pathwork provides AI software for life and health insurance distribution. It summarizes attending-physician statements with source links, supports preliminary underwriting and quotes, and helps match cases with carriers and progress case placement.",
+      "identity_note": "Official life-insurance product page. Performance claims and customer testimonials are not treated as measured study results.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    },
+    {
+      "review_id": "D7-009",
+      "company": "Converus AI, Inc.",
+      "archived_company_id": "company:5b355841bb84eb8c",
+      "website": "https://www.converus.ai/",
+      "description": "Converus provides reimbursement-operations software for genetic-testing and diagnostics businesses. It organizes payer policies, coverage requirements, contracts and mandates, then translates changes into rules that teams can review and use in billing systems or AI workflows.",
+      "identity_note": "Official footer identifies Converus AI, Inc.; distinct from the lie-detection business at converus.com.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    },
+    {
+      "review_id": "D7-010",
+      "company": "Settle Data, Inc.",
+      "archived_company_id": "company:13a819c9de4fe923",
+      "website": "https://www.settledata.ai/",
+      "description": "Settle Data provides enterprise data-migration software. It maps schemas, transforms and loads data and validates migrated records, with integrations for business systems such as CRM and ERP platforms.",
+      "identity_note": "Official site footer names Settle Data, Inc.; distinct from similarly named working-capital and proposal-software companies.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    },
+    {
+      "review_id": "D7-011",
+      "company": "ClearOffice Inc.",
+      "archived_company_id": "company:b54696a811b74166",
+      "website": "https://www.clearofficehub.com/",
+      "description": "ClearOffice provides a local automation platform for business workflows. Its tools organize email and PDFs, categorize incoming requests, prepare summaries, notify staff and automate repetitive data and document tasks, including professional-services workflows.",
+      "identity_note": "ClearOffice company LinkedIn links to this product domain. Brand/product match supported; exact SEC issuer-to-website relationship is not independently established.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "candidate_issuer_match",
+      "additional_source_urls": [
+        "https://www.linkedin.com/company/clearoffice-inc"
+      ]
+    },
+    {
+      "review_id": "D7-012",
+      "company": "VoiceIt Technologies, Inc dba EnQuanta",
+      "archived_company_id": "company:c24254b582290c7f",
+      "website": "https://enquanta.com/company",
+      "description": "EnQuanta provides cryptographic discovery, protection and identity-verification technology. Its QuantaView platform inventories cryptography, assesses associated risks and supports remediation and post-quantum migration planning.",
+      "identity_note": "Archived issuer name explicitly includes the EnQuanta brand; official company site and VoiceIt repositories on its domain support brand continuity.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [
+        "https://git.enquanta.com/voiceit",
+        "https://enquanta.com/press/enquanta-launches-quantaview-cryptographic-intelligence-platform"
+      ]
+    },
+    {
+      "review_id": "D7-013",
+      "company": "Cookie Finance, Inc.",
+      "archived_company_id": "company:0eb566dd1cd3d02b",
+      "website": "https://cookiefinance.co/about-us",
+      "description": "Cookie Finance provides tax, bookkeeping and financial support for content creators. It describes a human-led service tailored to creators earning income through platforms such as YouTube, Instagram, Twitch and TikTok.",
+      "identity_note": "Official page names Cookie Finance Inc.; no insurer-specific workflow or AI automation inferred.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    },
+    {
+      "review_id": "D7-014",
+      "company": "Metaview",
+      "archived_company_id": "company:0620dd017a853ccd",
+      "website": "https://www.metaview.ai/about",
+      "description": "Metaview provides AI agents for recruiting. It supports candidate sourcing, outreach, application review, screening, interview notes and reporting, with integrations into applicant-tracking and workplace systems and human oversight of hiring decisions.",
+      "identity_note": "Company LinkedIn links to metaview.ai. Archived records combine a Metaview Technologies Inc. filing with Metaview news; legal issuer mapping remains a candidate association.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "candidate_issuer_match",
+      "additional_source_urls": [
+        "https://www.linkedin.com/company/metaview-technologies"
+      ]
+    },
+    {
+      "review_id": "D7-015",
+      "company": "Twenty Technologies, Inc.",
+      "archived_company_id": "company:ead520c1f68be60e",
+      "website": "https://twenty.io/",
+      "description": "Twenty develops software for cyber operations serving United States and allied national-security missions. Its stated focus is scaling cyber capabilities and automating operational workflows for military and government use.",
+      "identity_note": "Official footer names Twenty Technologies, Inc.; not the unrelated Twenty CRM at twenty.com.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    },
+    {
+      "review_id": "D7-016",
+      "company": "CuriousBox AI Inc. / ProdE",
+      "archived_company_id": "company:9c1376cb4600cae8",
+      "website": "https://prode.ai/",
+      "description": "ProdE provides software-planning tools that analyze codebases, generate technical documentation and requirements, map dependencies and prepare plans for coding agents. It integrates with source repositories and project-management systems.",
+      "identity_note": "Official ProdE footer names CuriousBox AI Inc., matching the archived SEC issuer.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "aliases": [
+        "CuriousBox AI Inc.",
+        "ProdE"
+      ]
+    },
+    {
+      "review_id": "D7-017",
+      "company": "Kastle",
+      "archived_company_id": "company:875cee4ea7e0ee8b",
+      "website": "https://www.kastle.ai/",
+      "description": "Kastle provides AI agents for lending and loan servicing. Its platform supports borrower communication, payment reminders, collections and operational requests across the loan lifecycle.",
+      "identity_note": "Official home page corroborates the archived $24 million Series A headline. Announcement date not independently confirmed in this pass.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [],
+      "supported_stage": "Series A",
+      "stage_source_url": "https://www.kastle.ai/"
+    },
+    {
+      "review_id": "D7-018",
+      "company": "Charter Space",
+      "archived_company_id": "company:386d1c91f44e045f",
+      "website": "https://www.charter.space/news",
+      "description": "Charter Space provides insurance for companies operating in the space economy. Its company announcement describes an insurance brokerage serving space businesses and technology intended to improve access to insurance for missions and related operations.",
+      "identity_note": "Official September 30, 2026 seed announcement corroborates company identity and the archived funding headline.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": [
+        "https://www.charter.space/news/seed-round-2026"
+      ],
+      "supported_stage": "Seed",
+      "stage_source_url": "https://www.charter.space/news/seed-round-2026",
+      "announcement_date": "2026-09-30",
+      "announced_amount_millions": 5,
+      "announced_currency": "USD"
+    },
+    {
+      "review_id": "D7-019",
+      "company": "Model ML",
+      "archived_company_id": "company:cb3a9e70e51c2f47",
+      "website": "https://modelml.com/product/workflows",
+      "description": "Model ML automates financial-services workflows that produce documents, presentation decks and financial models. It combines internal and external information sources, applies firm-specific templates and supports scheduled or event-triggered tasks.",
+      "identity_note": "Official product page supports brand and business description; archived financing headline has not been independently confirmed here.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    },
+    {
+      "review_id": "D7-020",
+      "company": "Modulate",
+      "archived_company_id": "company:40a9543b0f7b0cf9",
+      "website": "https://www.modulate.ai/",
+      "description": "Modulate provides voice-intelligence software and APIs. Its tools analyze conversations for fraud, compliance issues and abuse, and include transcription, redaction, audio classification and detection of AI-generated or cloned voices.",
+      "identity_note": "Official voice-AI product page matches the archived company and product category; funding details remain unverified here.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    },
+    {
+      "review_id": "D7-021",
+      "company": "Deepslate",
+      "archived_company_id": "company:bb84dd8999b353a3",
+      "website": "https://deepslate.eu/solutions/insurance",
+      "description": "Deepslate provides speech-to-speech AI infrastructure and describes an insurance offering for European organizations. Workflows include first notice of loss, policy inquiries and renewal calls, with connections to claims, policy and telephony systems and self-hosting options.",
+      "identity_note": "Official insurance page supports product description. Geographic deployment and funding eligibility require separate diligence.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    },
+    {
+      "review_id": "D7-022",
+      "company": "Complaion",
+      "archived_company_id": "company:1af095e545cb5dee",
+      "website": "https://www.complaion.com/platform",
+      "description": "Complaion provides software and auditor support for managing ISO certification and compliance. Its platform tracks gap analysis, implementation of controls and ongoing certification tasks.",
+      "identity_note": "Official platform page supports brand and description. Do not infer insurer-specific capabilities or AI from the financing headline.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    },
+    {
+      "review_id": "D7-023",
+      "company": "Prodoc AI",
+      "archived_company_id": "company:0ba89a138d533c1c",
+      "website": "https://www.prodoc.ai/about",
+      "description": "Prodoc AI provides a patient-journey platform for hospitals. AI agents coordinate acquisition, outpatient and inpatient workflows and post-discharge engagement, working with existing hospital, clinical, billing and communication systems.",
+      "identity_note": "Official company page also links its seed-funding announcement. Hospital workflow is stated explicitly; no insurer deployment inferred.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    },
+    {
+      "review_id": "D7-024",
+      "company": "Ando",
+      "archived_company_id": "company:7496647d73e07322",
+      "website": "https://www.ando.so/blog/introducing-ando",
+      "description": "Ando provides team messaging in which people and AI agents collaborate through channels, direct messages and calls. It supports agents built on different systems and a hosted agent framework, giving agents shared workplace context.",
+      "identity_note": "Founder-authored product announcement corroborates the distinctive agent-messaging business and a $20 million raise; stage/date not independently established here.",
+      "description_accessed_on": "2026-10-14",
+      "identity_status": "analyst_supported",
+      "additional_source_urls": []
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "files_sha256": {
+    "verification.json": "30ffb8b5f1cb3cbdb73c495bd18035ca0cb3f45edf413d83dffbe788007966db",
+    "FINDINGS.md": "ae31355c98a132463a8e3577a4f89bd61bb82c8e73e6381b7b2eece58c3d206d",
+    "checklist.json": "f1bb459a44fa7ef85512627b333e9bfe364a1a32a64f16dacf66a43b2a2ef28a",
+    "coverage.json": "ee1f2c9e1078ce34f6fe03ea6c8be1122b508064f30b24fbf332cab12b6dc4bf",
+    "audit.json": "1471d892c649c3b8400d2b0cd48c511f8d6b27911e8e70efac2ce4d6cce66374"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "version": "evidence80-source-verification-v3",
+  "date": "2026-11-16",
+  "rules": [
+    "Review all 80 development entities in fixed source order, regardless of labels or prediction errors.",
+    "Use vendor primary pages; record customer, product, workflow, inputs, outputs, market and source URL.",
+    "Vendor descriptions are claims, not independent performance validation. No inferred Unum deployment.",
+    "Use null for unsupported fields. Retrieval failure is not lack of capability.",
+    "Keep reviewer labels, priority and notes out of extracted text; preserve all labels and historical tests.",
+    "No retraining until coverage and identity checks complete. No model promotion based solely on development comparisons."
+  ],
+  "limitations": [
+    "Assistant had prior project and error-analysis context. This is not independently blinded extraction.",
+    "Pages were retrieved through the search service; retrieval/check date is not a historical snapshot or guaranteed publication date.",
+    "Coverage means current vendor pages inspected, not independent product testing, exhaustive feature verification or issuer-identity validation.",
+    "The dataset includes mature or acquired businesses as relevance examples. This pass does not certify Series B-or-earlier funding eligibility."
+  ],
+  "training_gate": "Resolve material evidence-versus-label scope changes before a confirmatory model comparison; preserve original labels and tests."
+}

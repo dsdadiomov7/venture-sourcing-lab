@@ -1,0 +1,4809 @@
+{
+  "class_order": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "records": [
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D7-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.34133401195879676,
+        0.311878659278248,
+        0.34678732876295526
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D7-004",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.2669789014478203,
+        0.3703773896247131,
+        0.3626437089274666
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D7-009",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.33296644568561534,
+        0.3653025475277397,
+        0.3017310067866449
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D7-013",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.45275775619798225,
+        0.31410502993057504,
+        0.23313721387144268
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D7-023",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4117479555053951,
+        0.24526358824048924,
+        0.34298845625411567
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D8-002",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.20983340978550874,
+        0.16932336014013535,
+        0.6208432300743557
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D8-005",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.42950707049758463,
+        0.2373629780534736,
+        0.3331299514489418
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D8-009",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4538199555366808,
+        0.2481330672412993,
+        0.2980469772220199
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D8-012",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.38092109053845097,
+        0.3745739575355969,
+        0.2445049519259522
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D9-006",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.37717573874505017,
+        0.42541530955708506,
+        0.19740895169786485
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D9-010",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4508584486827703,
+        0.24599591640335425,
+        0.3031456349138753
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D11-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.24656645167299407,
+        0.3182955244079537,
+        0.4351380239190524
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D11-009",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.26918366836557334,
+        0.31689664029490966,
+        0.4139196913395169
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D11-014",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3605377939751234,
+        0.422652020589974,
+        0.2168101854349026
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D11-022",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.29727230826432716,
+        0.41656333834561027,
+        0.2861643533900625
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D11-025",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.40362193408391844,
+        0.3270228110616283,
+        0.2693552548544532
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D11-028",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.3300874400402792,
+        0.32068296870517277,
+        0.34922959125454806
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D13-004",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.45105989277964365,
+        0.2599793358456533,
+        0.28896077137470294
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D13-009",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.3323814763998172,
+        0.24327504451706844,
+        0.4243434790831144
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 0,
+      "review_id": "D13-012",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.44174268355348695,
+        0.20147616313330274,
+        0.3567811533132104
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D7-003",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.24449942721165957,
+        0.3301245560467126,
+        0.42537601674162795
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D7-008",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.2601031127026469,
+        0.3061493064707872,
+        0.43374758082656584
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D7-016",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.3417729028670368,
+        0.3192299593623475,
+        0.33899713777061574
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D7-018",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3689063953523802,
+        0.31361254811315326,
+        0.3174810565344665
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D7-019",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.42616614060457614,
+        0.2817725321879903,
+        0.29206132720743344
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D8-001",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.32721111164639083,
+        0.3945508189657389,
+        0.27823806938787027
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D8-004",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.2401718738899838,
+        0.18732394594626567,
+        0.5725041801637505
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D8-007",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.3439156141516873,
+        0.2560435012322769,
+        0.40004088461603565
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D8-010",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.13588430950518054,
+        0.10129848398436031,
+        0.762817206510459
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D9-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.269315039211511,
+        0.31156711064007586,
+        0.4191178501484132
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D9-003",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.3166203836977858,
+        0.3385109507477886,
+        0.3448686655544256
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D9-004",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4766541040289985,
+        0.31141713856883035,
+        0.21192875740217113
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D9-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.16356752116279463,
+        0.21762562594366855,
+        0.6188068528935368
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D11-006",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.3145244080932129,
+        0.29068948033123454,
+        0.39478611157555255
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D11-017",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.26571910706316415,
+        0.190075208068986,
+        0.5442056848678499
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D11-024",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.46338952037662917,
+        0.28495341140730085,
+        0.25165706821606987
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D11-027",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.20999882296735828,
+        0.3348774901972025,
+        0.4551236868354393
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D13-006",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3591217932587327,
+        0.42532178275859034,
+        0.21555642398267705
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D13-010",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3475438648626232,
+        0.41089614499684873,
+        0.24155999014052806
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 1,
+      "review_id": "D13-011",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.20585680164329867,
+        0.19467099157489595,
+        0.5994722067818054
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D7-002",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.27552337229613066,
+        0.2422083432132554,
+        0.4822682844906138
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D7-005",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.20678509940108925,
+        0.17766323859015956,
+        0.6155516620087512
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D7-006",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.20877366160665262,
+        0.28037886711416554,
+        0.5108474712791818
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D7-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.15071018512614684,
+        0.21893146839356895,
+        0.6303583464802842
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D7-010",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.27603632306673864,
+        0.4182315219153852,
+        0.30573215501787615
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D7-011",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4553164245220748,
+        0.30292804077139895,
+        0.24175553470652614
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D7-012",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.2377191743464672,
+        0.5239210083777596,
+        0.23835981727577318
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D7-015",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.45819888152236526,
+        0.29436860406201276,
+        0.24743251441562214
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D7-020",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.3531983443466397,
+        0.2903992297005461,
+        0.35640242595281413
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D8-008",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.3369016664841101,
+        0.31667239739547776,
+        0.34642593612041217
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D9-002",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.40977954486390555,
+        0.31247447004999684,
+        0.27774598508609755
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D9-011",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.5170543748124744,
+        0.2532140656975584,
+        0.22973155948996726
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D9-012",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.2973391632069658,
+        0.27738840418684435,
+        0.4252724326061899
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D11-002",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3993239787332935,
+        0.3102548034913601,
+        0.2904212177753464
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D11-010",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.40643597830988415,
+        0.31811449738448694,
+        0.2754495243056289
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D11-016",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.36974804112448373,
+        0.41092583132788046,
+        0.2193261275476359
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D11-029",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.13779380812096248,
+        0.12869198455481262,
+        0.7335142073242248
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D13-005",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2816941126126191,
+        0.2634130992589208,
+        0.4548927881284602
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D13-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.29097687885002826,
+        0.230973106039836,
+        0.4780500151101358
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 2,
+      "review_id": "D13-008",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.3583462963676985,
+        0.2600777150140374,
+        0.38157598861826414
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D7-014",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.31125033779687156,
+        0.3230566359121392,
+        0.3656930262909892
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D7-017",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.36318617648489265,
+        0.35373512284547276,
+        0.28307870066963453
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D7-021",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.2840962215181433,
+        0.2742351792157915,
+        0.4416685992660652
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D7-022",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3093507525224946,
+        0.4847492241207295,
+        0.20590002335677599
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D7-024",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.31518755001929977,
+        0.367575838907022,
+        0.31723661107367823
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D8-003",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3239190976874569,
+        0.4555522125537735,
+        0.22052868975876952
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D8-006",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.2706977300241274,
+        0.36017427207846914,
+        0.3691279978974035
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D8-011",
+      "actual": "High",
+      "predicted": "Low",
+      "probabilities": [
+        0.429110168625511,
+        0.2684624946794568,
+        0.3024273366950321
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D9-005",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.29153859700849005,
+        0.3028346534885944,
+        0.4056267495029156
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D9-008",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.3314838369012817,
+        0.29153911213527856,
+        0.37697705096343975
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D9-009",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4796444099386543,
+        0.33569787932995726,
+        0.18465771073138845
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D11-008",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.308729718930059,
+        0.4572791609534511,
+        0.23399112011648993
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D11-011",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2821589954344545,
+        0.2279604740148397,
+        0.48988053055070574
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D11-012",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.24630867020997355,
+        0.5324358912627267,
+        0.22125543852729967
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D11-020",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.10491763745487571,
+        0.12403498887868823,
+        0.7710473736664362
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D11-021",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4366155000266131,
+        0.27927093116332735,
+        0.28411356881005945
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D11-030",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.25578955891646316,
+        0.28245806592430345,
+        0.4617523751592334
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D13-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.16006402728652697,
+        0.16445576331360512,
+        0.6754802093998679
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D13-002",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.31462143457744957,
+        0.2840828134312159,
+        0.40129575199133455
+      ]
+    },
+    {
+      "seed": 20261111,
+      "fold": 3,
+      "review_id": "D13-003",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.20776966002837058,
+        0.21994922837675032,
+        0.572281111594879
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D7-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2757148337930718,
+        0.35998474296573607,
+        0.36430042324119216
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D7-005",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.19235818799617477,
+        0.13982532090598143,
+        0.6678164910978438
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D7-008",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.33013647021968795,
+        0.32734803366743576,
+        0.3425154961128763
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D7-015",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.5037116654336852,
+        0.2695261601536465,
+        0.2267621744126683
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D7-021",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.35709538103631344,
+        0.26748849144342973,
+        0.3754161275202568
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D8-002",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.23163164727134164,
+        0.1818757225505851,
+        0.5864926301780733
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D8-004",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.22956700232438912,
+        0.175852773444794,
+        0.5945802242308169
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D8-005",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.3974889375102413,
+        0.347461400255353,
+        0.2550496622344058
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D8-009",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3622172322145743,
+        0.42108103143975967,
+        0.21670173634566609
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D9-004",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4582813497921185,
+        0.3048366447583817,
+        0.23688200544949978
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D9-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2195767501185379,
+        0.21776132484474334,
+        0.5626619250367187
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D9-010",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4797891114259037,
+        0.22841876336622055,
+        0.2917921252078756
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D9-012",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.2639776764361866,
+        0.31599169949856104,
+        0.4200306240652523
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D11-006",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.40421052006503205,
+        0.26764226194198715,
+        0.3281472179929809
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D11-011",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2957170037028925,
+        0.21644718823369213,
+        0.48783580806341553
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D11-021",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.39736735943313223,
+        0.27876216811311355,
+        0.3238704724537543
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D11-022",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3240204547478072,
+        0.4099691820704361,
+        0.26601036318175675
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D11-024",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.44046445471498097,
+        0.27294741232047315,
+        0.28658813296454605
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D11-030",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.25323248757443867,
+        0.38805345712404593,
+        0.3587140553015154
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 0,
+      "review_id": "D13-006",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.36860444325007324,
+        0.4370204631975817,
+        0.19437509355234492
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D7-003",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.21963399730697428,
+        0.2980869181726892,
+        0.48227908452033663
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D7-006",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.1745275185063815,
+        0.272528766982962,
+        0.5529437145106564
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D7-012",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.2729194170068436,
+        0.47153640315096895,
+        0.2555441798421875
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D7-022",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.35441648627949746,
+        0.42759156910156354,
+        0.21799194461893906
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D8-006",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.2547013560892266,
+        0.41346123270209345,
+        0.33183741120867993
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D8-008",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.27988930687462127,
+        0.44495664941525187,
+        0.27515404371012697
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D8-011",
+      "actual": "High",
+      "predicted": "Low",
+      "probabilities": [
+        0.4440632374363111,
+        0.2883331404197108,
+        0.26760362214397804
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D8-012",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3421400690680759,
+        0.4205150045210528,
+        0.2373449264108712
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D9-002",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.3910674424471121,
+        0.3464371710720516,
+        0.2624953864808364
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D9-005",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.23797043168941057,
+        0.3329906079132239,
+        0.42903896039736555
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D9-006",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.26431079051312173,
+        0.49028622254259785,
+        0.24540298694428042
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D9-009",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.47969332354828415,
+        0.34927763643669796,
+        0.1710290400150179
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D11-010",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.5058802723439181,
+        0.2751614980087979,
+        0.21895822964728395
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D11-012",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.23944408234948644,
+        0.5614524855728901,
+        0.1991034320776235
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D11-014",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3469852154239898,
+        0.45942698938920473,
+        0.19358779518680544
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D11-016",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3834324185564012,
+        0.3927022832075391,
+        0.22386529823605975
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D11-020",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.106019243629048,
+        0.11512474035156028,
+        0.7788560160193916
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D11-025",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.393154935126696,
+        0.25796955947501404,
+        0.34887550539828993
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D13-005",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.28698553120972825,
+        0.27649687707120313,
+        0.43651759171906857
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 1,
+      "review_id": "D13-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.3209836008552687,
+        0.22553816899259907,
+        0.4534782301521322
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D7-004",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2711899151560369,
+        0.3447534003575902,
+        0.38405668448637287
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D7-010",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3050612853326965,
+        0.38010344932122014,
+        0.31483526534608336
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D7-011",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.49688200096252455,
+        0.2615080892412596,
+        0.24160990979621566
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D7-013",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.42831074436730354,
+        0.341607821820612,
+        0.23008143381208448
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D7-016",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.3217093979117611,
+        0.33565989083098946,
+        0.3426307112572495
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D7-020",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.32474255233745136,
+        0.3397855342862463,
+        0.33547191337630233
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D7-024",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3626452007726124,
+        0.3006104599240711,
+        0.33674433930331643
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D8-001",
+      "actual": "High",
+      "predicted": "Low",
+      "probabilities": [
+        0.37400052543493917,
+        0.3645397586497894,
+        0.2614597159152715
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D8-003",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.37606738344212515,
+        0.4015994793307957,
+        0.22233313722707912
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D8-010",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.15860314924388055,
+        0.12771549637847254,
+        0.7136813543776468
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D9-003",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.30580516111171824,
+        0.2882534629295963,
+        0.40594137595868546
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D9-008",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.37067306303196107,
+        0.3164192464250426,
+        0.3129076905429964
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D11-002",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.47974605152361527,
+        0.2602244491643107,
+        0.260029499312074
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D11-008",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.2687636495524979,
+        0.5072735652489548,
+        0.22396278519854726
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D11-009",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.24910508279524818,
+        0.27433395585291886,
+        0.4765609613518331
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D11-017",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.30857404746999084,
+        0.24649567819055598,
+        0.4449302743394532
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D11-027",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.28378298043387906,
+        0.2885057096399749,
+        0.42771130992614603
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D13-008",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.3672490897547788,
+        0.27341002446467977,
+        0.3593408857805414
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D13-010",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.28736822031403303,
+        0.5108562136803979,
+        0.20177556600556912
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 2,
+      "review_id": "D13-011",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.22499056910855073,
+        0.1930805417339125,
+        0.5819288891575367
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D7-002",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.2761009499727438,
+        0.3080479529770053,
+        0.4158510970502509
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D7-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.15545180022518443,
+        0.19329706915498795,
+        0.6512511306198276
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D7-009",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.28270605455514713,
+        0.468290714099597,
+        0.24900323134525582
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D7-014",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.314489072030526,
+        0.33782723849717583,
+        0.34768368947229816
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D7-017",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.41576049681408683,
+        0.29644415870501706,
+        0.2877953444808961
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D7-018",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.3288550617429687,
+        0.31332341095784016,
+        0.3578215272991911
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D7-019",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.4144912911471071,
+        0.28796922252428525,
+        0.2975394863286076
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D7-023",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.40967210888523664,
+        0.27221481257521474,
+        0.31811307853954857
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D8-007",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.3318625050743188,
+        0.2567943945858172,
+        0.41134310033986404
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D9-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2723927012517314,
+        0.3309270360474971,
+        0.3966802627007715
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D9-011",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.46728835155342263,
+        0.25823932903450925,
+        0.2744723194120682
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D11-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2626519225177544,
+        0.3210939906621502,
+        0.41625408682009546
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D11-028",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.33230785726199863,
+        0.29989754139810315,
+        0.36779460133989816
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D11-029",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.12652657626678193,
+        0.12995605779840907,
+        0.743517365934809
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D13-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.1622854331086679,
+        0.15982122758816492,
+        0.6778933393031672
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D13-002",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.2444487633336674,
+        0.3530427351691534,
+        0.4025085014971791
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D13-003",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.248467440663574,
+        0.2082430840733133,
+        0.5432894752631127
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D13-004",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4736313939949202,
+        0.2707793923674058,
+        0.2555892136376741
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D13-009",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.27134627136359146,
+        0.24355134666727396,
+        0.48510238196913463
+      ]
+    },
+    {
+      "seed": 20261112,
+      "fold": 3,
+      "review_id": "D13-012",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.5299720501916866,
+        0.18382823686517175,
+        0.28619971294314156
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D7-011",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.43136716023676425,
+        0.32895716091230437,
+        0.23967567885093136
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D7-015",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.48241320004281735,
+        0.30009984313517346,
+        0.21748695682200916
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D7-022",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3374150154384688,
+        0.4337596320904178,
+        0.2288253524711134
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D7-024",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.31431696918949614,
+        0.3727237068434948,
+        0.31295932396700904
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D8-002",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.24356934802245897,
+        0.19727301156668223,
+        0.5591576404108588
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D8-004",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.22076999485208842,
+        0.16715953080476087,
+        0.6120704743431507
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D8-011",
+      "actual": "High",
+      "predicted": "Low",
+      "probabilities": [
+        0.42590184821031457,
+        0.2675101290499808,
+        0.30658802273970476
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D9-003",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.2398007979395545,
+        0.3122447527469799,
+        0.44795444931346556
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D9-012",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.23297950112164698,
+        0.35545068096979937,
+        0.41156981790855374
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D11-006",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3818286801225148,
+        0.38681894721019255,
+        0.2313523726672927
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D11-012",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.29781957368746753,
+        0.4426172187109873,
+        0.25956320760154517
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D11-014",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.2363944712355626,
+        0.5932317907155178,
+        0.17037373804891956
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D11-022",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.29570767602978704,
+        0.42268255260742965,
+        0.28160977136278326
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D11-024",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4581702394887913,
+        0.2711808379985882,
+        0.27064892251262057
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D11-029",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.146997167218757,
+        0.125549853348625,
+        0.727452979432618
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D13-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.17966295333355853,
+        0.16726694903760675,
+        0.6530700976288347
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D13-002",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.30676688167415794,
+        0.3011392856320607,
+        0.39209383269378134
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D13-010",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3601868629614155,
+        0.40945020717854597,
+        0.23036292986003848
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D13-011",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.26601638645087955,
+        0.20896936245384828,
+        0.5250142510952722
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 0,
+      "review_id": "D13-012",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.6080720968694623,
+        0.1560092261333635,
+        0.23591867699717417
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D7-005",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.18508801976369973,
+        0.16290052338192154,
+        0.6520114568543787
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D7-006",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.19750534268498046,
+        0.28696838130155733,
+        0.5155262760134621
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D7-008",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.26608342505688526,
+        0.2527867772956493,
+        0.48112979764746555
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D7-009",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.337252743570291,
+        0.3908808706938015,
+        0.27186638573590743
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D7-012",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.25190664956387104,
+        0.4839046464108981,
+        0.2641887040252309
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D7-016",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.32514557365398644,
+        0.3683226146562798,
+        0.3065318116897337
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D7-018",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.37348450900590646,
+        0.2753964575776408,
+        0.35111903341645284
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D7-021",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.34709584100719043,
+        0.2957254679116238,
+        0.3571786910811857
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D8-005",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.4425265110462446,
+        0.28760542083685253,
+        0.2698680681169029
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D9-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.22308798715713338,
+        0.3345846354608782,
+        0.4423273773819884
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D9-004",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.45889275779363914,
+        0.30949273924268383,
+        0.23161450296367692
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D9-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2054031547089552,
+        0.2214686062837522,
+        0.5731282390072926
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D9-008",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.2516430537967391,
+        0.32491340725169066,
+        0.42344353895157016
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D9-009",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.5098802160453003,
+        0.308900072746849,
+        0.18121971120785066
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D11-008",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.31032938311241703,
+        0.4607693383537508,
+        0.22890127853383216
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D11-009",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2881040830943472,
+        0.26183177277320663,
+        0.4500641441324463
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D11-011",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.3020663908346606,
+        0.2571402079068474,
+        0.44079340125849215
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D11-021",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4630885477693497,
+        0.2601857510509025,
+        0.27672570117974776
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D11-025",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.36356021158266816,
+        0.30573757016322395,
+        0.3307022182541079
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 1,
+      "review_id": "D13-003",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2126191577454493,
+        0.19476719355044259,
+        0.592613648704108
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D7-010",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3281079641756224,
+        0.36108434719935845,
+        0.3108076886250191
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D7-013",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.48001879895193217,
+        0.3108887077040297,
+        0.2090924933440381
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D7-014",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.3482860558072972,
+        0.29678799173908865,
+        0.35492595245361414
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D8-006",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3278945156919077,
+        0.40429770557320244,
+        0.2678077787348898
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D8-007",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.3371697787116774,
+        0.23059283163653152,
+        0.43223738965179115
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D8-008",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.30656956222861104,
+        0.40962892848036125,
+        0.28380150929102776
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D8-009",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.33892175488080883,
+        0.4614686786267562,
+        0.19960956649243497
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D8-010",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.15605372705335185,
+        0.12665806172543279,
+        0.7172882112212153
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D8-012",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3008791786144216,
+        0.4637725141942647,
+        0.23534830719131372
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D9-002",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.41840755983696576,
+        0.3275863444130826,
+        0.25400609574995153
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D9-005",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.3118455893657691,
+        0.2984458785988186,
+        0.3897085320354122
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D9-006",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.37528873036865246,
+        0.39596170914557116,
+        0.22874956048577627
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D9-011",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.5441429851657138,
+        0.2390569994864696,
+        0.2168000153478165
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D11-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.27278546762448497,
+        0.2971257297051573,
+        0.43008880267035765
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D11-010",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.5324729574165792,
+        0.25969263827915456,
+        0.20783440430426636
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D11-017",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.27959812460033645,
+        0.28838405861540956,
+        0.43201781678425394
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D11-027",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.29195108579557366,
+        0.3233435821349086,
+        0.3847053320695178
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D11-028",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.32313662975985197,
+        0.32079263291811666,
+        0.3560707373220313
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D13-005",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2909923811512102,
+        0.2747381464957838,
+        0.4342694723530059
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 2,
+      "review_id": "D13-008",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.3530482580876265,
+        0.29181212040630544,
+        0.35513962150606815
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D7-001",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.31929606153315043,
+        0.3425639418246233,
+        0.3381399966422263
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D7-002",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.2414191218625751,
+        0.3076349366743454,
+        0.45094594146307954
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D7-003",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.2597925419027182,
+        0.2662567925924392,
+        0.4739506655048426
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D7-004",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2038270447193207,
+        0.2534933150674194,
+        0.54267964021326
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D7-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.13737518121153477,
+        0.18437598340600092,
+        0.6782488353824643
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D7-017",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3566350773789785,
+        0.3517840234636378,
+        0.29158089915738367
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D7-019",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.3678988436314087,
+        0.32080971244259693,
+        0.3112914439259944
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D7-020",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.32793426095785994,
+        0.3270400594144508,
+        0.3450256796276892
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D7-023",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3667257142661799,
+        0.33882490696559003,
+        0.2944493787682301
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D8-001",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.36339586907631816,
+        0.3759653049073685,
+        0.26063882601631333
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D8-003",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.37525882970390023,
+        0.3794652162900136,
+        0.2452759540060861
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D9-010",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4496343486418306,
+        0.24946495571062538,
+        0.3009006956475439
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D11-002",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.5145280962934412,
+        0.24099856302077954,
+        0.2444733406857792
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D11-016",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3974743636155821,
+        0.4094364109367535,
+        0.19308922544766444
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D11-020",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.10477909535908758,
+        0.11825168929759035,
+        0.7769692153433221
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D11-030",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.27055178109163164,
+        0.3854570752469864,
+        0.343991143661382
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D13-004",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4284093927836125,
+        0.3351622514240384,
+        0.23642835579234914
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D13-006",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.348311480559244,
+        0.4507658352203321,
+        0.2009226842204238
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D13-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2813520314555098,
+        0.23489792383325983,
+        0.48375004471123034
+      ]
+    },
+    {
+      "seed": 20261113,
+      "fold": 3,
+      "review_id": "D13-009",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.29619168243958416,
+        0.2683446976558887,
+        0.4354636199045272
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D7-016",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.35152939125102994,
+        0.34333133283216466,
+        0.30513927591680534
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D7-021",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.28410884294263855,
+        0.25808110184208927,
+        0.45781005521527224
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D7-022",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3272613508003036,
+        0.4763278505413301,
+        0.1964107986583664
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D8-002",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.23028096852438681,
+        0.18361680753430254,
+        0.5861022239413106
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D8-006",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3033980714410223,
+        0.369198569943129,
+        0.32740335861584874
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D8-009",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.2973942565862856,
+        0.4977775536910749,
+        0.20482818972263958
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D9-005",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.2969308347628836,
+        0.24347771730574813,
+        0.4595914479313683
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D9-008",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.359078028255682,
+        0.27513902859237416,
+        0.3657829431519438
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D9-009",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3757339403582754,
+        0.42750024572122813,
+        0.19676581392049639
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D9-012",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.2659249379151563,
+        0.2805147353781213,
+        0.4535603267067224
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D11-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2481362671947292,
+        0.2594973812491415,
+        0.4923663515561294
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D11-010",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.5343530488416554,
+        0.2689408336788091,
+        0.19670611747953562
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D11-011",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2715317771826271,
+        0.20807777471549757,
+        0.5203904481018752
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D11-012",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.25806860219018685,
+        0.5268694773527761,
+        0.21506192045703704
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D11-016",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.40157020725846576,
+        0.3834171133098317,
+        0.21501267943170246
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D11-020",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.12228868507666762,
+        0.13154415265332417,
+        0.7461671622700081
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D11-024",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.49266222789612635,
+        0.25780317547738524,
+        0.24953459662648841
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D11-028",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.3043365998524371,
+        0.27623837050788247,
+        0.4194250296396804
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D13-002",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.3262083899170401,
+        0.22341358016413643,
+        0.45037802991882353
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 0,
+      "review_id": "D13-003",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.17754811946717325,
+        0.2097686245645069,
+        0.6126832559683199
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D7-004",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.2644930186467607,
+        0.38672521804029025,
+        0.348781763312949
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D7-006",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.17960440931946617,
+        0.27990751067796815,
+        0.5404880800025657
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D7-011",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4345187589046868,
+        0.30987685492403455,
+        0.2556043861712785
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D7-019",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.446096838019513,
+        0.25604701158195503,
+        0.2978561503985319
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D7-024",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3128025831108634,
+        0.38166459623702736,
+        0.3055328206521093
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D8-005",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.45721294297844184,
+        0.2640046156130214,
+        0.2787824414085368
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D8-011",
+      "actual": "High",
+      "predicted": "Low",
+      "probabilities": [
+        0.42267198123394956,
+        0.2579905098132766,
+        0.31933750895277374
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D9-002",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.4099237466481972,
+        0.2842560081722212,
+        0.3058202451795818
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D9-010",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.44494023737132826,
+        0.23561499296909416,
+        0.3194447696595775
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D9-011",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.5005578024809063,
+        0.23808511612918767,
+        0.26135708138990593
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D11-002",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.5312438779411838,
+        0.21736157181705962,
+        0.2513945502417566
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D11-014",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.2661640884772017,
+        0.5487125085740735,
+        0.18512340294872479
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D11-025",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3555035910021637,
+        0.32204669081467496,
+        0.32244971818316137
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D11-027",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.2645178024713683,
+        0.40742525256656054,
+        0.32805694496207116
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D11-029",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.12488219973359634,
+        0.1141601403190758,
+        0.7609576599473278
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D11-030",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.26887710627186945,
+        0.44904178928636845,
+        0.28208110444176215
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D13-006",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3803221315854623,
+        0.3936400812446326,
+        0.22603778716990508
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D13-008",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.36227330424996257,
+        0.2825294855979793,
+        0.35519721015205813
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D13-011",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.23692890141218179,
+        0.16931771268762053,
+        0.5937533859001978
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 1,
+      "review_id": "D13-012",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.5876888097023121,
+        0.15182992190778788,
+        0.26048126838989993
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D7-001",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.20847481703198154,
+        0.40981155835706945,
+        0.38171362461094893
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D7-002",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.23361913221294303,
+        0.2825448497145469,
+        0.48383601807251014
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D7-003",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.25554046091266247,
+        0.30344218155450225,
+        0.4410173575328354
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D7-008",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.24102419303538755,
+        0.3636680922187142,
+        0.39530771474589826
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D7-009",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.28852328070310984,
+        0.46368247201319335,
+        0.2477942472836968
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D7-010",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.2763475480242876,
+        0.43585296803651585,
+        0.2877994839391965
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D7-012",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.27161517998132945,
+        0.4712414788725212,
+        0.2571433411461493
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D7-020",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.35250750449264673,
+        0.3301746673972134,
+        0.31731782811013975
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D7-023",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.378510606994728,
+        0.352296807564631,
+        0.269192585440641
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D8-001",
+      "actual": "High",
+      "predicted": "Low",
+      "probabilities": [
+        0.36355300446719274,
+        0.3624769310137117,
+        0.27397006451909556
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D8-008",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.20844651339710935,
+        0.5218301554457181,
+        0.2697233311571726
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D8-010",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.13213929894645315,
+        0.11022878220542859,
+        0.7576319188481183
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D9-006",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3169848265676625,
+        0.43518419484928805,
+        0.2478309785830494
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D9-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.1802535962045072,
+        0.2515865767056574,
+        0.5681598270898353
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D11-008",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.26302737288884953,
+        0.5169505597529527,
+        0.22002206735819782
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D11-009",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.23369632092080456,
+        0.2860566173681911,
+        0.48024706171100434
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D13-004",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4322484392459782,
+        0.34357338993968506,
+        0.22417817081433672
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D13-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2773135128463741,
+        0.24676767275927589,
+        0.4759188143943499
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D13-009",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.2728811755015909,
+        0.2857616452195916,
+        0.4413571792788175
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 2,
+      "review_id": "D13-010",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.31293478049013645,
+        0.5043277051475576,
+        0.18273751436230593
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D7-005",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.17243655755408144,
+        0.1459043557438505,
+        0.6816590867020681
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D7-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.14423154026494686,
+        0.16093263185523687,
+        0.6948358278798162
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D7-013",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4418912338624933,
+        0.32990606681206014,
+        0.22820269932544657
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D7-014",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.33259182093712725,
+        0.3345084148746897,
+        0.332899764188183
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D7-015",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.42587936895345974,
+        0.31511576387889195,
+        0.25900486716764826
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D7-017",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3473220832810967,
+        0.3831927040045052,
+        0.26948521271439807
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D7-018",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.3354772867757733,
+        0.2979320979798023,
+        0.3665906152444245
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D8-003",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.32412380866712365,
+        0.4444171509878251,
+        0.23145904034505133
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D8-004",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.2573403234706058,
+        0.1954041361269666,
+        0.5472555404024275
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D8-007",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.29515198792159175,
+        0.24704733251788397,
+        0.4578006795605243
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D8-012",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.28004325668670965,
+        0.4838541692638163,
+        0.23610257404947405
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D9-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2746906006702132,
+        0.2856250677841894,
+        0.43968433154559733
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D9-003",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.2998264618191766,
+        0.30672811548415546,
+        0.3934454226966679
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D9-004",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3980930004590982,
+        0.3342164343788818,
+        0.26769056516202
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D11-006",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.39971028811382053,
+        0.2642962986712608,
+        0.3359934132149186
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D11-017",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2939695961273416,
+        0.19092202360968202,
+        0.5151083802629763
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D11-021",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4291517586588345,
+        0.2655559797524828,
+        0.3052922615886827
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D11-022",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3239670327886204,
+        0.42323660949888664,
+        0.252796357712493
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D13-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.17118531513965854,
+        0.16336498867948582,
+        0.6654496961808557
+      ]
+    },
+    {
+      "seed": 20261114,
+      "fold": 3,
+      "review_id": "D13-005",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.3105336654241974,
+        0.24723311479107432,
+        0.44223321978472824
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D7-002",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.3247546553669499,
+        0.223619542642818,
+        0.45162580199023217
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D7-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.12084124176031903,
+        0.16930774892329134,
+        0.7098510093163896
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D7-010",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.32858154722712385,
+        0.37440302190752456,
+        0.2970154308653517
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D7-018",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3607039234849837,
+        0.30745197689104975,
+        0.3318440996239665
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D7-021",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.3292125387262196,
+        0.24660424541136652,
+        0.424183215862414
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D8-009",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.35210934918949854,
+        0.44226081358567565,
+        0.20562983722482583
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D8-011",
+      "actual": "High",
+      "predicted": "Low",
+      "probabilities": [
+        0.4321414654543003,
+        0.2624285258727529,
+        0.30543000867294684
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D9-006",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.39952669630063775,
+        0.3676963470331754,
+        0.23277695666618686
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D9-008",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.3747830546243102,
+        0.2671091679600708,
+        0.3581077774156191
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D9-010",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.515867747716049,
+        0.23277994344974082,
+        0.2513523088342101
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D9-011",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4408702273315372,
+        0.30436171462649586,
+        0.25476805804196695
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D9-012",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.2568796109269541,
+        0.30588599314408216,
+        0.4372343959289637
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D11-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.25950329956644197,
+        0.2573127730428258,
+        0.4831839273907322
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D11-011",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.24639923703566405,
+        0.21920055983090256,
+        0.5344002031334335
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D11-017",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.25401397492781846,
+        0.2612019872153806,
+        0.48478403785680085
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D11-024",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4739977176832211,
+        0.25288570380820385,
+        0.2731165785085751
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D11-028",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.3354538107753609,
+        0.23038139148232556,
+        0.4341647977423136
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D11-030",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.28577230681251053,
+        0.3452937464186231,
+        0.36893394676886637
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D13-002",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.29432674436517936,
+        0.2515763211823599,
+        0.4540969344524608
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 0,
+      "review_id": "D13-010",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.28443018172255663,
+        0.5237391209076395,
+        0.1918306973698038
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D7-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.3391645970662051,
+        0.27073254399777974,
+        0.39010285893601526
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D7-003",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.2227388618066164,
+        0.2747682459773607,
+        0.5024928922160229
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D7-004",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.20109622271505234,
+        0.2984242319219469,
+        0.5004795453630008
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D7-005",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.20920783192444312,
+        0.17762114297334888,
+        0.613171025102208
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D7-017",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.42871205419161496,
+        0.31506910855669923,
+        0.25621883725168587
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D7-024",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3284688800106796,
+        0.3546797847374125,
+        0.31685133525190784
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D8-010",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.1551651665803223,
+        0.13272769509067125,
+        0.7121071383290065
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D9-003",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.28489389582208186,
+        0.2951196056894724,
+        0.4199864984884459
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D9-004",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4783558132860528,
+        0.2909323190681244,
+        0.23071186764582272
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D9-005",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.25866605578949375,
+        0.2866006891334279,
+        0.4547332550770785
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D11-002",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.40048443119056615,
+        0.2908494730597977,
+        0.30866609574963605
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D11-008",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3418338537538503,
+        0.41018069962985076,
+        0.24798544661629895
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D11-010",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3560701846981402,
+        0.34530046501363865,
+        0.2986293502882211
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D11-014",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.29372863802547194,
+        0.49498771406760655,
+        0.2112836479069216
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D11-016",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.35949040792469217,
+        0.41143371501255765,
+        0.22907587706275015
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D11-029",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.15467375867149713,
+        0.15266396855677478,
+        0.6926622727717282
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D13-003",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.23357012027151008,
+        0.19570019570082822,
+        0.5707296840276617
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D13-008",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.3638598606045567,
+        0.30432177550005257,
+        0.33181836389539066
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D13-011",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2417854578135037,
+        0.19769243196598382,
+        0.5605221102205125
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 1,
+      "review_id": "D13-012",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.6137149050855794,
+        0.15597032118881285,
+        0.23031477372560777
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D7-008",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.23719922419404546,
+        0.3016761247503876,
+        0.4611246510555668
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D7-009",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3367230911309583,
+        0.4143491225816175,
+        0.24892778628742432
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D7-011",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.43944704401507784,
+        0.3148772731064197,
+        0.24567568287850244
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D7-013",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.481172952755022,
+        0.2846423858556611,
+        0.23418466138931682
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D7-014",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.3146229096895339,
+        0.33191723723806377,
+        0.3534598530724023
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D7-015",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.44216705827950903,
+        0.30591339968087755,
+        0.2519195420396134
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D7-019",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.42879432735541256,
+        0.3007120670908753,
+        0.2704936055537122
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D7-020",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.3464035719408898,
+        0.3450267552277509,
+        0.30856967283135933
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D8-002",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.1944466524909562,
+        0.15928574068598456,
+        0.6462676068230593
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D8-004",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.18566892670256135,
+        0.135236197866891,
+        0.6790948754305477
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D8-006",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.27278522967469904,
+        0.4522514946879731,
+        0.274963275637328
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D8-007",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.34720332713255275,
+        0.23017392480767415,
+        0.4226227480597732
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D8-008",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.2719698842212966,
+        0.49865819342390183,
+        0.22937192235480164
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D8-012",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.30002178038792804,
+        0.4800473262441024,
+        0.21993089336796964
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D9-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.23112594092247002,
+        0.3516869708518675,
+        0.4171870882256625
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D9-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.18097206881289066,
+        0.24582113676756012,
+        0.5732067944195491
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D11-009",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2634743696517052,
+        0.27293085204937,
+        0.4635947782989248
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D11-012",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.2486332298676329,
+        0.5278809882911346,
+        0.2234857818412325
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D11-025",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.34436912370041606,
+        0.34084816651305955,
+        0.3147827097865244
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 2,
+      "review_id": "D11-027",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.23673318536249122,
+        0.35018222211904587,
+        0.41308459251846286
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D7-006",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.17689762518926183,
+        0.24876420186127116,
+        0.5743381729494671
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D7-012",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.24398168701930198,
+        0.508766399804204,
+        0.247251913176494
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D7-016",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.33311970408689584,
+        0.3888992979634229,
+        0.2779809979496813
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D7-022",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4052173660055508,
+        0.3480031996410282,
+        0.24677943435342087
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D7-023",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.3600701720833132,
+        0.32288919360097407,
+        0.3170406343157126
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D8-001",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.3445832639970974,
+        0.385653223452292,
+        0.2697635125506106
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D8-003",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.43256105620811336,
+        0.334741887221398,
+        0.2326970565704886
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D8-005",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.33940653741942484,
+        0.38522576146664234,
+        0.27536770111393283
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D9-002",
+      "actual": "Medium",
+      "predicted": "High",
+      "probabilities": [
+        0.33516497855245186,
+        0.31007899032359715,
+        0.35475603112395093
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D9-009",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4257952307378374,
+        0.3730839282179334,
+        0.20112084104422914
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D11-006",
+      "actual": "Medium",
+      "predicted": "Low",
+      "probabilities": [
+        0.39596596299456305,
+        0.2720258582757609,
+        0.33200817872967603
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D11-020",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.10940461823437224,
+        0.12041079193119064,
+        0.770184589834437
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D11-021",
+      "actual": "Low",
+      "predicted": "Low",
+      "probabilities": [
+        0.4380018770829879,
+        0.2962410591025522,
+        0.2657570638144599
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D11-022",
+      "actual": "High",
+      "predicted": "Medium",
+      "probabilities": [
+        0.32197643280573535,
+        0.3868786358156541,
+        0.2911449313786105
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D13-001",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.18120981115760698,
+        0.1774411498623771,
+        0.6413490389800159
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D13-004",
+      "actual": "Low",
+      "predicted": "Medium",
+      "probabilities": [
+        0.34465627397216136,
+        0.3928733819675016,
+        0.26247034406033704
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D13-005",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.2967815383174148,
+        0.25727346609005053,
+        0.44594499559253464
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D13-006",
+      "actual": "Medium",
+      "predicted": "Medium",
+      "probabilities": [
+        0.28411549415869464,
+        0.4924259742647429,
+        0.2234585315765625
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D13-007",
+      "actual": "High",
+      "predicted": "High",
+      "probabilities": [
+        0.30968080254728353,
+        0.2421013678155746,
+        0.4482178296371419
+      ]
+    },
+    {
+      "seed": 20261115,
+      "fold": 3,
+      "review_id": "D13-009",
+      "actual": "Low",
+      "predicted": "High",
+      "probabilities": [
+        0.29476947635906614,
+        0.2756140212956646,
+        0.42961650234526927
+      ]
+    }
+  ]
+}

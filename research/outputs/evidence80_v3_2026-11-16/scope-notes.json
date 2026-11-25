@@ -1,0 +1,53 @@
+{
+  "checked_on": "2026-11-16",
+  "excluded_from_model_text": true,
+  "global": "Evidence statements describe vendor-publicized functionality. No Unum deployments or suitability are asserted. Null fields mean not established, not absence. Prior rating and priority files remain unchanged.",
+  "records": [
+    {
+      "review_id": "D13-008",
+      "company": "Akur8",
+      "issue": "Current site includes life-insurance and pension actuarial modeling, beyond the previous P&C-only review description.",
+      "sources": [
+        "https://www.akur8.com/",
+        "https://www.akur8.com/life"
+      ],
+      "action": "Ask reviewer whether the broader documented scope changes capability fit or strategic priority. Do not change either automatically."
+    },
+    {
+      "review_id": "D13-006",
+      "company": "Vanta",
+      "issue": "Vendor procurement assessment is directly documented in the help center. Some procurement integrations require the TPRM add-on.",
+      "sources": [
+        "https://help.vanta.com/en/articles/13688317-managing-vendor-procurement"
+      ],
+      "boundary": "Documentation supports vendor risk assessment before approval; it does not confirm Unum adoption or a complete purchasing system."
+    },
+    {
+      "review_id": "D11-012",
+      "company": "Rossum",
+      "issue": "Vendor-reported Trust customer case documents medical-invoice extraction, custom validation and ERP posting for an accident-claims coordinator.",
+      "sources": [
+        "https://rossum.ai/customer-stories/trust/"
+      ],
+      "boundary": "Invoice processing is not evidence of insurance benefit adjudication. Customer performance figures were not independently verified and are excluded from model text."
+    },
+    {
+      "review_id": "D7-008",
+      "company": "Pathwork",
+      "issue": "APS summaries, carrier matching and preliminary underwriting are documented.",
+      "sources": [
+        "https://www.pathwork.com/ai-life-insurance-underwriting"
+      ],
+      "boundary": "A possible disability-claims application remains a transfer hypothesis; this page does not establish claims administration."
+    },
+    {
+      "review_id": "D13-012",
+      "company": "Tennr",
+      "issue": "Referral intake, benefits investigation, prior authorization and order transcription are documented for providers.",
+      "sources": [
+        "https://www.tennr.com/solutions/health-systems"
+      ],
+      "boundary": "Provider-side care access is not proof of life or disability claims deployment."
+    }
+  ]
+}

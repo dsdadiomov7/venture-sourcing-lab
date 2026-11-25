@@ -1,0 +1,9 @@
+{
+  "files_sha256": {
+    "metrics.json": "61b09d6f6a66b0dfed259b24159930c03c546bb171d2ec4960889a0899485ce8",
+    "folds.json": "7efe5a05125653c752e8263a76451035746de1062bea3f34a2e62d78fcdda0f4",
+    "provenance.json": "27270e9b52b5ed9103fce2aebd9fdf946d8ffd5bfbcd7914a05cd9ae3845a09e",
+    "predictions.json": "f1397ba307e4f4d438b07c502a207e5e2e6ad2a2d053e7c0b9f2ab04abe37267",
+    "report.html": "b09fdf6b63935b253a7283654093e0bcfbb5721ed76f64700cb872a17f1c1f36"
+  }
+}

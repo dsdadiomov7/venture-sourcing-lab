@@ -1,0 +1,22 @@
+{
+  "input_sha256": {
+    "returned_workbook": "3abd9a76a8e5dc7a5562c67c68f5c4d2cf77ed6785e14c091564fab1a5de219f",
+    "original_workbook": "316b8d6a83faf942869cb1fa009d972a9d969328da6bb1d147c115a782e96af6",
+    "review_packet": "5e3d61f12f6ff6d3ac34be731fa0b4337ea704abaef634a78a222963d8fcbf29"
+  },
+  "record_count": 15,
+  "unique_ids": 15,
+  "valid_ratings": 15,
+  "nonempty_reasons": 15,
+  "non_review_value_or_formula_changes": [],
+  "comparison_scope": "Cell values and formulas, including added cells; formatting and cached formula results not compared.",
+  "raw_labels_and_notes_preserved": true,
+  "model_training_performed": false,
+  "performance_evaluation_performed": false,
+  "limitations": [
+    "Purposively selected previously reviewed companies.",
+    "Descriptions refreshed and analyst use-case prompts supplied.",
+    "One reviewer; labels can reflect private context absent from public descriptions.",
+    "Not a held-out performance test; do not compute generalization claims from this batch."
+  ]
+}

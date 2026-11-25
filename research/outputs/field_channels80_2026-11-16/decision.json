@@ -1,0 +1,9 @@
+{
+  "passed_development_gate": false,
+  "rule": "Mean macro F1 and NDCG@10 strictly increase; mean Precision@10 and Medium recall do not decrease. No automatic deployment.",
+  "deployed": false,
+  "independent_test": false,
+  "fit_count": 20,
+  "labels_changed": false,
+  "descriptions_changed": false
+}

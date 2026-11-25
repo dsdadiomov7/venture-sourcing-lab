@@ -1,0 +1,21 @@
+{
+  "filename": "Unum_Public_Capability_Review_50.xlsx",
+  "sha256": "3269485365b577192eb67142bcef14d918a0dfc7973b7c64d3701bfdf324b882",
+  "sheets": [
+    "Review",
+    "Evidence",
+    "Guide"
+  ],
+  "review_rows": 50,
+  "editable_columns": {
+    "C": "public_fit_required",
+    "E": "unum_priority_optional",
+    "F": "notes_optional"
+  },
+  "validation_dropdowns": 2,
+  "blank_required_labels": 50,
+  "frozen_panes": "C8",
+  "native_tables": 2,
+  "visual_review": "All three sheets rendered and inspected; main and supporting ranges legible.",
+  "native_excel_execution": "Not performed. Artifact Tool recalculation checked, saved XLSX structures and source values verified read-only."
+}

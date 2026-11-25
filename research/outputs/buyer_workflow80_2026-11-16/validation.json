@@ -1,0 +1,12 @@
+{
+  "predictions_verified": 800,
+  "arms": 2,
+  "companies": 80,
+  "repeated_group_folds": 20,
+  "independent_metric_calculations_match": true,
+  "audit_margins_match_saved_probabilities": true,
+  "no_h14_rescore": true,
+  "baseline_reproduction_max_probability_difference": 0,
+  "passed_development_gate": false,
+  "note": "P@10 equal within floating point tolerance; NDCG decline independently fails prespecified gate."
+}

@@ -1,0 +1,57 @@
+{
+  "dataset": "outputs/development36_2026-10-19/dataset.json",
+  "dataset_sha256": "a6fb63b019d40803d2412bec0dd17e4beb0ed3423bd0d5b4319b622b65b60b22",
+  "folds_sha256": "5a9137a2a036648fe99f5536e12c137d6faa08010fd356595c265b9750d71997",
+  "purpose": "exploratory_development_not_independent_test",
+  "vectorizer": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 1,
+    "sublinear_tf": true,
+    "stop_words": "english",
+    "strip_accents": "unicode"
+  },
+  "binary_classifier": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "solver": "liblinear",
+    "max_iter": 2000,
+    "random_state": 20261014
+  },
+  "graded_classifier": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 20261021
+  },
+  "threshold": 0.5,
+  "grades": {
+    "Low": 0,
+    "Medium": 1,
+    "High": 3
+  },
+  "keyword_config": "config/unum_applicability_d7_v0_5.json",
+  "keyword_sha256": "07d4b389b626139944936e47dceaedf30558aa16e2798048873170edde9f170b",
+  "methods": [
+    "original_binary",
+    "structured_binary",
+    "original_graded",
+    "structured_graded",
+    "keywords",
+    "always_review"
+  ],
+  "primary_ranking": "mean within-fold NDCG@3; each validation fold has 9 companies",
+  "secondary_ranking": "pooled out-of-fold Precision@5 and NDCG@5; mixes fold models",
+  "selection": "No automatic promotion. Original binary remains reference. No tuning or test-set scoring.",
+  "limitations": [
+    "36 selected companies, one reviewer",
+    "D7/D8 have different description style and selection histories",
+    "repeated folds are dependent, ranges are not confidence intervals",
+    "No controlled comparison with older D7/H8 metrics",
+    "MiniLM and Qwen are not rerun in this experiment"
+  ],
+  "training": "Binary targets High+Medium; graded targets Low/Medium/High with ranking score P(Medium)+3P(High), binary decision P(Medium)+P(High)>=0.5. All features fitted within train fold. Full-data exports are development candidates only."
+}

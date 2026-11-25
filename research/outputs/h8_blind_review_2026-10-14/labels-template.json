@@ -1,0 +1,218 @@
+{
+  "version": "h8-blind-applicability-v1",
+  "packet_sha256": "e3d6bfc545df05e5e17d8ff19d05be18793480a459cbe2da154aed55947c771b",
+  "purpose": "blind_test_not_training",
+  "labels_frozen": false,
+  "records": [
+    {
+      "review_id": "H8-001",
+      "company": "Lateral Care Inc.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-002",
+      "company": "Steward Holdings (US), Inc.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-003",
+      "company": "VPP WHS LLC",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-004",
+      "company": "Superhuman Platform Inc.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-005",
+      "company": "Notes Frequencies, Inc.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-006",
+      "company": "Fortem Technologies",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-007",
+      "company": "NDD on State Street LLC",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-008",
+      "company": "Maase Inc.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-009",
+      "company": "Jellicle Cast Album Ltd Liability Co",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-010",
+      "company": "VBG XLIII GLOBAL REIT LLC",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-011",
+      "company": "Swarm Defense Technologies, Inc.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-012",
+      "company": "Erad",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-013",
+      "company": "Evolution Metals & Technologies Corp.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-014",
+      "company": "Varda Space Industries",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-015",
+      "company": "Mangoceuticals",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-016",
+      "company": "Apogee Semiconductor, Inc.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-017",
+      "company": "Pictura Bio US, Inc.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-018",
+      "company": "UNLOKD, INC",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-019",
+      "company": "South Pacific Metals Corp.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-020",
+      "company": "Series 96-1 a series of StartEngine Private LLC",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-021",
+      "company": "Serco",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-022",
+      "company": "Relay",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-023",
+      "company": "Nscale",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-024",
+      "company": "Global Uranium Corp.",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-025",
+      "company": "EUCLYD",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-026",
+      "company": "newcleo",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-027",
+      "company": "Voltaback",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-028",
+      "company": "SafeSpace Global",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-029",
+      "company": "Xirang Kaiwu",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    },
+    {
+      "review_id": "H8-030",
+      "company": "Dialybrid",
+      "applicability": null,
+      "strategic_priority": null,
+      "reviewer_note": null
+    }
+  ]
+}

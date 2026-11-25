@@ -1,0 +1,4581 @@
+{
+  "status": "exclusion_registry_not_a_selected_final_test",
+  "records": [
+    {
+      "id": "R2-001",
+      "origin": "R2",
+      "company": "Miter",
+      "identity_keys": [
+        [
+          "description_host",
+          "miter.com"
+        ],
+        [
+          "name",
+          "miter"
+        ],
+        [
+          "product_description",
+          "software for construction contractors that combines payroll human resources expenses and field operations including construction specific payroll compliance"
+        ],
+        [
+          "title",
+          "exclusive construction tech startup miter raises 40m axios com"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMipgFBVV95cUxPelpERElacmhvYk5hMl9pRUFQaE5WN0tJb0RZQjcxcDhHYzB5eXF6a1NXMnVLeHRuUFIxa3ZaNi1uTGhrc0x3anhvMU5oWTBKRGJXOEdaRk1YZlhLRW53MU83S2k5X1RhcVVWdVhvT0xrVEZoTmozbmlvenB1UTBvNGxieVJYZmRteVZEZHFWN0xGMkVYbGJvWmNTLVJ5czE4eXdWZ2Z3"
+        ],
+        [
+          "url",
+          "https://www.miter.com"
+        ]
+      ]
+    },
+    {
+      "id": "R2-002",
+      "origin": "R2",
+      "company": "McAllen Digestive Surgery Center, LLC",
+      "identity_keys": [
+        [
+          "name",
+          "mcallen digestive surgery center"
+        ],
+        [
+          "sec_cik",
+          "2157689"
+        ],
+        [
+          "title",
+          "mcallen digestive surgery center llc sec form d filed 2026 09 30"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2157689/000215768926000001/0002157689-26-000001-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-003",
+      "origin": "R2",
+      "company": "STARTRADER",
+      "identity_keys": [
+        [
+          "description_host",
+          "startrader.com"
+        ],
+        [
+          "name",
+          "startrader"
+        ],
+        [
+          "product_description",
+          "trading brokerage offering access to forex shares commodities and other financial instruments through online trading platforms"
+        ],
+        [
+          "title",
+          "startrader raises lloyd s of london client fund insurance to usd 30 million in aggregate"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWhpeGYxdm5icDZDb2dqeDZhVzBKd05Qa0hZTWpsdW51UVVUVWRZYU02dmxzM2xNVXVVNHQtX2Npd1J0WWMxZWY5TWo1VFdIWDdENV8xXzFBT0wycjB4UUJjaUtOdzlPcGRmRmlNcEV4MmY1Y0tNMzhCU1RLQzFkZTlhRnZaMGZTTW1lbGNmNjF2ck15MEVNQ0w1MzduYW9mbl9fZS1xRG82bXlDLWEtTjU5dHVVbkloWWkyeXR0N1JVZw"
+        ],
+        [
+          "url",
+          "https://www.startrader.com/global/company"
+        ]
+      ]
+    },
+    {
+      "id": "R2-004",
+      "origin": "R2",
+      "company": "Sunflower Labs",
+      "identity_keys": [
+        [
+          "description_host",
+          "sunflower-labs.com"
+        ],
+        [
+          "name",
+          "sunflower labs"
+        ],
+        [
+          "product_description",
+          "builds autonomous drone security systems for commercial and industrial properties combining patrol hardware with monitoring and incident reporting software"
+        ],
+        [
+          "sec_cik",
+          "1876339"
+        ],
+        [
+          "title",
+          "sunflower labs sec form d filed 2026 09 28"
+        ],
+        [
+          "url",
+          "https://sunflower-labs.com"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1876339/000187633926000003/0001876339-26-000003-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-005",
+      "origin": "R2",
+      "company": "Endovia Health Sciences",
+      "identity_keys": [
+        [
+          "description_host",
+          "endoviasciences.com"
+        ],
+        [
+          "name",
+          "endovia health sciences"
+        ],
+        [
+          "product_description",
+          "develops a cannabinoid health sciences business through pharmaceutical development commercial partnerships and health and wellness products"
+        ],
+        [
+          "title",
+          "endovia health sciences closes initial funding to globenewswire"
+        ],
+        [
+          "url",
+          "https://endoviasciences.com"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPQXVkOE5tMXJOMjg4ekM3Qzd0TUwzVnBsZ2RST2R2RVdPRVFCbk9XNnltb2ZvX0doblB6YjdmMXM3WXRXMm54czlOY0E0ekk1aml3b0Y5RUM4dWI5VkgxY2RfWHhrOVA3MUdnRW5HREdka0dZb2ZibGNSWVZIUnd2bFNFMVV2RzhDanpNM2JFTDBpQnZITTYwOGtrLU1DZjFKOHVDeWgwdTlGbEhFd284ZGJNZVFJSGlUWklXUjJacWsxVTVORTZGZkg3UGhqRVNGZWw1WWx6ZlBLNWtXd2VsZDNYa3NxYlBRcVVsR3dVczY0WVI2MnI3N1k0bGtyUmRLM1F5MzRSNU5wVzQ0VU9Dd3AxazZUOG8xVFg4UTFJZDIxejl5d0Rwa3dkRVB5TUpEYzRCYnAta04"
+        ]
+      ]
+    },
+    {
+      "id": "R2-006",
+      "origin": "R2",
+      "company": "ARTBnk / ARTDAI",
+      "identity_keys": [
+        [
+          "description_host",
+          "artd.ai"
+        ],
+        [
+          "name",
+          "artbnk artdai"
+        ],
+        [
+          "product_description",
+          "provides art and collectibles auction data market indexes and valuation analytics artdai s subscription terms identify the operator as artbnk inc"
+        ],
+        [
+          "sec_cik",
+          "1924727"
+        ],
+        [
+          "title",
+          "artbnk artdai sec form d filed 2026 09 30"
+        ],
+        [
+          "url",
+          "https://www.artd.ai"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1924727/000192472726000003/0001924727-26-000003-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-007",
+      "origin": "R2",
+      "company": "Upstream Metabolics, Inc.",
+      "identity_keys": [
+        [
+          "name",
+          "upstream metabolics"
+        ],
+        [
+          "sec_cik",
+          "2151718"
+        ],
+        [
+          "title",
+          "upstream metabolics inc sec form d filed 2026 09 29"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2151718/000215171826000001/0002151718-26-000001-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-008",
+      "origin": "R2",
+      "company": "Frequency Exchange",
+      "identity_keys": [
+        [
+          "description_host",
+          "frequencyexchangecorp.com"
+        ],
+        [
+          "name",
+          "frequency exchange"
+        ],
+        [
+          "product_description",
+          "commercializes the nikki wearable wellness device through its fremedica business this description records the company s product positioning not verified health benefits"
+        ],
+        [
+          "sec_cik",
+          "1816133"
+        ],
+        [
+          "title",
+          "frequency exchange sec form d filed 2026 09 28"
+        ],
+        [
+          "url",
+          "https://frequencyexchangecorp.com/investor-deck/press-releases"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1816133/000181613326000001/0001816133-26-000001-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-009",
+      "origin": "R2",
+      "company": "Celaid Therapeutics",
+      "identity_keys": [
+        [
+          "description_host",
+          "celaidtx.com"
+        ],
+        [
+          "name",
+          "celaid therapeutics"
+        ],
+        [
+          "product_description",
+          "develops cell therapies using technology for expanding hematopoietic stem cells with applications in blood disorders regenerative medicine and gene therapy"
+        ],
+        [
+          "title",
+          "celaid therapeutics raises approx usd 2 6m in second close series b funding"
+        ],
+        [
+          "url",
+          "https://celaidtx.com/en/business"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVI0MzVWbnhITWt3UlZjWGZxTnoweUdlZUhqMUI3MlJMWFZ6eUZ0Sk1wTEtNcjJKSHZoYVBHM0dLSlZabkJJbk9saW1zUVMzRVJiVWFOZDRNa3pjT1Vyai1sbFF3WVh1Uks2cWZKbmkycWl1ZFpfUXBLNTI2Qi1pbXlmdlpFMXZCUVVyWlhqWENucU15NlpEM295eUk0SEs0WkxNMGJNcVJSWXktcXBnQ0NB"
+        ]
+      ]
+    },
+    {
+      "id": "R2-010",
+      "origin": "R2",
+      "company": "Advantage Insurance",
+      "identity_keys": [
+        [
+          "description_host",
+          "advantagelife.com"
+        ],
+        [
+          "name",
+          "advantage insurance"
+        ],
+        [
+          "product_description",
+          "offers private placement life insurance and annuities alongside captive insurance management services for business owners and high net worth clients"
+        ],
+        [
+          "sec_cik",
+          "1714763"
+        ],
+        [
+          "title",
+          "advantage insurance sec form d filed 2026 10 01"
+        ],
+        [
+          "url",
+          "https://advantagelife.com/about"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1714763/000171476326000003/0001714763-26-000003-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-011",
+      "origin": "R2",
+      "company": "Longtail Insurance Holdings Ltd.",
+      "identity_keys": [
+        [
+          "name",
+          "longtail insurance holdings"
+        ],
+        [
+          "sec_cik",
+          "2005033"
+        ],
+        [
+          "title",
+          "longtail insurance holdings ltd sec form d filed 2026 09 30"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2005033/000200503326000003/0002005033-26-000003-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-012",
+      "origin": "R2",
+      "company": "Numerant, Inc.",
+      "identity_keys": [
+        [
+          "name",
+          "numerant"
+        ],
+        [
+          "sec_cik",
+          "2158005"
+        ],
+        [
+          "title",
+          "numerant inc sec form d filed 2026 10 01"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2158005/000215800526000001/0002158005-26-000001-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-013",
+      "origin": "R2",
+      "company": "Westport Fuel Systems",
+      "identity_keys": [
+        [
+          "description_host",
+          "westport.com"
+        ],
+        [
+          "name",
+          "westport fuel systems"
+        ],
+        [
+          "product_description",
+          "supplies alternative fuel components and systems for the transportation industry including technology intended to reduce vehicle emissions"
+        ],
+        [
+          "sec_cik",
+          "1370416"
+        ],
+        [
+          "title",
+          "westport fuel systems sec form d filed 2026 09 29"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1370416/000137041626000022/0001370416-26-000022-index.htm"
+        ],
+        [
+          "url",
+          "https://www.westport.com/about-us"
+        ]
+      ]
+    },
+    {
+      "id": "R2-014",
+      "origin": "R2",
+      "company": "Serán Bioscience",
+      "identity_keys": [
+        [
+          "description_host",
+          "seranbio.com"
+        ],
+        [
+          "name",
+          "ser n bioscience"
+        ],
+        [
+          "product_description",
+          "provides drug formulation development and clinical manufacturing services to pharmaceutical and biotechnology companies"
+        ],
+        [
+          "title",
+          "ser n bioscience closes funding"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yZWVMNHM1NHc0YXRNUEI1amg3Y3RJUXNyTTE3d29KNEhSUlVORkZjSWFtTVdfZkx1UHdrQTg1aS1GRWhvMmtKc3MwMUkybWRBZjVJMFBZNzY2TGtobVhTX1pOd09TWG1MMjVaTko4eUlybWxsUzhn"
+        ],
+        [
+          "url",
+          "https://www.seranbio.com"
+        ]
+      ]
+    },
+    {
+      "id": "R2-015",
+      "origin": "R2",
+      "company": "Tiny Health",
+      "identity_keys": [
+        [
+          "description_host",
+          "tinyhealth.com"
+        ],
+        [
+          "name",
+          "tiny health"
+        ],
+        [
+          "product_description",
+          "offers at home gut and vaginal microbiome testing and related health guidance for consumers across different life stages"
+        ],
+        [
+          "title",
+          "tiny health raises 33m in series b funding"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXk0cUxPUnM0c21ZdkJjR1pVUnpBZENXNnBvNExEZkxUQ1ZPa2JkM2lQeWJBMVpsRzRXT0RjSDlkOUVTUE9FY2lMaDl5RVJfNzhvNHRYYnliWVNMVmt2ZFkwQ3cxbVdVSnNGRC1Ic2thUnhmZG9RU29sdjdsQ2lQRzJEM3I3UQ"
+        ],
+        [
+          "url",
+          "https://www.tinyhealth.com/about"
+        ]
+      ]
+    },
+    {
+      "id": "R2-016",
+      "origin": "R2",
+      "company": "Sironin",
+      "identity_keys": [
+        [
+          "name",
+          "sironin"
+        ],
+        [
+          "title",
+          "sironin raises 150 000 seed for ai mental health pill box dealroom"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1VfY2tjX1VRQTVkdDVxQjFhMHVhajF6WmFnQ21MU1dBeU1CSk9zWTNkcm9PYlpNaTNnZXN4YVhaQU5nWlFkQWJQbFNVUnJBQm16bjRvTWQtb3dGT0FybTQyQUJBR1U2SHFqOW95MktmcG4yem9Ma2o3R19vVS14TlZrM3JFWmstMHd4eUF3OFBraVA5X3c"
+        ]
+      ]
+    },
+    {
+      "id": "R2-017",
+      "origin": "R2",
+      "company": "Precision Neuroscience",
+      "identity_keys": [
+        [
+          "description_host",
+          "precisionneuro.io"
+        ],
+        [
+          "name",
+          "precision neuroscience"
+        ],
+        [
+          "product_description",
+          "develops brain computer interface technology that records neural signals from the brain s surface its website describes the interface as investigational"
+        ],
+        [
+          "sec_cik",
+          "1858288"
+        ],
+        [
+          "title",
+          "neuralink alum s precision neuroscience raises 250m to advance brain computer interfaces precision neuroscience closes oversubscribed 250m series d globenewswire precision neuroscience sec form d filed 2026 09 28"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHVPQ0F2WmxHX0RYbWF3Wktva0NldUZVWnJjWDVzNXQtN2lyMmgyQUVTRDBTVFdabEpXLXFubGJta1h1c005anljZ2htOHFNUXVHU1ZHb1Vnek9FcTg3ZnBPR3VRYlBxSTZwWU0wQ05xV2RfNEZwYk40S2tFd2NoRFZYMXpmbU03aWJLTWJFbUEtX1hHb1pLQmFBTk92SjVfZ29TOGFBY0RIMUlodWJzQl9zRUh4Rmc"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMizAJBVV95cUxPenZkOW5VZjF2TXR2WjJKOF9mNzRLZnV1WUtRVHVqeThxUWVrRTlGRnNSOFB2cXVFRnlVUkNqal9kVTk4S0hLYWxtZUx5V0tNU0ZXcDl6Wlp6UUhySE5IRWpwSmphVXhKZDBUOTEzcUZTSDIwUm5GY293VEQwQTIxcXpTeWRiSUFzOHNYYTl3SjFJRHdCZ19TQzd6MXNnVmI1Z2hoYlllWWwyVWtOcGZOYjNLb2lxZHFJVUNkS2IwSWR1QVZJd1ZHX25uZ0xJNURZUEhORFh6a2R2aTVNTk1ZbWQzcGtwdU1neEU0SzVIbVYtV2dGUk54eUowSDBaU0kwNDFrV2VfbnpvMHZWNldlcG1jcE9yWllWdm9CQkRMZWpzczVaSlB3OWVoTzRhYVhqUlhjSlJ0VkRRTXpyekM4QmhZTERSYlFfOWJVWQ"
+        ],
+        [
+          "url",
+          "https://www.precisionneuro.io"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1858288/000112329226001327/0001123292-26-001327-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-018",
+      "origin": "R2",
+      "company": "mutex",
+      "identity_keys": [
+        [
+          "description_host",
+          "recruit.mutex-inc.dev"
+        ],
+        [
+          "name",
+          "mutex"
+        ],
+        [
+          "product_description",
+          "develops reze software that uses ai to support medical insurance claim preparation checking and correction for japanese healthcare institutions"
+        ],
+        [
+          "title",
+          "mutex raises 2 8 billion in series a for ai receipt processing support reze for medical institutions bridge"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRmF2VEtjWUplRHhpaFU4dUFkM1ZhaExnbHdtYWhoNTBCaEE2TDVxcElXRE1KM2FIRHFuaERZWE93eU9peHBlVEx2Ynl1ODVWakN2NTc3R3dRLVVzZFFNcFBSV3BXTWxYb3huZTJ0eHNLWFdzd2FIbFpRR3V0NThxc2gwNEU4LVpMdkM5UXJwdGVHUmE3SXAya2xKTjM2azJOaWpHOGo5cGJIN3JnM2pmY2NsMDBzNlVPa1FEZkZMZmNuNWRUVEotNzByMDNFUkZJRWJ3cQ"
+        ],
+        [
+          "url",
+          "https://recruit.mutex-inc.dev/reze"
+        ]
+      ]
+    },
+    {
+      "id": "R2-019",
+      "origin": "R2",
+      "company": "Artificial Labs",
+      "identity_keys": [
+        [
+          "description_host",
+          "artificial.io"
+        ],
+        [
+          "name",
+          "artificial labs"
+        ],
+        [
+          "product_description",
+          "builds specialty insurance software for brokers and underwriters including digital placement algorithmic underwriting risk aggregation and reporting"
+        ],
+        [
+          "title",
+          "insurtech artificial labs raises 45m series b rebrands after us and german expansion dealroom"
+        ],
+        [
+          "url",
+          "https://artificial.io"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdFNETnp2aEIwLXJxUDluQ21TU1lHVnlXTHVGdzFHNEMwU3VMUTBvdU1yZGFxc1liUXpfcVJtQnRKQVJWY2F4bUJnaWV5R1l5WFRiMGc0ejAzSUN1eFZxcnpNWUMtSEhSZTNDUjZkaS1Hd2E0X09oa0dOdFduWXE2R1JTMndzcURMSWRUc0c3dng1VnBYYmFINTNtZkdYRDAtaUxFaU1QakNsLVp2Uk14azNBTlJOYU44dWc"
+        ]
+      ]
+    },
+    {
+      "id": "R2-020",
+      "origin": "R2",
+      "company": "Zenflow",
+      "identity_keys": [
+        [
+          "description_host",
+          "zenflow.com"
+        ],
+        [
+          "name",
+          "zenflow"
+        ],
+        [
+          "product_description",
+          "develops the spring implant a device intended to relieve urinary symptoms associated with benign prostatic hyperplasia"
+        ],
+        [
+          "title",
+          "zenflow secures 52m series d financing and announces exclusive u s distribution partnership with cook medical globenewswire"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbndsRm1ObG41Zk5kV3FfRDlRM192dzVOUmZGblpWdVE2Q05IbkhRVEhwUjNvUnp2SmZVTTBKa3BDTmlXelFZVEhWbC05aG9vMzNkNlpEY1I1YzktS0R1N1VXeTZDOWh3NlgyLWlyLU5ncDloWUdTMlhES2tJNnVuZmNPSUxRZU5LR3h0bDdrYk9BbjhiOU1ZVE40SElmQUVpYTl0SVcxSzc1ckxaRTNfNS1XMWFNdGR1SUc3MUotV180bXlIOVh4SmUyQzZaMVZKTlJET1JyXzVsTDNUcjdfVlF5RDRnOEF2c1VLSTdSMXZKNFYzZmxmZk54cHVNaGpWTUh0MDNTU2Zod0dDaVE"
+        ],
+        [
+          "url",
+          "https://www.zenflow.com"
+        ]
+      ]
+    },
+    {
+      "id": "R2-021",
+      "origin": "R2",
+      "company": "Circlz Labs, Inc.",
+      "identity_keys": [
+        [
+          "name",
+          "circlz labs"
+        ],
+        [
+          "sec_cik",
+          "2157485"
+        ],
+        [
+          "title",
+          "circlz labs inc sec form d filed 2026 09 28"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2157485/000215748526000001/0002157485-26-000001-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-022",
+      "origin": "R2",
+      "company": "First Atlantic Nickel & Cobalt",
+      "identity_keys": [
+        [
+          "description_host",
+          "firstatlanticnickel.com"
+        ],
+        [
+          "name",
+          "first atlantic nickel cobalt"
+        ],
+        [
+          "product_description",
+          "mineral exploration company developing a nickel cobalt alloy discovery at the pipestone xl project in newfoundland"
+        ],
+        [
+          "title",
+          "first atlantic nickel cobalt raises total of 9 9 million globenewswire"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPaS1EOUVvNG8tZjBWNElPS1lJQVRnYnZyczdIV0lmcXJ4a09DdFhtWkVpWlAzaWoxc1NrODNOTzJZWkVTbnd6dkNDc2dqdVk5dkI0ZGo5d0M3dFloN0tYb2J4SDluTkVUN2QxMEZiQjZJenV5MEwxbm9WaUNuS1lLdXRmVDJMQlVoLXUwT2NUNlMzVXlrRG4teHl5TXNJbVVJV2hUMFpmSHNUc3B1cWlsSk9ibTFheVNCWW45TGsySGhILUtjTG5Vb0VxQ3pGMVBLVW1NUVNxNVd3RXJrUDI3Sm9EeGlzTXVOR1VYd2o3cW9HNWc5M2ZpZ2hpV0NlaU14YWF4cEoxRkhYdE1ITUhlWjRJYWh3bExuajBCUGNpYUhxbDlVOWZvSXVWTmw5eFZzcTd6U2x3cjBLVENiU3R6UnFlUmhwMFNKbmdjTlFHOG9mYkxDdWxhVVdnd0NfWE5NVDA2RWwwX1Utdng0"
+        ],
+        [
+          "url",
+          "https://www.firstatlanticnickel.com"
+        ]
+      ]
+    },
+    {
+      "id": "R2-023",
+      "origin": "R2",
+      "company": "EliseAI",
+      "identity_keys": [
+        [
+          "description_host",
+          "health.eliseai.com"
+        ],
+        [
+          "name",
+          "eliseai"
+        ],
+        [
+          "product_description",
+          "provides conversational ai for housing and healthcare operations healthcare products automate patient scheduling reminders follow up calls and billing questions"
+        ],
+        [
+          "title",
+          "eliseai raises 350m at 4b valuation from a16z and bessemer to automate housing and healthcare"
+        ],
+        [
+          "url",
+          "https://health.eliseai.com/voiceai"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbUtUWi02YXJsYjJSTE5DbDBwbkpyMVlleHI4ejhtTTVLRWRON0ZaVFphZllTbE5hZ0NqWlFqLVdVUFEwZ2d1TTFGaC1CMWZ3cER3R0p3aGUzTGh0ZUdmY3Zmams5THBQZTdadHdoeXFMS0V5T0s3WWY0QzczZDZicHlRZEQ5UWw5NmR1UjZmVzFTNDQxZ1g2NmRyN1ZvUnVNbXJXNWpOeUlaYnZjVFBtZk1LTTc0Qy1BOEFBV0VPVQ"
+        ]
+      ]
+    },
+    {
+      "id": "R2-024",
+      "origin": "R2",
+      "company": "Aptadir Therapeutics",
+      "identity_keys": [
+        [
+          "description_host",
+          "aptadir.com"
+        ],
+        [
+          "name",
+          "aptadir therapeutics"
+        ],
+        [
+          "product_description",
+          "develops rna therapeutics designed to reprogram dna methylation in disease using modified rna oligonucleotides"
+        ],
+        [
+          "title",
+          "aptadir therapeutics closes 40m in seed funding"
+        ],
+        [
+          "url",
+          "https://aptadir.com"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXhacWNGT1AzMG5NUjZWY2pOSjhmWkpWN2pqYXM5MXlHS3U0U1NJcjBhTTJwYTZPUEtsVmNOQlFTbWxpcWZ1eE91ME5ZSXhLWmVfTllnXzJCR29GQUFIazllTS16ZFFGMWtMd0M2ZXFQc3BWNnhjWnBZM2d6clR0SVVlM29WY1dNeGYtZ25n"
+        ]
+      ]
+    },
+    {
+      "id": "R2-025",
+      "origin": "R2",
+      "company": "PFARADIGM Health, Inc.",
+      "identity_keys": [
+        [
+          "name",
+          "pfaradigm health"
+        ],
+        [
+          "sec_cik",
+          "2156162"
+        ],
+        [
+          "title",
+          "pfaradigm health inc sec form d filed 2026 09 28"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2156162/000123191926001228/0001231919-26-001228-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-026",
+      "origin": "R2",
+      "company": "Parakeet Health",
+      "identity_keys": [
+        [
+          "description_host",
+          "parakeethealth.com"
+        ],
+        [
+          "name",
+          "parakeet health"
+        ],
+        [
+          "product_description",
+          "provides ai software that automates inbound and outbound patient access workflows for healthcare providers"
+        ],
+        [
+          "title",
+          "parakeet health raises 10m in series a funding"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcUJaWjA2TW5fRjBkWjB0VEV2cGRCNzRVNlpvRm5BejJtT1NoZ2QtRTEwLTBLc3lnX1FydHFSb0hSUDFtOHU1d2xtSF9MN0hsejdVdGRTN203X2ItUUtHaUdmSW5xdFZtdVk1UW02eWw1ODM2NXpsY2Y5cEVGWXF3TlFUajkySmpXTk00"
+        ],
+        [
+          "url",
+          "https://parakeethealth.com"
+        ]
+      ]
+    },
+    {
+      "id": "R2-027",
+      "origin": "R2",
+      "company": "Usawa Care",
+      "identity_keys": [
+        [
+          "description_host",
+          "usawacare.com"
+        ],
+        [
+          "name",
+          "usawa care"
+        ],
+        [
+          "product_description",
+          "provides families with ongoing access to dedicated doctors and remote healthcare guidance including pediatric care"
+        ],
+        [
+          "title",
+          "portugal s usawa raises 3m seed to bring its ai health platform to the us dealroom"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTFyRDlObnBpcGhhSl93cGgwbFRCSWtacmFnMDhpcXZwLUVDaThLN1R6U20zMVVWakRoMlN6WXdIdTA5ZzdIaHBVWVNsdnQ0cEFLTWs1eGdXeXc2cWUyc3k1YVYyb19DdUszLVkwOE8wS2dpTlpyNWswY1ktUUJHaEJpOXhxM25qVml1SE1YbzQtdDJ2ZTN0emNSemhqbmtROWI1UzlBc0JBUUU"
+        ],
+        [
+          "url",
+          "https://usawacare.com/about"
+        ]
+      ]
+    },
+    {
+      "id": "R2-028",
+      "origin": "R2",
+      "company": "OptoVista Holdings, LLC",
+      "identity_keys": [
+        [
+          "name",
+          "optovista holdings"
+        ],
+        [
+          "sec_cik",
+          "2036372"
+        ],
+        [
+          "title",
+          "optovista holdings llc sec form d filed 2026 09 25"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2036372/000203637226000003/0002036372-26-000003-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-029",
+      "origin": "R2",
+      "company": "Cargo Produce",
+      "identity_keys": [
+        [
+          "description_host",
+          "cargoproduce.com"
+        ],
+        [
+          "name",
+          "cargo produce"
+        ],
+        [
+          "product_description",
+          "provides software and services for importers and exporters to coordinate international supply chains monitor disruptions and arrange trade financing"
+        ],
+        [
+          "sec_cik",
+          "2154106"
+        ],
+        [
+          "title",
+          "cargo produce sec form d filed 2026 09 28"
+        ],
+        [
+          "url",
+          "https://cargoproduce.com/en/international-supply-chain-management-platform-cargo-produce"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2154106/000215410626000002/0002154106-26-000002-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-030",
+      "origin": "R2",
+      "company": "Tandem Health",
+      "identity_keys": [
+        [
+          "description_host",
+          "tandemhealth.ai"
+        ],
+        [
+          "name",
+          "tandem health"
+        ],
+        [
+          "product_description",
+          "provides an ai medical assistant for european clinicians supporting visit preparation clinical documentation follow up and source linked clinical answers"
+        ],
+        [
+          "title",
+          "swedish company secures 100 million to scale ai across european healthcare arcticstartup arcticstartup"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxZFZjdXQtQ09nWXZTV2dTYVhYT2dUczJiS0F4QTZQal9LRmRCSDJNUkRsUDB5bFhJZloxOTg0WmltZE9uZXVXZmJSM0gxOXJiOFlleTI3OXdyS292TEZJTUJR0gFiQVVfeXFMUHFkVmN1dC1DT2dZdlNXZ1NhWFhPZ1RzMmJLQXhBNlBqX0tGZEJIMk1SRGxQMHlsWElmWjE5ODRaaW1kT25ldVdmYlIzSDE5cmI4WWV5Mjc5d3JLb3ZMRklNQlE"
+        ],
+        [
+          "url",
+          "https://tandemhealth.ai"
+        ]
+      ]
+    },
+    {
+      "id": "R2-031",
+      "origin": "R2",
+      "company": "Pocket Bard",
+      "identity_keys": [
+        [
+          "description_host",
+          "pocketbard.app"
+        ],
+        [
+          "name",
+          "pocket bard"
+        ],
+        [
+          "product_description",
+          "creates an audio application with music ambient sound and effects that adapt to tabletop role playing game sessions"
+        ],
+        [
+          "sec_cik",
+          "2140854"
+        ],
+        [
+          "title",
+          "pocket bard sec form d filed 2026 09 29"
+        ],
+        [
+          "url",
+          "https://www.pocketbard.app"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2140854/000109690626001473/0001096906-26-001473-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-032",
+      "origin": "R2",
+      "company": "Kasvu Therapeutics",
+      "identity_keys": [
+        [
+          "description_host",
+          "kasvutx.com"
+        ],
+        [
+          "name",
+          "kasvu therapeutics"
+        ],
+        [
+          "product_description",
+          "develops medicines for brain disorders using research on neuroplasticity originating at the university of helsinki"
+        ],
+        [
+          "title",
+          "kasvu therapeutics raises 30 million series a financing globenewswire"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOSHNLWVp3RGNyS3RhYmlMMTQxTi14N0VuQ3VXVVNqMC0yZDR0R0hrYWpoX0lHbnN4dW5fUWV3OEVHZGRQQmpXYXFiRV82dVdiM1IzUVFwOXN1OE5oU3k0bGZZQ3JOaE5ma1ZvOTRZeVpOQmlTWmUwU3BtUmJUdFF1dERLRlctLTlTZm4xdndqSlJhVXJXQzBSdnN6R1l4dWxGUFlzbUM2dG5jREVDXy1DNTBMOVQxUnNEWHBFcXFhdUtvUWpXenhJbEpLR3ZWanV1S0d2MXhURFRVbTlnQV90dW1WaFdnaHJuREhxU1ppU3A0UE5kZDFOSXV4b0c5M0VVUmczRGpvNHRfNHp2SnkydTRvTTFDRlNvYUIxUkotRW0zZXJFVXpzYXhTUXNXS3NVeDdjVC1hVDhKM1p3eVpNSkhWQTh6cU1mVTFXRzhXemdsRVlGZ3ZWQWFCRHVhNEhKYkxucGVNOFJSallN"
+        ],
+        [
+          "url",
+          "https://www.kasvutx.com"
+        ]
+      ]
+    },
+    {
+      "id": "R2-033",
+      "origin": "R2",
+      "company": "Yerk, Inc.",
+      "identity_keys": [
+        [
+          "name",
+          "yerk"
+        ],
+        [
+          "sec_cik",
+          "2157609"
+        ],
+        [
+          "title",
+          "yerk inc sec form d filed 2026 09 29"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2157609/000215760926000001/0002157609-26-000001-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-034",
+      "origin": "R2",
+      "company": "ALTHEA TECHNOLOGIES PBC",
+      "identity_keys": [
+        [
+          "name",
+          "althea technologies pbc"
+        ],
+        [
+          "sec_cik",
+          "2032434"
+        ],
+        [
+          "title",
+          "althea technologies pbc sec form d filed 2026 09 24"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2032434/000203243426000001/0002032434-26-000001-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-035",
+      "origin": "R2",
+      "company": "Xisiid Intelligence",
+      "identity_keys": [
+        [
+          "linkedin_company",
+          "xisiidintelligence"
+        ],
+        [
+          "name",
+          "xisiid intelligence"
+        ],
+        [
+          "product_description",
+          "develops brain inspired ai models memory systems and digital assistants drawing on computational neuroscience for enterprise and personal applications"
+        ],
+        [
+          "title",
+          "brain inspired ai neo lab xisiid intelligence raises seed funding yahoo finance singapore"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QbVdibHUyalN1UVBqQ2xCeWY0ajRaSUdNUE1kNDhYY0tNRGxCejdzYVJHLUVWT0RPZTdxYkM3VDMwZnpHQkNPcm11VDUzWlRmbnRhSTdQQWlrRVNkUXh5OXB1U0NrUzZOLU1pUmVXT215LWNHVFZrWEtpYlN4MW8"
+        ],
+        [
+          "url",
+          "https://www.linkedin.com/company/xisiidintelligence"
+        ]
+      ]
+    },
+    {
+      "id": "R2-036",
+      "origin": "R2",
+      "company": "Chamelio",
+      "identity_keys": [
+        [
+          "description_host",
+          "chamelio.ai"
+        ],
+        [
+          "name",
+          "chamelio"
+        ],
+        [
+          "product_description",
+          "provides an ai platform for in house legal teams to organize contract knowledge and automate intake review redlining and other legal workflows"
+        ],
+        [
+          "title",
+          "israel based legal ai co chamelio raises 26m series a law360"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZy1mT09RMVJrbVNFU3E5Q2hNTkVBSnEyQW9ROTVsOUJuUlJfR3Z2a3F3aGRVYjBMWFBZclVJd1ppV3FMNU1sR0ZwT2dmQTZSTTh2RFlmbUlQRW13aUNfU2M0WFNHZTU5Ym5xY2k2SDIySUg0ejN6anRtSllyQUR1d01hY2JjTmEweDNWS0xGdXQxWGNVOVBaRllxVzhjYVhP0gFeQVVfeXFMT2pMNXBQZUsxR0l4WU9naGY4WDV3clJvZ0N2bEs1M09fVDY3dzhJZG5YbTE5VXZtUDd3cUs2dEFMcFBYUlhwZG0wZFM4dG1kV3ZRdERuSVJqRWc1Ym04QQ"
+        ],
+        [
+          "url",
+          "https://www.chamelio.ai"
+        ]
+      ]
+    },
+    {
+      "id": "R2-037",
+      "origin": "R2",
+      "company": "p°Motion",
+      "identity_keys": [
+        [
+          "linkedin_company",
+          "pmotiontech"
+        ],
+        [
+          "name",
+          "p motion"
+        ],
+        [
+          "product_description",
+          "develops a movement intelligence platform for athletes applying movement science to sports performance and youth sports"
+        ],
+        [
+          "title",
+          "p motion raises series a to expand ai powered predictive movement health platform pulse 2 0"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdXhqNkNMb2xHamhlTDFFRVJGWVlEallsVzhJUWNfay1ybWRQWDZ4dFpQcGFmMVU5aUh5OXZQd1dKNDBpWl9HMjdXV3lsLXpQUzZmSENIWFlJSWtIaWhHRVNkZnhIQzVINW56WWwwQkhzc3Z5SGhJTTktM04wOHViN0RVUV9xZXVqbXdPSWpaTGR1X203QjhHNmZ1MDEyY0JzNEHSAacBQVVfeXFMTUxwNVVtQTM1XzhObGd2V0hvU3lzdUpxUDktaG9pZFh4Q1Z1MHJCRy1kM0Y5dWc5X1FHZGtsZXhHWDl4ak5FVFBlendoN25qaGZXV0tBaVYzUGRMOFplaURkeHFFU29PcnQtVHVVejM5eHJ6aUV2NjJ2STBEbTZGTXlJWjlNSUE5SkNLNllnenRteHkxTlVNUjZMdGNnbDVMakRmTVB1TW8"
+        ],
+        [
+          "url",
+          "https://www.linkedin.com/company/pmotiontech"
+        ]
+      ]
+    },
+    {
+      "id": "R2-038",
+      "origin": "R2",
+      "company": "Outmarket AI",
+      "identity_keys": [
+        [
+          "description_host",
+          "outmarket.ai"
+        ],
+        [
+          "name",
+          "outmarket ai"
+        ],
+        [
+          "product_description",
+          "provides ai tools for insurance brokerages including quote comparisons policy checking coverage analysis benefits comparisons and other document workflows"
+        ],
+        [
+          "title",
+          "insurtech outmarket raises 34 5m just months after prior round outmarket ai raises 34 5m in series b round insurance edge outmarket raises 34 5m series b to scale ai insurance workflows unite ai outmarket in california ai raises 34 5m series b claims journal"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1MlYxVlRKX1BFOUNwckVpTGRuUXhiTU9YNGxfWFN1dTVTZG9fQWRLNGJYVmhqSDBUS0tnbUU0RzZSUkt0UWhsXzNkVEFMTGRDQ0lZbXl3c3Bhd2w0S3pCbEVBUUtJSEJQR1puZ3Vvb2h4alE"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMW9zS2xKc1lqdTVNRHVwVnN3TGgyWW94ZjNkMFlvcmViWGlzcy0wUDE1bjhOQk5hWUdNdk5mcXFqSENQVGdYNlV3UDVzSk1RbW85VTR5LUpmMlVRRDZVRjllUk12ODRSM29RTzczWEhkZmhGQUp0QjJjTG1EdnRYZW5oMlRwQWV2Nmc"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHJMU1c3VmFhZzNXMml3YnRSelpneHNfTFBvOHB1bFA0S1RXUmtPRlZPV3VGTFJmU0piRkt0REg1MG1sLWF5YW83ektTUnNCOHJhR0k5eVRmOHRwY29sX1l5SHZ1SjhXdnBKUW9yYlotdlpoNXJidDlaWHV2T3Bfc3IyY3hSODFUMnc"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUVJtcGYwOGYzSEh4c3hzY21EcTdxajNvWXViTFVucmFZUm95VnhMYmFjRDRQaGlwWGVTY3c5b1lCNTM3N2VJUzNMRW9kcWo5TGJtMG9iemFyWDRCS3hWd1VwZTdfR2pIWFVueXhZamMyRGR6MlJlMVBxU1A2ZG01UzhWWVBMSUIyX1FqY2NPaDQtLTcxZU9wbXRpMGxOMms"
+        ],
+        [
+          "url",
+          "https://outmarket.ai/blog/outmarket-raises-34.5-million-series-b-four-months-after-our-series-a"
+        ]
+      ]
+    },
+    {
+      "id": "R2-039",
+      "origin": "R2",
+      "company": "Iovance Biotherapeutics",
+      "identity_keys": [
+        [
+          "description_host",
+          "iovance.com"
+        ],
+        [
+          "name",
+          "iovance biotherapeutics"
+        ],
+        [
+          "product_description",
+          "develops and commercializes tumor infiltrating lymphocyte cell therapies for people with cancer"
+        ],
+        [
+          "title",
+          "iovance biotherapeutics raises full year 2026 revenue guidance to 410 to 420 million globenewswire"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUl9OSGRyU3lUNnU2QUh4cEFQNjRRRlRSTEdOdFdCV2hmWTY3STVYYWZfdE1sRUdNbkRJT0EwZW9BRjdVb1QwRGc0em5CNEVWUWNZWlVSa0JlWmc3Q0ZKQm1sUS1McjZGSWdpYjZDbUFFcUZOM0hxbkNPN0JkdE13aVltQ1QzZVNBVHM4UnBjSnNIbkVyLW9hSkxncTZrYUp0a3YtdldHcWZvc1hhZDh5M05kSjR4eVFtTkp2RFVPclNfMWhiNWpGN3Faa1h1RDA2dERTNm1SRklnalNLMk1hMGwyVVNmcTRxQVdubA"
+        ],
+        [
+          "url",
+          "https://www.iovance.com/culture"
+        ]
+      ]
+    },
+    {
+      "id": "R2-040",
+      "origin": "R2",
+      "company": "Audivi AI",
+      "identity_keys": [
+        [
+          "description_host",
+          "audivi.ai"
+        ],
+        [
+          "name",
+          "audivi ai"
+        ],
+        [
+          "product_description",
+          "develops ai voice ordering systems for quick service restaurant drive through lanes integrated with restaurant operating systems"
+        ],
+        [
+          "sec_cik",
+          "2057538"
+        ],
+        [
+          "title",
+          "audivi ai sec form d filed 2026 09 28"
+        ],
+        [
+          "url",
+          "https://audivi.ai/audivi-ais-drive-thru-system-going-to-market-with-national-chains"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2057538/000205753826000003/0002057538-26-000003-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-041",
+      "origin": "R2",
+      "company": "Destro AI",
+      "identity_keys": [
+        [
+          "description_host",
+          "destroai.com"
+        ],
+        [
+          "name",
+          "destro ai"
+        ],
+        [
+          "product_description",
+          "builds industrial ai and robotics software that coordinates human and robot workflows including autonomous forklifts and mobile robots"
+        ],
+        [
+          "title",
+          "destro ai raises 8m in seed funding to coordinate warehouse robot fleets ai insider"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWlZSV3VyZlN2RFQwN0RrOVhWVGd4SWpicFh5RG5lQ1FJOFlFM0RyNzlBM3Fmb1ZwWlQyaGl0WTZLdWdNVy1QUlhmRVpheS1pbUlDbWoyWVV6dWVVbk9KdUU0Y3VoejR6NE9uMjVhdGZBQnZOSFhWTGk3Sk9NRWRRQ01QUldxMnN2RXVWZFhSSTZpaThxYzlWUTNnSk0tSmlaeDM0ZkhqYmFmbVBuak9N"
+        ],
+        [
+          "url",
+          "https://www.destroai.com/mothership-os"
+        ]
+      ]
+    },
+    {
+      "id": "R2-042",
+      "origin": "R2",
+      "company": "Spott",
+      "identity_keys": [
+        [
+          "description_host",
+          "spott.io"
+        ],
+        [
+          "name",
+          "spott"
+        ],
+        [
+          "product_description",
+          "provides an ai based applicant tracking and customer relationship management platform for recruiting firms including candidate outreach and recruitment workflows"
+        ],
+        [
+          "title",
+          "ex mckinsey bain and bcg trio s spott lands 21m to build ai recruiting platform"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSk5XUWF1a25nYWJ6VUFocnMzNnVLSmRibDdiRXBmOHdTcGpMNEF2X3Q0UEZVTlppVmFPWFR6YmlJU1c5MUNESUo1eGcxN2cwYVZsZW1tV2R1VHZYakVmUlFGS3d4V0kySFhkdlR0LWVLU2tsMWRpVk1HSjhVY29aYXpoTlNlUk9NaC1VVG91dndJMWFkZG9QblY4dU8xNU1hNmtyb1BFZ01rVjQ"
+        ],
+        [
+          "url",
+          "https://spott.io/press"
+        ]
+      ]
+    },
+    {
+      "id": "R2-043",
+      "origin": "R2",
+      "company": "Aligator",
+      "identity_keys": [
+        [
+          "linkedin_company",
+          "aligator-ai"
+        ],
+        [
+          "name",
+          "aligator"
+        ],
+        [
+          "product_description",
+          "provides ai media monitoring sentiment analysis and reputation management software for communications teams in middle eastern and multilingual markets"
+        ],
+        [
+          "title",
+          "aligator raises 1 2m in seed funding"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vcldzTDVGU2RKdXdCZE92MFFWLTVYaWJERmRveDdyUUgwbkZCR19QWVJ0cEctUEJ4Zlg5eWR0UXhZeFhSQlI4SUZuNmc4NlBsY2tkX2k3VHBTQUgtREtvWTU3Q3AxSkh3WmxCRDRHcjRzWEtBbHF5Y3d1MGZ6dw"
+        ],
+        [
+          "url",
+          "https://www.linkedin.com/company/aligator-ai"
+        ]
+      ]
+    },
+    {
+      "id": "R2-044",
+      "origin": "R2",
+      "company": "YYForce",
+      "identity_keys": [
+        [
+          "description_host",
+          "yyforce.ai"
+        ],
+        [
+          "name",
+          "yyforce"
+        ],
+        [
+          "product_description",
+          "provides workforce deployment and facilities management services using digital platforms ai automation and robotics"
+        ],
+        [
+          "title",
+          "yyforce secures s 15 96 million in new multi year singapore facility services contracts globenewswire"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUDQxYzM5cmg4WC1yZVUtcWJ2SEpacFZxa2RZNjg1WjJKU2p0YkMxdGJTN2pFbXlLNDJrTlh1TFQ1NlNWYjVPN1E1SnhqUFBxWDAxc1RSTTdvSE9wLWVNbFNfeE9qdVJpakpaVFUtNkFyQU52RGc1bTRLSFEyeHowV2pXT0stTVRscGhOYkpQcHdIODhRbU1VQl9odlRxU29zSDlhS0VCVFlfMXV0aHB2ZWJwWXRjLTJsTFdoeUpRWGJoQ25WemVLTG1Oc2Y2bV82VTMtV2RkUnR2ODM1LW9lRmJ1MEx1cGRQYk5Ib2o3Y04"
+        ],
+        [
+          "url",
+          "https://yyforce.ai/about-us"
+        ]
+      ]
+    },
+    {
+      "id": "R2-045",
+      "origin": "R2",
+      "company": "Niobium Microsystems",
+      "identity_keys": [
+        [
+          "description_host",
+          "niobium.co"
+        ],
+        [
+          "name",
+          "niobium microsystems"
+        ],
+        [
+          "product_description",
+          "develops hardware accelerated encrypted computing technology and developer tools that allow data processing while the data remains encrypted"
+        ],
+        [
+          "sec_cik",
+          "2005917"
+        ],
+        [
+          "title",
+          "niobium microsystems sec form d filed 2026 10 02"
+        ],
+        [
+          "url",
+          "https://niobium.co"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2005917/000200591726000003/0002005917-26-000003-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-046",
+      "origin": "R2",
+      "company": "Corridor",
+      "identity_keys": [
+        [
+          "description_host",
+          "corridoradvisors.com"
+        ],
+        [
+          "name",
+          "corridor"
+        ],
+        [
+          "product_description",
+          "combines human advisors and ai to provide employee health benefits brokerage and guidance for small businesses"
+        ],
+        [
+          "title",
+          "corridor raises 25m seed round to use ai for small business health benefits citybiz"
+        ],
+        [
+          "url",
+          "https://corridoradvisors.com/newsroom/corridor-launches-with-25m-seed-round-led-by-bain-capital-ventures"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmtGcE5adC11UTZLM1h3aWNjNm0xVW9ZY1puckpEbl90aVFzazNxRWk3OFpQdGZRSTNHckxvcGVCcU81eGpWcEFnZUlwbUtoTnJFY3ZPSzNkM2RMek1CN0lqUTJYZzJvY1J4R0cxMTJWUUxieU5iWmNCYUlacjVQRWRIdGV0c21ZYWtxS2Z3U3lyalJiY1ZQUXdwX3ZpR041Mi1tSnVodG9adGhLQVBGaHI1dm4"
+        ]
+      ]
+    },
+    {
+      "id": "R2-047",
+      "origin": "R2",
+      "company": "Penelope Health",
+      "identity_keys": [
+        [
+          "description_host",
+          "penelope.health"
+        ],
+        [
+          "name",
+          "penelope health"
+        ],
+        [
+          "product_description",
+          "provides medical coverage policy intelligence including payer requirements and updates used for claim checking prior authorization and appeals"
+        ],
+        [
+          "sec_cik",
+          "2131697"
+        ],
+        [
+          "title",
+          "penelope health sec form d filed 2026 09 30"
+        ],
+        [
+          "url",
+          "https://penelope.health"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2131697/000147083126000913/0001470831-26-000913-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-048",
+      "origin": "R2",
+      "company": "Kanu AI",
+      "identity_keys": [
+        [
+          "description_host",
+          "getkanu.com"
+        ],
+        [
+          "name",
+          "kanu ai"
+        ],
+        [
+          "product_description",
+          "builds enterprise ai applications and workflow tools that connect to an organization s existing systems and infrastructure"
+        ],
+        [
+          "title",
+          "kanu ai raises 11 7m to turn how staff work into software they own the next web"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFFHajUyamFGcEtZWmg4eUtDT2NKYktza3lEU0ZzdU5Dd1VXb0p3MURPYjVSSXZYVUxNT0RWZmEza0ppY1NVdVJMLWRDUTdlTjFIVmtpTWFkWU54VTFzS0U4MURNOXBjdmFFSlJvcEtvTVVUT04yQV9oTTNoeVRPbUhZWmw"
+        ],
+        [
+          "url",
+          "https://www.getkanu.com/platform/apps"
+        ]
+      ]
+    },
+    {
+      "id": "R2-049",
+      "origin": "R2",
+      "company": "Acuitive Technologies",
+      "identity_keys": [
+        [
+          "description_host",
+          "acuitivetech.com"
+        ],
+        [
+          "name",
+          "acuitive technologies"
+        ],
+        [
+          "product_description",
+          "develops orthopedic medical devices and biomaterials including citrate based polymers intended for tissue repair and regeneration"
+        ],
+        [
+          "sec_cik",
+          "1864239"
+        ],
+        [
+          "title",
+          "acuitive technologies sec form d filed 2026 09 24"
+        ],
+        [
+          "url",
+          "https://www.acuitivetech.com/about-us"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1864239/000186423926000004/0001864239-26-000004-index.htm"
+        ]
+      ]
+    },
+    {
+      "id": "R2-050",
+      "origin": "R2",
+      "company": "BigHat Biosciences",
+      "identity_keys": [
+        [
+          "description_host",
+          "bighatbio.com"
+        ],
+        [
+          "name",
+          "bighat biosciences"
+        ],
+        [
+          "product_description",
+          "combines ai models with automated laboratory experiments to discover and engineer antibody based therapeutics"
+        ],
+        [
+          "title",
+          "bighat biosciences announces 75 million series c financing to advance ai designed therapeutics and leading agentic data platform for rapid protein design businesswire com"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOc3lJUGptTEtvSnUwOGJvX2ZNbXY3MVFCa1ZXeFI4eXNVUXM5UVpDb0tGeXFGTzdYbVRUcmlOclpsNEVYOHhoaGZqMTViaUdGZXJRajBOQml5bUNzeDR0RW1EMmkzZFBITmExZEtuRklCa1UxTVFFSVNyaC1nMmlieFJCRlBIdkZLQ295SkZiVEtDazl1ejBubVFBTDkyUHJKZGp0QWp5X3V1eVR6Nzhkb0h2OG9UOHNEd3ZYRllnazBEeEtPcDJwbWRUN2V2Mm9IaW5heUlGWThFMlVKRHZkTk5HSGR0eGRndGpnY3AtRkV5c284RTlsdXF4RFFKckZIaW1VUGZNSmdtR1pXMzRDcVlmeWthSmRMTFk0S3JMcmgxZ0tqSGVkOE40bEZjRGdaMGkzVWJ5S2o"
+        ],
+        [
+          "url",
+          "https://www.bighatbio.com"
+        ]
+      ]
+    },
+    {
+      "id": "company:11ba932a0f041897",
+      "origin": "R1",
+      "company": "410 Medical, Inc.",
+      "identity_keys": [
+        [
+          "linkedin_company",
+          "410-medical"
+        ],
+        [
+          "name",
+          "410 medical"
+        ],
+        [
+          "product_description",
+          "410 medical is a medical device company dedicated to developing innovative products that enable clinicians to improve care for critically ill patients"
+        ],
+        [
+          "sec_cik",
+          "1630050"
+        ],
+        [
+          "title",
+          "410 medical inc sec form d filed 2026 07 15"
+        ],
+        [
+          "url",
+          "https://www.linkedin.com/company/410-medical"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1630050/000163005026000002/0001630050-26-000002-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:171757c9d9566f8f",
+      "origin": "R1",
+      "company": "Health Professionals Alliance Inc.",
+      "identity_keys": [
+        [
+          "linkedin_company",
+          "health-professionals-alliance"
+        ],
+        [
+          "name",
+          "health professionals alliance"
+        ],
+        [
+          "product_description",
+          "health professionals alliance works with dentists and physicians to help them build equity in the ever changing healthcare landscape"
+        ],
+        [
+          "sec_cik",
+          "1789220"
+        ],
+        [
+          "title",
+          "health professionals alliance inc sec form d filed 2026 07 13"
+        ],
+        [
+          "url",
+          "https://www.linkedin.com/company/health-professionals-alliance"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1789220/000178922026000001/0001789220-26-000001-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:1d554ad3bda8e2f4",
+      "origin": "R1",
+      "company": "French insurtech Panora",
+      "identity_keys": [
+        [
+          "description_host",
+          "panora.co"
+        ],
+        [
+          "name",
+          "french insurtech panora"
+        ],
+        [
+          "product_description",
+          "panora the ai platform for b2b insurance brokers"
+        ],
+        [
+          "title",
+          "french insurtech panora raises 5 mn for ai insurance broker automation beinsure"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXRTU3BidmdLQ242V3ZUbENsZzhyV3FKTWxPMGdLaGVqQzlQSzdmM0JCSnR0WGx0T0tsMXdIdE9FSXE1cl9lb2JIUFZKUV9WZjNZTDF6T01JQmV4TWQ5VGh2aFpRdDFKYms2Yk5odDlfcWxFdTdUTjVRTGluSDRaaVZwNVcxUQ?oc=5"
+        ],
+        [
+          "url",
+          "https://www.panora.co/en/news/panora-raises-4-5m-seed-round"
+        ]
+      ]
+    },
+    {
+      "id": "company:1e553db2a5315f1e",
+      "origin": "R1",
+      "company": "Healia",
+      "identity_keys": [
+        [
+          "description_host",
+          "healiahealth.com"
+        ],
+        [
+          "name",
+          "healia"
+        ],
+        [
+          "product_description",
+          "healia helps employers reduce their healthcare costs significantly while providing families a benefit that covers up to 100 of their out of pocket costs"
+        ],
+        [
+          "title",
+          "healia raises 18 million to help employers reduce healthcare costs for dual income families citybiz"
+        ],
+        [
+          "url",
+          "https://healiahealth.com"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZHlZOWZETXVjbGVaWHNfOThsaVZhZm4wZy0ycmtVV2h3WUVBOUdkaFJaVWFTTmFfWUEzanlQRVZnRDBtVlJmMWFhWHJjT3gxV3ZwUlBqMnVrZHhFRjVNa3QxNkRtVmFqRGdWbElPQ1g1Wk04dXpxTldRby1xbDdHVjdjaG9ibUV4TUFTamxYTEFTdGtrQjZqTGdJbWFMcG1Cd0NGa0hXclg5YmhGdV9XdDlqSjJ5UUJKc0xGWDh1SkZxTndUTTlITjlR?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "company:251ea77935660473",
+      "origin": "R1",
+      "company": "PACIFIC LIFE INSURANCE CO",
+      "identity_keys": [
+        [
+          "description_host",
+          "pacificlife.com"
+        ],
+        [
+          "name",
+          "pacific life insurance"
+        ],
+        [
+          "product_description",
+          "from annuities to life insurance we provide the tools resources and support to help financial advisors and brokers deliver exceptional value and long term results"
+        ],
+        [
+          "sec_cik",
+          "1080429"
+        ],
+        [
+          "title",
+          "pacific life insurance co sec form d filed 2026 09 01"
+        ],
+        [
+          "url",
+          "https://www.pacificlife.com/home/about.html"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1080429/000110465926104232/0001104659-26-104232-index.html"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1080429/000110465926104233/0001104659-26-104233-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:25f6f3cb79bf892b",
+      "origin": "R1",
+      "company": "Startup Energetics Manufacturer CMG",
+      "identity_keys": [
+        [
+          "description_host",
+          "critmatgroup.com"
+        ],
+        [
+          "name",
+          "startup energetics manufacturer cmg"
+        ],
+        [
+          "product_description",
+          "critical materials group eliminates single points of failure in military grade explosive materials supply"
+        ],
+        [
+          "title",
+          "startup energetics manufacturer cmg raises 10 million in seed round defense daily"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOEQyTEdqOXNQR3pqaDFfV2s3V1ZjVDNWZ1l1S3ljS2JqRmZtdUNCc1JncVJWY19weTdGeU9nbjkwVFdtcndMS3BoMWE2OG5jSUM5RDdDbEE4bUY1TVRYSmhSWHVkY2I4ZUJjeG5LSDB6TzJLcGFMQ2l2UThxWXVrd190Q0RiYXIxTnVzWmQ1dmRwWXVHNDlOdUpLRmRoNkVYUXlZV1paMi1jOUdRaDJjN1ZMTzBnSEozT3Rxc2xIYVpaQ3NIQWJNSm9NajNGTnM?oc=5"
+        ],
+        [
+          "url",
+          "https://www.critmatgroup.com"
+        ]
+      ]
+    },
+    {
+      "id": "company:2ac0379e5d8134a9",
+      "origin": "R1",
+      "company": "Fisent Technologies",
+      "identity_keys": [
+        [
+          "description_host",
+          "fisent.com"
+        ],
+        [
+          "name",
+          "fisent technologies"
+        ],
+        [
+          "product_description",
+          "bizai automates mission critical processes across a variety of business functions and industries"
+        ],
+        [
+          "title",
+          "fisent technologies raises 4 3 million usd to help enterprises automate ai use betakit com"
+        ],
+        [
+          "url",
+          "https://fisent.com"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa0U4REthN3I1eWd6aktUc0hObmdVc1dybWo1aTVvY1B6Q1FMQXFobkJCOEtQWE1hbHRESnN5ZTBLM0JTNXlqLTF5MDd2dXgzMFZxVUpneXYwQjRDdFJISFhPRU9qd2d4UWxIZDVWUzJyREpZb09RaDVWSHVwOWlSSlExallhaVg1Wm9wUldzSTFaV1pNQVpTLVVMOU43dGZ3?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "company:2dd18d9c9a3e6587",
+      "origin": "R1",
+      "company": "Athene",
+      "identity_keys": [
+        [
+          "description_host",
+          "ir.athene.com"
+        ],
+        [
+          "name",
+          "athene"
+        ],
+        [
+          "product_description",
+          "athene is a leading retirement solutions company"
+        ],
+        [
+          "title",
+          "athene raises 1bn for insurance growth royal gazette bermuda"
+        ],
+        [
+          "url",
+          "https://ir.athene.com"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONXJGVV9lNFNnbC0tMHdFaWp0TThObzZfM1E3ZnFGa2o2M0l6d0FvVjFTcFFFZUxHRFBTR2pPN1Q5VnVXTzJJa2ZIaGp6NEtES1Q3RUIwX2p3MURIaUFta0hvTkVZUU81TjF5S256Wk12amVnaE9fVnNPeTlJZS10VWRabDNDOWtaRlM5WVNDVG00U1dQZ3VlR3RadGQ4YkFzYTRTdXY5b1h4dmxCWGJnT2xBaFczcElSWVBPTnlVeXZIOTNZNHloMA?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "company:2df1a8fbcfddb0b3",
+      "origin": "R1",
+      "company": "Temasek-backed agritech startup Rize",
+      "identity_keys": [
+        [
+          "description_host",
+          "rize.farm"
+        ],
+        [
+          "name",
+          "temasek backed agritech startup rize"
+        ],
+        [
+          "product_description",
+          "fintech ai and new production systems addressing resource constrained and unsustainable rice farming"
+        ],
+        [
+          "title",
+          "temasek backed agritech startup rize raises 31 million to fund expansion the economic times"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQWZ6VDg1T1BvdlBOQWtqX05kZmNDNlRqRTdNLXUwdjYwYVk1UU9pdmZ3VG8zbzZnU2ZHZlpfX3VhSWN2VzN4SW1JR0tzTzJva0tyeFdSUDJvbE4zX2pLQnhrVUZoY2k1SGx3R1M1TTZZOVhTUldQbG5fcjBfSWFfUTdQNzBXUDk2cExXUk1kNUFYYk5xdFlLd09GX2tTdGk0VVBhMk5TNWM4TEJOT1NpbktINF9oOF9BWnlKTnFob3JTRVB0ODNHUzZicUY3THVsdTdmcXR30gHbAUFVX3lxTE1ndlBWMHlQUy1meTlsQ0lWNXVpMEVxZGFYNFhRR0hvWkRWWS1pNzFKejBBMjZWMllUWnp0UF9lcW1QZEc0RDdHTGV0MVZKWW5rbFJDZXVEUTVJYVJ1RGR6a3h6OEJ3MzZqVW1zQ2ExZmR5dWVkdjUyR21OOGJSQ05aQTlmTFkxZExfbW05ZGJjbnpyNWZ5Y0I3Q2NZUVZHd1V3OWVTYUF6d0xQbXJZM3FrLWlhdm1aZzhBd3BBdVAxTUVfc0MzdGp2NF9qNUo4RGNpTWdma2dNY0dpTQ?oc=5"
+        ],
+        [
+          "url",
+          "https://www.rize.farm"
+        ]
+      ]
+    },
+    {
+      "id": "company:378603818263c43f",
+      "origin": "R1",
+      "company": "Fresenius Medical Care North Dallas, LLC",
+      "identity_keys": [
+        [
+          "name",
+          "fresenius medical care north dallas"
+        ],
+        [
+          "sec_cik",
+          "2143233"
+        ],
+        [
+          "title",
+          "fresenius medical care north dallas llc sec form d filed 2026 07 06"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2143233/000214323326000001/0002143233-26-000001-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:42035b1daf372833",
+      "origin": "R1",
+      "company": "Glycotest Inc.",
+      "identity_keys": [
+        [
+          "description_host",
+          "glycotest.com"
+        ],
+        [
+          "name",
+          "glycotest"
+        ],
+        [
+          "product_description",
+          "glycotest is a private liver disease diagnostics company commercializing novel clinical laboratory testing services for patients at risk for liver cancers and fibrosis cirrhosis"
+        ],
+        [
+          "sec_cik",
+          "2144866"
+        ],
+        [
+          "title",
+          "glycotest inc sec form d filed 2026 07 16"
+        ],
+        [
+          "url",
+          "https://www.glycotest.com/glycotest-hcc-panel-completes-successful-clinical-product-evaluation"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2144866/000214486626000001/0002144866-26-000001-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:4c4f2a5830d4577f",
+      "origin": "R1",
+      "company": "CollPlant Biotechnologies Ltd",
+      "identity_keys": [
+        [
+          "description_host",
+          "collplant.com"
+        ],
+        [
+          "name",
+          "collplant biotechnologies"
+        ],
+        [
+          "product_description",
+          "collplant is a regenerative and aesthetic medicine company developing innovative technologies and products for tissue regeneration and organ manufacturing"
+        ],
+        [
+          "sec_cik",
+          "1631487"
+        ],
+        [
+          "title",
+          "collplant biotechnologies ltd clgn sec form d filed 2026 07 20"
+        ],
+        [
+          "url",
+          "https://collplant.com/about-us"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1631487/000121390026079611/0001213900-26-079611-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:4e88083a7395c120",
+      "origin": "R1",
+      "company": "DeFi protection layer Firelight",
+      "identity_keys": [
+        [
+          "description_host",
+          "firelight.finance"
+        ],
+        [
+          "name",
+          "defi protection layer firelight"
+        ],
+        [
+          "product_description",
+          "at its core the firelight protocol establishes a market for on chain defi cover where collateral contributed through firelight helps provide protection for the broader defi"
+        ],
+        [
+          "title",
+          "defi protection layer firelight raises 8m seed to expand beyond xrp collateral cryptorank"
+        ],
+        [
+          "url",
+          "https://firelight.finance/articles/introducing-firelight-protocol"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMib0FVX3lxTE54cnRwLUl1cTdDQkhvTU92NlNReUlsOTNsLV9ER2NDM3laTTJkdG9LbzZGUmdsRGVrX2tMVjZsUWtIbWw5SmlKbWhrSTMxVGotb0oyZl9ZM2NMYVlER2UtUjBLS1FSODJtcGZVSkpOYw?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "company:52013b05c0cff81a",
+      "origin": "R1",
+      "company": "CORGI INSURANCE SERVICES, INC.",
+      "identity_keys": [
+        [
+          "description_host",
+          "corgi.insure"
+        ],
+        [
+          "name",
+          "corgi insurance services"
+        ],
+        [
+          "product_description",
+          "corgi is an ai native full stack insurance platform built for technology companies"
+        ],
+        [
+          "sec_cik",
+          "2074564"
+        ],
+        [
+          "title",
+          "corgi insurance services inc sec form d filed 2026 08 24 corgi insurance services inc sec form d filed 2026 09 04"
+        ],
+        [
+          "url",
+          "https://www.corgi.insure"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2074564/000207456426000004/0002074564-26-000004-index.html"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2074564/000207456426000005/0002074564-26-000005-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:5201a4fdca20f53e",
+      "origin": "R1",
+      "company": "Integral",
+      "identity_keys": [
+        [
+          "description_host",
+          "integral.de"
+        ],
+        [
+          "name",
+          "integral"
+        ],
+        [
+          "product_description",
+          "accounting payroll annual financial statements and advisory all from a single source"
+        ],
+        [
+          "title",
+          "integral secures 18m series a for ai accounting n24 com tr"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQTh1WGxCLXBmbTBCendZSV9Sa1ROVmJKUEpJMXVNN2FWY3JSd0VXRWxrb1p2dzl0Q1RaWlh3TzJTZnFXLXFGTkhqSF9XeGZUX0gzdjFULWN0SmxqVmdfazdOZmpBbVpzSXpkMXlsRmo5T0ZCUVkxZXhYUUFaWGpIYWdSR1BVZ0gtVkE0?oc=5"
+        ],
+        [
+          "url",
+          "https://www.integral.de/en"
+        ]
+      ]
+    },
+    {
+      "id": "company:5b6224b33ded775a",
+      "origin": "R1",
+      "company": "Cloverleaf Bio",
+      "identity_keys": [
+        [
+          "description_host",
+          "cloverleafbio.com"
+        ],
+        [
+          "name",
+          "cloverleaf bio"
+        ],
+        [
+          "product_description",
+          "developing a new class of rna therapeutics to revolutionize cancer therapy"
+        ],
+        [
+          "title",
+          "cloverleaf bio raises 33 million seed financing to advance novel rna based cancer therapeutics globenewswire"
+        ],
+        [
+          "url",
+          "https://cloverleafbio.com"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRXpkbTc4d2F5blJxWkRqblB5bG1tVVBNZjAtNkFtNGxYa1J1Sk9KMkk3bVl6YUxvclMwcDB2b255X2FTX0c1RDNjWktDTUVVcGdnYzd4T2lPbFJEQ2VZVmpaWnJPbDVuYkVkeU1ic1VLLW5pOFVnanp6dkpUUlBGSU5UTC15MmoyVlp5TmE5X2JFYkxQVTJpc1NDZFZudk82SXNJOFVJNTdkQWJGeTdvUkZiWHZwZVM4bHhDSmVLVTJzY0l5bzREM3E3NFpvR1JNMF80OXI2TkVEYTdDbGNob1pyN3hFQWQxTkNFSkRtblFSblFjbFA4Umtn?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "company:5cc8c81dc9dcca2f",
+      "origin": "R1",
+      "company": "EnTrust Global’s Blue Ocean",
+      "identity_keys": [
+        [
+          "description_host",
+          "entrustglobal.com"
+        ],
+        [
+          "name",
+          "entrust global s blue ocean"
+        ],
+        [
+          "product_description",
+          "we provide financing solutions to the global transportation industry with a focus on maritime"
+        ],
+        [
+          "title",
+          "entrust global s blue ocean raises 1 3 billion for fourth maritime finance fund for u s insurance investors pulse 2 0"
+        ],
+        [
+          "url",
+          "https://entrustglobal.com/blue-ocean-fund"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZG5Rck1zUDR4TUxaQlYxVTBqYWxDcnNRak52eDhXaEZobmlESUk2UzdtMEpNVERVUnJnWmN4WlZCUDFmN2ZuWklyZUxzaXhRazdwcm5Zc04wYmYzU1NWV1VjNkwxMy1XbTYtMUFfdFFER3BLNFR0WTNUV1B4NE56SFN3ZThDYnUtUEFKTHJhUmdlQnBnYmIzRS1xUmJfUDRCUy1LZi1FclVXV1YwT25nNzUzeXI2SEFrVk5HYktrV3JXYUpO0gHKAUFVX3lxTFAtZVAtQmhpZXNNdzZjc3ZienJrXzJDOGpZN1RkTUpKM1V0Nm1fdVpkcXpqVWFVVnVKWTBkOW1STG0zdEY1a2ZjdWlWNDFCQzR4aWRWZWxnbF9oUGRCeV83SjRITkFYWTRkdDRRanRwcENQbEFjSXNlcHRqMTZ2R0psVFdBN1d6RVVpUzlKb2hsVU9sWHZqS2RoUG1sdlZJei1NSlVxSTVvMlJUeGFwZnZwc1BvVzZIWmJxdXJkM3FSVjAyMG1VLTN3eFE?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "company:60686e4988577923",
+      "origin": "R1",
+      "company": "Huskeys",
+      "identity_keys": [
+        [
+          "description_host",
+          "huskeys.io"
+        ],
+        [
+          "name",
+          "huskeys"
+        ],
+        [
+          "product_description",
+          "your entire stack from legacy cdns wafs and edge services to ai driven traffic sources applications is the muscle"
+        ],
+        [
+          "title",
+          "huskeys raises 27 million series a led by blackstone innovations investments pulse2 com"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWFZpMi1MNlh4Y2RyOHVobk5La042LVFCZXRLZ3FRdFlwMWpQWElEeXFsdWhadXRzYUdxcVMwOE1WMk5tTXdmVDBXR3A0WjktbjJKVFVyTUhENE95SFMxazdHZE5iRTRPRUpKR1NzQVBfellSdmVGa3NJenR0alV5bUhZbWlxVEtyNlJ2NE9Rd3gzN3JHbGtHMXVqQXLSAaIBQVVfeXFMTXBhd3VxN2poTXZuSUg0UFVPUng4aTJrY3pyYlQ1MFBZQ3I0eFZUWDZYUmlhWWNTSUlQTi1RVWNza210NkNSaGFxTlZDSW9mQ1pKcGwwcnVWM1BEUVY3YWtxUE5WeXZRUWxpaV82RWt2TVh2SzVRcUQwOWp6d2tiZ0hVbEsxLURQN3Vzcng4ZmYxbWMtbHRpZndrMS1jdzJLRHFn?oc=5"
+        ],
+        [
+          "url",
+          "https://www.huskeys.io/product"
+        ]
+      ]
+    },
+    {
+      "id": "company:62562973904cfaa1",
+      "origin": "R1",
+      "company": "METROPOLITAN TOWER LIFE INSURANCE CO",
+      "identity_keys": [
+        [
+          "description_host",
+          "metlife.com"
+        ],
+        [
+          "name",
+          "metropolitan tower life insurance"
+        ],
+        [
+          "product_description",
+          "met tower life then makes periodic payments directly to the claimant under the annuity contract"
+        ],
+        [
+          "sec_cik",
+          "728240"
+        ],
+        [
+          "title",
+          "metropolitan tower life insurance co sec form d filed 2026 07 22"
+        ],
+        [
+          "url",
+          "https://www.metlife.com/retirement-and-income-solutions/structured-settlements"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/728240/000072824026000004/0000728240-26-000004-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:626cd24d731355b7",
+      "origin": "R1",
+      "company": "KALEIDOSCOPE VENTURES, INC.",
+      "identity_keys": [
+        [
+          "name",
+          "kaleidoscope ventures"
+        ],
+        [
+          "sec_cik",
+          "2138436"
+        ],
+        [
+          "title",
+          "kaleidoscope ventures inc sec form d filed 2026 07 16"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2138436/000213843626000001/0002138436-26-000001-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:63b84be5ba04dfa3",
+      "origin": "R1",
+      "company": "Teal Health",
+      "identity_keys": [
+        [
+          "description_host",
+          "getteal.com"
+        ],
+        [
+          "name",
+          "teal health"
+        ],
+        [
+          "product_description",
+          "a women s health company on a mission to eliminate cervical cancer through comfortable accurate at home screening"
+        ],
+        [
+          "sec_cik",
+          "2046595"
+        ],
+        [
+          "title",
+          "teal health raises 22 million series a to expand fda authorized at home cervical cancer screening pulse 2 0 teal health raises 22 million series a to expand access to the most accurate fda authorized at home hpv cervical cancer screening pr newswire teal health inc sec form d filed 2026 08 13"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRV81dFcxZnJKdGhkeXYxVko2bXlvQlZuT0h4Sk92WTNKeHFBcXBkOVZ6ZVpScWdEb3dEVFBZWHlmMjk5VlJyaVdYZWZKSUVXZU5MODdIYnFFMDdJelFRblU3anV6dzJaajJvQ0p6blBBRDhGMm9SNndGRVVmNXAwbHVjdnJ0NGR0MzlLSGhyMGJkYkVxaGwzNkcyUlF1S2VieEtPWTJ5eDhocmhKSDZySFNoanp3ampFTVl0Uk9sX3VmS0todnVNeEtTc0YwU1lBTTJkZWI1bGlDNmhKckxPVEgyUFlUSDVjRHBhVTZxd3VOblJIbVZGdmZOLUNzams3LTF6Wk1wckk5cXk3NkZEcHhNUQ?oc=5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXJNWnAxdnJueXNWb2xkY0xMYjU2WDd1Wnh6d1lBc1Q4bnVYUXpsNFpyeDk3SnRDZUhHa0JLZEtkZ0xXLXZrVWtuaUcxZmgtcjNRcE5HMlhRX0NMUEhMOUVCa3lHN2VQQXRUZndZN08yUV95NkxGeTRGbmJLUzU5UTJWd18yWTBmRzdiX2w3NjE5aGt0TW9JTEpTakdIczZaRHprWjRVNzlGWWEyUnJ3bjJhUlF6Q2JL0gG-AUFVX3lxTFBVMjFaS0RIbTNCZkVIS1YxcGZSQnk1ZEpxc3hEUnJTR1JQTnpraWwzWjY3dnhHUHNyY2JTamdBTldZTlMxd1h2aDY5SjgtUVZJMDRicll5c2JlZDNlc0VaSXB0TVlzUm1WLW5IWGI3eV9nOHdpN0pDRXVqR0RWdTZSVWUxYUVLTWVCWGhnb0ZUNXU2MFZjWllTSkVxMFlIQzU5T2x2LUwzLTdUVnpwbjg1SFBCcUFQRUtBVGVTNkE?oc=5"
+        ],
+        [
+          "url",
+          "https://www.getteal.com"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2046595/000123191926000877/0001231919-26-000877-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:65439caf115a301c",
+      "origin": "R1",
+      "company": "Mycelia Movement, LLC",
+      "identity_keys": [
+        [
+          "name",
+          "mycelia movement"
+        ],
+        [
+          "sec_cik",
+          "2142709"
+        ],
+        [
+          "title",
+          "mycelia movement llc sec form d filed 2026 07 16"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2142709/000214270926000001/0002142709-26-000001-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:66f40998f3bb489b",
+      "origin": "R1",
+      "company": "Baylor Genetics Holdings, Inc.",
+      "identity_keys": [
+        [
+          "linkedin_company",
+          "baylorgenetics"
+        ],
+        [
+          "name",
+          "baylor genetics holdings"
+        ],
+        [
+          "product_description",
+          "baylor genetics is a leading diagnostic genomics partner offering a full spectrum of clinically relevant genetic testing including whole genome sequencing whole exome sequencing and"
+        ],
+        [
+          "sec_cik",
+          "2145246"
+        ],
+        [
+          "title",
+          "baylor genetics holdings inc sec form d filed 2026 07 16"
+        ],
+        [
+          "url",
+          "https://www.linkedin.com/company/baylorgenetics"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2145246/000123191926000766/0001231919-26-000766-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:68668bd77d7692dd",
+      "origin": "R1",
+      "company": "Sherpa",
+      "identity_keys": [
+        [
+          "description_host",
+          "sherpahq.ai"
+        ],
+        [
+          "name",
+          "sherpa"
+        ],
+        [
+          "product_description",
+          "one platform across every worker type fully autonomous from intake and classification to sourcing contracting onboarding billing and payment"
+        ],
+        [
+          "title",
+          "sherpa raises 2 2m in pre seed funding finsmes sherpa ai platform for external workforce management raises 2 2m pre seed hrtech series"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUmtyQV9lSUNtYTZtQlJYeDVibHRkaHVLTE1ZR1JDVU1fdU5xTDRvUkxnYzVTbUNOMVU3QkR6dVkxenFiNTAtdTl5aFl5MFA1Z3RMNW5DZ0FjamJidXM1aTRNaXJQS1AwOFlva25KZlNlWWs0XzRUTHE2X0F2VHJNQQ?oc=5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRTlvSFMxUUNwSW9MaTc3cHE2WXNKS0xMc05fVlR1V0lHWHA1aGlZZ2xOVmFlMEg2Vzljc20wX25mQXF4ZmhlMDFweDJaaE9Ldk9RbTRWVHJyQkU4Z3BrNUYwV3k0TVFjMmpYX1p5dlVOTno2UmpmdkZuUy1fZURvZXBOcmViNzdrU0JsWDdmNzV4QWtEaGNMZVJ2LUgtemtGd21rOTZfU3FuUXlfYXlVd3NhVlowMHZ0WkE?oc=5"
+        ],
+        [
+          "url",
+          "https://sherpahq.ai"
+        ]
+      ]
+    },
+    {
+      "id": "company:6bc95cd1f9801179",
+      "origin": "R1",
+      "company": "Kontext",
+      "identity_keys": [
+        [
+          "description_host",
+          "kontext.security"
+        ],
+        [
+          "name",
+          "kontext"
+        ],
+        [
+          "product_description",
+          "kontext builds runtime authorization infrastructure for ai agents helping teams enforce least privilege issue scoped credentials and audit every tool call"
+        ],
+        [
+          "title",
+          "kontext secures 4m to control ai agents in finance n24 com tr kontext raises 4 mn for ai agent runtime security beinsure"
+        ],
+        [
+          "url",
+          "https://kontext.security/about"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSmxDeGt1X0lRZ3FFdU8xMlFzWDlyWHVpVXRqa0lQb2xaMXI3NHZDMFZsZWRKeGFCUDFGRzA1TUtxZ0dKSEVxWm5rRUItQkdhSlBRTUQyb3R4OGprU1ZyMW8zbVF4MzlUOXlVbVVRemFkckZhamJyY3JnbUJmcldBb2ZR?oc=5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWkF4UHpldDRDbTFCNnVZUmkzTUZDZ0JZLWQ0T3h5NV8zYVpzNEE4Q3M2b2p4YjBPUm5rTUtOZFI1aHdrSmdGeU5Lc2VydzhodklfWS1Rb0FOaGhybmg3MDhELWd6TEhQUF9TVTl6NG9QNTdTX0lZaWJBejh4NzVSd292bjVzcVRIcS1XTXkza1Q?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "company:6c8e6f30ca8fe0c0",
+      "origin": "R1",
+      "company": "Primero",
+      "identity_keys": [
+        [
+          "description_host",
+          "primero.com"
+        ],
+        [
+          "name",
+          "primero"
+        ],
+        [
+          "product_description",
+          "we are the ai transformation company of latin america helping the region s largest organizations modernize their operations with ai and unlock new revenue opportunities"
+        ],
+        [
+          "title",
+          "primero raises 12m seed round led by kaszek and general catalyst latamlist"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd3d4WVNtU3NLZjZXRTJsVDZwVUxWYkV4OXNCLVNMcGJqNkZ4ZkZhUi1STGdhRm5VRlpmWjJtMFkxSDRaRWdncjdORHViWWNvc0VfaWQ3WDJvem4ySi1kSzdRLXhpaUdyTk5oODVpM05RQ2hoMGFIVE9tV0pteWdxVVBUdUVBVlIyU0p0bTYtRnLSAZYBQVVfeXFMUDRUZzNKSmV1UWJiek4ya2N6b1RxUkllVjRwOUZ2MU5BS2d0aXdPRE5aMUdjczd0RFBIV0poZW13cG9fbXNtUHpIc2xNY3AwaFNvSFFDd2lzbW9NbjFBVlB0ME9OZEY5M0JWNmxkWkJIQ2FXZjVnSHREZzJoczVwOTR4Vk05TWZkcHpXaTk2VXZERUFINDJ3?oc=5"
+        ],
+        [
+          "url",
+          "https://primero.com/about"
+        ]
+      ]
+    },
+    {
+      "id": "company:709cd9b1de72700b",
+      "origin": "R1",
+      "company": "LYNCH REGENERATIVE MEDICINE, LLC",
+      "identity_keys": [
+        [
+          "description_host",
+          "lynchregen.com"
+        ],
+        [
+          "name",
+          "lynch regenerative medicine"
+        ],
+        [
+          "product_description",
+          "lynch regenerative medicine is a leader and pioneer in regenerative biotherapeutics"
+        ],
+        [
+          "sec_cik",
+          "2008439"
+        ],
+        [
+          "title",
+          "lynch regenerative medicine llc sec form d filed 2026 07 15"
+        ],
+        [
+          "url",
+          "https://www.lynchregen.com/about"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2008439/000200843926000005/0002008439-26-000005-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:74c1e02ed1ff2c34",
+      "origin": "R1",
+      "company": "AI insurance startup Axle",
+      "identity_keys": [
+        [
+          "description_host",
+          "axle.insure"
+        ],
+        [
+          "name",
+          "ai insurance startup axle"
+        ],
+        [
+          "product_description",
+          "every industry handles insurance differently we embed into your workflows understand your requirements and build around how you operate"
+        ],
+        [
+          "title",
+          "ai insurance startup axle raises 17 5m from base10 partners to automate policy workflows tech funding news"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMW5jSDZmWHdVZVdkZTNvWnlfZ2g3RV9hNkZtRDh4a1ZSbmFuWElQNmhCVDFtdXE0NTIteldhSWplZmJjeHR3TUc4X0twVW4yT0wxblYzNXZxYklwU1RfNmlaZXJ2NlVMbHBNR1Zockg5NTNRcFJPOFFQOUcyMjdYcGZMRkhNSWRBMDdtTkJtV1lkeWNBZ3RvV0ZjWHNBUlc2QUloblNqc2lGbEtHaGVteTY2Y1NTN1h4?oc=5"
+        ],
+        [
+          "url",
+          "https://www.axle.insure"
+        ]
+      ]
+    },
+    {
+      "id": "company:7c17e174e9f97779",
+      "origin": "R1",
+      "company": "Piedmont Stone Center PLLC",
+      "identity_keys": [
+        [
+          "description_host",
+          "piedmontstonecenter.com"
+        ],
+        [
+          "name",
+          "piedmont stone center pllc"
+        ],
+        [
+          "product_description",
+          "piedmont stone center utilizes the mobile lithotripter to provide non surgical treatment using extracorporeal shock wave lithotripsy esl of kidney stones to their patients"
+        ],
+        [
+          "sec_cik",
+          "1331342"
+        ],
+        [
+          "title",
+          "piedmont stone center pllc sec form d filed 2026 07 10"
+        ],
+        [
+          "url",
+          "https://www.piedmontstonecenter.com"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1331342/000133134226000004/0001331342-26-000004-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:84106f64d95f9ed1",
+      "origin": "R1",
+      "company": "Precision Digital Health, Inc.",
+      "identity_keys": [
+        [
+          "description_host",
+          "precisiondigitalhealth.com"
+        ],
+        [
+          "name",
+          "precision digital health"
+        ],
+        [
+          "product_description",
+          "precision digital health is a team of experienced clinical research professionals dedicated to accelerating patient therapy innovation"
+        ],
+        [
+          "sec_cik",
+          "2144484"
+        ],
+        [
+          "title",
+          "precision digital health inc sec form d filed 2026 07 20"
+        ],
+        [
+          "url",
+          "https://precisiondigitalhealth.com/about"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2144484/000214448426000001/0002144484-26-000001-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:92c84866da296e91",
+      "origin": "R1",
+      "company": "Cancer MRD Testing Startup Pairidex",
+      "identity_keys": [
+        [
+          "description_host",
+          "pairidex.com"
+        ],
+        [
+          "name",
+          "cancer mrd testing startup pairidex"
+        ],
+        [
+          "product_description",
+          "pairidex is the developer of fusionmrd a droplet digital pcr assay designed to enable accurate detection of gene fusions in blood cancer"
+        ],
+        [
+          "title",
+          "cancer mrd testing startup pairidex raises 4 9m in seed financing genomeweb"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHlfQjZTOWNQSDR5eTFzQTBnZFhpRmt2bVdxMzdIeTQ5YUZBTGhJeEgxZnoxLXZlYlZKMVhhYks1dV9ueUhrWFFFX09zMzFVU0FrLXNUdWJ6ODVINHJXc1ptRk5mY3ExaW9ROThlRTdDcUtib3hYajhBTC13TzhzZ0hXNjdZZ1pXS0w2SGRrTW5mTjh4cnhKLTN4dw?oc=5"
+        ],
+        [
+          "url",
+          "https://pairidex.com/contact"
+        ]
+      ]
+    },
+    {
+      "id": "company:9afbd023b4a146cd",
+      "origin": "R1",
+      "company": "Flourish Health",
+      "identity_keys": [
+        [
+          "description_host",
+          "flourish.health"
+        ],
+        [
+          "name",
+          "flourish health"
+        ],
+        [
+          "product_description",
+          "with flourish health your kid can get expert care from home so they can stay in school and recover in their community"
+        ],
+        [
+          "title",
+          "flourish health raises 26m series a to expand high acuity youth mental healthcare hlth com flourish health raises 26m series a to scale high acuity youth psychiatric care behavioral health business flourish health raises 46m to bring psychiatrist led teams into homes as an alternative to psychiatric wards startup fortune"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVmRuaXl1bzlPTVFIRVdIYml3bjBmSXJwZ3BsOTZnWTlLZWVucmwxc1hLRXQwc0YtYlQ4NFVFZTEyU1B0TVhGbEJQZVJMWHR1YnBZdGtLSUxMbFAyOVZURkNyTk90UFhLbXJSSDV6d0hDX0tXcE5HX3Q0OHo3YzNlWTZoclNzQmhfNWdaaUJWd29EVVRlMEREeFVOd09hVlZmNy1UTEVJX3FKb3V5cXlEbTBRbE5ycFY3SGw5cUFSZl9kM2tNVkxiaHlSdmRPcWNWcXc?oc=5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWUlsMVB2djRrZmRueHpuODNBem1XejdkOW1fV0NRSGFNZVpGQk9zQy0wMkZfX3M5T1hrVWRsV2REaFI1OHZQSTUwVHN0M3Q5Z01rTE5yQWw5UW5jcmtRTzY5SGR4TkdEWGFQdXRyZFFINDVzTm5HQVE0a2t3VWdIQ3d2d2RfcC1tTHM5cUFTckxaTFpoRGw0amR2RlJCWGxxLXlhNVRtZE5ocE9aeVNQYWRR?oc=5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkVCS2xJakpNdkNuaDI2d2dzaUZaVFJWcDdVci1kVWZMcER6NXI1ZlR0aXdIN2J5Mm12cjdGREs0bXR1WlZGc0w2aDFXVVpVYWpNNzBNNVE3UFJsYXlpZHlWY3BGZXZ6SFNCamZWY2hBWWlIM01kVFM0X04yM3pQMDRlTDY3R0Zwb2kxM05FUEtsN1pvS2pPMU5Ha1k1UEI3TjZVRElhNjhLTEZOWjVTN19SOWE?oc=5"
+        ],
+        [
+          "url",
+          "https://www.flourish.health"
+        ]
+      ]
+    },
+    {
+      "id": "company:9c5b9a879cc481e5",
+      "origin": "R1",
+      "company": "SoundHealth",
+      "identity_keys": [
+        [
+          "description_host",
+          "soundhealth.life"
+        ],
+        [
+          "name",
+          "soundhealth"
+        ],
+        [
+          "product_description",
+          "soundhealth a leader in personalized ai enabled non invasive medical and wellness devices"
+        ],
+        [
+          "title",
+          "soundhealth raises 12 25m assured raises 19m series a healthcare it today"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQk9yLXN5ZUtmU2ZQcVBqSllVX2hOZTFSQzFqXzhCTndVUkxWS1FCZzhVWXgwWXBuX0FILTVFdUtnMmI5eU91Ul9oa29BMkZLNjJaa2tNVno3QmY5ZjdfSWY1WHhCazBlVUhBUHAtOG5TUm0wTGFvT0xhdmh1aXZMVjZLRnJVeU1DaVM2TmVfaGlGS0FTOENJWHFqbG1sNF9Q?oc=5"
+        ],
+        [
+          "url",
+          "https://soundhealth.life/blogs/press/soundhealth-raises-12-25m-to-accelerate-growth-of-its-ai-enabled-non-invasive-devices-for-breathing-and-sleep-disorders"
+        ]
+      ]
+    },
+    {
+      "id": "company:a265af842b594451",
+      "origin": "R1",
+      "company": "AI-Insurtech NeuralKart",
+      "identity_keys": [
+        [
+          "description_host",
+          "neuralkart.com"
+        ],
+        [
+          "name",
+          "ai insurtech neuralkart"
+        ],
+        [
+          "product_description",
+          "ai that prevents risk on site and automates insurance off it one ai platform across the risk lifecycle from safety inspection to claims settlement"
+        ],
+        [
+          "title",
+          "ai insurtech neuralkart raises rs 2 35 cr in seed round led by inflection point ventures local samosa ai insurtech neuralkart raises inr 2 35 cr in seed round led by inflection point ventures smestreet"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUhFaHhKMGZtWFVfd1FFSHprMDdHNkxIVHJwSGhlbHJlOFNkVEtyVmJlQThaT3ZfQWhjbnFldkhHc2REd0VhdFNXWEVOUUlBLTF5WDJnOE1SdHdMeTNrZGxRcjJZMGlGVFdYRWRhOWVPT2c1eF9sbmVBNFZWcW1KNndzOF9ZQ3fSAYcBQVVfeXFMTk1IRWh4SjBmbVhVX3dRRUh6azA3RzZMSFRycEhoZWxyZThTZFRLclZiZUE4Wk92X0FoY25xZXZIR3NkRHdFYXRTV1hFTlFJQS0xeVgyZzhNUnR3THkza2RsUXIyWTBpRlRXWEVkYTllT09nNXhfbG5lQTRWVnFtSjZ3czhfWUN3?oc=5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZzMxSks0S05KTDNRTUpkYlNwc21kNUF2QTFNdGE2cUdHbnU2RGVUT0MyMWRaSHZYX2ZKRHduYnpDZ1oxSHJXbXAtWXFfXzdrVzZTWGhncm9YT2J2clZBRjFkNUNZUFVybGI2Nkp3OWkxYmF2NVE3VHJINy00TWFCdGtYS1BYMGtLamNMN2FaRlRBS1BCQlRCQmEwSXJJTnpzVW5rUlNzNUpja2RQYzBOeHlxWENZTUcyV1JOV2NkVUx2LUVn0gHEAUFVX3lxTE9nMzFKSzRLTkpMM1FNSmRiU3BzbWQ1QXZBMU10YTZxR0dudTZEZVRPQzIxZFpIdlhfZkpEd25iekNnWjFIcldtcC1ZcV9fN2tXNlNYaGdyb1hPYnZyVkFGMWQ1Q1lQVXJsYjY2Snc5aTFiYXY1UTdUckg3LTRNYUJ0a1hLUFgwa0tqY0w3YVpGVEFLUEJCVEJCYTBJcklOenNVbmtSU3M1SmNrZFBjME54eXFYQ1lNRzJXUk5XY2RVTHYtRWc?oc=5"
+        ],
+        [
+          "url",
+          "https://www.neuralkart.com"
+        ]
+      ]
+    },
+    {
+      "id": "company:a8a782e74d449cf5",
+      "origin": "R1",
+      "company": "TSMC",
+      "identity_keys": [
+        [
+          "description_host",
+          "tsmc.com"
+        ],
+        [
+          "name",
+          "tsmc"
+        ],
+        [
+          "product_description",
+          "tsmc pioneered the pure play foundry business model with an exclusive focus on manufacturing customers products"
+        ],
+        [
+          "title",
+          "tsmc secures approval for usd 20 billion arizona expansion awaz the voice"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLUFpUzBnR3hoODU1VWdRaWRmSHQ5eHZBSWFWRHJuOVV1QnlVMFBteUR4dGpUbVd2dmlfMENNMGh2S0N2TVdnNHRxM0ZDTEhhVDkxQ25jWG5YNlZXQXVMa2hISjFJV25QT0ZRWDlzRzJFUF80ajVFSkM2aFRlTlNXZXBReFB3d0daVkRLT3ZQMnFORFEyZlExb3J3OWVWMml0YWpkYW5nQVF5dEQ4?oc=5"
+        ],
+        [
+          "url",
+          "https://www.tsmc.com/download/careers/Company_Info_EN.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "company:ace7a257f84bb539",
+      "origin": "R1",
+      "company": "Venus Aerospace",
+      "identity_keys": [
+        [
+          "description_host",
+          "venusaero.com"
+        ],
+        [
+          "name",
+          "venus aerospace"
+        ],
+        [
+          "product_description",
+          "the venus rotating detonation rocket engine rdre is a proven breakthrough technology that will revolutionize propulsion for space defense and commercial high speed flight"
+        ],
+        [
+          "title",
+          "venus aerospace raises 91m series b to scale rdre production payload space"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQmI3RjBQQktfN0hnaG1id2FacjFUNzdEaUtjSGNkeDhrMUl2WmoyY0l1R0ZBbERrbFVkQWdwN2RVSFlqNFJmWVh1R0tyY3VRX2w4ekZfbklYQURjOEotMm9QZ2ZyXzRYMTFrdUZiMVgwUmlwU2t3b1ZucHRRUE02dExXWHFoT0tzTzcyMnFTdw?oc=5"
+        ],
+        [
+          "url",
+          "https://www.venusaero.com"
+        ]
+      ]
+    },
+    {
+      "id": "company:ad6b10c3ce3b40fd",
+      "origin": "R1",
+      "company": "Endoscopy Center of West Central Ohio, LLC",
+      "identity_keys": [
+        [
+          "name",
+          "endoscopy center of west central ohio"
+        ],
+        [
+          "sec_cik",
+          "1796745"
+        ],
+        [
+          "title",
+          "endoscopy center of west central ohio llc sec form d filed 2026 07 14"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/1796745/000179674526000003/0001796745-26-000003-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:b242b736f634b71e",
+      "origin": "R1",
+      "company": "5th Medical, Inc.",
+      "identity_keys": [
+        [
+          "name",
+          "5th medical"
+        ],
+        [
+          "sec_cik",
+          "2146432"
+        ],
+        [
+          "title",
+          "5th medical inc sec form d filed 2026 07 20"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2146432/000214643226000001/0002146432-26-000001-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:b85078fd308621bd",
+      "origin": "R1",
+      "company": "Cherub",
+      "identity_keys": [
+        [
+          "description_host",
+          "investwithcherub.com"
+        ],
+        [
+          "name",
+          "cherub"
+        ],
+        [
+          "product_description",
+          "founders raising angels investing and creators turning audience into ownership all in one place"
+        ],
+        [
+          "title",
+          "cherub raises 4 5m pre seed to connect founders investors and creators dealroom"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN2o4ZkYyektLY3pmSVUzXzNUQy03VFF6XzRwVWpXaTdyclFIVWpUWWc3S3pJM3U4VUV4cjdiNTZKM3lqTjZIREJ4SGFTb0R3VGtFVzFZUlBEQm5BOG85b2p4UUhhVElFeGFMa0M1ZzczRnFFNEJSbzFVX1d6d1pJOC1Qdlc5LTgwT3pjcEd2ZzRtOXVTN2JHczl4OGdKbVRjZ19zQWdMaw?oc=5"
+        ],
+        [
+          "url",
+          "https://www.investwithcherub.com"
+        ]
+      ]
+    },
+    {
+      "id": "company:c02fad1a0fc76c5e",
+      "origin": "R1",
+      "company": "Swift Ride",
+      "identity_keys": [
+        [
+          "description_host",
+          "swiftride.net"
+        ],
+        [
+          "name",
+          "swift ride"
+        ],
+        [
+          "product_description",
+          "whether you re driving for uber doordash instacart or any other gig platform swift ride gives you the wheels to earn without the baggage of ownership"
+        ],
+        [
+          "title",
+          "swift ride raises series a to expand vehicle access for gig workers citybiz"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHY3VVZQc0tJdEV6Rk1telpmcTdUbVBVSDJpV05YeEZZVC14MmFsRTkzOGs2NEhMSEtsclFuX2d6Yk5CMVpYaTNGWGxLTmdIVmNqdEZ6V19oWkRhQjljMGxOY1dweWxxT1hkNkgwQ09tMnJXRnlIVEVHdzhNeWxiSWlYSGxOdlh2czZELUQ0ZVJVYjNFdTlyd0NtZ3RnS2dQa2VrcTJrMmpndw?oc=5"
+        ],
+        [
+          "url",
+          "https://swiftride.net/services"
+        ]
+      ]
+    },
+    {
+      "id": "company:cdd1939beac47903",
+      "origin": "R1",
+      "company": "Strucvue Medical, Inc.",
+      "identity_keys": [
+        [
+          "name",
+          "strucvue medical"
+        ],
+        [
+          "sec_cik",
+          "2137785"
+        ],
+        [
+          "title",
+          "strucvue medical inc sec form d filed 2026 07 15"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2137785/000213778526000002/0002137785-26-000002-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:d43d3f857316dc68",
+      "origin": "R1",
+      "company": "Consint.AI",
+      "identity_keys": [
+        [
+          "description_host",
+          "consint.ai"
+        ],
+        [
+          "name",
+          "consint ai"
+        ],
+        [
+          "product_description",
+          "founded in 2020 consint ai was created with a clear purpose to transform the healthcare insurance and financial ecosystems through cutting edge artificial intelligence"
+        ],
+        [
+          "title",
+          "consint ai raises rs 22 crore to expand ai healthcare platform siliconindia consint ai raises 22 crore in series a funding to advance ai driven healthcare and insurance risk management indian startup times consint ai secures inr 22 cr series a to scale ai led healthcare fraud detection worldwide digital health news consint ai raises 2 3m series a to build fraud detection ai model dealroom"
+        ],
+        [
+          "url",
+          "https://consint.ai/about-us"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbU0tNERxMTFIbXNyS0JKMVBoeEtnRmxLaEJGLTRtTGgtSHhYYkVRa0M4OFpNS0w0bVhwRkx4bzZreEV4OWltM0VYQTRRWkRNOE9lQ2I0UDUwdEVMa1NpMjVTTDVqSGE1RTg0S29QYjhqbkZpZjJrV0h1ZkdmTDZSR3JLRVlCZTJsTnhpTVhCWnk2WlpueVFLTlJxc0ZjcXNwaTRPclNocHdvblhjTk1Nb1EtekdLMUVWMVc2OXJRczBFNGk3SmU1aXNBcS04cDZ2VWRrUHZEaEdIZkR5OUtSWjRfYlR5X0F1ZFRITUE4ZlB0Y2xmeHFv?oc=5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYVJKYm1peEFpbGtCOHl2YUR3aUhDWjFuTU1iaUg5bUFmckR6Y2tleU52dnptYlZKYUxzYUlJZ3c0Z2pjamR3RGVMN2JUclByWTR2TkRrTjhaemlJQ2ROaU5ZZm1oa2FPZFRiUkdGeDdhT2hzakhBanZQWHQ5QjhKYXR5XzBEYmtDVmtBbG0yVjFqQzdncmNQLXMtMTAxU0w5?oc=5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUU5QV2JCTUNjcTdITF84T3ZSZVdfWmZ1SFpkc0xRaVN0Z3poYUZpcTJhOHdWR2lKNVAtY2kydzdXRXFMdmtBTXJIa09XUW1iNjg2aUQ1eWxLcGxTbVN1WXZWZTR0dkQzdGIzQkhUMmhRUFJiR1gzcUpHSHM4WVdwRlRpSXlZZFp2Vm1JTkowM0t0VXotVGd6Y0NTSnlCNE1GcV83b2RBZkhyVEEyX256Njl0MTR1WHgxTlRGc2lDOEh0UQ?oc=5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeWliOTNzTEE5cjBPX25mU0xNTnh4NnhrLTMxdE13bDE1cEdQdmNfVEtDNVNVOVpvYWRDLWJwSDduQkQ4NmVrYl9RcWVXd2ZscWk0RERZSmtveFRQblFTMjB5MmJzemxuSHdHbFpnVmptZlEtb3M4ZkF6MDRQTzZaUnZSQ2ZKeFRubE42UU9ZUjJOV1Mwb0V1ajlvb3JtTnF6TjUxQUFVLUQwbzNrdWx5ZUhiZ3VMcFF6SlBiZmtXWnV0RlVEYTJmNk5B?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "company:d8ef32eeca869738",
+      "origin": "R1",
+      "company": "TrucksUp",
+      "identity_keys": [
+        [
+          "description_host",
+          "trucksup.com"
+        ],
+        [
+          "name",
+          "trucksup"
+        ],
+        [
+          "product_description",
+          "trucksup is a leading truck booking app that helps truck owners drivers and transporters find loads faster and manage trips efficiently"
+        ],
+        [
+          "title",
+          "trucksup raises 8 2 million as co founders increase stake in growth round ascendants in"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWFR0eGFfdS0zNnItbmFlbGFta3R4d1BNQklGTmh6MzZVZXllcG5fcGVnRmhuVjhSY3ZsV2pEbm1qb19BSWFOMWNmSDI1dFdjQS1ab3BGd0ZDMC02Qk5jOS1XWnJUOU90eWtCb24yUmowX2N1MTcxaXlkQ2hDX0g3LU1UcVZQU2ZRRXUwZk1zYTZKM1E0ZDNndTQ1RXlrR0FmQ3lydnoyLU5ZLTQ?oc=5"
+        ],
+        [
+          "url",
+          "https://trucksup.com"
+        ]
+      ]
+    },
+    {
+      "id": "company:e94954ddee613aa8",
+      "origin": "R1",
+      "company": "Handspring",
+      "identity_keys": [
+        [
+          "description_host",
+          "handspring-new.webflow.io"
+        ],
+        [
+          "name",
+          "handspring"
+        ],
+        [
+          "product_description",
+          "handspring is a full spectrum mental health practice serving children young adults and their families"
+        ],
+        [
+          "title",
+          "handspring raises 19m series b to bring high quality mental health care to children and families nationwide pr newswire"
+        ],
+        [
+          "url",
+          "https://handspring-new.webflow.io/faq"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZ25TbkdLbUlhYy12OWRldjNNY3NzN2tOMW1NMEoyck9ER3pWQmNmaGZKUW5vQUk3d3JSYlYwNmZxUUQzcmRyU2p3S1BBRXNnNmQ4ZlUxVUFTbDg0cHdYSnR5VXVGZkFxQnFZWXFsUE5EeGxNcVpzV0tQMGh1X2RSQ1ZJei01X3BEMUEzeTVIV0hxNjZmQWgzZXdLbnNob2ZkT0JyMFpJcjBkclVQelNOMm4xeGlMd3kwSGgyWU5rNnU0SlZBX2JxaTlOZ1lzVk11TFljQXFYekZVWWl6TDJuSFZiTlI3b1pyRkhQMzQ4SnVCWFpfX2c?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "company:eaa448c3887ccca9",
+      "origin": "R1",
+      "company": "Convex",
+      "identity_keys": [
+        [
+          "description_host",
+          "news.convex.dev"
+        ],
+        [
+          "name",
+          "convex"
+        ],
+        [
+          "product_description",
+          "software is now written by developers and their agents together and both need a backend that keeps up that s convex"
+        ],
+        [
+          "title",
+          "convex raises 57 million series b bringing total funding to 110 5 million pulse2 com convex raises 57m series b to expand ai software infrastructure citybiz convex raises 57m in series b funding finsmes"
+        ],
+        [
+          "url",
+          "https://news.convex.dev/convex-raises-57m"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WanNxcTV2STRzZWQyeFRLN2pfUWFjbHF1M0VVS0ZYMlVjazg0WEJ6eGxQb1pHOUh2OTZ0eDZQZk41WURUTzRUaW1teFBUeWg0WWRFMzVkamJXemduUXF1RXlKazhnN0J5djU0U1JyM3VMZUk2c1U5cE8xMGQtbVk?oc=5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb09SRjlzaTZCcUljZ21VWXRHVnBkcWtscExPRExuVXZ1MEdWTW5wMm9FNk9YSG1ub3lGQk1TODhVNlJfc0NaZVFkUVNiX0I0eVZ5M3lDZXFJZUtYaUFhZXJweV9kU3N4cVVFSU5OVWtsQktIYUFIdHRGU2VfZDMwRFFHS0FwMF9xN3JRZTVmZUhya0hnZFdCetIBngFBVV95cUxOS1BUM1Q3OFh2a1Rfam93YTdQaTNCaWgtM1pRWFJWd2lHT0h6N3JDSDRIcTd0c3pqemsweWRTbnFGWmpqX29PbUk3LVhKWFlJQVZfZm52dGJxTlhsUVpkVWR1UzdJdkxCclNiOEdhU1FKbXg1Z1hTMENyT3V2SmxQTndYNVczWWMxYm9NLVZYdnBPWFZ5Njl1c2hpcWo0QQ?oc=5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeElKZ3I3MzB5ODJvR2tfcEFtYTJVbGExdEtRT1M4TVhUMDBFcmcwWFdLYkJraFZSMVpXWlYwRFVmYzVyNmpLUENZYmpOdmF3V3dDMjAzVFprQzRQNTRMdS1IR1VucTFPYkZsZ1NTa2RFZXVLRHhITExaSl9FVHhtcmQxTXZjZ1hrUHpuTFIxTzJtYnR4RENkc2lfUlFyaVppbkw2MA?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "company:ec726e34ec449920",
+      "origin": "R1",
+      "company": "AAI Management Aggregator LLC",
+      "identity_keys": [
+        [
+          "name",
+          "aai management aggregator"
+        ],
+        [
+          "sec_cik",
+          "2146211"
+        ],
+        [
+          "title",
+          "aai management aggregator llc sec form d filed 2026 07 20"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2146211/000214621126000001/0002146211-26-000001-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:ed12703cbb5c117e",
+      "origin": "R1",
+      "company": "Elevationshot Inc",
+      "identity_keys": [
+        [
+          "name",
+          "elevationshot"
+        ],
+        [
+          "sec_cik",
+          "2143480"
+        ],
+        [
+          "title",
+          "elevationshot inc sec form d filed 2026 07 16 elevationshot inc sec form d filed 2026 08 14 elevationshot inc sec form d filed 2026 09 17 elevationshot inc sec form d a filed 2026 07 16"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000002/0002143480-26-000002-index.html"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000003/0002143480-26-000003-index.html"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000004/0002143480-26-000004-index.html"
+        ],
+        [
+          "url",
+          "https://www.sec.gov/Archives/edgar/data/2143480/000214348026000005/0002143480-26-000005-index.html"
+        ]
+      ]
+    },
+    {
+      "id": "company:f0ec117e0e50f9e8",
+      "origin": "R1",
+      "company": "Morgan Stanley",
+      "identity_keys": [
+        [
+          "description_host",
+          "morganstanley.com"
+        ],
+        [
+          "name",
+          "morgan stanley"
+        ],
+        [
+          "product_description",
+          "morgan stanley helps people institutions and governments raise manage and distribute the capital they need to achieve their goals"
+        ],
+        [
+          "title",
+          "morgan stanley raises hartford insurance price target to 145 from 142 maintains equal weight rating moomoo"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUhYclhISjVrc0lOR2hPakdVWnlQZWFOd0hHMkZsYjUtbVR6S2NTRnBJUFoxOGNkUnFfX3YwclJ1Vy1ZVG5pQ2M3UzFQckVpZm1BRDJkWmVaQ2xUdGFIRXVTOVJVUTFCbThNclM4QUk2SnJpMTB2Mk8xb3lGQVl3YnJBTm9kZG9mbWo2YldWY3hYODRwZGZLNTdmdTJKSkRFSUUzdF9PQlpYczg?oc=5"
+        ],
+        [
+          "url",
+          "https://www.morganstanley.com/about-us"
+        ]
+      ]
+    },
+    {
+      "id": "company:f2cebbde27735cf0",
+      "origin": "R1",
+      "company": "Encore AI",
+      "identity_keys": [
+        [
+          "description_host",
+          "gainencore.ai"
+        ],
+        [
+          "name",
+          "encore ai"
+        ],
+        [
+          "product_description",
+          "your best people can only be at one place at a time encore turns their expertise into ai agents everywhere and always on"
+        ],
+        [
+          "title",
+          "encore ai raises 30m to expand revenue focused enterprise ai platform ventureburn encore ai raises 30 million series a to teach ai agents how top employees work calcalistech com encore ai raises 30m after its bank and insurer customers decided to become investors startup fortune"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16NUNYbFRhT2lSaVU1OVFqbGJiRlRHWEVOM1JnNklfT0V6ZzlXSm9ldm1DMGFSTkRTeUtoRTZuakhQRGtubk1SajhyVkZXR21RZ2J3S2hfZjdncUFtN0dHMDhvYWdDUFBr?oc=5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NXh1V3JBUG1sdnYtQ0RKZC13Z2NJcnBXa2hPSk5SeWtjQUZreE00YkZLTFpmYnF0SHN6ckxYZS1vdkx5Z0xhTGtXd2RmODY0ZlhOd00wcXBPX09pQlY0MmxZSk1Pd0VnbU5jWDl4WGtiaGpibmdj0gF3QVVfeXFMUDU1eHVXckFQbWx2di1DREpkLXdnY0lycFdraE9KTlJ5a2NBRmt4TTRiRktMWmZicXRIc3pyTFhlLW92THlnTGFMa1d3ZGY4NjRmWE53TTBxcE9fT2lCVjQybFlKTU93RWdtTmNYOXhYa2JoamJuZ2M?oc=5"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTmJkUWQxYnBzY0tCN0tLakxNZUdQMUhFV1dCNHRjT1ZXUDQwZlZTLVlSQ1VYaFRKclRaRnZyTmc3Wm8tem1jY3YxUUlEVlVSQXhTZ2RJN0Rqdm9HMlJUY3lwaTRnVTZUQTBpd3U3c3pFVzFJX2YzbUc3Q0FHMmlPWE8wU2FscWdyckphX25TNTRMNEtNc0k5X2FzNFJ2aDRKLUV4a3F4TXNGOHYyN19PcGVfQQ?oc=5"
+        ],
+        [
+          "url",
+          "https://www.gainencore.ai"
+        ]
+      ]
+    },
+    {
+      "id": "company:f61cbc325cbcfc48",
+      "origin": "R1",
+      "company": "REGENT Craft",
+      "identity_keys": [
+        [
+          "description_host",
+          "regentcraft.com"
+        ],
+        [
+          "name",
+          "regent craft"
+        ],
+        [
+          "product_description",
+          "we develop and manufacture all electric seaglider vessels for fast safe coastal transportation with zero emissions"
+        ],
+        [
+          "title",
+          "regent craft raises 240m series b tectonic defense"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MejFZSXNpbHI2Um1VMzFicXJSR3BhcW9wb1ZXUmoxa1pwLXdqR3FwRDJ3bl9ZTnhYN2xhQWZLTld5eTh6UHZjSGd2bnVESEFqbzl4dzYzRlZpcUdyZTFNRjBHelNFY2ItOUtid19XUGd3U2Y5?oc=5"
+        ],
+        [
+          "url",
+          "https://www.regentcraft.com"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P001",
+      "origin": "original_pilot",
+      "company": "Sprinter Health",
+      "identity_keys": [
+        [
+          "name",
+          "sprinter health"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/sprinter-health-raises-55-million-to-expand-access-to-preventive-care-and-close-critical-care-gaps-for-people-nationwide-302456041.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P002",
+      "origin": "original_pilot",
+      "company": "Epicore Biosystems",
+      "identity_keys": [
+        [
+          "name",
+          "epicore biosystems"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/epicore-biosystems-raises-26m-series-b-to-scale-its-sweat-sensing-wearables-and-cloud-analytics-platform-302371475.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P003",
+      "origin": "original_pilot",
+      "company": "Lindus Health",
+      "identity_keys": [
+        [
+          "name",
+          "lindus health"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/anti-cro-lindus-health-raises-55m-in-series-b-funding-to-transform-the-clinical-trial-landscape-302357125.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P004",
+      "origin": "original_pilot",
+      "company": "Vori Health",
+      "identity_keys": [
+        [
+          "name",
+          "vori health"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/vori-health-secures-53-million-in-series-b-funding-to-transform-value-based-musculoskeletal-care-302398315.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P005",
+      "origin": "original_pilot",
+      "company": "Paradigm Health",
+      "identity_keys": [
+        [
+          "name",
+          "paradigm health"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/paradigm-health-raises-78-million-series-b-to-make-clinical-trials-part-of-routine-care-across-the-us-and-globally-302632924.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P006",
+      "origin": "original_pilot",
+      "company": "Epicore Biosystems",
+      "identity_keys": [
+        [
+          "name",
+          "epicore biosystems"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/epicore-biosystems-expands-series-b-to-32m-to-power-global-growth-of-sweat-sensing-wearable-technology-302443704.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P007",
+      "origin": "original_pilot",
+      "company": "Brook.ai",
+      "identity_keys": [
+        [
+          "name",
+          "brook ai"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/brookai-secures-28-million-in-series-b-funding-led-by-umass-memorial-health-and-morningside-to-accelerate-next-phase-of-growth-and-innovation-in-remote-care-302585888.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P008",
+      "origin": "original_pilot",
+      "company": "Plenful",
+      "identity_keys": [
+        [
+          "name",
+          "plenful"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/plenful-raises-50m-series-b-to-expand-ai-powered-healthcare-automation-platform-302442027.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P009",
+      "origin": "original_pilot",
+      "company": "Arbital Health",
+      "identity_keys": [
+        [
+          "name",
+          "arbital health"
+        ],
+        [
+          "url",
+          "https://arbitalhealth.com/blog/31m-seriesb-to-scale-infrastructure-for-value-based-care-risk-contracting"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P010",
+      "origin": "original_pilot",
+      "company": "Prenuvo",
+      "identity_keys": [
+        [
+          "name",
+          "prenuvo"
+        ],
+        [
+          "url",
+          "https://prenuvo.com/au/announcements/prenuvo-announces-it-had-raised-120m-to-advance-preventative-health-launches-novel-fda-cleared-ai-powered-products"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P011",
+      "origin": "original_pilot",
+      "company": "Contoro Robotics",
+      "identity_keys": [
+        [
+          "name",
+          "contoro robotics"
+        ],
+        [
+          "url",
+          "https://www.globenewswire.com/news-release/2025/03/25/3049120/0/en/Contoro-Robotics-Secures-12M-Series-A-to-Bring-AI-Powered-Trailer-Unloading-to-Scale.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P012",
+      "origin": "original_pilot",
+      "company": "Tacta Systems",
+      "identity_keys": [
+        [
+          "name",
+          "tacta systems"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/tacta-systems-announces-75-million-in-funding-to-bring-dextrous-intelligence-to-robots-302492467.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P013",
+      "origin": "original_pilot",
+      "company": "Dyna Robotics",
+      "identity_keys": [
+        [
+          "name",
+          "dyna robotics"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/dyna-robotics-raises-120-million-to-advance-robotic-foundation-models-on-the-path-to-physical-artificial-general-intelligence-302556817.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P014",
+      "origin": "original_pilot",
+      "company": "Chef Robotics",
+      "identity_keys": [
+        [
+          "name",
+          "chef robotics"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/chef-robotics-announces-43m-series-a-round-led-by-avataar-ventures-to-scale-the-deployment-of-ai-enabled-robotics-302416039.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P015",
+      "origin": "original_pilot",
+      "company": "Summer Robotics",
+      "identity_keys": [
+        [
+          "name",
+          "summer robotics"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/summer-robotics-raises-series-a-financing-led-by-applied-ventures-llc-302571134.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P016",
+      "origin": "original_pilot",
+      "company": "Milvus Robotics",
+      "identity_keys": [
+        [
+          "name",
+          "milvus robotics"
+        ],
+        [
+          "url",
+          "https://milvusrobotics.com/blog/series-a-funding-to-5-5-million"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P017",
+      "origin": "original_pilot",
+      "company": "Origin",
+      "identity_keys": [
+        [
+          "name",
+          "origin"
+        ],
+        [
+          "url",
+          "https://originbenefits.com/pressrelease/seriesa"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P018",
+      "origin": "original_pilot",
+      "company": "Kota",
+      "identity_keys": [
+        [
+          "name",
+          "kota"
+        ],
+        [
+          "url",
+          "https://www.kota.io/blog/series-a-announcement"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P019",
+      "origin": "original_pilot",
+      "company": "Irys",
+      "identity_keys": [
+        [
+          "name",
+          "irys"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/investors-back-irys-insurtech-with-12-5-million-to-reinvent-insurance-software-302581215.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P020",
+      "origin": "original_pilot",
+      "company": "FIDx",
+      "identity_keys": [
+        [
+          "name",
+          "fidx"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/fidx-secures-equity-capital-to-accelerate-growth-302483608.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P021",
+      "origin": "original_pilot",
+      "company": "Tyba",
+      "identity_keys": [
+        [
+          "name",
+          "tyba"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/tyba-raises-13-9m-series-a-to-improve-the-profitability-of-energy-storage-projects-302369741.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P022",
+      "origin": "original_pilot",
+      "company": "Origen",
+      "identity_keys": [
+        [
+          "name",
+          "origen"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/origen-secures-13-million-series-a-to-deploy-limestone-based-direct-air-capture-technology-302352613.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P023",
+      "origin": "original_pilot",
+      "company": "Chloris Geospatial",
+      "identity_keys": [
+        [
+          "name",
+          "chloris geospatial"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/chloris-geospatial-raises-8-5-million-series-a-to-scale-satellite-based-forest-carbon-monitoring-302498338.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P024",
+      "origin": "original_pilot",
+      "company": "NRN",
+      "identity_keys": [
+        [
+          "name",
+          "nrn"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/nrn-secures-67m-in-one-of-australias-largest-climate-tech-series-a-deals-302526355.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P025",
+      "origin": "original_pilot",
+      "company": "Gravity",
+      "identity_keys": [
+        [
+          "name",
+          "gravity"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/gravity-announces-13m-in-series-a-funding-to-automate-reporting-and-accelerate-energy-optimization-302355444.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P026",
+      "origin": "original_pilot",
+      "company": "Definite",
+      "identity_keys": [
+        [
+          "name",
+          "definite"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/definite-raises-10-million-seed-round-to-deliver-ai-native-data-stack-for-modern-businesses-302535919.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P027",
+      "origin": "original_pilot",
+      "company": "Soter Insure",
+      "identity_keys": [
+        [
+          "name",
+          "soter insure"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/soter-insure-closes-series-a-funding-led-by-galaxy-to-expand-digital-asset-insurance-solutions-302376317.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P028",
+      "origin": "original_pilot",
+      "company": "Arlo",
+      "identity_keys": [
+        [
+          "name",
+          "arlo"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/arlo-announces-4m-seed-funding-to-help-small-business-offer-affordable-health-insurance-302410722.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P029",
+      "origin": "original_pilot",
+      "company": "Supper",
+      "identity_keys": [
+        [
+          "name",
+          "supper"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/supper-raises-11m-seed-round-to-deliver-an-ai-native-data-platform-that-makes-data-access-effortless-fast-and-reliable-302630889.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P030",
+      "origin": "original_pilot",
+      "company": "Paid",
+      "identity_keys": [
+        [
+          "name",
+          "paid"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/paid-raises-21-million-seed-to-build-infrastructure-for-the-ai-agent-economy-302569185.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P031",
+      "origin": "original_pilot",
+      "company": "CompScience",
+      "identity_keys": [
+        [
+          "name",
+          "compscience"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/compscience-secures-27-6m-series-b-to-advance-ai-driven-insurtech-for-workplace-safety-302387103.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P032",
+      "origin": "original_pilot",
+      "company": "Kin",
+      "identity_keys": [
+        [
+          "name",
+          "kin"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/kin-raises-50m-series-e-at-2b-valuation-to-help-homeowners-adapt-to-increased-extreme-weather-302549024.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P033",
+      "origin": "original_pilot",
+      "company": "Runloop",
+      "identity_keys": [
+        [
+          "name",
+          "runloop"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/runloop-raises-7m-seed-round-to-bring-enterprise-grade-infrastructure-to-ai-coding-agents-302516898.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P034",
+      "origin": "original_pilot",
+      "company": "Ropes",
+      "identity_keys": [
+        [
+          "name",
+          "ropes"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/ropes-raises-3-1m-seed-round-to-scale-skills-based-hiring-with-ai-302417403.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P035",
+      "origin": "original_pilot",
+      "company": "Reserv",
+      "identity_keys": [
+        [
+          "name",
+          "reserv"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/reserv-raises-25m-series-b-to-support-rapid-scaling-302472775.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P036",
+      "origin": "original_pilot",
+      "company": "Sola",
+      "identity_keys": [
+        [
+          "name",
+          "sola"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/sola-closes-8m-series-a-to-build-the-first-vertically-integrated-insurance-company-302537943.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P037",
+      "origin": "original_pilot",
+      "company": "Rocket",
+      "identity_keys": [
+        [
+          "name",
+          "rocket"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/in/news-releases/surat-based-rocket-raises-15m-to-redefine-production-ready-application-development-302563926.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P038",
+      "origin": "original_pilot",
+      "company": "Moment Energy",
+      "identity_keys": [
+        [
+          "name",
+          "moment energy"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/moment-energy-secures-us15-million-series-a-funding-to-build-worlds-first-second-life-gigafactory-in-the-us-302352972.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P039",
+      "origin": "original_pilot",
+      "company": "Climatiq",
+      "identity_keys": [
+        [
+          "name",
+          "climatiq"
+        ],
+        [
+          "url",
+          "https://www.climatiq.io/blog/series-a-investment"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P040",
+      "origin": "original_pilot",
+      "company": "Octolane",
+      "identity_keys": [
+        [
+          "name",
+          "octolane"
+        ],
+        [
+          "url",
+          "https://rss.globenewswire.com/news-release/2025/04/14/3061144/0/en/yc-backed-startup-octolane-raises-seed-round-to-challenge-salesforce-with-the-first-self-driving-ai-crm-that-automates-sales-actions-and-manual-crm-updates.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P041",
+      "origin": "original_pilot",
+      "company": "1up",
+      "identity_keys": [
+        [
+          "name",
+          "1up"
+        ],
+        [
+          "url",
+          "https://www.prweb.com/releases/1up-raises-5-25m-seed-round-to-automate-knowledge-for-sales-teams-302357313.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P042",
+      "origin": "original_pilot",
+      "company": "Bito",
+      "identity_keys": [
+        [
+          "name",
+          "bito"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/bito-raises-5-7m-seed-extension-to-expand-ai-code-review-platform-with-codebase-awareness-302464654.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P043",
+      "origin": "original_pilot",
+      "company": "Goodpath",
+      "identity_keys": [
+        [
+          "name",
+          "goodpath"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/goodpath-accelerates-ai-development-and-expands-care-offerings-following-18m-series-a-302553174.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P044",
+      "origin": "original_pilot",
+      "company": "Marble",
+      "identity_keys": [
+        [
+          "name",
+          "marble"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/marble-raises-15-5m-series-a-to-scale-access-to-youth-mental-health-care-302583202.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P045",
+      "origin": "original_pilot",
+      "company": "Truemed",
+      "identity_keys": [
+        [
+          "name",
+          "truemed"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/truemed-closes-34-million-series-a-to-unlock-hsafsa-funds-for-lifestyle-interventions-302647740.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P046",
+      "origin": "original_pilot",
+      "company": "Nest Health",
+      "identity_keys": [
+        [
+          "name",
+          "nest health"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/nest-health-raises-series-a-to-expand-nations-leading-in-home-family-care-model-for-medicaid-amid-historic-policy-shifts-302537253.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P047",
+      "origin": "original_pilot",
+      "company": "Nest Health",
+      "identity_keys": [
+        [
+          "name",
+          "nest health"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/nest-health-finishes-series-a-round-22-5-million-strong-302623286.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P048",
+      "origin": "original_pilot",
+      "company": "Axle Health",
+      "identity_keys": [
+        [
+          "name",
+          "axle health"
+        ],
+        [
+          "url",
+          "https://www.prnewswire.com/news-releases/axle-health-secures-10m-in-series-a-financing-to-revolutionize-home-health-operations-302462151.html"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P049",
+      "origin": "original_pilot",
+      "company": "TadHealth",
+      "identity_keys": [
+        [
+          "name",
+          "tadhealth"
+        ],
+        [
+          "url",
+          "https://www.tadhealth.com/blog/tadhealth-announces-5-5-million-dollar-series-a-funding-to-expand-mental-health-services-in-schools"
+        ]
+      ]
+    },
+    {
+      "id": "original_pilot:P050",
+      "origin": "original_pilot",
+      "company": "LightSpun",
+      "identity_keys": [
+        [
+          "name",
+          "lightspun"
+        ],
+        [
+          "url",
+          "https://www.lightspun.com/blog/seriesa-fundraise"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:54f1c6caad5ba1b8f44d44d4",
+      "origin": "discovery_pilot",
+      "company": "NeuralKart",
+      "identity_keys": [
+        [
+          "name",
+          "neuralkart"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMigAJBVV95cUxNak5tU2ZxVDdEUU5jdW8wZU5GbTFkR2ctUXhLaUU5bVhPY2pHVDdHQ3FKQ3BBRjA0Z25mblhWVm5iQnR0eXh0Z2hiOWlSczRvUTFMQUV2b2FJOEhkVHlESG5mRkhaNGtWRC1od2NtcVQwXzJqMU42UTNONVJXaFBMUFI4aERObVBDaXZBMHA0ZkhSSG9EbWNpSXljRk9IemhoZDJ4eWU3d2lCTXVMcVFPUDM2U0dVQU1ES2xQWjlnQWttOEVaeEtFVE5kOXREbWxWWWFRZ1UwYTVMdGtUNlZWWUdtMTRWSEUzRTNueUtCV09vWWhjNjUtcXRfM2JqQVNS0gGGAkFVX3lxTFBPcDgtcUdRNVAyYXNHSnpPUlJ0Tnp1MDd4NU82SUxaZkRDbmhoWThiN3RwbFlfREFFOVowMjA5eTNhM3VvMFBhTkxTdFFXRnA0aVQ3VVZqZmFnX2NmVVVTNDVuSEx2andkU1FBVjc4RTM0a0x6RjA4VjlXRld1LWVUNDQ0R3hpWDladHVmdUE0Z1YydlRSNUE2V2taTWFCWWgtY2ZuUjRKVDhOZ2Y5c0EtVzJTVzVEcUpZb0NwNU5yLUp1dWZnSWxSS3pvNlJwMVJtc1p0TXlPaDBhOUk0UmNjSjBLb0dudHdNTW1LTS1zVmhGVWpjVDVtYUdYcVFkM09JWTRkSHc?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:8fca64e78c5e2fae608e55f8",
+      "origin": "discovery_pilot",
+      "company": "",
+      "identity_keys": [
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qS2dwQS1HLW9JODI2bjBqdU00UTh0X3Q0S3p1Y3lzS1RwWThlajJtemhwN0lLc1lhbGMzc2h5VTlqTVN2UVh0YVNEUVA5Um8waFE2eHlJaXVWNlJZSnpHa3FxTTNxZDJ5aEE?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:630263117b2d697ead39008b",
+      "origin": "discovery_pilot",
+      "company": "Offa",
+      "identity_keys": [
+        [
+          "name",
+          "offa"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMihAFBVV95cUxObk42MFNHU3VPOC1CSTFjTVZ1Z3k2WVVpVlFOckJxQ3lRNjBqc2FfUXhyb2tLUVJzc3VYLWs1TzFIb2FNb1pOWXpPaHRvUllFZWlsR3d6VVRYdlQyQW00RDFzQzN5TTJseFRzZjd3ZG45bmRfWUpORHVOME0xaTBfY0NYYlc?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:8abbe62c9cfa9ee4d86d7bc2",
+      "origin": "discovery_pilot",
+      "company": "",
+      "identity_keys": [
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ2ZRQVhFTGpndGFTdG1wWWY3SGRwWEJybzM2NTBfcjFVbDJSQTZabE00X2ZrUi1Pb3ZYWVlMcjdJZGNVYzNLX3liZ09tYVBTQ19hLVhPU0lpX3lJbTJZd3RIZFRIci1fV1h0ampRWVQ1NklfdTNhZFMxTzJrenkwYTlsbWF5eWZyLVpFUjRfbkhod2JESGg0bzVmYVFRS1R0a0tLVDQ4QzFBeEFPR3g4dV92aTJMdw?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:5c0759ab66ae0648f2a561aa",
+      "origin": "discovery_pilot",
+      "company": "Amerant",
+      "identity_keys": [
+        [
+          "name",
+          "amerant"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcy02NXhVU2dHMU1WNWRETDIzTlVnajNkVkltcDlpbDhmMEV6YmJkUHpkaG9fS29pU2Rjc0pTRmpDcjU0Z1JOT1lsdU8zdXJUTUI2a0lWeTRmNjdWdnJoSGV5NWozdUhoWnlTcWxmeTlPQWJmSDc1ZWlYR203bF9GS2sxeUhXMkktS2h1RFJVUzVZclVJUnAyUU8yQ1QzSG5fVjlpWE9fdTNtc0w1MUtRRnlnUGZsWXNPYlJnMVc5bTNsQ1BEUUpaZ3UzWDlsemtnS3psR2M2N0czLUZS?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:f716e59a4b0e795a82de7aa2",
+      "origin": "discovery_pilot",
+      "company": "Insuretech startup InRisk Labs",
+      "identity_keys": [
+        [
+          "name",
+          "insuretech startup inrisk labs"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFdfaUl6QkZuRXVhbUNDZFFyR2hqdEVEd2hSbGJQbDNYZU9OTWlDc3FkN3BScWQyNHhuMDlSREpYVXR0VFdnTW05VW1zY0pueVBLRU5ib0ZLcnJHdUFpVEJFTV9rNURmZEh2UVVhSDZqcFhjZGVFcXIzb19wZ1QzUXBjam1zT1gxWE9teE1nbjE5T2c?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:2611e29d57bb11f2833a7669",
+      "origin": "discovery_pilot",
+      "company": "",
+      "identity_keys": [
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVndRbWt4NFo3N05YaGh4WkpXbTRDZlRrV2QwVEoyamlpVG1VNEdYNDJRMkk1OFNzTUliblJGTEh1cXpuOWtiQkFIcW1fdlQ0YkFoVlN4ZVpEVGlOXzdSYi1PQnF4bjd0clEwUTluUzYyVzNDazM1SHNBSkl2Mmg0dzcxaUJEMXRSWHBZZFhGYk53Y1BuZEdQNjVnaW1MNE1fY2NVcWlLRkRDeFM0akZ2STRXSjFTWDlwbFZOdWt2c2hrZjBWN0FwYWdzQl9tcS1fYW5sdmFDNUhjdld6a3JfVTBIRTVRa3ZSTEhfcmJ5UkltSFcwc3hGLXQxNjNzTWxvNXQ0?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:4a61c28391ce699d50a71df2",
+      "origin": "discovery_pilot",
+      "company": "",
+      "identity_keys": [
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU3VNeTQtbGVxcnBYMWlMQTRLbjltdEs5Rk5LNkMxdWRDd0pYVFZlSGxmR0lOMDM5UFc5Zm1rMXYtcHU2MHBmR1ZFeHFCUFdTQmpJLTJ5QmxfTnZKTzc4OUtVdFBjMjZEMnQ0N3F2N2JoclhYcEk1LUJWN2R3dWgzaEJCOHZpM3RpQnk2aHRPOXJuZVd2V1FRdEY4X2FVZ2lMOFVZbWhOckthSGtJX1QxdEZEdUNSazFpTmxYRE9xQngyRl9LTnBBMmE3S21vMGV3OEZDZmMteGtFc3pDc0Rvc0RNOTEyNXhfb3AyeF9mQThraE01VkFR?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:93003c9c9c8e09911ba56edc",
+      "origin": "discovery_pilot",
+      "company": "",
+      "identity_keys": [
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzJxdjA5d0tpUTlLV0ZTQ210czAzaDZiQk1mY3JmTjE2dWhHakMzMFMwV25oOWd0eC1kZkVpOUx5X1l5d3Q3VEFLVjBJS0pqRmhpS2ROcnlKLU1SRlgzVWJYby1PaUVFTExHNmNPTWkzb2cwWFlsODEwZUFhX2pJcElDblZyZm9hZ2o3Tm9QcWwyMnBlVmcwajhIeUlWMGpKU0NmUWg1NlJDWklG?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:663b68f79972994324ae6d89",
+      "origin": "discovery_pilot",
+      "company": "",
+      "identity_keys": [
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQTY5S0Vla0tNME1Ydm9UZ05VckRqa1hvZHFnREx5ZTJ5c3dUbjdfTTZyS09mS1VNUEYxRnNxQ0dnMGUyb0hkX2syaWhQWnBsTno5d1hzd3RYYWRUaldmRDB0cnpwWlkzNi1iU0FxY3M2dW5LZmhCN1dZSXEwQlRUbkV6WFVURXA5OElfVGU1LUl2Y0ptWkNVUS1veUlaWnoxUFdZNHZBR3Q2LXg1RDlOQnJCREtOVTFOdlB2ZU56WGxjSzZtUmZUbTdpX2JwRTl6amNINTc5TFZzZmxqVlM0dDJmaXBuTWZ4WUVZMk93S0nSAfYBQVVfeXFMUEpJWVJSUzFScHBrWWY4amRrOXphdHVQMGhqMld2SU9hU1g1UzJJRkxQejE4TmFxTHFEWm8yNkxXTERnSTN1TF90UFpDbkxvNGVTcThqOFFwUk4xaW56YjR0VnhjOUdLLXBrSEIybmc1RG5PVVVyVjJfOWxiQ21INE0wM2tuV0c3WVctZTdIZTU2M3dPVjZYcW1tc01aaGxibl9RSVE0cEgwa0VDRy03dm9sRGtURXk3eHRyaGhKLWRYRXg2U2JTLU1zdEhSUzJ1bXNEYmRSM2t3NnNNdUJ2TkxVRmZHR01zUW4tUnBrN0pPQ1J0MExB?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:c2cf31d9fe121be332c50b41",
+      "origin": "discovery_pilot",
+      "company": "Soor",
+      "identity_keys": [
+        [
+          "name",
+          "soor"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS3F1SGdNZl96ZFNZZGRVSUhHQUJZVUVtMFhQR0JmR0xoelRlYUo0YWFWODlkSEtKTnVYSFZ5d1ZvUWk5UWE2ZWVSNW1tZnZMQjUyRmVuSTIxa1RiYmt1V2ZKQ05zeEViU09OSlAwZ1pFQWhFb0pXTmRjQnVCemZGaDJB?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:50c158493dda044776869c7f",
+      "origin": "discovery_pilot",
+      "company": "Cover Genius",
+      "identity_keys": [
+        [
+          "name",
+          "cover genius"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTUVNZExqckowSlBFTWktQ0dMb1dXRE5iNGY3eVBwdTJWWGlTNDFoT0xtN3ZkdTlKNnZwY1pUbWtqRFNFT3ctUGZnNVQ2U1k0NWJvRGpicWxfRGtIcmNJeS1STVlaM3RTRzJMUlZsTTRjZ0E0M0IwQzYxdEhXTy0ydmVVZ25vRUdHRDRCVUlzNFBGUTdB?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:8c22d6ac1811f96655771e72",
+      "origin": "discovery_pilot",
+      "company": "",
+      "identity_keys": [
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMisAFBVV95cUxPalNnajVVMTVFOGV5NFpoWWNhMmE5cnRFMm9MdjU2T3p4RXFPTXduQWRxNWNQRDc5QXExZHRiRlJBdm00VHVvai1SbGd6TGVXZEVDSkdKZHpkbDNGUTkxWVlham5IVjdBYVhVeE5rQUUzQkhLLWlsZEllTXpwSXJhOWY4ZlFUdjFEVjFBcXVEUWgzcVhqQi0wbXYxemJwUHpxNWd3V3Fxdm9GM0VnYW44RQ?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:06468cd092634748a62dd71f",
+      "origin": "discovery_pilot",
+      "company": "InRisk Labs",
+      "identity_keys": [
+        [
+          "name",
+          "inrisk labs"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVUtuSjRDaGdzb1lZRHN4RTI0dXF1OFhsR1FDRGwwYThnR2d3N3JDb0V3bG1WRFFQNC10Uy1IVnJWSG01Z0trdUhuMFhiU01rV3B5cWZhUEdhalVTa3pHbDh4eGpZZTR0TUl4SjdLNGJ2S2pNeWlnZ0N2dE5kay1hWW0wQlV3ZDBPZUpYVFR4RVRuQlJ5T3JPOUJSc0dMSUVRdXhFV09Xam1BWFR6TDJNQkJFS09DTkRiNEN0NmR3UEt3N3RtVndZbHdMR0x0Ykhwam5FSUdzNNIB3AFBVV95cUxQRjlvbk5ycmNldi1qV01kSVNtVFZTaGN4MDlybkdOZTZGdVZITDRkbTdIdXlBNklTdGZSdnJRa0N1T3lqTnBzZW90NEhaVlU4V3J0LTFzNWxyV2dkMUJ3Nm9wSE45S3p2cWZpZFNKcGdiLUFPRjRMNUZ3NVU1R0lpSFlIRWFyM05HYlJWOFlWWWxrdWxYR1JldkZmVVVKaFEtd2NqZDJMeERmQ0JPV0hxTVFpUHN1SnBWeXQySjNZdU1hX3RTYXJpbmRxekNVU2l0TE1teEFaZEJsaUwt?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:81cf8ca58519fb0aecca68ab",
+      "origin": "discovery_pilot",
+      "company": "",
+      "identity_keys": [
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbldzUndqOTFFM3A0TXFDOGVnQ2NmbkNxTlF5U2QxbTBIeVA1TW9kTXY1WktSUXUtQVBGNTBHc3lWeEFBUWxqQTZObWkzMDZVWjVVS19mTi1SZEtFSWpVaVZQYVFZZ2tMZVBKRXItMWVSYzlNZFVCTEo1TEliUzRocUJR?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:1ff57592d7ad375a10b9486e",
+      "origin": "discovery_pilot",
+      "company": "AI insurtech startup NeuralKart",
+      "identity_keys": [
+        [
+          "name",
+          "ai insurtech startup neuralkart"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbE44eFRMYXNidWtDUlA4ejZ1Zmg4ZEpFTmZBNTBSYWVlcmFrUnBvZXJIS1phMkJlNm5TYnFCdnFYTXY2TmtPTjJUZ2Y1ODFQZnZ0WGZuVHFHa3I5UXUyWUFmLVEzcVVFOHd2b0FhOHM4VXE5VFJFMnpWM0w0S1l2Z25sdkRFcVk4eFRaYzZ3SUFacEVoMkZUUllwSU5Vc2ZIZm5mdkg0TDdkT0VfVXlrd05IX2xXVzhjUjJLOXA3SC3SAcABQVVfeXFMT2xOOHhUTGFzYnVrQ1JQOHo2dWZoOGRKRU5mQTUwUmFlZXJha1Jwb2VySEtaYTJCZTZuU2JxQnZxWE12Nk5rT04yVGdmNTgxUGZ2dFhmblRxR2tyOVF1MllBZi1RM3FVRTh3dm9BYThzOFVxOVRSRTJ6VjNMNEtZdmdubHZERXFZOHhUWmM2d0lBWnBFaDJGVFJZcElOVXNmSGZuZnZINEw3ZE9FX1V5a3dOSF9sV1c4Y1IySzlwN0gt?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:13f44920bb9c56e3435bde53",
+      "origin": "discovery_pilot",
+      "company": "",
+      "identity_keys": [
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Ga3ItdlVjempPMFc2d3UxOGt1UV9LWVZDMXRFUy1obER4RzBwWEpjanROMlFNMTdoeDhMb3JEZFpXc3ZUOE9aeHpQTjFITDlpNExNTDNINTQ3NUMyU1RnU1o4NG1VaHFIXzJmd1JxU3ZVdWRrN25JT2dn0gGKAUFVX3lxTE1TbXNXSHd3clAxUlRtTDhzOUhvMUhZV1pyZzNELTYwZWJEZ0dHc2J5UFFzUVpDR0UxLTF5UUk1a3RBcnNKa3RSTEdHTWp4bHlERGhVNjhVckMtblZnZDYzN1FadGhVRXR2RkJDeDhEcnRFbkxuaU5lUmtZN21WcXpEdVYyRThicTY4dw?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:2b1212b42be59b722cd5b73d",
+      "origin": "discovery_pilot",
+      "company": "Kita",
+      "identity_keys": [
+        [
+          "name",
+          "kita"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMilwFBVV95cUxQanZvTkdGbjVrVnlDamNHLVhObzFON3hTelFOcHotN0ptenFkSkJXckRzc3k0dTdzSE1aUjVrYUluZjR0cEtqNWRMaEZsTFdQVkJZR1RpZDZEWGRfdHNvNk1qT2JMUm9Va1hIblNoY2tYU1BfSEVTLUhKYk1pWUVHYmhCSkhqLVdOWTFjUS1aSjRPbVcwWlZR?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:339fbe7356512e8d1795d7b6",
+      "origin": "discovery_pilot",
+      "company": "AIUC",
+      "identity_keys": [
+        [
+          "name",
+          "aiuc"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10a0ZneUxjSHRDcUowVng2b2tEYTNWYkRZank4UUtUbE9idTJEMjRFcVZHWVc4RGlMVjFEQThsbTRWZnJtbmYzYUJqWmFDR1ExdkJkVkFfel8?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:8fb74acaf2f132b03889c789",
+      "origin": "discovery_pilot",
+      "company": "",
+      "identity_keys": [
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLXNNNjJpQkdGdHh2SVlnLXo3TmozUkxVc0puejNYMjdwcVJpSmk3NGpBMmRHVXB1WE05NGJTS2NuZDJMelpqQmNqQzZKeS1JVjhKemUwMzRVMHZaNTB3cEo1bWVNaElVM1k1djhkcXVQOHNaSzJsNUxUSTVXTWJyV1luUC1RQjZlSjRyM2QwUE5zZlRpYkw0YktUUnE3eU1sWHV3N3d1X3NBWnktWXdBS2t4Rmt1MVY1VnNVYTZEbjZCd9IB0gFBVV95cUxQTjJqdmF4ZDNjOVZBSDVRNDFhZm1NUEZRMVJxMGxITC02SF9QWVlGRUNUR25SQnJXNlNOY0tnTVR0a2NiQWNUbWFSQ1dIS0dOVUJGZzY1dDdjTTc3dHowa0RRRzJzYTVXM2twOEhKOGh6ckhNU3pkalVmVlRqcFhtdU9iaGNXdEF1OFMyRUJKZk5fUXp4Vnk4OXZsOEFaWVNvU0J4cHhodVJkeVh3UWM1ZEdXcmFYTDIxWTJBVkY5aHJBemtOODBHQkRZTDhiWDRwNmc?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:ef6df12b80ff869b95bb6b47",
+      "origin": "discovery_pilot",
+      "company": "",
+      "identity_keys": [
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcFBDVzI2WWRaS3RIV1U1RWRiU1NkdnZUYzlJOEhxTVo3SDFKeXA0eTZZWUN2TkRBS013amZPUFBkSEljT0R4VFpUeEYxdlRzc0EzMHUtUXVMSUIyWVZIVEVrVkNyYWtKLWllcGVXZ1lXQkpCSlp1d2I1eUhkdEZ4TUZfWEh1a0x3Rk9vN09IVE93eDctRm44Z2NR?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:d38dd1fa7e263a8e3bb6793e",
+      "origin": "discovery_pilot",
+      "company": "German Health Insurance Overhaul Scraps Homeopathy",
+      "identity_keys": [
+        [
+          "name",
+          "german health insurance overhaul scraps homeopathy"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcXlkQTZYSVZGdTJhNUh3aUE0QVNkUjZGcGtDenhxNUp0cXNXWEhfYzV4UnE2YmNUdkRRcnk5U0FTQlpQeTl6VTJwUW5nY0pqNVh6QmVNZkhkbERHVUlQSncyQ1I0cTQwcGNUYjRoRHhVSU9wZG1LMi1ORW90WGtBRnZDT1RtZ1p6STVJUTF3cHZzcDBPMTc5RWJ4bnRDNWJJdk9DTUZ4MUQ0bUE0SmI0NWFDRVNlSEZDazJCSlRwQ1NwTkxFc2RqTzczdlpISWdkcWI5UVJaQkxkSGM?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:7825182e5a1d1635b90632b3",
+      "origin": "discovery_pilot",
+      "company": "Insurtech Klaimee",
+      "identity_keys": [
+        [
+          "name",
+          "insurtech klaimee"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxVG5FVXlHYWN3ZC1ZQ0prenJwRWxaWERyUFJ4YnVWVFBRV1RmWXdGWFZ1SXhXZlhYaWwxS0hHNlFLSkp0UWJ5Z1h6ZUZHM0ZFa1JBdjlObi1mRUtrbzZvd2NVZ3hJWUkzcmc?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:4f667df04d23588f2ff477c8",
+      "origin": "discovery_pilot",
+      "company": "Klaimee",
+      "identity_keys": [
+        [
+          "name",
+          "klaimee"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmVzRkFIMnFGa25WcXY1VElYeFlkdnpkbThNTmJWOWpsNy1WdHhBemxSOUdhRktUSHdnTmtTUnBFVmQ2TnI2MmxoWkhuYjJPdkZjbnpoa1gyNWpNYXZ5Z1BaTnRFcWw0aDEtSmp1WC1LSWFUTUVybUNoUmNPa09DUWgzRExRbGF2Q0pBQQ?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:e44977b640c7d25236257242",
+      "origin": "discovery_pilot",
+      "company": "Nix Biosensors",
+      "identity_keys": [
+        [
+          "name",
+          "nix biosensors"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSm50R3JTR1R6cEFZa3ZhT2I1R0dtQl9ZaVB2RVB2UnpIQzNmbVhnblc5dXUzam9iSzdaOXlram5jWWxzQm9LaHpYZGszaV93bTVXTlk4MmFfUDFKd2d4VFJvZEc4UHlvVTdJWldHLWh1OVJfRURRRGFnLTh4c1IySjdWM09zWmZvQkJfdXZFSnpyUG9LZ1oya1pXVEk5OTBsUWZzSGkxeEthd1VtNHNUVkdGTkxxRlk0TTdNU3o2czBIUlU1bTJLZEIyaVdyamtjME1idE9sX3RmaG1QOU5ZaG1B?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:3cf894f0b3954630e835935b",
+      "origin": "discovery_pilot",
+      "company": "Norbert Health",
+      "identity_keys": [
+        [
+          "name",
+          "norbert health"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQzJrQUNLNHlyUmFMTkoyWm9nczNyTUlneW9PS25VeE9OeERyRzhmUWVXMEpJUk4tSExrS2JRcUpNdFRIVTBZZTVkcE55LTQtZ3BFLWdNV0h1X3o4MU9PeXJMSTFhdEhieEVSNmh4WEl5M3lFTG5nMExvRkdpbzhoWjlpMVJqX3E4QWJ2LVFyQ3hNUXBNRjA5NUllZ1BhQlB2RW1JUEZRYWVWU0dhSnF2Nl9OTlZLckpoMHQtRDNwWm9DUFdTN1FkREN1bkNvRWNSWDNpbVVYUk5xVjh4?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:2cef51260f12d8a91e47a933",
+      "origin": "discovery_pilot",
+      "company": "Veridion",
+      "identity_keys": [
+        [
+          "name",
+          "veridion"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSkh2V3lQZi1FU24zYU5jWktvUlZiSE1BcTdCZEVkYXlHbUpPUXMwVjRJZkFPX3U5a01BODVWQ1J5eXExT3E1NnZSZjBkSzl5bVFVLXlOQjFxUkhSenEyOEJWOHYtRWo1UnVGTW0zYUF4ZnB4cEZCOFUzZ05LNE8yeWFVanBQWi1SUzhmUUNCeGJoMFN4c01TNk9YMEE0RnJIX2VPQldjQ3lNQzJCZ3gybUsyUURuU2FpMG9taGJObV8ydlZWLWc5SHVsUF9mX2pSamRtWUUyZGpQbXdlNkNQSDA3Q3Y3U3V0YVJycGZKQkRxNnoxb0laQ2N2cXh1bmNzU0hGX3RXdnhsQQ?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:9b6595a00d16f1f7792afdfd",
+      "origin": "discovery_pilot",
+      "company": "Graph AI",
+      "identity_keys": [
+        [
+          "name",
+          "graph ai"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQm5CNGRqeG9VZHlhVGVIZGdnOTd6WHNxY3FjNEpfR0F5ZTJjbW43Mm1MdU8yQ1JNSkpsQTFQdl85Q0Q0NE5qSGd2VklyQjZwaVRkZWdXbXlkeW5aZDQ4a0hibTIxU2t1WUdheDBiZkw3UDd6WGUtMndndWZ3VHg2emJ2THRMWUtHc0o2NWtmWDJTWXBuTWdjUkpqRUJDV2NfME9MVjdqYXZlU2o3MV9Da1NBaWJ6T29HdzEzWko1RWNBaWc4YVdHWXN2cjNxcmNnSlctWUxiak5oREx6OW90M3dod2VaQQ?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:396e46adea3fe0bd15d6da2e",
+      "origin": "discovery_pilot",
+      "company": "SiteVue AI",
+      "identity_keys": [
+        [
+          "name",
+          "sitevue ai"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbHI3d1ZYclJHc29FRS0wU3lOblBjVTVpWmRENlBrbWxjZUliWVQzamV1Q2RUQ3g3SFNwQmZRRVBlU0J2Nm4tV05FbGJhUGxhSHo5OXNfSU81cE1uUU5FS0RKUFdZYXI1WDlETmNybUlQT0tvUVVRb1NDaW1jd2JpMHpWV1JNdElKOFEyV0dONVk4dmxkQnFZRUpmZ2pWX3hBYU9pNGJmUklaUdIBrwFBVV95cUxPNUNqcC05UmVjRFo3ekdrTDA0QndVSkVVZDh1SXZPSEF2eVBVN0w1eEszR2VfVjdVbnQ0Y0lGd0RDTlhLWTVaVFc0TjJoTHRTVEpCMUhJS0JlOUFWd2EzX1REOXZ0MlFReVdOb1E5cWZjTnJRTkpwOExMVkhtc3l1LTZaaXRNa1QzR2Eyd2RqclJ6ZWhTdHNKRVFiQjN4RVg0UlB4U3pIeGZuTHk0WjJj?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:982f8925046a249d40bf3881",
+      "origin": "discovery_pilot",
+      "company": "S-Transistors",
+      "identity_keys": [
+        [
+          "name",
+          "s transistors"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2puWWpCdXlYdjlpRGRxZ1VEU0FTcnVQN0NEc0U1WGtYc1pPMlQxVmRSV0VPV0hKV0FtZ3JjMDNvY2VTMlZNNDV3OElwMWRLZ05mR2tyRDJQMVY4Y1FLQXEyd0plemdfNTAzdk5YWE9yWjFhQ3ZqZnlQa25aanlQLUpwTzZHbm4yLWhUTy1CY0NDVWU4UTNkNVlyQXFzb3FHTDVQdm4tS24xcmpUZUlqYUoxODJUYmIzZTZTRzlZX1hfbGhBQy1XZG1kUkxyS3pyaUVhc2hB?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:4173f6498e4ca1cfa940435f",
+      "origin": "discovery_pilot",
+      "company": "Space Epoch",
+      "identity_keys": [
+        [
+          "name",
+          "space epoch"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVhjelhudWZFeVZTaWEyU2pLUjExRVBZa1hLUDR2UWNlTFRmY1dPZG9ybEx5Vi1YVHdkRlhoR3ZmWkh3MWk4MmJfUTlTcWNXa3l5QXA2YzhSNzZzMHhHazUtUTFSVFMzZnVHZGwxcnNJZk1pczFVVG0xYUFlYjdkQjFFeG5GZkdYX3hGYkZvaTlEbUhqdnBZSG82UzFiVF9LOFV6bXFERzlwV01ocWRxc29SdEkyYkFlTVhQN0lCS2RhZw?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:cd448182ddfca98e6f8eb670",
+      "origin": "discovery_pilot",
+      "company": "Instinct AI assistant",
+      "identity_keys": [
+        [
+          "name",
+          "instinct ai assistant"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGt4UlN4VU5NQW91S0tsYWp4S3F6LVJjTFdCeGoyWm54V1dKcVNJc3dsWjA0cXVEeEJpV1lfdVNjYTM5MExJN2Q5RDMxc2FqWHNfRE9GelV0MG9GcVlnT0RCY2VFSm9oREF4eG9VMXcyZkI3bVZaV21JNlBFUXVYa2FRUzJUOGx4UmVfQlFOUU9CRXRLVkFJc0twZWc?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:ad3235482440639503dc6e5a",
+      "origin": "discovery_pilot",
+      "company": "SiteVue AI",
+      "identity_keys": [
+        [
+          "name",
+          "sitevue ai"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUo1dHprdXBvd3o3WmtYSzYxLTlfcVp1RUJzTmVnU2h1UGgtUlh0VkM5ZmdsbExvN3o0RTRrOU5OcEVoM0xWZEFIMXhmWUFaZi0tVGxOSndTb0VrckRpMjFxRVdQWnpyWFdxNDV4N2ZnRGJEMUxtNTdHNzJiMUp6Rg?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:8a1f5515cde0c8aee5914b14",
+      "origin": "discovery_pilot",
+      "company": "Upstream Biotechnology",
+      "identity_keys": [
+        [
+          "name",
+          "upstream biotechnology"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdWFyb1RSTzJ4NmR6TmlHMlBTQlJVWDRhM3FsTG9GX3FHMEtHZGhpZWNBelZkYjlubEVrSWIyYUtlc0RuRWp2NlhBN00zQjFqT203bi1Ud0JPYW1EVG1iNUNsdnZ1dmh1ZU14YWhRdDlmbGQ3Z0V5NjdrellFLVl5clhybXVCRWtyY0RXY0J5aGtSVlQ5M2dkWjJLQjFFdXV5?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:02d6328c7555c82bcf0a62ce",
+      "origin": "discovery_pilot",
+      "company": "Pave Finance",
+      "identity_keys": [
+        [
+          "name",
+          "pave finance"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRXJlMXNvSHpNUmJ1THpHczZHdmVYNnF4aWNTR1N2ckUwaUtOazdKTGVqdkRqUTNDbkY0eHZWa3ZEbFgwZWVxb05acVgwWTBHX0M0Wkg4RWdqYkR6cFpCeExEazdadXdPTW0yc0pyaHhMS3lmQzBtMV9uRzJXTmdtZnVnXzdhdTJFb09iMzZ2Ulc4eExRaVFCZ0Vjd2ZTZkZTa205RzJHX2RXZDlUMnAzQVA2cw?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:67dd1918f32974f2fe409554",
+      "origin": "discovery_pilot",
+      "company": "Go.AI",
+      "identity_keys": [
+        [
+          "name",
+          "go ai"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzRWs0OURQUVJ2VHdfSEhZblk1ZWtOOWxrV215UkNoeF9DSlpWU1hMSHZBVFlfVUZ2dGZyNGY4N1pERHVKYk4ydW1FTXE5WmZ2SjdydTNPcXU0and5dVFUTFFkOVkwMTRjY2IzbDFHR25XamVa?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:5a152d5e6ef8111266c21244",
+      "origin": "discovery_pilot",
+      "company": "Sheffield's Siguru",
+      "identity_keys": [
+        [
+          "name",
+          "sheffield s siguru"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY19hQUkySk4wZHFRNFlvenQzNFJLRmJlVEVtRmVjYVFqT3RoakJIbll4dEZSYlRqMHRNa3ZBSE9ZZlpiaHN5cEpBZmQ4SER1VzZ6YU80ZG1EdURwMUxxX1dIal9ueGZPWmtkVEZKRDBSdk5LaGtjQU83OEE5UGhjUVN0S3ZZUTF4WUxfUXNBbk0weHZlR2J2dWN1dlZRcklsaUE?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:ff4c16d39e6ffdd8b602bf8e",
+      "origin": "discovery_pilot",
+      "company": "Bird&Be",
+      "identity_keys": [
+        [
+          "name",
+          "bird be"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcVFLQncwSjBxTWEtNmpfVm83dGd2YTVIbnZtSmtOczJ2NFRDYV9oWUw0dmxHU0Z3YWE4Nk0yX25IQ0RGc0s3Tlo1RFhoRVRfdHU1QVBHdnduQU9HSHVKdjRfSXl6dUhqMGVXMXB5bHZodExZaVc1T2tEMmR5YmNjeHJDOXlFcG9tNnozZ05rRGtyYUNlQmtr?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:7dfcc08c668aa3268629e114",
+      "origin": "discovery_pilot",
+      "company": "AgriFood Signals: Eatable Adventures launches accelerator",
+      "identity_keys": [
+        [
+          "name",
+          "agrifood signals eatable adventures launches accelerator"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY2dkandqZHFJY3h5UU9ld2EtRkNOUkxKTDQzTFdaQjhUU2J0eTFfZC1leHZ1WWE0ZW5vbjBCbDJHZVozWGhkT0hwMHFNUFkzcll5aDkwanJIYTRpaFh0M0FNdlBvSGM0TTQ4YWp4bE1yUkhKalZsSjRWZDJtVnFlVlUza3N6WUZ0aVZZQkNLb3c3bkt0N1l1MDdJQnJWZm9qRG1TOUJHVnFzVGczOUhieTQ4Ujg1N3VldFVnc18yY3lSZDk3?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:573000d57ceeb1115f5a9b6b",
+      "origin": "discovery_pilot",
+      "company": "Exclusive: Evvy",
+      "identity_keys": [
+        [
+          "name",
+          "exclusive evvy"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcEVod0xxaGl3aW9ZeGRRVUZ2cnJJVl9PbVVpeVkyUTA1a3JvV2FjMDFLVzhxck1QNWFtSG9nU3lvMXp5RzN3aUZkT3RHalh3c3FBSjdoVGxLMjkwM2xqcnlLNEJLcVdQSUdXUnNCR0d3Wm1FcXVmZ3FiaWZZZlBQcFJVdnFIREtkSnFhclJLaU0?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:860b7dbd873974d446b4f10e",
+      "origin": "discovery_pilot",
+      "company": "Scholar Education",
+      "identity_keys": [
+        [
+          "name",
+          "scholar education"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdjVVS1pSMzF1NlNtMmtYaHJqQ3N5TE13MkFIQkhpdWM0NFkwejZDd0xDSVh5bmF3RzVRUEFLT2NPbXE4eTdYdzNZZlVQWFJiN3ZXdVlYYTBGQ0FpXy1mUGtBOGtOT0VGSXQ1T1ZsY1h5Vmxha25DVnY0ejZtX0xOdmRyMUU?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:3dacf9554feff4cd43074d83",
+      "origin": "discovery_pilot",
+      "company": "Five months old",
+      "identity_keys": [
+        [
+          "name",
+          "five months old"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4andnaTlQbHh5bGZaX3l5VnJ6c0xlYTk5Q3hxdHVpcU1pN3gxRXJOQTFLWFQ5cVRGb1dBWkdQMnZrTkF3TTJON3Y2WkdMY1duamVvNS1hSVFfUm5Fc3hWeXV0UERvMFMz?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:296e349b673efea87df8dcdd",
+      "origin": "discovery_pilot",
+      "company": "Infini",
+      "identity_keys": [
+        [
+          "name",
+          "infini"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd3Aydy1HRWN6Z25VOF9SenFMT25hZUd1dGYybFM3eXNlamdmMjNiNlBpdGhfLTBUWExZTVRLMy14QmN3c29NRG5aeFdqclNmTlhUT0U3SV92ZE42bTEyaTI0M3pMOE1na2x5d3lCNng3cmZ3N2lENExTdmNwV1FueEVucEdkV1lzalRRRlVwUzcyZmN0SjdwTmF6LUpVeHAxMDZSZnNqSDJwMFFuZk5ld3lNSm84TkdzcGwyenAwWHhUdw?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:d37f8e55ca3867a969dd92af",
+      "origin": "discovery_pilot",
+      "company": "House of Student",
+      "identity_keys": [
+        [
+          "name",
+          "house of student"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMkVoZndHcm5vc2ZPNUx1TjlmSHJTVFlPaWVESGlaTThsSG1xZ05hVkl0QWx0bmZPZjF4a0d1WXVSR1J6cVF0U00yMUU0U0JLVXdhc2NBeWZkX3pocXVKVGNjc0ZhVjFhcmZNdWR3MkxqYWZRSW5XQmtWaWFVbU85dHdobno4QQ?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:2be9f2be1df7de0af49667b2",
+      "origin": "discovery_pilot",
+      "company": "Faro",
+      "identity_keys": [
+        [
+          "name",
+          "faro"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ29zTml6Ui1CY0pxcHJpOEM3RzNLb2ZxNHpFQW40WlRDT0QtTzJTclBxVGRPSDdvMUhCSk0wbFNWNWd6aGxLZFNYV0VNVmFFbTZTVkl5NHBSX0YtLUtDVXYyc09PbHRHZERNSXhTWnFvVFU1S05BeW9iYWp0TG5NWWFVanNYZDB0SmJqOUZR?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:22c73b1ffce71b2ed8bcf878",
+      "origin": "discovery_pilot",
+      "company": "Peripheral",
+      "identity_keys": [
+        [
+          "name",
+          "peripheral"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZDRpWkRZRHJnaFhqRjFkRzk1QUR1TTVqRDZVd0RDeDc2NGFCTElDeVAxNWM0ekZ3aTJoOFNVcnhpaFk2ejgxcHdrdzZXUXNBUFg3QlNZanJhSmtBZmp6SFVmYlJFUzc0MEU2dEJhN3hzdUpHMFdVUnU5OVFrSkdfaEFhS282a202clV6MGJZd1NFd3BnM2wteTVDOFhsNTNjdkVRLWpFNTdiaTVhV29KSm9fcXJNcXlmRzJXY1d1bDVEbmlPNWctVUZ2WWQwUkpOd1VsX2hrOXBlYnhMdUVxLWtBaTZycnlHVEFlbmZMV2ZVMXI1SWJkZER1QkpNTzdwVXFfYXl0OUdZWlZ1NEtNWWhFbw?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:d95deef42e5af32dc7a383d2",
+      "origin": "discovery_pilot",
+      "company": "European multi-day energy storage startup Ore Energy",
+      "identity_keys": [
+        [
+          "name",
+          "european multi day energy storage startup ore energy"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeDdDdGlQWWJpejRzYkpUMXZoMkNYTFpNYU1Hc1g0LVNnb29RYnZKVE5rdzBDckNOVnJxNy1fWWRlVHBBV3VlRGltd1ctVUNseHNvV3Z5ZERyWlI5bUZjVV9HRzZvel8wU185a1VGTHYtQWFrclNTQjFBMS1aVjhoTXV4dkVXVjdSelRTLTNIVU9OWVQzcDNhd0RLenFvdGM3bUVKLWJzZDlBVXo4V0FyVkRSMURnWlgw?oc=5"
+        ]
+      ]
+    },
+    {
+      "id": "discovery_pilot:rss:5120b5c703b3b6b821aeb196",
+      "origin": "discovery_pilot",
+      "company": "Omilia",
+      "identity_keys": [
+        [
+          "name",
+          "omilia"
+        ],
+        [
+          "url",
+          "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV2R3ZzlYVU1lSnJ1ZDVfWkM0d2NQVmZOYVVGYjd2VTNHYkJGSG9GUk9Ga2NPUkNLTzB6VHMzR2R1RkpZVFFKbjRDV2lFS0VRVFRqRkdyc2NyaGJYY21BdWJxZ1JhdTc4TmdUbm10TGpWRUd2M1c5bGpkTGRRSGF1UmVXbGx3X1pPekx3Q1NhLUFlQW8?oc=5"
+        ]
+      ]
+    }
+  ],
+  "input_sha256": {
+    "outputs/development_2026-10-06/development-dataset.json": "72fbffea876de42c539fbc566e18af4ee490fe61c0623eb060e523005afd2d63",
+    "data/pilot/announcements.json": "7c6c720b57ade17e321fde2f021e03bf12df5ea941ea7c6fb9a24402474a41b5",
+    "outputs/life_health_2026-09-27/pilot_registry.json": "86706a123734cbefefeca445cef5ec0b2ea2e2beadbaaef5f82c36e2a7b106ca"
+  },
+  "limitation": "Some historical names are missing or provisional. URL/name/CIK screening cannot rule out all aliases. Verify identities before freezing a final sample."
+}

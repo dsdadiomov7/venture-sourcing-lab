@@ -1,0 +1,325 @@
+{
+  "reviewed": 50,
+  "known_labels": 48,
+  "unknown_excluded": 2,
+  "class_counts": {
+    "Low": 41,
+    "Medium": 6,
+    "High": 1
+  },
+  "methods": [
+    {
+      "method": "description_first",
+      "display_name": "Description-first classifier",
+      "relevance_precision": 0.35294117647058826,
+      "relevance_recall": 0.8571428571428571,
+      "three_class_macro_f1": 0.4259259259259259,
+      "precision_at_10": 0.5,
+      "ndcg_at_10": 0.5537978828756691,
+      "coverage_known_labels": 1.0,
+      "ranking_at_20": {
+        "k": 20,
+        "pool": 48,
+        "tie_averaged_relevant_slots": 6.0,
+        "precision": 0.3,
+        "recall": 0.8571428571428571,
+        "ndcg_exponential_gain": 0.6017294493381099
+      },
+      "unknown_bounds": [
+        {
+          "k": 10,
+          "lower": 0.5,
+          "upper": 0.5
+        },
+        {
+          "k": 20,
+          "lower": 0.3,
+          "upper": 0.3
+        }
+      ]
+    },
+    {
+      "method": "tfidf",
+      "display_name": "Original TF-IDF classifier",
+      "relevance_precision": 0.36363636363636365,
+      "relevance_recall": 0.5714285714285714,
+      "three_class_macro_f1": 0.3646723646723647,
+      "precision_at_10": 0.4,
+      "ndcg_at_10": 0.36098020421693505,
+      "coverage_known_labels": 1.0,
+      "ranking_at_20": {
+        "k": 20,
+        "pool": 48,
+        "tie_averaged_relevant_slots": 6.0,
+        "precision": 0.3,
+        "recall": 0.8571428571428571,
+        "ndcg_exponential_gain": 0.5405695410955835
+      },
+      "unknown_bounds": [
+        {
+          "k": 10,
+          "lower": 0.4,
+          "upper": 0.4
+        },
+        {
+          "k": 20,
+          "lower": 0.3,
+          "upper": 0.3
+        }
+      ]
+    },
+    {
+      "method": "minilm_classifier",
+      "display_name": "MiniLM + trained classifier",
+      "relevance_precision": 0.23529411764705882,
+      "relevance_recall": 0.5714285714285714,
+      "three_class_macro_f1": 0.3645224171539961,
+      "precision_at_10": 0.5,
+      "ndcg_at_10": 0.3562173120595121,
+      "coverage_known_labels": 1.0,
+      "ranking_at_20": {
+        "k": 20,
+        "pool": 48,
+        "tie_averaged_relevant_slots": 6.0,
+        "precision": 0.3,
+        "recall": 0.8571428571428571,
+        "ndcg_exponential_gain": 0.49597407962229095
+      },
+      "unknown_bounds": [
+        {
+          "k": 10,
+          "lower": 0.5,
+          "upper": 0.5
+        },
+        {
+          "k": 20,
+          "lower": 0.3,
+          "upper": 0.3
+        }
+      ]
+    },
+    {
+      "method": "keywords",
+      "display_name": "Keyword rules",
+      "relevance_precision": null,
+      "relevance_recall": 0.0,
+      "three_class_macro_f1": 0.3071161048689139,
+      "precision_at_10": 0.14583333333333331,
+      "ndcg_at_10": 0.15110277232905284,
+      "coverage_known_labels": 1.0,
+      "ranking_at_20": {
+        "k": 20,
+        "pool": 48,
+        "tie_averaged_relevant_slots": 2.9166666666666665,
+        "precision": 0.14583333333333331,
+        "recall": 0.41666666666666663,
+        "ndcg_exponential_gain": 0.2341345168602556
+      },
+      "unknown_bounds": [
+        {
+          "k": 10,
+          "lower": 0.13999999999999999,
+          "upper": 0.18
+        },
+        {
+          "k": 20,
+          "lower": 0.13999999999999999,
+          "upper": 0.18
+        }
+      ]
+    },
+    {
+      "method": "qwen_labels",
+      "display_name": "Local Qwen: labels only",
+      "relevance_precision": 0.25,
+      "relevance_recall": 0.2857142857142857,
+      "three_class_macro_f1": 0.28806584362139914,
+      "precision_at_10": 0.2128205128205128,
+      "ndcg_at_10": 0.21838722183118944,
+      "coverage_known_labels": 1.0,
+      "ranking_at_20": {
+        "k": 20,
+        "pool": 48,
+        "tie_averaged_relevant_slots": 3.4102564102564106,
+        "precision": 0.17051282051282052,
+        "recall": 0.4871794871794872,
+        "ndcg_exponential_gain": 0.2978706012114861
+      },
+      "unknown_bounds": [
+        {
+          "k": 10,
+          "lower": 0.21219512195121953,
+          "upper": 0.21707317073170734
+        },
+        {
+          "k": 20,
+          "lower": 0.16707317073170733,
+          "upper": 0.19390243902439025
+        }
+      ]
+    },
+    {
+      "method": "qwen_evidence_checked",
+      "display_name": "Local Qwen: evidence checked",
+      "relevance_precision": 0.4,
+      "relevance_recall": 0.2857142857142857,
+      "three_class_macro_f1": 0.2557077625570776,
+      "precision_at_10": 0.25161290322580643,
+      "ndcg_at_10": 0.3318048282006283,
+      "coverage_known_labels": 0.7708333333333334,
+      "ranking_at_20": {
+        "k": 20,
+        "pool": 48,
+        "tie_averaged_relevant_slots": 3.806451612903226,
+        "precision": 0.1903225806451613,
+        "recall": 0.543778801843318,
+        "ndcg_exponential_gain": 0.4175150161038053
+      },
+      "unknown_bounds": [
+        {
+          "k": 10,
+          "lower": 0.25,
+          "upper": 0.2625
+        },
+        {
+          "k": 20,
+          "lower": 0.1875,
+          "upper": 0.209375
+        }
+      ]
+    },
+    {
+      "method": "direct_similarity",
+      "display_name": "Direct thesis similarity",
+      "relevance_precision": null,
+      "relevance_recall": null,
+      "three_class_macro_f1": null,
+      "precision_at_10": 0.2,
+      "ndcg_at_10": 0.13551080884758135,
+      "coverage_known_labels": null,
+      "ranking_at_20": {
+        "k": 20,
+        "pool": 48,
+        "tie_averaged_relevant_slots": 4.0,
+        "precision": 0.2,
+        "recall": 0.5714285714285714,
+        "ndcg_exponential_gain": 0.22884110556617604
+      },
+      "unknown_bounds": [
+        {
+          "k": 10,
+          "lower": 0.2,
+          "upper": 0.3
+        },
+        {
+          "k": 20,
+          "lower": 0.2,
+          "upper": 0.25
+        }
+      ]
+    }
+  ],
+  "llm_raw_label_counts": {
+    "high": 8,
+    "low": 42
+  },
+  "llm_evidence_failures": {
+    "Unsupported added insurance claim": 3,
+    "Quote longer than 20 words": 6,
+    "Whitespace-only quote mismatch": 3
+  },
+  "description_first_top10": [
+    [
+      1,
+      "Cruitical, Inc.",
+      "Medium",
+      "High",
+      "SEC-containing"
+    ],
+    [
+      2,
+      "Menos AI",
+      "Low",
+      "High",
+      "news-only"
+    ],
+    [
+      3,
+      "Reco",
+      "Medium",
+      "Medium",
+      "news-only"
+    ],
+    [
+      4,
+      "Beam Europe",
+      "Low",
+      "High",
+      "news-only"
+    ],
+    [
+      5,
+      "Fleuret AI",
+      "Medium",
+      "Medium",
+      "news-only"
+    ],
+    [
+      6,
+      "Astramir, Inc.",
+      "Low",
+      "High",
+      "SEC-containing"
+    ],
+    [
+      7,
+      "Volantis",
+      "Low",
+      "High",
+      "news-only"
+    ],
+    [
+      8,
+      "Ema",
+      "High",
+      "Medium",
+      "news-only"
+    ],
+    [
+      9,
+      "McDermott International, Ltd",
+      "Low",
+      "Low",
+      "SEC-containing"
+    ],
+    [
+      10,
+      "Biolevate",
+      "Medium",
+      "Medium",
+      "news-only"
+    ]
+  ],
+  "paired_bootstrap_macro_f1_difference_vs_keywords": {
+    "tfidf": [
+      -0.03918293718166383,
+      0.18831823676372603
+    ],
+    "minilm_classifier": [
+      -0.05634532282794949,
+      0.16682518461930207
+    ],
+    "description_first": [
+      -0.01018615102391698,
+      0.228943050786357
+    ],
+    "qwen_labels": [
+      -0.04329004329004327,
+      0.0018308230689079647
+    ],
+    "qwen_evidence_checked": [
+      -0.08784728650591762,
+      -0.01905019519251735
+    ]
+  }
+}

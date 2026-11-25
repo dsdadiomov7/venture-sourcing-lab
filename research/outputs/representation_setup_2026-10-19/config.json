@@ -1,0 +1,68 @@
+{
+  "version": "d7-representation-comparison-v1",
+  "status": "exploratory_development_not_independent_test",
+  "dataset": "outputs/d7_structured_evidence_2026-10-16/dataset.json",
+  "folds": "outputs/d7_applicability_comparison_2026-10-14/folds.json",
+  "sha256": {
+    "outputs/d7_structured_evidence_2026-10-16/dataset.json": "9f35c55d440e0854ddab521237ff4976ae42e24fc8aa5bcb9fc04d4eeb768fb9",
+    "outputs/d7_applicability_comparison_2026-10-14/folds.json": "43197602abfe552a130a555ef3a255b5baf36cf9afb007c8ba972313b72cfa6e"
+  },
+  "checkpoint_files_sha256": {
+    "1_Pooling/config.json": "4fef0a7e8c8ee36e74c0fad89bab60ade72324442d43f559ea219bb7c2580710",
+    "README.md": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+    "config.json": "28e3a8952d70bfe6c6433d73c04e6676fa5820611d1fbbbee320600dfbde6106",
+    "config_sentence_transformers.json": "c0a212c57460461523bd34f7f5c753bc498c9fad04372c73ae781e9ff63ddbfc",
+    "download-revision.txt": "9d73db3316b1ee7a5b46683908230341a0e9c5bf26d88af2f26aec590b10fb57",
+    "model.safetensors": "1377e9af0ca0b016a9f2aa584d6fc71ab3ea6804fae21ef9fb1416e2944057ac",
+    "modules.json": "fa7d796a215e1b2416773062891923b191fc5a4849bc44e322997433c90f459c",
+    "sentence_bert_config.json": "3084164002c0bca01b0259c5327123803fce32e660a57feb93184ffead186fc8",
+    "tokenizer.json": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0",
+    "tokenizer_config.json": "4817907ff3846ed899a62cccad0193c21d0792130c6139d8362187153eeff283"
+  },
+  "vectorizer": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 1,
+    "sublinear_tf": true,
+    "stop_words": "english",
+    "strip_accents": "unicode"
+  },
+  "classifier": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "solver": "liblinear",
+    "max_iter": 2000,
+    "random_state": 20261014
+  },
+  "threshold": 0.5,
+  "primary_seed": 20261014,
+  "seeds": [
+    20261014,
+    20261015,
+    20261016,
+    20261017,
+    20261018,
+    20261019,
+    20261020,
+    20261021,
+    20261022,
+    20261023
+  ],
+  "methods": [
+    "original_tfidf",
+    "structured_tfidf",
+    "original_minilm",
+    "structured_minilm"
+  ],
+  "encoder": {
+    "device": "cpu",
+    "normalize_embeddings": true,
+    "batch_size": 8,
+    "local_files_only": true,
+    "trust_remote_code": false
+  },
+  "boundaries": "D7 only. No H8/F1/U5 scoring or training. Frozen pretrained encoder, no fine-tuning. Vocabulary fitted within folds; logistic regression fitted within folds. Same saved folds for all methods. No threshold or hyperparameter search.",
+  "limits": "24 companies, one reviewer; structured features informed by H8 error inspection. Exploratory repeated CV; pooled ranking mixes fold models. No claim of independent generalization. Structured text repeats some customer phrases and adds field headings, not new facts."
+}

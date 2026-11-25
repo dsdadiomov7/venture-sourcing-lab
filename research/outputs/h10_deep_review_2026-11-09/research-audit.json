@@ -1,0 +1,404 @@
+{
+  "records": [
+    {
+      "review_id": "H10-001",
+      "company": "EMIP 27, LLC",
+      "status": "business_context",
+      "fields": [
+        "",
+        "Real-estate investment offering entity.",
+        "",
+        "Real-estate finance."
+      ],
+      "finding": "EMIP 27 is a Delaware LLC based in New York. Its filing identifies EM Manager LLC as managing member and names Charles Clinton, Marious Sjulsen and Michael Stern as officers of that manager. AltStreet explicitly associates this specific issuer with EquityMultiple; EquityMultiple’s team page corroborates the executive names.",
+      "limit": "The EquityMultiple association is supported by a secondary issuer record and matching executives, not a retrieved issuer-specific platform contract. No specific property or operating software product is established.",
+      "sources": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/2132759/000213275926000001/primary_doc.xml",
+          "SEC filing; indexed text"
+        ],
+        [
+          "https://altstreet.investments/deals/emip-27-llc",
+          "Secondary exact-issuer record"
+        ],
+        [
+          "https://altstreet.investments/edgar/2132759",
+          "Secondary filing transcription"
+        ],
+        [
+          "https://equitymultiple.com/team",
+          "Platform team page"
+        ]
+      ],
+      "related": [
+        "EM Manager LLC",
+        "EquityMultiple"
+      ],
+      "funding": "SEC reports securities sold of $2,090,000 in an indefinite offering, not a confirmed venture-round size. AltStreet’s offering page calls that figure the offering amount; the filing distinguishes it from total offering size.",
+      "checked_on": "2026-11-09",
+      "model_input": "Product: Real-estate investment offering entity. Market: Real-estate finance."
+    },
+    {
+      "review_id": "H10-003",
+      "company": "Cardinal Club, LLC",
+      "status": "partial",
+      "fields": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "finding": "The exact South Carolina LLC is identified in its SEC filing. Richard J. Redican is an officer through Pintail Developers LLC, which the filing names as issuer manager. The filing discusses compensation connected with a project.",
+      "limit": "The underlying project and business activity remain unverified. Do not substitute similarly named golf clubs or assume the Greenville Pintail commercial-real-estate website is the same manager.",
+      "sources": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/2158624/000215862426000001/primary_doc.xml",
+          "SEC filing; indexed text"
+        ],
+        [
+          "https://specstream.ai/data/form-d/company/cardinal-club-llc-2158624",
+          "Secondary filing transcription"
+        ]
+      ],
+      "related": [
+        "Pintail Developers LLC"
+      ],
+      "checked_on": "2026-11-09",
+      "model_input": ""
+    },
+    {
+      "review_id": "H10-004",
+      "company": "Toggle Bio",
+      "status": "partial",
+      "fields": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "finding": "The Durham biotechnology issuer names Craig LaBoda, Nicholas Pinkin and Sean Burrows in filing records. LinkedIn search results associate LaBoda and Pinkin with Toggle Bio. A company directory identifies togglebio.com and the same Durham address.",
+      "limit": "The candidate website was inaccessible and LinkedIn profiles could not be opened. Biotechnology is a broad classification, not enough to infer a therapeutic, diagnostic or software product.",
+      "sources": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/2158695/000215869526000001/primary_doc.xml",
+          "SEC filing; indexed text"
+        ],
+        [
+          "https://www.cbinsights.com/company/toggle-bio",
+          "Secondary company directory"
+        ],
+        [
+          "https://www.linkedin.com/in/craiglaboda",
+          "Search-index lead; direct access failed"
+        ],
+        [
+          "https://www.linkedin.com/in/nick-pinkin",
+          "Search-index lead; direct access failed"
+        ]
+      ],
+      "related": [],
+      "checked_on": "2026-11-09",
+      "model_input": ""
+    },
+    {
+      "review_id": "H10-006",
+      "company": "B3R ESTATES LLC",
+      "status": "business_context",
+      "fields": [
+        "",
+        "Real-estate entity conducting a private equity offering.",
+        "",
+        "Real estate; issuer reports Other Real Estate."
+      ],
+      "finding": "The exact Texas LLC in Prosper reports Other Real Estate in its September 30 SEC filing. Raghu Raj Reddy Buchannagari is named as promoter and signs as manager. This supports a broad real-estate description even without a company website.",
+      "limit": "Specific properties and operating services remain unknown. A related-name B3R Investments/Dakuri record was not treated as proof of this issuer’s assets.",
+      "sources": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/2057272/000119312526408209/primary_doc.xml",
+          "SEC filing; indexed text"
+        ],
+        [
+          "https://www.formds.com/issuers/b3r-estates-llc",
+          "Secondary filing transcription"
+        ]
+      ],
+      "related": [],
+      "funding": "The September filing reports a $5M offering and zero sold, with first sale yet to occur. It does not establish a completed funding round or current offering availability.",
+      "checked_on": "2026-11-09",
+      "model_input": "Product: Real-estate entity conducting a private equity offering. Market: Real estate; issuer reports Other Real Estate."
+    },
+    {
+      "review_id": "H10-011",
+      "company": "Raveum-PVC-Texas-D1 LLC",
+      "status": "business_context",
+      "fields": [
+        "",
+        "Real-estate investment offering entity.",
+        "",
+        "Real estate."
+      ],
+      "finding": "Raveum-PVC-Texas-D1 is a Delaware LLC with an Austin address, reporting Other Real Estate and naming Kabir Israni as CEO. Raveum’s own page names Israni as founder/CEO and describes cross-border investment in U.S. commercial property.",
+      "limit": "A relationship to Raveum is strongly suggested by the distinctive name, officer and location. The exact ownership relationship and property were not independently established. Raveum platform capabilities are not attributed to the LLC.",
+      "sources": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/2156945/000215694526000001/primary_doc.xml",
+          "SEC filing; indexed text"
+        ],
+        [
+          "https://www.formds.com/issuers/raveum-pvc-texas-d1-llc",
+          "Secondary filing transcription"
+        ],
+        [
+          "https://www.raveum.com/company/about",
+          "Related platform page"
+        ]
+      ],
+      "related": [
+        "Raveum Inc."
+      ],
+      "funding": "The filing reports $200,500 sold but zero investors. Preserve this inconsistency; neither value is a verified venture-round amount.",
+      "checked_on": "2026-11-09",
+      "model_input": "Product: Real-estate investment offering entity. Market: Real estate."
+    },
+    {
+      "review_id": "H10-012",
+      "company": "Marital Home Holdings, Inc.",
+      "status": "business_context",
+      "fields": [
+        "People navigating the marital home during divorce.",
+        "Technology-enabled platform focused on marital-home issues in divorce.",
+        "",
+        "Divorce-related housing services."
+      ],
+      "finding": "Jeffrey A. Landers explicitly describes Marital Home Holdings Inc. in a public LinkedIn comment as a tech-enabled platform focused on the marital home in divorce. The founder name matches the SEC filing and a 1752vc founder testimonial.",
+      "limit": "The founder statement is historical (displayed as 12 months old), not a current detailed product specification. His separate Hello Monthly Income agency offers life/disability insurance, but no verified legal link allows those services to be assigned to this issuer. Actual features and deployment remain uncertain.",
+      "sources": [
+        [
+          "https://www.linkedin.com/posts/ellamolonycook_%F0%9D%97%98%F0%9D%97%AE%F0%9D%97%BF%F0%9D%97%B9%F0%9D%98%86-%F0%9D%97%A6%F0%9D%98%81%F0%9D%97%AE%F0%9D%97%B4%F0%9D%97%B2-%F0%9D%97%99%F0%9D%97%B2%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%B9%F0%9D%97%B2-%F0%9D%97%99%F0%9D%97%BC%F0%9D%97%B0%F0%9D%98%82%F0%9D%98%80%F0%9D%97%B2%F0%9D%97%B1-activity-7366494695310438402-2FU2",
+          "Founder-authored public LinkedIn comment"
+        ],
+        [
+          "https://www.1752.vc/testimonials-startups",
+          "Accelerator founder identification"
+        ],
+        [
+          "https://www.sec.gov/Archives/edgar/data/2155189/000215518926000001/primary_doc.xml",
+          "SEC filing; indexed text"
+        ],
+        [
+          "https://hellomonthlyincome.com/about/",
+          "Separate founder business; contextual lead only"
+        ]
+      ],
+      "related": [],
+      "funding": "The founder’s historical pre-seed fundraising comment is not confirmation of current stage or an open raise. SEC filing category Insurance does not establish a specific insurance product.",
+      "checked_on": "2026-11-09",
+      "model_input": "Customer: People navigating the marital home during divorce. Product: Technology-enabled platform focused on marital-home issues in divorce. Market: Divorce-related housing services."
+    },
+    {
+      "review_id": "H10-014",
+      "company": "Skyline Investors, LLC",
+      "status": "partial",
+      "fields": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "finding": "The Pennsylvania issuer reports Insurance and names Deborah Kessler as president of its manager. Pagoda Realty’s own page identifies a Deborah Kessler as president of Skyline Settlement Services at the same street address, with suite 209 rather than 209A.",
+      "limit": "This is a plausible title/settlement-services connection, not proof that Skyline Investors is the operating business or owns it. Do not attach the unrelated Los Angeles Skyline Investors investment firm. Specific issuer capabilities remain unknown.",
+      "sources": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/2157173/000215717326000001/primary_doc.xml",
+          "SEC filing identity link"
+        ],
+        [
+          "https://www.streetinsider.com/SEC%2BFilings/Form%2B%2BD%2B%2B%2B%2B%2B%2B%2B%2B%2B%2BSkyline%2BInvestors%2C%2BLLC/27106982.html",
+          "Republished filing"
+        ],
+        [
+          "https://www.pagodarpm.com/agents/deborah-kessler/",
+          "Related-person lead; legal link unconfirmed"
+        ]
+      ],
+      "related": [],
+      "checked_on": "2026-11-09",
+      "model_input": ""
+    },
+    {
+      "review_id": "H10-015",
+      "company": "DF Marquis, LLC",
+      "status": "business_context",
+      "fields": [
+        "",
+        "Commercial real-estate offering entity.",
+        "",
+        "Commercial real estate."
+      ],
+      "finding": "The exact DF Marquis issuer is in Jeffersonville, Indiana, incorporated in Kentucky. Its Form D reports Commercial within the real-estate classification; filing-based directories identify commercial real estate. Officers include Thomas Floyd and Kacie Allyn Wilkinson.",
+      "limit": "A Marquis Apartments entity shares an officer and address context, but a direct ownership or specific-property link was not established. Do not treat the two issuers as interchangeable.",
+      "sources": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/2155049/000215504926000001/primary_doc.xml",
+          "SEC filing; indexed text"
+        ],
+        [
+          "https://specstream.ai/data/form-d/company/df-marquis-llc-2155049",
+          "Secondary filing transcription"
+        ],
+        [
+          "https://altmountain.com/fund/df-marquis-llc-2155049/",
+          "Secondary fund directory"
+        ]
+      ],
+      "related": [],
+      "checked_on": "2026-11-09",
+      "model_input": "Product: Commercial real-estate offering entity. Market: Commercial real estate."
+    },
+    {
+      "review_id": "H10-016",
+      "company": "Lakeside Landing Investment Group LLC",
+      "status": "business_context",
+      "fields": [
+        "",
+        "Property-investment entity.",
+        "Conducts an offering connected with a property purchase.",
+        "Commercial real estate."
+      ],
+      "finding": "The exact Cincinnati issuer reports commercial real estate and names Jered Sturm. Its SEC disclosure explicitly ties payments to a percentage of a property purchase price, providing evidence of property-investment activity beyond the company name.",
+      "limit": "SNS Management has a matching executive and street address in a company-profile source, but no direct legal ownership or exact Lakeside property link was established. No property-management technology is attributed to the issuer.",
+      "sources": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/2157680/000215768026000001/primary_doc.xml",
+          "SEC filing; indexed text"
+        ],
+        [
+          "https://www.formds.com/issuers/lakeside-landing-investment-group-llc",
+          "Secondary filing transcription"
+        ],
+        [
+          "https://www.indeed.com/cmp/Sns-Management-1",
+          "Related-company lead only"
+        ]
+      ],
+      "related": [],
+      "checked_on": "2026-11-09",
+      "model_input": "Product: Property-investment entity. Workflow: Conducts an offering connected with a property purchase. Market: Commercial real estate."
+    },
+    {
+      "review_id": "H10-017",
+      "company": "Creek Two Land LLC",
+      "status": "business_context",
+      "fields": [
+        "",
+        "Commercial real-estate entity.",
+        "",
+        "Commercial property."
+      ],
+      "finding": "The exact Waukesha issuer is classified as commercial real estate. Filing records name Michael A. Faber and Capstone Development Company, with the latter described as manager. Indexed Oak Creek municipal records name Creek Two Land and Michael Faber in a property-planning matter, with the same Capstone office address.",
+      "limit": "Municipal PDFs returned 404 on direct retrieval, so their indexed text is corroborating context only. A specific property use or tenant is not included in the model description.",
+      "sources": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/2155058/000215505826000001/primary_doc.xml",
+          "SEC filing; indexed text"
+        ],
+        [
+          "https://www.formds.com/issuers/creek-two-land-llc",
+          "Secondary filing transcription"
+        ],
+        [
+          "https://specstream.ai/data/form-d/company/creek-two-land-llc-2155058",
+          "Secondary filing transcription"
+        ],
+        [
+          "https://www.oakcreekwi.gov/home/showpublisheddocument/18905/638515588736630000",
+          "Municipal agenda search-index evidence; PDF not retrieved"
+        ]
+      ],
+      "related": [
+        "Capstone Development Company"
+      ],
+      "checked_on": "2026-11-09",
+      "model_input": "Product: Commercial real-estate entity. Market: Commercial property."
+    },
+    {
+      "review_id": "H10-020",
+      "company": "FC Pompano A Note BH, LLC",
+      "status": "business_context",
+      "fields": [
+        "",
+        "Real-estate mortgage-note holding entity.",
+        "Held a mortgage loan and assigned its note and mortgage to another lender.",
+        "Real-estate finance."
+      ],
+      "finding": "An SEC-filed September 23 mortgage agreement explicitly identifies FC Pompano A Note BH LLC as the existing lender in a chain of mortgage assignments for property at 425–475 E. Atlantic Boulevard in Pompano Beach. The agreement documents assignment onward to LoanCore Capital Credit REIT.",
+      "limit": "This supports a mortgage-investment role, not a software platform. The note was assigned onward; do not imply the entity still holds that loan today.",
+      "sources": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000311/ex10_2.htm",
+          "SEC-filed transaction agreement"
+        ],
+        [
+          "https://www.sec.gov/Archives/edgar/data/2155416/000181455426000203/primary_doc.xml",
+          "Issuer Form D identity link"
+        ]
+      ],
+      "related": [],
+      "checked_on": "2026-11-09",
+      "model_input": "Product: Real-estate mortgage-note holding entity. Workflow: Held a mortgage loan and assigned its note and mortgage to another lender. Market: Real-estate finance."
+    },
+    {
+      "review_id": "H10-021",
+      "company": "Curated Drops LLC",
+      "status": "partial",
+      "fields": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "finding": "The New York-addressed Delaware LLC reports Retailing and names Jay Deepak Rao and Forest Hu. A similarly named fashion website was found, but its legal terms identify Lybirds Limited in England and Wales, not this issuer.",
+      "limit": "The website match is rejected absent evidence linking the entities. The exact issuer’s merchandise, service and business model remain unknown; a retailing classification alone does not establish them.",
+      "sources": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/2155609/000215560926000001/primary_doc.xml",
+          "SEC filing; indexed text"
+        ],
+        [
+          "https://www.formds.com/issuers/curated-drops-llc",
+          "Secondary filing transcription"
+        ],
+        [
+          "https://www.curatedrops.com/pages/terms-and-conditions",
+          "Rejected match: different legal entity"
+        ]
+      ],
+      "related": [],
+      "checked_on": "2026-11-09",
+      "model_input": ""
+    },
+    {
+      "review_id": "H10-026",
+      "company": "New Crypto: AlphaPepe Presale Crosses $2.8M",
+      "status": "partial",
+      "fields": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "finding": "AlphaPepe’s project website describes an ALPE crypto token and an ecosystem marketed around AI-assisted decentralized exchange analysis, token rewards and a marketplace. This supplies project context for the polluted company-name field.",
+      "limit": "The legal operating entity and exact headline-to-issuer match remain unverified. Promotional claims are not independently tested. A token presale is not a confirmed venture-equity financing. Project context is shown to the reviewer but excluded from model input while entity identity is unresolved.",
+      "sources": [
+        [
+          "https://www.alphapepe.io/",
+          "Project website; issuer identity unverified"
+        ]
+      ],
+      "related": [],
+      "checked_on": "2026-11-09",
+      "model_input": ""
+    }
+  ],
+  "method": "Exact-name/CIK, officer and address searches; filing disclosures, primary entity pages, related-business leads and secondary records. Search-index-only and failed retrievals explicitly identified. No relevance scores used."
+}

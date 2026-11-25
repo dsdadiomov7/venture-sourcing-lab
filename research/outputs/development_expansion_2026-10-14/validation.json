@@ -1,0 +1,29 @@
+{
+  "records": 24,
+  "source_counts": {
+    "targeted-discovery": 8,
+    "SEC-containing": 8,
+    "news-only": 8
+  },
+  "protected_registry_records": 198,
+  "prior_test_records": 100,
+  "prior_d6_records": 8,
+  "identity_overlap_count": 0,
+  "identity_policy": "Existing study identity keys plus aliases and additional official domains; cannot exclude undiscovered corporate relationships.",
+  "candidate_issuer_matches": [
+    "D7-011",
+    "D7-014"
+  ],
+  "source_descriptions": 24,
+  "labels_filled": 0,
+  "trained_models": 0,
+  "new_test_metrics": false,
+  "input_sha256": {
+    "data/enrichment/development_expansion_2026-10-14.json": "59b464082b5cc0575a951a7f40a4dfc0b954581608ae17a59e9537f489895a60",
+    "outputs/final_review_2026-10-09/selection.json": "44bfe9453f7f340e507bfce1f1eb3870d2b807ed01b04c1f426b0538bc469a10",
+    "outputs/final_test_boundary_2026-10-06/registry.json": "1d55e252337016ec49664e731e95a238c0ebd6326da52116b7884e9272217109",
+    "outputs/final_review_2026-10-09/review-packet.json": "44cc9ce9c89737bf11e5c0cdff8a99e05c3a6ee4e70a706ed41cc463cd30be5e",
+    "outputs/unum_fresh_review_2026-10-13/review-packet.json": "8aa96d4947f43606fbe7bdbf0b264d662194dbf92790dea080dcd7b124b3f68d",
+    "outputs/screening_development_2026-10-14/development-packet.json": "ffddecaf096d7dfeae2f060571f3ea8d0ff680bd72a6c3b87f7de7bcada3e138"
+  }
+}
