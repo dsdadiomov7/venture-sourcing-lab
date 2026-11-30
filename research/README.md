@@ -1,5 +1,15 @@
 # Venture sourcing research
 
+## Preparing the weekly Unum shortlist
+
+After verifying company identities and funding sources, run the healthcare buyer check from the repository root. Supply the enriched weekly JSON list with a company name, website and short customer, product and workflow descriptions. An optional market field supplies sector context.
+
+```bash
+python research/scripts/prepare_weekly_pool.py candidates.json next-week
+```
+
+Use `next-week/frozen-inputs.json` as the common input to the weekly ranking methods. The retained records preserve all original fields and order. `next-week/screening-audit.json` records the reason for every routing decision and the full records awaiting verification or deferred for clinical focus. Verify an ambiguous buyer using a company or customer source, then prepare a new batch directory before freezing rankings. The screen uses descriptions only. Funding eligibility and the reviewer's capability grade remain separate.
+
 See the [October ranking results](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/final_review_results_2026-10-11/README.md) and the [November buyer and workflow experiments](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/h14_workflow_experiment_summary_2026-11-18/README.md) for the evaluated studies. The notes below describe the September pilot and earlier implementation milestones.
 
 ## September 2026 pilot for early-stage life and health insurance
