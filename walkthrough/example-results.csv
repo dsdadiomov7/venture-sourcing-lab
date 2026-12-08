@@ -1,0 +1,4 @@
+name,stage,customer,product,workflow,keyword,keyword_matches,tfidf,keyword_rank,tfidf_rank
+Example Benefits,Seed,Employee benefits teams at employers,Leave management software,Tracks disability insurance claims and return to work dates.,14.0,disability insurance (+5); return to work (+3); leave management (+3); employee benefits (+3); stage:seed (+0),1.906790109433,1,1
+Example Staffing,Series A,Hospitals and clinics,Clinician staffing marketplace,Matches open shifts with available clinicians.,0.0,stage:series a (+0),1.121663221877,3,3
+Example Routing,Seed,Insurer claims teams,Intake routing software,Classifies incoming documents and assigns claims to an examiner.,4.0,insurer (+4); stage:seed (+0),1.558321664264,2,2

@@ -2,6 +2,10 @@
 
 A Northeastern University Master of Data Science project on venture sourcing. The prototype gathers public funding announcements and SEC Form D filings. The research asks whether automated ranking helps an analyst find recently funded companies with a useful product or workflow for Unum, focusing on life and health insurance and employee benefits from pre-seed through Series B.
 
+## Try the ranking models
+
+[Start with the model walkthrough](walkthrough/README.md). Download the repository, score three example companies, then change a description and compare the rankings. The walkthrough includes an example results CSV, instructions for running MiniLM and Qwen locally, and links to the research evaluations.
+
 ## Project guide
 
 | To explore | Start here |
