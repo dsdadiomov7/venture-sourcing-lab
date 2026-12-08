@@ -61,4 +61,4 @@ For the exact 40-company weekly rankings and 16-company H15 analysis used in the
 
 ## Project contributions
 
-I set the sourcing criteria for Unum, reviewed the companies and assigned the relevance grades used in the study. I used ChatGPT to generate and revise much of the walkthrough code, document how to run it and check its output against the saved rankings.
+I set the sourcing criteria for Unum, reviewed the companies and assigned the relevance grades used in the study. I used ChatGPT to draft the walkthrough code and check that it reproduced the original rankings.
