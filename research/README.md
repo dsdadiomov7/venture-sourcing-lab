@@ -1,6 +1,56 @@
 # Venture sourcing research
 
-See the [October ranking results](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/final_review_results_2026-10-11/README.md) and the [November buyer and workflow experiments](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/h14_workflow_experiment_summary_2026-11-18/README.md) for the evaluated studies. The notes below describe the September pilot and earlier implementation milestones.
+[Project overview](../README.md) · [Run the models](../walkthrough/README.md) · [Company review protocol](docs/company_review_pilot.md)
+
+## Evaluations
+
+| Study | Question | Where to look |
+| --- | --- | --- |
+| October broad search | Which model puts the most relevant companies in the first ten? | [Seven ranking methods on 48 graded companies](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/final_review_results_2026-10-11/README.md) |
+| November workflow model | How many useful leads survive a classification cutoff? | [Ranks and predictions on 21 operating companies](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/h14_evaluation_2026-11-16/README.md) |
+| November model experiments | How do buyer information and workflow descriptions affect ranking? | [Experiment summary and comparison results](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/h14_workflow_experiment_summary_2026-11-18/README.md) |
+
+One reviewer supplied the grades. Read each evaluation with its own sample, scoring rule and definition of relevance. The original records for these comparisons are linked at fixed Git revisions.
+
+## Quick start
+
+Requires Python 3.11 or newer.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
+python scripts/run_pipeline.py
+python -m unittest discover -s tests
+```
+
+The pipeline reads `data/raw/sample_announcements.jsonl` and writes:
+
+- `data/processed/canonical_announcements.csv`
+- `outputs/ranked_opportunities.csv`
+- `outputs/run_summary.json`
+
+Any metrics produced from the included synthetic records are smoke-test results only, not academic findings.
+
+## Repository map
+
+```text
+config/                 Generalized investment-thesis configuration
+data/raw/               Source announcements (synthetic sample included)
+data/processed/         Generated canonical datasets
+docs/                   Methodology, schema, labeling, and milestone documents
+outputs/                Generated rankings and run summaries
+scripts/                Command-line entry points
+src/venture_sourcing/   Reusable Python package
+tests/                  Unit tests
+```
+
+## September pilot archive
+
+The sections below preserve the pilot’s scope and status at the time. Later evaluation results are linked above. [September milestone notes](PROJECT_STATUS.md) · [Company profile audit](data/enrichment/README.md)
+
+<details>
+<summary>September pilot, implementation milestones and original research plan</summary>
 
 ## September 2026 pilot for early-stage life and health insurance
 
@@ -92,39 +142,6 @@ Version 0.1 implements the Week 1–2 foundation:
 
 The sample records are synthetic and use `example.invalid` URLs. They exist only to verify the workflow. No employer-confidential data or investment criteria are included.
 
-## Repository map
-
-```text
-config/                 Generalized investment-thesis configuration
-data/raw/               Source announcements (synthetic sample included)
-data/processed/         Generated canonical datasets
-docs/                   Methodology, schema, labeling, and milestone documents
-outputs/                Generated rankings and run summaries
-scripts/                Command-line entry points
-src/venture_sourcing/   Reusable Python package
-tests/                  Unit tests
-```
-
-## Quick start
-
-Requires Python 3.11 or newer.
-
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -e ".[dev]"
-python scripts/run_pipeline.py
-python -m unittest discover -s tests
-```
-
-The pipeline reads `data/raw/sample_announcements.jsonl` and writes:
-
-- `data/processed/canonical_announcements.csv`
-- `outputs/ranked_opportunities.csv`
-- `outputs/run_summary.json`
-
-Any metrics produced from the included synthetic records are smoke-test results only, not academic findings.
-
 ## Original research plan
 
 1. Freeze the generalized investment thesis and approved source list.
@@ -139,3 +156,5 @@ Any metrics produced from the included synthetic records are smoke-test results 
 ## Reproducibility and ethics
 
 Raw and processed records remain separate. Missing values are preserved, conflicting fields must be flagged, and duplicate articles remain in the same experimental partition. The project uses public or synthetic data only and is a decision-support prototype, not an autonomous investment system.
+
+</details>

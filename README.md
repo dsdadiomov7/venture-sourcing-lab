@@ -1,67 +1,35 @@
 # Venture Sourcing Lab
 
-A Northeastern University Master of Data Science project on venture sourcing. The prototype gathers public funding announcements and SEC Form D filings. The research asks whether automated ranking helps an analyst find recently funded companies with a useful product or workflow for Unum, focusing on life and health insurance and employee benefits from pre-seed through Series B.
+**David Dadiomov** · Master of Data Science · Northeastern University
 
-## Try the ranking models
+If I have time to review ten recently funded companies, which ten should I look at first for Unum? I used public funding announcements and SEC Form D filings to test how well different models identify companies worth a closer look. My focus was pre-seed through Series B companies working in life and health insurance, insurance operations and employee benefits.
 
-[Start with the model walkthrough](walkthrough/README.md). Download the repository, score three example companies, then change a description and compare the rankings. The walkthrough includes an example results CSV, instructions for running MiniLM and Qwen locally, and links to the research evaluations.
+**[Try the ranking models](walkthrough/README.md)** · **[Open the funding search](https://venture-sourcing-lab.dsdadio.chatgpt.site/)** · **[Read the research guide](research/README.md)**
 
-## Project guide
+## What reached the first ten?
 
-| To explore | Start here |
+In the October evaluation, MiniLM and the description-first classifier each surfaced **five relevant companies in ten slots**. Keyword rules averaged **1.46 in ten** because many companies shared a score. I reviewed 50 companies and could grade 48. Seven of those 48 received Medium or High, the two grades that counted as relevant.
+
+**Share of the top ten rated Medium or High, October 11**
+
+![October Precision@10 across seven methods. The description-first and MiniLM classifiers each reached 50%, original TF-IDF 40%, evidence-checked Qwen 25.2%, Qwen labels 21.3%, thesis similarity 20% and keywords 14.6%.](docs/images/october-precision.png)
+
+The practical question is what happens to a useful company when the model is uncertain. In a separate November test, the workflow model put **three of four relevant companies** in the first ten, but its classification cutoff would have kept only one. I would use the ranking to decide what to read first, then check who buys the product and what work it helps them do. [October evaluation](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/final_review_results_2026-10-11/README.md) · [November evaluation](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/h14_evaluation_2026-11-16/README.md)
+
+## Try it with three companies
+
+Start with the fictional examples. Open the inputs and results side by side, then use the walkthrough to run the same comparison with your own descriptions.
+
+| Start here | What you can do |
 | --- | --- |
-| How the prototype collects and filters funding signals | [Funding feed](docs/FUNDING_FEED.md) |
-| How companies are matched and reviewers assess fit | [Research guide](research/README.md) · [Company review protocol](research/docs/company_review_pilot.md) |
-| How the ranking methods performed on the October sample | [October 11 evaluation of 50 companies](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/final_review_results_2026-10-11/README.md) |
-| How buyer and workflow evidence affected the November experiments | [November 18 experiment summary](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/h14_workflow_experiment_summary_2026-11-18/README.md) |
-| How the project began | [September milestone notes](research/PROJECT_STATUS.md) |
+| [Example companies](walkthrough/example-companies.csv) · [Scored results](walkthrough/example-results.csv) | Compare the buyers, products and workflows. See which companies rise to the top under keywords and TF-IDF. |
+| [Model walkthrough](walkthrough/README.md) | Change “disability insurance” to “disability coverage” and see the keyword score fall from 14 to 9. Run MiniLM or Qwen on the same input. |
+| [Funding search](https://venture-sourcing-lab.dsdadio.chatgpt.site/) · [Collection notes](docs/FUNDING_FEED.md) | Search stored signals by theme, date and stage, then follow the source behind a financing. The research models run separately from the website’s keyword search. |
 
-The dated evaluation links point to a fixed revision of the research branch so readers can inspect the evidence used for each comparison.
+## Inside the repository
 
-## Web application
+- [Research guide](research/README.md) — study results, review protocols and the original September pilot.
+- [Company review protocol](research/docs/company_review_pilot.md) — how company identity, funding evidence and strategic fit were assessed.
+- [Development guide](docs/DEVELOPMENT.md) — build commands, tests and a map of the application and research code.
 
-Search stored public funding signals by theme or capability. The search page includes filters for stage, date, sector, round size and profile coverage. Results show funding dates and source information. A user can save search criteria, contact details and an optional thesis document as a sourcing brief.
-
-The application uses D1 for structured records and object storage for uploads. Search uses keyword matching over stored business descriptions and sectors. The Python research pipeline evaluates alternative rankings offline. The historical 2025 pilot is available separately. The [company profile audit](research/data/enrichment/README.md) documents coverage of founders, investors and source links.
-
-## Development
-
-### Web application
-
-From the repository root, use Node.js 22.13 or newer.
-
-```bash
-pnpm install
-pnpm run db:generate
-pnpm run build
-node scripts/test-company-search.mjs
-```
-
-### Research pipeline
-
-From the repository root, use Python 3.11 or newer.
-
-```bash
-cd research
-python -m venv .venv
-source .venv/bin/activate
-pip install -e ".[dev]"
-python scripts/run_pipeline.py
-python -m unittest discover -s tests
-```
-
-The default pipeline uses synthetic sample records to check the software. The [research guide](research/README.md) includes commands for rebuilding the historical pilot.
-
-## Repository layout
-
-| Directory | Contents |
-| --- | --- |
-| [app](app/) | Search interface and API routes |
-| [components](components/) | Shared interface components |
-| [db](db/) and [drizzle](drizzle/) | Database schema and migrations |
-| [public](public/) | Brand assets |
-| [research](research/) | Python pipeline, study protocols, datasets, evaluations and tests |
-
-## Data and scope
-
-The research uses public or synthetic records. Confidential employer information, proprietary deal records and nonpublic investment decisions fall outside the study. Upload only materials you are authorized to share. An analyst makes the final decision about which opportunities to explore.
+The study uses public or synthetic records. I was the sole reviewer, so the results measure how closely the rankings matched my sourcing judgments.
