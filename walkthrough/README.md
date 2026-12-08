@@ -1,52 +1,60 @@
-# Model walkthrough
+# Run the venture sourcing models
 
-Download the [repository ZIP](https://github.com/dsdadiomov7/venture-sourcing-lab/archive/refs/heads/main.zip), extract it and open `walkthrough/START-HERE-Model-Explorer.html` in a browser. You can also clone this repository. The weekly review compares 40 companies. The H15 study compares six ways of scoring the same 16 companies.
+[Download the repository ZIP](https://github.com/dsdadiomov7/venture-sourcing-lab/archive/refs/heads/main.zip), extract it and open its `walkthrough` folder. You can also clone the repository. To see a result before installing Python, open the [three example companies](example-companies.csv) and [their scored rankings](example-results.csv) side by side. The companies in this exercise are fictional.
 
-## Explore the rankings
+## Run the first comparison
 
-Open Recoop Disaster Insurance in the weekly view. Keywords ranked it fifth, MiniLM first and workflow TF-IDF second. The company card shows the evidence behind those positions, its website and the reviewer’s grade. Switch the ordering to see which companies move into the first ten. Export the visible rows to compare them in a spreadsheet.
-
-In H15, choose **Qwen checked**, show **All ranks**, and open **Coframe**. Qwen quoted a placeholder that met the format rule. Read the company evidence to judge whether the excerpt supports the score. Tied H15 scores share a rank range. The weekly view uses the original tie-break.
-
-## Reproduce the results
-
-From the repository root, use Python 3.11 or 3.12 on macOS or Linux. On Windows use Ubuntu under WSL for these commands.
+From the repository root, run these commands in a macOS or Linux terminal with Python 3.11 or 3.12. On Windows, use an Ubuntu WSL terminal for these commands.
 
 ```bash
-cd walkthrough/Model-Lab
+cd walkthrough
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python replay.py
-```
-
-The replay uses the archived weekly model parameters and MiniLM embeddings. It verifies each of the 40 positions under each method and re-evaluates the original H15 responses. Open `results/weekly-rankings.csv` for company-level scores and ranks. The weekly top tens contained three relevant companies for keywords, three for MiniLM and four for workflow TF-IDF. H15 metrics are in `results/h15-metrics.json`.
-
-## Score your own companies
-
-Start in the same activated environment. Copy the supplied three-company example and run it once before changing any descriptions.
-
-```bash
 cp example-companies.csv my-companies.csv
 python test_companies.py my-companies.csv
 ```
 
-Open `results/custom-rankings.csv`. Example Benefits ranks first under both methods, with 14 keyword points and a workflow TF-IDF score of about 1.907. Change “disability insurance” to “disability coverage” and rerun with `--out results/run2.csv`. The keyword score falls to 9. The CSV includes each matched term, score and rank.
+Open `results/custom-rankings.csv` in a spreadsheet. Sort either rank column smallest to largest. Both methods put Example Benefits first. Its keyword score is 14 and its workflow TF-IDF score rounds to 1.907. The models use different score scales, so compare their positions across companies.
 
-For fresh MiniLM scores, install its encoder package in the same environment. The first run downloads the public encoder and applies the included classification weights.
+| Company | Keyword position | Workflow TF-IDF position |
+| --- | ---: | ---: |
+| Example Benefits | 1 | 1 |
+| Example Routing | 2 | 2 |
+| Example Staffing | 3 | 3 |
+
+## Change the evidence
+
+In `my-companies.csv`, change “disability insurance” to “disability coverage.” Keep the headers and save your changes. Run the command below and compare the two CSVs.
+
+```bash
+python test_companies.py my-companies.csv --out results/second-run.csv
+```
+
+The keyword score for Example Benefits falls from 14 to 9. Inspect `keyword_matches` to see why. Workflow TF-IDF uses the description and buyer and workflow indicators to estimate relevance. Try a different buyer in the customer column and compare both scores. To test your own companies, use one row per name and give enough evidence to identify the customer, product and workflow. Model rankings help decide what to read first.
+
+## Download and run the optional models
+
+**MiniLM.** Install the encoder package in the same activated environment. The first run downloads the public [MiniLM encoder](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2). The trained relevance-classifier weights are included in this repository.
 
 ```bash
 python -m pip install sentence-transformers
 python test_companies.py my-companies.csv --minilm --out results/semantic.csv
 ```
 
-For fresh Qwen scores, [install Ollama](https://ollama.com/download) and start the local service on the computer running Python.
+Compare `minilm_rank` with `similarity_rank`. The first uses a classifier trained on graded examples. The second orders each description by its similarity to the thesis.
+
+**Qwen.** [Install Ollama](https://ollama.com/download) and start it on the same computer running Python. Download the [1.7B model](https://ollama.com/library/qwen3:1.7b) and score the same CSV.
 
 ```bash
 ollama pull qwen3:1.7b
 python test_companies.py my-companies.csv --qwen --out results/qwen.csv
 ```
 
-Compare the raw and evidence-checked Qwen ranks and inspect the quote or validation reason. Use both `--minilm --qwen` for one combined CSV. Fresh downloads can produce different outputs. The historical Qwen run used Ollama 0.40.2. Its prompts, model digest and settings are in [the original protocol](Model-Lab/h15-runner/october-protocol.json).
+Compare `qwen_raw_rank` with `qwen_checked_rank`. Inspect the excerpt or validation reason when a checked score is missing. The evidence rule requires a verbatim excerpt of at most 20 words for a scored answer. The CSV also records the model digest and Ollama version. Use both flags to produce one CSV with all methods. If Ollama is unreachable, open it or start `ollama serve` in a separate terminal and retry.
 
-[Printable walkthrough](Model-Walkthrough.pdf) · [Example input CSV](Model-Lab/example-companies.csv) · [Weekly rankings](Model-Lab/weekly/reference-rankings.csv) · [H15 model comparison by company](Model-Lab/h15-recorded/company-comparison.csv)
+## Inspect the study results
+
+[October held-out evaluation](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/final_review_results_2026-10-11/README.md) · [November workflow model evaluation](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/h14_evaluation_2026-11-16/README.md)
+
+For the exact 40-company weekly rankings and 16-company H15 analysis used in the course report, extract the accompanying submission ZIP and open `START-HERE-Model-Explorer.html`. Its Model-Lab folder includes a replay using saved embeddings and original responses. Fresh MiniLM and Qwen downloads can produce different outputs from the archived runs.
