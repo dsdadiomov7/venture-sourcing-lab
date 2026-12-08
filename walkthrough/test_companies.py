@@ -1,97 +1,151 @@
-"""Score a CSV of new companies with the archived rules and trained weights."""
+"""Rank companies from a CSV using the venture sourcing models."""
+
 import argparse
 import csv
 import hashlib
 import json
-from pathlib import Path
 import sys
+from pathlib import Path
 from tempfile import TemporaryDirectory
-
-import numpy as np
 
 LAB = Path(__file__).resolve().parent
 sys.path[:0] = [str(LAB / "weekly"), str(LAB / "h15-runner")]
+
 from baseline import score_record
 from workflow_model import predict
 
-def read_json(file):
-    return json.loads((LAB / file).read_text())
+EVIDENCE_FIELDS = ("customer", "product", "workflow")
+INPUT_COLUMNS = ("name", "stage", *EVIDENCE_FIELDS)
+# The study gives a High lead three times the weight of a Medium lead.
+GRADE_GAINS = (0, 1, 3)
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
 
 def read_input(path):
-    with path.open(encoding="utf-8-sig", newline="") as f:
-        reader = csv.DictReader(f)
-        fields = ["name", "stage", "customer", "product", "workflow"]
-        if not set(fields) <= set(reader.fieldnames or []):
-            raise ValueError("Expected CSV columns: " + ", ".join(fields))
-        rows = [{k:(r[k] or "").strip() for k in fields} for r in reader]
-    if not rows or any(not r["name"] or not any(r[k] for k in fields[2:]) for r in rows):
+    with path.open(encoding="utf-8-sig", newline="") as file:
+        reader = csv.DictReader(file)
+        if not set(INPUT_COLUMNS).issubset(reader.fieldnames or []):
+            raise ValueError("Expected CSV columns: " + ", ".join(INPUT_COLUMNS))
+        rows = [
+            {key: (record[key] or "").strip() for key in INPUT_COLUMNS}
+            for record in reader
+        ]
+
+    if not rows or any(not row["name"] or not any(row[k] for k in EVIDENCE_FIELDS) for row in rows):
         raise ValueError("Each row needs a company name and descriptive evidence.")
-    if len({r["name"].casefold() for r in rows}) != len(rows):
+    if len({row["name"].casefold() for row in rows}) != len(rows):
         raise ValueError("Use one row per distinct company name.")
     return rows
+
+
+def score_minilm(rows, descriptions, thesis):
+    from sentence_transformers import SentenceTransformer
+    from october import cosine_scores, linear_probabilities
+
+    encoder = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2", device="cpu")
+    encoder.max_seq_length = 256
+    vectors = encoder.encode(descriptions + [thesis["semantic_query"]], normalize_embeddings=True)
+    company_vectors, thesis_vector = vectors[:-1], vectors[-1]
+    head = read_json(LAB / "weekly/head.json")
+    probabilities = linear_probabilities(head, company_vectors)
+    similarities = cosine_scores(company_vectors, thesis_vector)
+
+    for row, grades, similarity in zip(rows, probabilities, similarities):
+        row["minilm"] = round(float(grades @ GRADE_GAINS), 12)
+        row["similarity"] = round(float(similarity), 12)
+
+
+def score_qwen(rows, descriptions, thesis):
+    from make_requests import llm_request
+    from parse_label import qwen_label
+    from run_local_llm import LocalOllama, run
+
+    with TemporaryDirectory() as temp:
+        requests = Path(temp) / "requests.jsonl"
+        output = Path(temp) / "out"
+        with requests.open("w", encoding="utf-8") as file:
+            for index, text in enumerate(descriptions, 1):
+                request = llm_request({"review_id": f"NEW-{index:03}", "text": text}, thesis)
+                file.write(json.dumps(request) + "\n")
+
+        run(requests, output, LocalOllama())
+        contract = read_json(output / "manifest.json")["contract"]
+        for index, row in enumerate(rows, 1):
+            record = read_json(output / f"record-{index:03}.json")
+            checked = record["prediction"]
+            row.update(
+                qwen_raw=qwen_label(record["raw_response"])["score"],
+                qwen_checked=checked["score"],
+                qwen_status=checked["output_status"],
+                qwen_evidence=checked["evidence"],
+                qwen_validation=checked["validation_error"],
+                qwen_digest=contract["model_digest"],
+                ollama_version=contract["ollama_version"],
+            )
+
+
+def assign_ranks(rows, method):
+    def sort_key(row):
+        # Reuse the weekly study’s tie-break so input order cannot change the shortlist.
+        seed = "rank-20261129|" + row["name"].casefold()
+        tie_break = hashlib.sha256(seed.encode()).hexdigest()
+        score = row[method]
+        return (score is None, -score if score is not None else 0, tie_break)
+
+    ordered = sorted(rows, key=sort_key)
+    for position, row in enumerate(ordered, 1):
+        row[method + "_rank"] = position
+    return ordered[0]
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("input", type=Path)
     parser.add_argument("--minilm", action="store_true", help="Download or reuse the public MiniLM encoder.")
     parser.add_argument("--qwen", action="store_true", help="Ask the locally installed Qwen model for evidence.")
-    parser.add_argument("--out", type=Path, default=LAB/"results/custom-rankings.csv")
+    parser.add_argument("--out", type=Path, default=LAB / "results/custom-rankings.csv")
     args = parser.parse_args()
+
     rows = read_input(args.input)
-    texts = ["\n".join(f"{k.title()}: {r[k]}" for k in ["customer","product","workflow"]) for r in rows]
-    thesis = read_json("weekly/thesis.json")
-    probabilities = predict(read_json("weekly/candidate-model.json"), [{"evidence_description":t} for t in texts])
-    methods = ["keyword","tfidf"]
-    for row, evidence, probs in zip(rows, texts, probabilities):
-        result = score_record({"raw_text":evidence,"stage_normalized":row["stage"].lower()}, thesis)
-        row.update(keyword=result["baseline_score"], keyword_matches=result["baseline_evidence"],
-                   tfidf=round(float(probs @ [0,1,3]), 12))
+    descriptions = [
+        "\n".join(f"{field.title()}: {row[field]}" for field in EVIDENCE_FIELDS)
+        for row in rows
+    ]
+    thesis = read_json(LAB / "weekly/thesis.json")
+    model = read_json(LAB / "weekly/candidate-model.json")
+    probabilities = predict(model, [{"evidence_description": text} for text in descriptions])
+
+    for row, text, grades in zip(rows, descriptions, probabilities):
+        keyword = score_record({"raw_text": text, "stage_normalized": row["stage"].lower()}, thesis)
+        row["keyword"] = keyword["baseline_score"]
+        row["keyword_matches"] = keyword["baseline_evidence"]
+        row["tfidf"] = round(float(grades @ GRADE_GAINS), 12)
+
+    methods = ["keyword", "tfidf"]
     if args.minilm:
-        from sentence_transformers import SentenceTransformer
-        from october import linear_probabilities, cosine_scores
-        model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2", device="cpu")
-        model.max_seq_length = 256
-        vec = model.encode(texts + [thesis["semantic_query"]], normalize_embeddings=True)
-        probs = linear_probabilities(read_json("weekly/head.json"), vec[:-1])
-        sims = cosine_scores(vec[:-1], vec[-1])
-        for row,p,s in zip(rows,probs,sims):
-            row.update(minilm=round(float(p @ [0,1,3]),12), similarity=round(float(s),12))
-        methods += ["minilm","similarity"]
+        score_minilm(rows, descriptions, thesis)
+        methods.extend(["minilm", "similarity"])
     if args.qwen:
-        from make_requests import llm_request
-        from run_local_llm import LocalOllama, run
-        from parse_label import qwen_label
-        with TemporaryDirectory() as temp:
-            root = Path(temp)
-            requests = [llm_request({"review_id":f"NEW-{i:03}","text":t},thesis) for i,t in enumerate(texts,1)]
-            req = root / "requests.jsonl"
-            req.write_text("".join(json.dumps(r)+"\n" for r in requests))
-            run(req, root/"out", LocalOllama())
-            version = json.loads((root/"out/manifest.json").read_text())["contract"]
-            for i,row in enumerate(rows,1):
-                record = json.loads((root/f"out/record-{i:03}.json").read_text())
-                checked = record["prediction"]
-                row.update(qwen_raw=qwen_label(record["raw_response"])["score"], qwen_checked=checked["score"],
-                           qwen_status=checked["output_status"], qwen_evidence=checked["evidence"],
-                           qwen_validation=checked["validation_error"], qwen_digest=version["model_digest"],
-                           ollama_version=version["ollama_version"])
-        methods += ["qwen_raw","qwen_checked"]
-    for method in methods:
-        def rank_key(row):
-            tie = hashlib.sha256(("rank-20261129|"+row["name"].casefold()).encode()).hexdigest()
-            score = row[method]
-            return (score is None, -score if score is not None else 0, tie)
-        for rank,row in enumerate(sorted(rows,key=rank_key),1):
-            row[method+"_rank"] = rank
-    args.out.parent.mkdir(parents=True,exist_ok=True)
-    with args.out.open("w",newline="",encoding="utf-8") as file:
-        writer = csv.DictWriter(file,fieldnames=list(rows[0]))
+        score_qwen(rows, descriptions, thesis)
+        methods.extend(["qwen_raw", "qwen_checked"])
+
+    winners = {method: assign_ranks(rows, method) for method in methods}
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    with args.out.open("w", newline="", encoding="utf-8") as file:
+        writer = csv.DictWriter(file, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
-    for m in methods:
-        best = min(rows,key=lambda r:r[m+"_rank"])
-        print(f"{m}: {best['name']} first ({best[m]})" if best[m] is not None else f"{m}: no valid scores")
+
+    for method, first in winners.items():
+        if first[method] is None:
+            print(f"{method}: no valid scores")
+        else:
+            print(f"{method}: {first['name']} first ({first[method]})")
     print("Results:", args.out)
+
 
 if __name__ == "__main__":
     main()

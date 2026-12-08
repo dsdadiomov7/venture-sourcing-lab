@@ -58,3 +58,7 @@ Compare `qwen_raw_rank` with `qwen_checked_rank`. Inspect the excerpt or validat
 [October held-out evaluation](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/final_review_results_2026-10-11/README.md) · [November workflow model evaluation](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/h14_evaluation_2026-11-16/README.md)
 
 For the exact 40-company weekly rankings and 16-company H15 analysis used in the course report, extract the accompanying submission ZIP and open `START-HERE-Model-Explorer.html`. Its Model-Lab folder includes a replay using saved embeddings and original responses. Fresh MiniLM and Qwen downloads can produce different outputs from the archived runs.
+
+## Project contributions
+
+I set the sourcing criteria for Unum, reviewed the companies and assigned the relevance grades used in the study. I used ChatGPT to generate and revise much of the walkthrough code, document how to run it and check its output against the saved rankings.
