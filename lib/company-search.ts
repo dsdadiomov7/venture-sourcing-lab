@@ -26,7 +26,7 @@ export type SearchCompany = {
   profile?: (typeof enrichment.profiles)[number]; capabilityText?: string;
   kind?: "announcement" | "sec_filing" | "pilot"; title?: string;
   amendment?: boolean; firstSaleDate?: string | null; offeringAmount?: number | null;
-  companyKey?: string; extractionNote?: string;
+  discoveredAt?: string; companyKey?: string; extractionNote?: string;
 };
 export const SEARCH_SECTORS = [...new Set(companies.map(c => c.sector))].sort();
 export const SEARCH_STAGES = ["Seed", "Seed extension", "Series A", "Series B", "Series E", "Growth"].filter(s => companies.some(c => c.stage === s));

@@ -46,7 +46,7 @@ export async function fundingSnapshot() {
     const record = JSON.parse(row.payload) as SearchCompany;
     if (record.amendment) continue; // Amendments stay in storage, not the new-funding results.
     const key = record.companyKey ?? record.id;
-    if (!latest.has(key)) latest.set(key, record);
+    if (!latest.has(key)) latest.set(key, { ...record, discoveredAt: row.collected_at });
   }
   return { records: [...latest.values()], sources: sources.results, storedRecords: count?.count ?? 0,
     truncated: (count?.count ?? 0) > 1500, generatedAt: new Date().toISOString() };

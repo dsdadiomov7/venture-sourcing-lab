@@ -1,5 +1,5 @@
 import { weeklyList, mergeEvidence } from "@/lib/shortlist/store";
-import { isEvidence } from "@/lib/shortlist/evidence";
+import { isFinding } from "@/lib/shortlist/evidence";
 import { weeklyCandidates } from "@/lib/shortlist/rank";
 import { fundingSnapshot } from "@/lib/funding-store";
 import { mayRefresh } from "@/lib/funding-access";
@@ -15,9 +15,12 @@ export async function POST(request: Request) {
   const denied = await mayRefresh(request);
   if (denied) return denied;
   const rows: unknown = await request.json().catch(()=>null);
-  if (!Array.isArray(rows) || !rows.length || rows.length>100 || !rows.every(isEvidence))
-    return Response.json({error:"Expected 1–100 evidence records with company and source links."},{status:400});
+  if (!Array.isArray(rows) || !rows.length || rows.length>100 || !rows.every(isFinding))
+    return Response.json({error:"Expected 1–100 sourced findings. Dates and customer names each require a supporting URL."},{status:400});
   const feed=await fundingSnapshot(), now=new Date(feed.generatedAt);
+  if (rows.some(row => "announcementDate" in row && row.announcementDate && row.announcementDate > now.toISOString().slice(0,10))) {
+    return Response.json({error:"An issuer announcement date cannot be in the future."},{status:422});
+  }
   const sources=new Set(weeklyCandidates(feed.records,now).map(r=>r.source_url));
   if (rows.some(r=>!sources.has(r.source))) return Response.json({error:"Source is outside this week's candidate pool."},{status:422});
   const saved=await mergeEvidence(now,rows);
