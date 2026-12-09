@@ -8,6 +8,8 @@ If I have time to review ten recently funded companies, which ten should I look 
 
 ## What reached the first ten?
 
+In the November 23–29 weekly test, workflow-aware TF-IDF surfaced **four relevant companies in ten**, compared with three each for keywords and MiniLM. Counting two borderline Medium grades as Low erased the lead. The hosted shortlist uses TF-IDF. The course submission includes its shared guest login.
+
 In the October evaluation, MiniLM and the description-first classifier each surfaced **five relevant companies in ten slots**. Keyword rules averaged **1.46 in ten** because many companies shared a score. I reviewed 50 companies and could grade 48. Seven of those 48 received Medium or High, the two grades that counted as relevant.
 
 **Share of the top ten rated Medium or High, October 11**
