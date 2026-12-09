@@ -1,7 +1,13 @@
 import { SiteHeader } from "@/components/site-header";
-import { studyList } from "@/lib/shortlist/rank";
+import { weeklyList } from "@/lib/shortlist/store";
 import { WeeklyShortlist } from "./weekly-shortlist";
 
-export default function Home() {
-  return <><SiteHeader /><WeeklyShortlist example={studyList} /></>;
+export const dynamic = "force-dynamic";
+
+export default async function Home() {
+  const live = await weeklyList().catch(error => {
+    console.error("Weekly shortlist unavailable", error);
+    return null;
+  });
+  return <><SiteHeader /><WeeklyShortlist live={live} /></>;
 }

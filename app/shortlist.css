@@ -1,0 +1,30 @@
+.sl-page{--ink:#17344a;--muted:#506675;--blue:#00558b;--line:#d6e3eb;background:#f4f8fb;color:var(--ink);min-height:100vh;padding-bottom:4rem}
+.sl-banner{background:linear-gradient(110deg,#063c67,#075181 70%,#075983);color:white}
+.sl-banner-inner,.sl-layout{max-width:72rem;margin:auto;padding-inline:clamp(1rem,3vw,2rem)}
+.sl-banner-inner{padding-block:2rem 2.35rem}
+.sl-date{display:flex;align-items:center;gap:.5rem;color:#d5eafa;font-size:.91rem}
+.sl-banner h1{font-size:clamp(2.15rem,4.3vw,3.5rem);letter-spacing:-.045em;font-weight:650;line-height:1.1;margin:.65rem 0}
+.sl-banner h1+p{color:#e0edf5;line-height:1.5}
+.sl-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(15rem,18rem);gap:1.5rem;align-items:start;padding-top:1.7rem}
+.sl-ranked,.sl-rail>section,.sl-how{border:1px solid var(--line);background:#fff;border-radius:14px}
+.sl-panel-heading,.sl-company-head,.sl-fold summary,.sl-evidence summary,.sl-source,.sl-search{display:flex;align-items:center}
+.sl-panel-heading{padding:1.15rem 1.4rem;border-bottom:1px solid var(--line);justify-content:space-between}
+.sl-page h2{font-size:1.15rem;font-weight:650;letter-spacing:-.02em}.sl-panel-heading span,.sl-company-head span,.sl-muted,.sl-score span,.sl-score small{font-size:.87rem;color:var(--muted)}
+.sl-ranked ol{list-style:none;padding:0}.sl-row{display:grid;grid-template-columns:2.1rem minmax(0,1fr) auto;align-items:start;gap:.9rem;padding:1.35rem}
+.sl-row+.sl-row{border-top:1px solid var(--line)}.sl-index{color:#036495;font-size:1.15rem;line-height:1.6;font-weight:650;font-variant-numeric:tabular-nums}
+.sl-company-head{gap:.7rem;flex-wrap:wrap}.sl-company h3{font-size:1.2rem;line-height:1.35;font-weight:650;letter-spacing:-.025em}
+.sl-company-head span{border-left:1px solid var(--line);padding-left:.7rem}.sl-workflow,.sl-fold p{line-height:1.55;margin-top:.4rem;overflow-wrap:anywhere}
+.sl-score{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.sl-score span{display:block}.sl-score b{font-size:1.12rem;font-weight:600}
+.sl-actions{margin-top:.6rem}.sl-source,.sl-search,.sl-evidence summary{color:var(--blue);font-weight:600;gap:.25rem;font-size:.92rem;width:fit-content}
+.sl-source:hover,.sl-search:hover,.sl-message a:hover{text-decoration:underline}.sl-page a:focus-visible,.sl-page summary:focus-visible{outline:3px solid #168bbf;outline-offset:3px}
+.sl-evidence{margin-top:.15rem}.sl-evidence summary,.sl-fold summary{cursor:pointer;list-style:none;min-height:2.25rem}.sl-page summary::-webkit-details-marker{display:none}
+.sl-page details[open]>summary>svg{transform:rotate(180deg)}.sl-evidence[open]>div{background:#f4f8fb;border-radius:8px;padding:.75rem 1rem;margin-top:.35rem}
+.sl-facts{display:grid;grid-template-columns:auto 1fr;gap:.4rem .85rem;line-height:1.45}.sl-facts dt{font-weight:600}.sl-source-list{margin-top:.6rem;display:flex;flex-wrap:wrap;gap:.45rem 1rem}
+.sl-rail{display:grid;gap:1rem}.sl-rail section:empty{display:none}.sl-coverage,.sl-how{padding:1.15rem}.sl-coverage dl{margin:.75rem 0 1rem}
+.sl-coverage dl div{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;padding:.45rem 0;border-bottom:1px solid #e7eef3}
+.sl-coverage dt{font-size:.92rem;color:var(--muted)}.sl-coverage dd{font-size:1.2rem;font-weight:650;font-variant-numeric:tabular-nums}
+.sl-search{justify-content:space-between;width:100%;padding:.5rem 0}.sl-more .sl-fold{padding:.45rem 1.15rem}.sl-fold+.sl-fold{border-top:1px solid var(--line)}
+.sl-fold summary{gap:.45rem;font-weight:600;line-height:1.35}.sl-fold summary span{color:var(--muted);font-size:.88rem}.sl-fold summary svg{margin-left:auto;flex-shrink:0}
+.sl-fold article{padding:.75rem 0;border-top:1px solid var(--line);font-size:.94rem}.sl-how .sl-source{margin-top:.65rem}.sl-message{padding:1rem 1.4rem;color:#35566c}.sl-message a{text-decoration:underline}
+@media(max-width:800px){.sl-layout{grid-template-columns:minmax(0,1fr)}.sl-rail{grid-row:auto}.sl-banner-inner{padding-block:1.4rem 1.7rem}}
+@media(max-width:520px){.sl-row{grid-template-columns:1.6rem minmax(0,1fr);gap:.35rem .6rem;padding:1rem}.sl-score{grid-column:2;text-align:left}.sl-score span{display:inline;margin-right:.35rem}.sl-panel-heading{padding:1rem}.sl-banner-inner,.sl-layout{padding-inline:1rem}.sl-rail .sl-fold summary,.sl-evidence summary,.sl-source{min-height:2.5rem}}
