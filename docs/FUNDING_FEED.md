@@ -90,3 +90,23 @@ the connected ChatGPT task, not a GitHub Actions workflow or an embedded Worker 
 Run `node scripts/test-company-search.mjs`, `node scripts/test-funding-parser.mjs`, `node scripts/test-funding-http.mjs`
 and `pnpm exec tsc --noEmit --incremental false`. Schema migrations live in `drizzle/`.
 Deploy with Sites so database migrations and runtime bindings are applied together.
+
+## Weekly shortlist
+
+The home page opens one ranked list. `GET /api/shortlist` reads the existing D1
+snapshot, scores this UTC calendar week's stored evidence with the frozen H14
+workflow-aware TF-IDF model, and returns at most ten companies. The pipeline
+uses sublinear unigram/bigram TF-IDF, six workflow indicators and the research
+score P(Medium) + 3 × P(High). No human grades enter the scoring path.
+Known later stages, pilot rows, amendments and filings with only an industry
+are excluded. Unknown funding stages stay visible for verification. Names
+are deduplicated across eligible records. Candidates need a linked website, buyer and workflow evidence. Signals missing these fields stay in Search. The saved November 23–29 example is dated
+separately when a live list is unavailable. The searchable feed is at
+`/funding-search` and the research comparison is at `/weekly-review`.
+
+See [weekly shortlist operations](WEEKLY_SHORTLIST.md) for the evidence writer and unattended refresh.
+
+Use `node scripts/test-weekly-shortlist.mjs` to check parity against all 40
+saved Python scores and test week boundaries, eligibility and duplicate handling.
+The existing authorized funding refresh endpoint supplies new signals. Reading
+the shortlist never initiates collection or asks viewers to rate companies.

@@ -1,6 +1,7 @@
 import { SiteHeader } from "@/components/site-header";
-import { CompanySearch } from "./company-search";
+import { studyList } from "@/lib/shortlist/rank";
+import { WeeklyShortlist } from "./weekly-shortlist";
 
 export default function Home() {
-  return <div className="min-h-screen bg-background text-foreground"><SiteHeader /><CompanySearch /></div>;
+  return <><SiteHeader /><WeeklyShortlist example={studyList} /></>;
 }

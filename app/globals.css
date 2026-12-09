@@ -85,3 +85,54 @@ button, input, textarea, select { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
+
+.review-intro {background:#102845;color:#fff;border-radius:1.15rem;padding:clamp(1.5rem,4vw,3.25rem)}
+.review-intro>p {font-size:.9rem;color:#bad9fa;margin:0 0 .8rem}
+.review-intro h1 {font-size:clamp(2rem,4vw,3rem);font-weight:650;letter-spacing:-.045em;line-height:1.12}
+.review-intro>div {max-width:64ch;margin-top:1rem;line-height:1.6;color:#e0ebf7}
+.review-summary {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;margin:1rem 0 1.75rem}
+.review-summary section,.review-panel {background:white;border:1px solid var(--border);border-radius:1rem}
+.review-summary section {padding:1.25rem 1.5rem;border-top:3px solid #3476a9}
+.review-summary section:nth-child(2) {border-top-color:#14776d}
+.review-summary h2,.review-tools label,.review-row dt {font-size:.875rem;color:#47596c;font-weight:600}
+.review-summary strong {font-size:1.85rem;letter-spacing:-.04em;color:#102845;margin-right:.35rem}
+.review-summary small,.review-key,.review-links span {font-size:.875rem;color:var(--muted-foreground)}
+.review-tools,.review-row {display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.25rem 1.5rem}
+.review-tools {flex-wrap:wrap;padding-bottom:.4rem}
+.review-tools h2,.review-method h2 {font-size:1.25rem;font-weight:650;letter-spacing:-.025em}
+.review-tools h2 {margin-right:auto}
+.review-tools label {display:grid;gap:.25rem}
+.review-key {padding:.65rem 1.5rem 1rem}
+.review-row {border-top:1px solid var(--border);align-items:flex-start}
+.review-row h3 {font-size:1.125rem;font-weight:650}
+.review-row p,.review-method p {max-width:72ch;line-height:1.55;margin:.4rem 0}
+.fit-label {display:inline-block;vertical-align:middle;border-radius:20px;font-size:.8rem;padding:.12rem .6rem;margin-left:.35rem;background:#eef1f4;color:#47596c}
+.fit-high {background:#ddf3e9;color:#155641}.fit-medium {background:#e7efff;color:#214989}
+.review-links,.review-row dl {display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}
+.review-links a {font-size:.9rem;text-decoration:underline;text-underline-offset:.18em;color:#1550ab}
+.review-row dl {flex-shrink:0}.review-row dd {font-weight:650;color:#183853}
+.review-method {padding:1.5rem 0}
+@media(max-width:680px){.review-row{flex-direction:column}.review-tools label{flex:1}.review-tools h2{width:100%}.site-header nav{flex-wrap:wrap}}
+
+.weekly-list { color:#19384e; }
+.weekly-list header { border-left:5px solid #00a6d7; padding:.1rem 0 .15rem 1.3rem; }
+.weekly-list header h1 { font-size:clamp(2rem,5vw,3.3rem); font-weight:700; line-height:1.12; letter-spacing:-.04em; color:#015294; margin:.4rem 0 .65rem; }
+.weekly-period,.weekly-caption span,.weekly-meta,.weekly-score,.weekly-links span { color:#516779; font-size:.9rem; }
+.weekly-status:not(:empty) { background:#e7f2fa; padding:.8rem 1rem; margin-top:1.4rem; border-radius:.45rem; }
+.weekly-caption,.weekly-list li,.weekly-links { display:flex; gap:1rem; }
+.weekly-caption { align-items:baseline;justify-content:space-between;margin:1.8rem 0 .7rem; }
+.weekly-caption h2,.weekly-list h3 { font-size:1.25rem; font-weight:650; }
+.weekly-list ol { background:white;border:1px solid #d4e2ec; border-radius:.7rem; overflow:hidden; }
+.weekly-list li { padding:1.25rem;align-items:flex-start; }
+.weekly-list li+li { border-top:1px solid #d4e2ec; }
+.weekly-rank { color:#015294;font-size:1.5rem;font-weight:650;min-width:2.2rem; }
+.weekly-company { flex:1;min-width:0;overflow-wrap:anywhere; }
+.weekly-company p { margin-top:.4rem;line-height:1.5; }
+.weekly-links { flex-wrap:wrap;margin-top:.7rem; }
+.weekly-list a,.weekly-status button { color:#015294;text-decoration:underline;text-underline-offset:.15em; }
+.weekly-score { white-space:nowrap; }
+.weekly-method { padding:1rem 0;line-height:1.6; }
+.weekly-method summary { cursor:pointer;font-weight:600; }
+@media(max-width:640px){.weekly-list li{display:grid;grid-template-columns:2rem 1fr;padding:.9rem;gap:.45rem;}.weekly-score{grid-column:2;}.weekly-caption{flex-wrap:wrap;}}
+
+.weekly-coverage { color:#40596b; margin:0 0 1rem; }

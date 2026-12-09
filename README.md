@@ -4,7 +4,7 @@
 
 If I have time to review ten recently funded companies, which ten should I look at first for Unum? I used public funding announcements and SEC Form D filings to test how well different models identify companies worth a closer look. My focus was pre-seed through Series B companies working in life and health insurance, insurance operations and employee benefits.
 
-**[Try the ranking models](walkthrough/README.md)** · **[Open the funding search](https://venture-sourcing-lab.dsdadio.chatgpt.site/)** · **[Read the research guide](research/README.md)**
+**[Try the ranking models](walkthrough/README.md)** · **[Open the weekly top ten](https://venture-sourcing-lab.dsdadio.chatgpt.site/)** · **[Read the research guide](research/README.md)**
 
 ## What reached the first ten?
 
@@ -24,7 +24,8 @@ Start with the fictional examples. Open the inputs and results side by side, the
 | --- | --- |
 | [Example companies](walkthrough/example-companies.csv) · [Scored results](walkthrough/example-results.csv) | Compare the buyers, products and workflows. See which companies rise to the top under keywords and TF-IDF. |
 | [Model walkthrough](walkthrough/README.md) | Change “disability insurance” to “disability coverage” and see the keyword score fall from 14 to 9. Run MiniLM or Qwen on the same input. |
-| [Funding search](https://venture-sourcing-lab.dsdadio.chatgpt.site/) · [Collection notes](docs/FUNDING_FEED.md) | Search stored signals by theme, date and stage, then follow the source behind a financing. The research models run separately from the website’s keyword search. |
+| [Weekly shortlist](docs/WEEKLY_SHORTLIST.md) | Workflow-aware TF-IDF automatically ranks companies with a sourced buyer, product and workflow. Each entry links to its financing and company website. |
+| [Funding search](https://venture-sourcing-lab.dsdadio.chatgpt.site/funding-search) · [Collection notes](docs/FUNDING_FEED.md) | Search stored signals by theme, date and stage, then follow the source behind a financing. |
 
 ## Inside the repository
 

@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { Search } from "lucide-react";
 
-export function SiteHeader({ active = "search" }: { active?: "search" | "profiles" }) {
-  return <header className="border-b border-border bg-white">
-    <div className="mx-auto flex min-h-20 max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8">
-      <Link href="/" className="flex items-center gap-3 font-semibold tracking-tight" aria-label="Venture Sourcing Lab home"><span className="grid size-9 place-items-center rounded-lg bg-[#101b35] text-white"><Search size={18} /></span>Venture Sourcing Lab</Link>
-      <nav aria-label="Main navigation" className="flex gap-1 text-sm font-medium">{([{ key: "search", href: "/", label: "Search" }, { key: "profiles", href: "/companies", label: "Company profiles" }] as const).map(item => <Link key={item.key} href={item.href} aria-current={active === item.key ? "page" : undefined} className={`rounded-lg px-3 py-2 transition ${active === item.key ? "bg-[#edf3ff] text-[#245eea]" : "text-muted-foreground hover:bg-muted"}`}>{item.label}</Link>)}</nav>
+export function SiteHeader({ active = "shortlist" }: { active?: "shortlist" | "search" | "profiles" | "review" }) {
+  return <header className="site-header border-b border-border bg-white">
+    <div className="mx-auto flex min-h-16 max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-3 sm:px-8">
+      <Link href="/" className="flex items-center gap-2.5 font-semibold tracking-tight" aria-label="Venture Sourcing Lab home"><span className="grid size-8 place-items-center rounded-[10px] bg-primary text-white"><Search size={16} aria-hidden="true" /></span>Venture Sourcing <span className="font-normal text-muted-foreground">Lab</span></Link>
+      <nav aria-label="Main navigation" className="flex flex-wrap gap-1 rounded-full bg-muted/70 p-1 text-sm font-medium">{([{ key: "shortlist", href: "/", label: "Top 10" }, { key: "search", href: "/funding-search", label: "Search" }, { key: "review", href: "/weekly-review", label: "Weekly review" }, { key: "profiles", href: "/companies", label: "Company profiles" }] as const).map(item => <Link key={item.key} href={item.href} aria-current={active === item.key ? "page" : undefined} className={`rounded-full px-4 py-1.5 transition ${active === item.key ? "bg-white text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground"}`}>{item.label}</Link>)}</nav>
     </div>
   </header>;
 }

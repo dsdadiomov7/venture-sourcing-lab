@@ -1,0 +1,172 @@
+[
+  {
+    "company": "Andromeda Robotics",
+    "fit": "Low",
+    "website": "https://andromedarobotics.ai/",
+    "source": "https://www.sec.gov/Archives/edgar/data/2086259/000208625926000002/primary_doc.xml",
+    "stage": "Unknown",
+    "keyword": 10,
+    "minilm": 8,
+    "description": "Builds robot companions for residents of aged-care and assisted-living facilities."
+  },
+  {
+    "company": "CrunchAtlas",
+    "fit": "Medium",
+    "website": "https://www.crunchatlas.com/",
+    "source": "https://www.sec.gov/Archives/edgar/data/2050476/000205047626000001/primary_doc.xml",
+    "stage": "Unknown",
+    "keyword": 3,
+    "minilm": 26,
+    "description": "Develops software that detects and investigates cyber threats across information technology and industrial systems."
+  },
+  {
+    "company": "ClaimTrax",
+    "fit": "Low",
+    "website": "https://myclaimtrax.com/",
+    "source": "https://www.sec.gov/Archives/edgar/data/2165467/000216546726000001/primary_doc.xml",
+    "stage": "Unknown",
+    "keyword": 19,
+    "minilm": 7,
+    "description": "Helps contractors track claim documents, insurer responses and follow-ups on property insurance supplements."
+  },
+  {
+    "company": "Commit Biologics",
+    "fit": "Low",
+    "website": "https://www.commitbio.com/",
+    "source": "https://www.globenewswire.com/news-release/2026/11/17/3404263/0/en/commit-biologics-announces-final-close-of-60-million-seed-financing-to-advance-complement-powered-immune-engagers-toward-the-clinic.html",
+    "stage": "Seed, final close",
+    "keyword": 4,
+    "minilm": 30,
+    "description": "Develops therapeutics that use the complement system, part of the immune response."
+  },
+  {
+    "company": "Finch",
+    "fit": "Low",
+    "website": "https://www.finchlegal.com/",
+    "source": "https://www.sec.gov/Archives/edgar/data/2073379/000123191926001591/primary_doc.xml",
+    "stage": "Unknown",
+    "keyword": 15,
+    "minilm": 2,
+    "description": "Provides operational support for personal injury law firms using a combination of staff and AI."
+  },
+  {
+    "company": "Genesis AI",
+    "fit": "Low",
+    "website": "https://genesis.ai/",
+    "source": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html",
+    "stage": "Series A",
+    "keyword": 7,
+    "minilm": 24,
+    "description": "Develops a platform for physical robotics."
+  },
+  {
+    "company": "ESTAT Actuation",
+    "fit": "Low",
+    "website": "https://www.estat.tech/",
+    "source": "https://www.sec.gov/Archives/edgar/data/1883915/000188391526000006/primary_doc.xml",
+    "stage": "Unknown",
+    "keyword": 25,
+    "minilm": 5,
+    "description": "Develops compact, lightweight brakes for robotics."
+  },
+  {
+    "company": "Statpick Staffing",
+    "fit": "Low",
+    "website": "https://www.statpickstaffing.com/index.html",
+    "source": "https://www.sec.gov/Archives/edgar/data/2164805/000216480526000001/primary_doc.xml",
+    "stage": "Unknown",
+    "keyword": 29,
+    "minilm": 4,
+    "description": "Provides staffing for emergency healthcare providers."
+  },
+  {
+    "company": "Edra",
+    "fit": "Medium",
+    "website": "https://www.edra.ai/",
+    "source": "https://www.wsj.com/tech/ai/eqt-ventures-invests-10-million-in-enterprise-ai-company-edra-4a17c551",
+    "stage": "Series A extension",
+    "keyword": 27,
+    "minilm": 6,
+    "description": "Enterprise software that captures how teams work and turns that knowledge into instructions for employees and AI agents."
+  },
+  {
+    "company": "Eight by Zero",
+    "fit": "High",
+    "website": "https://eightbyzero.com/",
+    "source": "https://mergersacquisitions.einnews.com/pr_news/957362056/eight-by-zero-closes-3m-usd-seed-round-led-by-diagram",
+    "stage": "Seed",
+    "keyword": 21,
+    "minilm": 9,
+    "description": "Connects employer HR, payroll and benefits systems with group insurance carriers and third-party administrators."
+  },
+  {
+    "company": "Alpine Specialty",
+    "fit": "Low",
+    "website": "https://alpine-specialty.com/",
+    "source": "https://www.businesswire.com/news/home/20261118863420/en/",
+    "stage": "Unknown (initial financing)",
+    "keyword": 2,
+    "minilm": 10,
+    "description": "Combines underwriters’ judgment with proprietary underwriting software for small commercial property and casualty accounts."
+  },
+  {
+    "company": "Verlo",
+    "fit": "Low",
+    "website": "https://verlo.finance/",
+    "source": "https://verlo.finance/news/verlo-raises-4-5-million-seed-round",
+    "stage": "Seed",
+    "keyword": 9,
+    "minilm": 1,
+    "description": "Develops AI software for wealth management firms to work with client information."
+  },
+  {
+    "company": "Navierre",
+    "fit": "High",
+    "website": "https://www.navierre.com/",
+    "source": "https://www.sec.gov/Archives/edgar/data/1909320/000190932026000005/primary_doc.xml",
+    "stage": "Unknown",
+    "keyword": 1,
+    "minilm": 22,
+    "description": "Develops data and risk intelligence tools for insurers to identify fraud, waste, abuse and emerging health risks."
+  },
+  {
+    "company": "Knit Health",
+    "fit": "Low",
+    "website": "https://www.knit.health/",
+    "source": "https://www.knit.health/newsroom/building-a-world-model-for-healthcare",
+    "stage": "Series A",
+    "keyword": 30,
+    "minilm": 3,
+    "description": "Develops AI models for clinical reasoning and healthcare decision support."
+  },
+  {
+    "company": "COUNT",
+    "fit": "Low",
+    "website": "https://www.getcount.com/",
+    "source": "https://www.getcount.com/nz/seed-round",
+    "stage": "Seed",
+    "keyword": 5,
+    "minilm": 13,
+    "description": "An accounting platform that combines a general ledger, practice management and automation for accounting firms and their clients."
+  },
+  {
+    "company": "AstraNu",
+    "fit": "Low",
+    "website": "https://astranu.com/",
+    "source": "https://www.prnewswire.com/news-releases/astranu-closes-3-5-million-seed-round-led-by-celesta-capital-to-commercialize-chip-scale-optical-imaging-engine-302941615.html",
+    "stage": "Seed",
+    "keyword": 8,
+    "minilm": 29,
+    "description": "Develops chip-scale optical imaging technology for ear care and medical devices."
+  },
+  {
+    "company": "Recovery.com",
+    "fit": "Low",
+    "website": "https://recovery.com/",
+    "source": "https://www.sec.gov/Archives/edgar/data/1791847/000179184726000003/primary_doc.xml",
+    "stage": "Unknown",
+    "keyword": 6,
+    "minilm": 19,
+    "description": "Researches and lists addiction and mental health treatment centers so people can compare care options."
+  }
+]
