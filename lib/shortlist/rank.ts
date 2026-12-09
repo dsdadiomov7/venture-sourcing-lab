@@ -4,7 +4,7 @@ import type { SearchCompany } from "../company-search";
 
 import type { Evidence, Finding } from "./evidence";
 import { webURL } from "./evidence";
-type Lead = typeof november[number] & Pick<Evidence, "announcementDate" | "announcementUrl" | "customerName" | "customerStoryUrl"> & { evidenceUrl?: string; discoveredOn?: string };
+type Lead = typeof november[number] & Pick<Evidence, "founders" | "announcementDate" | "announcementUrl" | "customerName" | "customerStoryUrl"> & { evidenceUrl?: string; discoveredOn?: string };
 
 export function rankLeads(leads: Lead[]) {
   return leads.map(({ evidence, tieKey, ...lead }) => ({ ...lead, tieKey, score: workflowScore(evidence) }))
@@ -35,10 +35,10 @@ export function liveShortlist(records: SearchCompany[], now: Date, findings: Fin
     const evidence = bySource.get(row.source_url);
     if (!evidence) continue;
     if ("exclusion" in evidence) { excludedSignals++; continue; }
-    const { customer, product, workflow, name, website, evidenceUrl, announcementDate, announcementUrl, customerName, customerStoryUrl } = evidence;
+    const { customer, product, workflow, name, website, evidenceUrl, founders, announcementDate, announcementUrl, customerName, customerStoryUrl } = evidence;
     eligible.push({
       name, website, source:row.source_url, date:row.date, discoveredOn:discoveryDay(row), stage:row.stage,
-      customer, product, workflow, evidenceUrl, announcementDate, announcementUrl, customerName, customerStoryUrl,
+      customer, product, workflow, evidenceUrl, founders, announcementDate, announcementUrl, customerName, customerStoryUrl,
       evidence:`Customer: ${customer}\nProduct: ${product}\nWorkflow: ${workflow}`, tieKey:row.id
     });
   }

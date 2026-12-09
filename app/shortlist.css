@@ -28,3 +28,10 @@
 .sl-fold article{padding:.75rem 0;border-top:1px solid var(--line);font-size:.94rem}.sl-how .sl-source{margin-top:.65rem}.sl-message{padding:1rem 1.4rem;color:#35566c}.sl-message a{text-decoration:underline}
 @media(max-width:800px){.sl-layout{grid-template-columns:minmax(0,1fr)}.sl-rail{grid-row:auto}.sl-banner-inner{padding-block:1.4rem 1.7rem}}
 @media(max-width:520px){.sl-row{grid-template-columns:1.6rem minmax(0,1fr);gap:.35rem .6rem;padding:1rem}.sl-score{grid-column:2;text-align:left}.sl-score span{display:inline;margin-right:.35rem}.sl-panel-heading{padding:1rem}.sl-banner-inner,.sl-layout{padding-inline:1rem}.sl-rail .sl-fold summary,.sl-evidence summary,.sl-source{min-height:2.5rem}}
+
+.sl-founder-profiles{margin-top:.8rem;border-top:1px solid var(--line);padding-top:.65rem}
+.sl-founder-profiles h4{font-weight:600}
+.sl-founder-profiles ul{list-style:none;padding:0}
+.sl-founder-profiles li{display:flex;align-items:baseline;gap:.85rem;flex-wrap:wrap}
+.sl-founder-profiles p,.sl-founder-profiles li>a:last-child{color:var(--muted);font-size:.875rem}
+.sl-founder-profiles a{text-decoration:underline;text-underline-offset:.18em}

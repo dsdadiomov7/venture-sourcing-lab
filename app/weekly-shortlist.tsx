@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ArrowRight, ArrowUpRight, CalendarDays, ChevronDown } from "lucide-react";
 import { studyList } from "@/lib/shortlist/rank";
 import type { weeklyList } from "@/lib/shortlist/store";
@@ -13,6 +12,16 @@ function Source({ url, label }: { url: string; label: string }) {
   return <a className="sl-source" href={url} target="_blank" rel="noopener noreferrer">{label}<ArrowUpRight size={15} aria-hidden="true" /></a>;
 }
 
+function FounderProfiles({ founders }: { founders: Lead["founders"] }) {
+  return <div className="sl-founder-profiles">
+    <h4>Founder LinkedIn</h4>
+    {founders?.length ? <ul>{founders.map(founder => <li key={founder.linkedinUrl}>
+      <a className="sl-source" href={founder.linkedinUrl} target="_blank" rel="noopener noreferrer">{founder.name}</a>
+      <a href={founder.sourceUrl} aria-label={"Founder source for " + founder.name} target="_blank" rel="noopener noreferrer">Source</a>
+    </li>)}</ul> : <p>No verified profile yet.</p>}
+  </div>;
+}
+
 function RankedRow({ company: c, index }: { company: Lead; index: number }) {
   return <li className="sl-row">
     <span className="sl-index" aria-label={"Rank " + (index+1)}>{String(index+1).padStart(2,"0")}</span>
@@ -23,7 +32,8 @@ function RankedRow({ company: c, index }: { company: Lead; index: number }) {
       <details className="sl-evidence"><summary>Evidence &amp; dates <ChevronDown size={15} aria-hidden="true" /></summary>
         <div><dl className="sl-facts"><dt>Buyer</dt><dd>{c.customer || "Unverified"}</dd><dt>Product</dt><dd>{c.product}</dd>
         {c.announcementDate ? <><dt>Announced</dt><dd>{date(c.announcementDate)}</dd><dt>Discovered</dt><dd>{date(c.discoveredOn ?? c.date)}</dd></> : <><dt>Study record</dt><dd>{date(c.date)}</dd></>}</dl>
-        <div className="sl-source-list"><Source url={c.source} label="Feed source" />{c.announcementUrl && <Source url={c.announcementUrl} label="Issuer announcement" />}{c.customerStoryUrl && <Source url={c.customerStoryUrl} label={c.customerName+" customer story"} />}{c.evidenceUrl && c.evidenceUrl!==c.website && c.evidenceUrl!==c.customerStoryUrl && <Source url={c.evidenceUrl} label="Product evidence" />}</div></div>
+        <div className="sl-source-list"><Source url={c.source} label="Feed source" />{c.announcementUrl && <Source url={c.announcementUrl} label="Issuer announcement" />}{c.customerStoryUrl && <Source url={c.customerStoryUrl} label={c.customerName+" customer story"} />}{c.evidenceUrl && c.evidenceUrl!==c.website && c.evidenceUrl!==c.customerStoryUrl && <Source url={c.evidenceUrl} label="Product evidence" />}</div>
+        <FounderProfiles founders={c.founders} /></div>
       </details>
     </div><div className="sl-score"><span>Model score</span><b>{c.score.toFixed(2)}</b><small> / 3</small></div>
   </li>;
@@ -58,11 +68,11 @@ export function WeeklyShortlist({ live }: { live: LiveList | null }) {
         <div><dt>Companies ranked</dt><dd>{current.count}</dd></div>
         <div><dt>Signals excluded after checks</dt><dd>{current.excludedSignals}</dd></div>
       </dl>{current.truncated && <p>Coverage includes the latest 1,500 signals.</p>}
-      <Link className="sl-search" href="/funding-search">Search funding signals <ArrowRight size={16} aria-hidden="true"/></Link></section>}
+      <a className="sl-search" href="/funding-search">Search funding signals <ArrowRight size={16} aria-hidden="true"/></a></section>}
       {current && <section className="sl-more" aria-label="Other discoveries"><Discoveries title="Earlier financings" rows={current.earlier}/><Discoveries title="Awaiting issuer date" rows={current.pending}/></section>}
       <details className="sl-fold sl-how"><summary>How ranking works<ChevronDown size={17} aria-hidden="true"/></summary>
         <p>The workflow-aware TF-IDF model scores each company’s buyer, product and workflow. The score weights a Medium prediction by one and a High prediction by three. Higher scores appear first.</p>
-        <p>To enter the live ranking, a company needs sourced evidence and an issuer announcement dated this week. An unspecified funding stage still needs verification.</p><Link className="sl-source" href="/weekly-review">Compare the models <ArrowRight size={16} aria-hidden="true"/></Link>
+        <p>To enter the live ranking, a company needs sourced evidence and an issuer announcement dated this week. An unspecified funding stage still needs verification.</p><a className="sl-source" href="/weekly-review">Compare the models <ArrowRight size={16} aria-hidden="true"/></a>
       </details>
     </aside></div>
   </main>;

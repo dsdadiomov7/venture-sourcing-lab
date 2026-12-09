@@ -45,3 +45,15 @@ assert.ok(!isFinding({...evidence,announcementDate:"2026-02-30"}));
 assert.ok(!isFinding({...pending,customerName:"Unverified"}));
 assert.ok(!isFinding({...pending,announcementDate:"2026-12-08"}));
 console.log("Issuer dates, first discovery, legacy evidence, customer provenance and exclusions passed.");
+
+const founder = { name: "Test Founder", linkedinUrl: "https://www.linkedin.com/in/test-founder", sourceUrl: "https://example.org/team" };
+const withFounder = { ...evidence, founders: [founder] };
+assert.ok(isFinding(withFounder));
+for (const linkedinUrl of ["https://linkedin.com.evil.test/in/name", "https://linkedin.com/company/example", "https://bad@linkedin.com/in/name", "http://linkedin.com/in/name"]) {
+  assert.equal(isFinding({ ...evidence, founders: [{ ...founder, linkedinUrl }] }), false);
+}
+assert.equal(isFinding({ ...evidence, founders: [{ ...founder, sourceUrl: "" }] }), false);
+const ranked = liveShortlist([record], today, [withFounder]).companies[0];
+assert.deepEqual(ranked.founders, [founder]);
+assert.equal(ranked.score, chosen.companies[0].score);
+console.log("Founder verification fields and score independence passed.");

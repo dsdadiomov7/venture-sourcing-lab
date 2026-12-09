@@ -66,3 +66,14 @@ Check prior rounds and issuer listing status. For a non-financing event, listed
 issuer or documented post-Series B company, submit source, name, exclusion
 (not-financing, listed-issuer or post-series-b), and exclusionUrl. Apply the same
 check to repeat coverage of the same event. Keep ambiguous stages visible.
+
+## Founder LinkedIn profiles
+
+For each shortlisted company, check the issuer's team page, announcement or lead
+investor's portfolio page for named founders. Match each person to a direct
+LinkedIn profile using the name and company, or a link published by that source.
+Include one entry per verified person in the optional `founders` array, with
+`name`, `linkedinUrl` (a personal HTTPS /in/ URL) and `sourceUrl` (the page
+confirming the founder role). Include the same verified profiles on repeat
+coverage of the same issuer. Leave unverified profiles out. Founder information
+appears under Evidence & dates and does not affect the model score.
