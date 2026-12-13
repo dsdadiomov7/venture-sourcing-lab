@@ -2,11 +2,13 @@
 
 **David Dadiomov** · Master of Data Science · Northeastern University
 
-If I have time to review ten recently funded companies for Unum this week, which ten should I start with?
+I built the Venture Sourcing Lab to give Unum a steady source of deal flow. Each week, I want to see which early-stage companies have just raised capital and what they’re building that might help us process claims, administer benefits or support brokers.
 
-Recoop Disaster Insurance is a good example of why I built this. Its [SEC filing](https://www.sec.gov/Archives/edgar/data/1940874/000194087426000001/primary_doc.xml) told me how much the issuer had sold. The [product description](https://www.recoopinsurance.com/) gave me the detail I cared about. Employers can offer the policy as a workplace benefit. That gave me a reason to take a closer look.
+I look for companies from pre-seed through Series B in life and health insurance, employee benefits and back-office automation. Funding news and SEC filings tell me where to start. I group repeat coverage of a round, then look for evidence of who buys the product and what they use it for.
 
-I focused on companies from pre-seed through Series B working in life and health insurance, insurance operations and employee benefits. I wanted to see whether a model could find promising uses that a keyword search would miss.
+Take Recoop Disaster Insurance. Its [SEC filing](https://www.sec.gov/Archives/edgar/data/1940874/000194087426000001/primary_doc.xml) gave me a legal name and an amount sold. Its [product page](https://www.recoopinsurance.com/) told me employers could offer the policy as a workplace benefit. That gave me a question for our brokers. Are employers asking for disaster coverage alongside the benefits they offer today?
+
+**If I can review ten companies a week, can I find more leads worth exploring than I would with a keyword search?**
 
 **[Try the models](walkthrough/README.md)** · **[See the study results](#what-i-found)** · **[Open the live shortlist](https://venture-sourcing-lab.dsdadio.chatgpt.site/)** · **[Compare companies](https://venture-sourcing-lab.dsdadio.chatgpt.site/weekly-review)**
 
@@ -14,7 +16,7 @@ The examples here are public. The live site uses the guest login included in the
 
 ## What I found
 
-I compared the first ten companies each method picked for two funding weeks in 2026. I counted a company as relevant if I rated it Medium or High for Unum or Colonial Life.
+I compared four methods on 98 company profiles over two weeks in 2026. Each method had ten spots a week. I also checked how Qwen performed when I required a supporting quote. I counted a company as relevant if I rated it Medium or High for Unum or Colonial Life.
 
 | Ranking method | Nov 23–29 | Nov 30–Dec 6 | Both weeks |
 | --- | ---: | ---: | ---: |
@@ -28,23 +30,29 @@ I saved the keyword, TF-IDF and MiniLM rankings before I graded the companies. I
 
 **Why I chose Qwen.** Qwen and MiniLM picked nine of the same companies. I’d explore seven of them. Qwen found two other leads I’d look at, while MiniLM found one. That gave Qwen a small lead across the two weeks. If I had read only five names a week, both would have found six relevant companies in ten.
 
-For now, I use Qwen to decide where to start. I still check the buyer, the product and the financing before sharing a lead. I was the only reviewer, and I knew the original results when I added Qwen. I’d compare all four methods on a fresh week with a second reviewer before drawing a broader conclusion.
+## Why I use the 100-point tiebreaker
 
-[How I graded the companies and checked the results](research/README.md#weekly-comparison) · [How the live shortlist works](docs/WEEKLY_SHORTLIST.md)
+All ten companies on Qwen’s November shortlist scored 1.00. I asked Qwen eight more questions about each profile. With the resulting points as a tiebreaker, Playbook moved from seventh to third. Its software turns approved procedures into instructions for AI agents. I’d ask how it handles a step that needs a person’s approval.
+
+When I took the **first five companies each week**, the tiebreaker gave me 7 relevant leads in 10 spots, up from 6. At ten per week, both orders found 9 of 20 among the 59 companies I graded. The gain came entirely from November. I chose this rule after seeing the results and would test it again with a second reviewer.
+
+The [live shortlist](https://venture-sourcing-lab.dsdadio.chatgpt.site/) opens on **Original Qwen + 100-point tiebreaker** with TF-IDF alongside it. The [100-point score](https://venture-sourcing-lab.dsdadio.chatgpt.site/?ranking=points) option puts the points first and uses original Qwen to break ties. Both views rank the whole eligible group before showing ten companies.
+
+[How I graded the companies](research/README.md#weekly-comparison) · [What changed at five and ten](research/README.md#how-i-tested-the-tiebreaker) · [How the live shortlist works](docs/WEEKLY_SHORTLIST.md)
 
 ## Try it with three companies
 
 Open the [fictional companies](walkthrough/example-companies.csv) and [scored results](walkthrough/example-results.csv) side by side. Example Benefits comes first under both keyword rules and workflow TF-IDF. Change “disability insurance” to “disability coverage” and its keyword score drops from 14 to 9. I’d still want to look at the company.
 
-The [walkthrough](walkthrough/README.md) shows how to reproduce the example, add MiniLM and Qwen, or use your own descriptions.
+The [walkthrough](walkthrough/README.md) shows how to reproduce the example, add MiniLM, [run both Qwen rankings](walkthrough/README.md#compare-both-qwen-rankings) or use your own company descriptions.
 
 ## What runs where?
 
 | Where to start | What you’ll find |
 | --- | --- |
-| [Live shortlist](https://venture-sourcing-lab.dsdadio.chatgpt.site/) | The most recent completed Qwen ranking, the scoring date and links to the evidence. The funding feed refreshes daily. On Sunday mornings Pacific time, Qwen runs if the eligible company profiles have changed. |
+| [Live shortlist](https://venture-sourcing-lab.dsdadio.chatgpt.site/) | Both Qwen rankings, TF-IDF, the scoring date and links to the evidence. The funding feed refreshes daily. On Sunday mornings Pacific time, Qwen runs if the eligible profiles have changed. |
 | [Funding search](https://venture-sourcing-lab.dsdadio.chatgpt.site/funding-search) | The wider set of stored signals. Search by theme or filter by date, stage and other criteria. Results sort by date or name. |
-| [Web app in this repository](app/) | The earlier TF-IDF implementation. Running it locally shows how I built the original ranking. The hosted site uses a later Qwen workflow. |
+| [Web app in this repository](app/) | The original TF-IDF app from November. The Python walkthrough runs the two Qwen passes locally. The hosted site handles the weekly schedule. |
 | [Research guide](research/README.md) | The study designs, earlier experiments and September pilot. The course submission includes the saved weekly inputs, responses and final grades. |
 
 ## Why I focused on ranking

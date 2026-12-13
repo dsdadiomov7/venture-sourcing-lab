@@ -4,9 +4,15 @@
 
 ## Which version am I running?
 
-This repository includes the original weekly web app. Its TF-IDF score runs from 0 to 3. The [hosted shortlist](https://venture-sourcing-lab.dsdadio.chatgpt.site/) displays the latest completed Qwen batch on a 0 to 1 scale. I compare the two methods by rank and by the number of useful leads each finds.
+The web app here preserves the November TF-IDF classifier. Its score runs from 0 to 3. The [hosted shortlist](https://venture-sourcing-lab.dsdadio.chatgpt.site/) shows TF-IDF alongside two Qwen views. The default uses the original 0 to 1 score and breaks ties with an assessment out of 100. The other view reverses that order.
 
-To run the four ranking methods on your own examples, start with the [Python walkthrough](../walkthrough/README.md). Running the web app locally does not start the hosted Sunday schedule.
+Use the [Python walkthrough](../walkthrough/README.md) for the four methods. The optional [two-pass Qwen example](../walkthrough/README.md#compare-both-qwen-rankings) computes both orders on a local CSV. The hosted Sunday schedule runs separately.
+
+After installing the walkthrough requirements, run these checks from the repository root. The tests use controlled responses and do not need a running model.
+
+```bash
+python3 -m unittest discover -s walkthrough -p 'test_qwen_points.py'
+```
 
 ## Web application
 

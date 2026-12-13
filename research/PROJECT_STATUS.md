@@ -1,6 +1,6 @@
 # September 2026 research milestones
 
-For subsequent evaluations, see the [project guide](../README.md#project-guide).
+For subsequent evaluations, see the [weekly study and tiebreaker results](README.md#weekly-comparison).
 
 ## September 27 · Life and health insurance ranking
 

@@ -2,23 +2,50 @@
 
 [Live shortlist](https://venture-sourcing-lab.dsdadio.chatgpt.site/) · [Funding search](https://venture-sourcing-lab.dsdadio.chatgpt.site/funding-search) · [Model comparison](https://venture-sourcing-lab.dsdadio.chatgpt.site/weekly-review) · [Project overview](../README.md)
 
-## What I look at first
+## How I start a new week
 
-I start with the most recent completed list and check its funding week and scoring date. Qwen3 1.7B scores the buyer, product and workflow against my criteria for insurance and employee benefits. The raw score ranges from 0 to 1. The hosted site lists up to ten companies with the highest scores first.
+I built this to keep a steady flow of newly funded companies in front of me. On Monday, I check the funding week and the date the list was scored. I look up earlier rounds to see whether I’m meeting a new company or revisiting one I already know. Then I read the first five names, work through the next five and compare them with TF-IDF.
 
-A 1.00 is the highest score Qwen can assign. It tells me where to start reading. When scores tie, the site uses a fixed order. Before sharing a company, I open the funding source and check who uses the product, what it helps them do and when the issuer announced the round.
+A financing is a reason to look. Before passing a lead along, I verify the announcement, who buys the product and where it might help Unum or Colonial Life.
+
+## The two Qwen views
+
+I give Qwen3 1.7B the same buyer, product and workflow description twice. The first pass produces a fit score from 0 to 1. A score of 1.00 is the highest fit the model can assign. The second pass asks eight narrower questions, so companies with identical original scores can earn different totals out of 100.
+
+| Website option | Sort first by | Break ties with |
+| --- | --- | --- |
+| [Original Qwen + 100-point tiebreaker](https://venture-sourcing-lab.dsdadio.chatgpt.site/) (default) | Original fit score | Higher point total |
+| [100-point score](https://venture-sourcing-lab.dsdadio.chatgpt.site/?ranking=points) | Point total | Higher original fit score |
+
+Each view ranks the full group before selecting up to ten companies. If both scores tie, the fixed input order decides. A company needs a valid primary score for that view. A missing secondary score follows a valid zero. TF-IDF runs independently, so it can still show a company that lacks a Qwen score.
+
+In the December 12, 2026 batch of 52 companies, Formal ranked 14th by default, third with points first and fifth on TF-IDF. Its [work with Gusto](https://www.formal.ai/customers/gusto/) made me wonder how a benefits service team could protect sensitive information in a support ticket. I kept this live example separate from the two weeks I graded.
+
+## How I assigned the points
+
+| Area | Maximum | What I looked for |
+| --- | ---: | --- |
+| Insurance | 30 | An insurance use, with extra weight for life, health and group coverage |
+| Back-office automation | 25 | A specific office task, especially an insurance workflow |
+| Employee benefits | 20 | An employer or payroll use, with extra weight for a direct workplace benefit |
+| Strategic fit | 15 | Relevance to Unum grounded in at least one of the three areas above |
+| Evidence | 10 | Up to five for a specific buyer, product and task, plus five for a linked customer example |
+
+I chose these weights. The model’s relative support for Yes and No gives partial credit. The [questions and weights](../walkthrough/weekly/qwen-prompt.json) and [scoring code](../walkthrough/weekly/qwen_points.py) show the calculation. I round each area to one decimal place before adding the five scores. The archived profiles had no separate customer links, so they could receive at most 95 points.
+
+[See the comparison on the same 59 graded companies](../research/README.md#how-i-tested-the-tiebreaker)
 
 ## When the live site updates
 
-The funding feed refreshes daily. On Sunday mornings Pacific time, the scheduled task checks the eligible profiles for the Monday–Sunday UTC funding week. If the inputs have changed, it runs Qwen and publishes the completed results. The last completed list remains visible while the next one is pending. Routine updates require no manual upload.
+The funding feed refreshes daily. On Sunday mornings Pacific time, the scheduled task checks eligible profiles for the Monday–Sunday UTC funding week. When the inputs change, it runs both Qwen passes and publishes the two rankings together. The previous completed list and its scoring date stay visible while a new run is pending. Routine updates require no manual uploads.
 
-I keep the date I found a financing separate from the date the company announced it. A company needs a source for its buyer, product and workflow and a verified announcement in the funding week. Earlier rounds and missing dates appear separately. A stage that remains unknown needs further checking.
+I keep the date I found a financing separate from the date the company announced it. A company needs a source for its buyer, product and workflow and a verified announcement in the funding week. I check unknown stages separately. Earlier rounds remain searchable.
 
 ## Why the local app looks different
 
-The code here preserves the TF-IDF version I tested in November. That app recalculates a ranking when the list is read. The hosted website reads a saved Qwen batch. The [walkthrough](../walkthrough/README.md) lets you test both approaches with your own company descriptions.
+The web app in this repository preserves my November TF-IDF implementation. The [Python walkthrough](../walkthrough/README.md#compare-both-qwen-rankings) lets you try the two Qwen ranking orders on your own examples. The hosted site uses a completed batch and handles its own schedule. Running the walkthrough has no effect on the website.
 
-The remaining sections describe the earlier TF-IDF implementation for maintainers. Its command-line checks and November example apply to the code in this repository.
+The remaining sections describe the original TF-IDF app.
 
 ## TF-IDF reference implementation
 

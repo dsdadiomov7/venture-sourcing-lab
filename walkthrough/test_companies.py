@@ -7,6 +7,7 @@ import json
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from urllib.parse import urlsplit
 
 LAB = Path(__file__).resolve().parent
 sys.path[:0] = [str(LAB / "weekly"), str(LAB / "h15-runner")]
@@ -24,15 +25,24 @@ def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def read_input(path):
+def read_input(path, include_stories=False):
     with path.open(encoding="utf-8-sig", newline="") as file:
         reader = csv.DictReader(file)
         if not set(INPUT_COLUMNS).issubset(reader.fieldnames or []):
             raise ValueError("Expected CSV columns: " + ", ".join(INPUT_COLUMNS))
-        rows = [
-            {key: (record[key] or "").strip() for key in INPUT_COLUMNS}
-            for record in reader
-        ]
+        rows = []
+        for record in reader:
+            row = {key: (record.get(key) or "").strip() for key in INPUT_COLUMNS}
+            if include_stories:
+                customer = (record.get("customer_name") or "").strip()
+                link = (record.get("customer_story_url") or "").strip()
+                if customer or link:
+                    url = urlsplit(link)
+                    if (not customer or url.scheme not in ("http", "https") or not url.hostname
+                            or url.username is not None or any(ch.isspace() for ch in link)):
+                        raise ValueError("Provide both a customer name and a public customer story URL.")
+                row.update(customer_name=customer, customer_story_url=link)
+            rows.append(row)
 
     if not rows or any(not row["name"] or not any(row[k] for k in EVIDENCE_FIELDS) for row in rows):
         raise ValueError("Each row needs a company name and descriptive evidence.")
@@ -58,7 +68,7 @@ def score_minilm(rows, descriptions, thesis):
         row["similarity"] = round(float(similarity), 12)
 
 
-def score_qwen(rows, descriptions, thesis):
+def score_qwen(rows, descriptions, thesis, with_points=False):
     from make_requests import llm_request
     from parse_label import qwen_label
     from run_local_llm import LocalOllama, run
@@ -71,7 +81,8 @@ def score_qwen(rows, descriptions, thesis):
                 request = llm_request({"review_id": f"NEW-{index:03}", "text": text}, thesis)
                 file.write(json.dumps(request) + "\n")
 
-        run(requests, output, LocalOllama())
+        client = LocalOllama()
+        run(requests, output, client)
         contract = read_json(output / "manifest.json")["contract"]
         for index, row in enumerate(rows, 1):
             record = read_json(output / f"record-{index:03}.json")
@@ -86,14 +97,23 @@ def score_qwen(rows, descriptions, thesis):
                 ollama_version=contract["ollama_version"],
             )
 
+        if with_points:
+            from qwen_points import rank_views, score_profiles
+
+            score_profiles(client, rows, descriptions, contract["model_digest"])
+            rank_views(sorted(rows, key=fixed_order))
+
+
+def fixed_order(row):
+    # Use a stable key for local CSVs, independent of the order of their rows.
+    seed = "rank-20261129|" + row["name"].casefold()
+    return hashlib.sha256(seed.encode()).hexdigest()
+
 
 def assign_ranks(rows, method):
     def sort_key(row):
-        # Reuse the weekly study’s tie-break so input order cannot change the shortlist.
-        seed = "rank-20261129|" + row["name"].casefold()
-        tie_break = hashlib.sha256(seed.encode()).hexdigest()
         score = row[method]
-        return (score is None, -score if score is not None else 0, tie_break)
+        return (score is None, -score if score is not None else 0, fixed_order(row))
 
     ordered = sorted(rows, key=sort_key)
     for position, row in enumerate(ordered, 1):
@@ -106,10 +126,12 @@ def main():
     parser.add_argument("input", type=Path)
     parser.add_argument("--minilm", action="store_true", help="Download or reuse the public MiniLM encoder.")
     parser.add_argument("--qwen", action="store_true", help="Ask the locally installed Qwen model for evidence.")
+    parser.add_argument("--qwen-points", action="store_true",
+                        help="Run both Qwen passes and export the two website ranking orders.")
     parser.add_argument("--out", type=Path, default=LAB / "results/custom-rankings.csv")
     args = parser.parse_args()
 
-    rows = read_input(args.input)
+    rows = read_input(args.input, include_stories=args.qwen_points)
     descriptions = [
         "\n".join(f"{field.title()}: {row[field]}" for field in EVIDENCE_FIELDS)
         for row in rows
@@ -128,8 +150,8 @@ def main():
     if args.minilm:
         score_minilm(rows, descriptions, thesis)
         methods.extend(["minilm", "similarity"])
-    if args.qwen:
-        score_qwen(rows, descriptions, thesis)
+    if args.qwen or args.qwen_points:
+        score_qwen(rows, descriptions, thesis, with_points=args.qwen_points)
         methods.extend(["qwen_raw", "qwen_checked"])
 
     winners = {method: assign_ranks(rows, method) for method in methods}
@@ -144,6 +166,10 @@ def main():
             print(f"{method}: no valid scores")
         else:
             print(f"{method}: {first['name']} first ({first[method]})")
+    if args.qwen_points:
+        for column in ("qwen_default_rank", "qwen_points_first_rank"):
+            top = next((row["name"] for row in rows if row[column] == 1), "no valid scores")
+            print(f"{column}: {top}")
     print("Results:", args.out)
 
 

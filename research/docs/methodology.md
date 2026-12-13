@@ -1,5 +1,7 @@
 # Methodology and Experimental Protocol
 
+This page preserves the original research plan. The [completed weekly study](../README.md#weekly-comparison) used a single reviewer and counted Medium and High as relevant at five and ten. The [later tiebreaker check](../README.md#how-i-tested-the-tiebreaker) reused those grades.
+
 ## Study design
 
 This project separates four tasks that should not be collapsed into one score:

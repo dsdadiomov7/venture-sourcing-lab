@@ -53,6 +53,30 @@ python test_companies.py my-companies.csv --qwen --out results/qwen.csv
 
 Compare `qwen_raw_rank` with `qwen_checked_rank`. Inspect the excerpt or validation reason when a checked score is missing. The evidence rule requires a verbatim excerpt of at most 20 words for a scored answer. The CSV also records the model digest and Ollama version. Use both flags to produce one CSV with all methods. If Ollama is unreachable, open it or start `ollama serve` in a separate terminal and retry.
 
+## Compare both Qwen rankings
+
+The `--qwen` example above reproduces the original scoring and quote check. For the current two-pass approach, run this in the same activated environment from `walkthrough/` with Ollama running locally. The command includes the first pass and asks [eight additional questions](weekly/qwen-prompt.json) about each profile. The installed Ollama version must return first-token log probabilities.
+
+```bash
+python test_companies.py example-companies.csv --qwen-points --out results/two-passes.csv
+```
+
+Sort the CSV by either rank column, smallest first. Look at `tfidf_rank` alongside it.
+
+| Column | What it tells me |
+| --- | --- |
+| `qwen_default_rank` | Original Qwen score first, higher point total for ties |
+| `qwen_points_first_rank` | Point total first, higher original Qwen score for ties |
+| `qwen_raw` and `qwen_points` | Original fit from 0 to 1 and the separate assessment out of 100 |
+| `points_insurance`, `points_automation`, `points_benefits`, `points_fit`, `points_evidence` | The five awards that make up the point total |
+| `qwen_points_status` and `qwen_rubric` | Whether the second pass was valid and which questions were used |
+
+A missing primary score leaves a blank rank in that view. If both scores match, the walkthrough uses a stable key based on the company name. The hosted site and the study replay each use their own fixed candidate order. Changing the order of rows in your CSV will not change who wins a tie.
+
+For your own CSV, you can supply **both** `customer_name` and `customer_story_url` for a verified customer deployment. The named example earns five evidence points. I check the link myself. The script checks the URL format and does not fetch it. Leave both fields blank if there is no example. A profile without a linked story can earn at most 95 points. The walkthrough runs locally and never publishes a batch to the website.
+
+To check how scores, ties and missing responses are handled without installing a model, run `python -m unittest test_qwen_points` from this folder. [See how I use the two views](../docs/WEEKLY_SHORTLIST.md).
+
 ## Check the weekly results
 
 The three examples above let you test the software. I used different inputs for the two-week comparison.
@@ -67,6 +91,18 @@ python3 finalize.py Qwen-Weekly-Results.zip supplemental-ratings.csv reproduced
 ```
 
 In `reproduced/final-precision.csv`, filter to `cutoff = 10` and add the `relevant` counts by method across both weeks. Qwen raw gives 4 + 5 = 9. MiniLM gives 3 + 5 = 8. The other three lists give 7 each. The estimates in the original results ZIP predate seven additional grades. The completed comparison uses those grades.
+
+### Reproduce the tiebreaker
+
+From a new terminal in the **extracted course submission folder**, run the following command with Python 3. It uses the saved scores. The public examples above use fictional inputs, and the live list changes over time.
+
+```bash
+python3 Evidence/Tiebreaker/replay.py
+```
+
+Open `Evidence/Tiebreaker/reproduced/summary.csv`. Add `graded_first5` across the two weeks by method. Original Qwen gives 6, the default gives 7 and points first gives 4. At ten per week, `graded_first10` gives 9, 9 and 8. The `full_` and `ungraded_` columns show what changes when all 98 companies return to the pool.
+
+In the same folder, open `rankings.csv` and look for Playbook. Its original rank is 7 and its default rank is 3. The `points_only` comparison preserves the older fixed order for equal point totals. The site uses `points_first` for the alternate view. To see the results without running code, open `Qwen-100-Point-Comparison.html` in the submission folder.
 
 ## Earlier studies
 

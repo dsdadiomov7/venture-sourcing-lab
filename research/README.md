@@ -10,9 +10,29 @@ I treated each list as a decision about where to spend my time. I gave each meth
 - **November 30–December 6.** The original lists gave me 22 distinct names out of 58. I mixed in eight companies drawn at random from the other 36 before grading. I rated all eight Low. With such a small sample, I could still have missed relevant companies below tenth place.
 - **Later Qwen comparison.** I used those same 98 profiles, without supplying my grades or the other models’ ranks. I kept all 52 original grades and graded seven more companies with their rankings hidden. I ended up with 27 grades for November and 32 for December. This let me measure precision at ten for every method. I can’t measure full recall across both weeks because 39 companies remain unreviewed.
 
-I also asked Qwen for an exact quote of 20 words or fewer from each profile. Only 49 of 98 responses passed all the checks. Putting failed responses last cost two relevant picks across the two weeks. I use Qwen’s raw score to order the shortlist and check the source myself before passing a lead along.
+I also asked Qwen for an exact quote of 20 words or fewer from each profile. Only 49 of 98 responses passed all the checks. Putting failed responses last cost two relevant picks across the two weeks. I kept Qwen’s original score as my first criterion and check the source myself before passing a lead along.
 
 [Two-week results](../README.md#what-i-found) · [Company rankings on the live site](https://venture-sourcing-lab.dsdadio.chatgpt.site/weekly-review) · [How to reproduce the results](../walkthrough/README.md#check-the-weekly-results)
+
+## How I tested the tiebreaker
+
+All ten November picks tied at 1.00 on the original Qwen score. I wanted to know whether asking more specific questions about the product and buyer would help me choose what to read first. I used the same profiles and the same 59 grades. I chose this ordering after I knew the grades, so I treat the result as exploratory.
+
+| Order | Nov. first 5 | Dec. first 5 | First 5 per week | First 10 per week | Mean NDCG@10 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Original Qwen, fixed ties | 2 of 5 | 4 of 5 | 6 of 10 | 9 of 20 | 0.587 |
+| **Original Qwen, then 100 points** | **3 of 5** | **4 of 5** | **7 of 10** | **9 of 20** | **0.626** |
+| 100 points, then original Qwen | 2 of 5 | 2 of 5 | 4 of 10 | 8 of 20 | 0.468 |
+
+I ranked the 27 graded November and 32 graded December companies within each week. The counts include my Medium and High grades. For NDCG@10, I gave Low, Medium and High gains of 0, 1 and 3, discounted lower ranks and averaged the two weekly scores.
+
+The gain came from November. Inqase moved from sixth to second and Playbook from seventh to third. AidenAI fell from fourth to eighth. I rated all three Medium, so the net gain in the first five was one.
+
+**What happens when I restore all 98 companies?** Every first-five pick still has a grade. In the two full top tens, original Qwen has nine confirmed leads and no missing grades. The default has nine confirmed leads and one unrated company. Putting points first gives seven confirmed leads and four unrated companies. I can’t conclude that the default finds more relevant leads at ten.
+
+The earlier points-only test kept a fixed order for equal point totals. The current points-first view uses Qwen’s original score to settle those ties. Both current views use a fixed order for exact ties on both scores.
+
+[Scoring questions and weights](../docs/WEEKLY_SHORTLIST.md#how-i-assigned-the-points) · [Reproduce the two rankings](../walkthrough/README.md#check-the-weekly-results)
 
 ## Earlier evaluations
 

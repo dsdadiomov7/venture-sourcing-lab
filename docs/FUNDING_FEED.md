@@ -95,7 +95,7 @@ Deploy with Sites so database migrations and runtime bindings are applied togeth
 
 I keep the funding signal and the company separate. A filing and a news article can point to the same business. The [funding search](https://venture-sourcing-lab.dsdadio.chatgpt.site/funding-search) shows the underlying records, ordered by date or company name. A company needs more evidence before it can enter the weekly ranking.
 
-The [hosted shortlist](https://venture-sourcing-lab.dsdadio.chatgpt.site/) shows Qwen’s most recent completed ranking. The web app in this repository preserves the earlier workflow TF-IDF implementation. Its `GET /api/shortlist` handler reads stored evidence and returns up to ten companies. The classifier uses unigrams, bigrams and six workflow indicators. I rank by P(Medium) + 3 × P(High) to give stronger fits more weight.
+The [hosted shortlist](https://venture-sourcing-lab.dsdadio.chatgpt.site/) shows the last completed Qwen batch alongside TF-IDF. It starts with the original Qwen score, breaks ties with the 100-point assessment and lets me reverse that order. I use the funding search to distinguish new companies from follow-on rounds. The web app in this repository preserves the earlier workflow TF-IDF implementation. Its `GET /api/shortlist` handler reads stored evidence and returns up to ten companies. The classifier uses unigrams, bigrams and six workflow indicators. I rank by P(Medium) + 3 × P(High) to give stronger fits more weight.
 
 Run `node scripts/test-weekly-shortlist.mjs` to compare the original implementation with the 40 saved Python scores and check week boundaries, eligibility and duplicate handling. Opening the shortlist never triggers data collection.
 

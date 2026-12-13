@@ -56,7 +56,7 @@ export function WeeklyShortlist({ live }: { live: LiveList | null }) {
     <header className="sl-banner"><div className="sl-banner-inner">
       <p className="sl-date"><CalendarDays size={16} aria-hidden="true"/>{date(list.start)} – {date(list.end)} UTC{!current && " · Saved study"}</p>
       <h1>Unum venture shortlist</h1>
-      <p>This version uses the workflow TF-IDF model I tested in November. The <a className="underline" href="https://venture-sourcing-lab.dsdadio.chatgpt.site/">hosted shortlist</a> now uses Qwen.</p>
+      <p>This version uses the TF-IDF model I tested in November. The <a className="underline" href="https://venture-sourcing-lab.dsdadio.chatgpt.site/">hosted shortlist</a> shows TF-IDF alongside Qwen and uses a 100-point score to break Qwen ties.</p>
     </div></header>
     <div className="sl-layout"><section aria-labelledby="ranked-title" className="sl-ranked">
       {!current && <p className="sl-message">{live ? "No funding signals are available this week." : "The current feed is unavailable."} Showing the November study. {!live && <a href="/">Retry</a>}</p>}
