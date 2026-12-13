@@ -1,4 +1,26 @@
-# Running the weekly shortlist
+# How the weekly shortlist works
+
+[Live shortlist](https://venture-sourcing-lab.dsdadio.chatgpt.site/) · [Funding search](https://venture-sourcing-lab.dsdadio.chatgpt.site/funding-search) · [Model comparison](https://venture-sourcing-lab.dsdadio.chatgpt.site/weekly-review) · [Project overview](../README.md)
+
+## What I look at first
+
+I start with the most recent completed list and check its funding week and scoring date. Qwen3 1.7B scores the buyer, product and workflow against my criteria for insurance and employee benefits. The raw score ranges from 0 to 1. The hosted site lists up to ten companies with the highest scores first.
+
+A 1.00 is the highest score Qwen can assign. It tells me where to start reading. When scores tie, the site uses a fixed order. Before sharing a company, I open the funding source and check who uses the product, what it helps them do and when the issuer announced the round.
+
+## When the live site updates
+
+The funding feed refreshes daily. On Sunday mornings Pacific time, the scheduled task checks the eligible profiles for the Monday–Sunday UTC funding week. If the inputs have changed, it runs Qwen and publishes the completed results. The last completed list remains visible while the next one is pending. Routine updates require no manual upload.
+
+I keep the date I found a financing separate from the date the company announced it. A company needs a source for its buyer, product and workflow and a verified announcement in the funding week. Earlier rounds and missing dates appear separately. A stage that remains unknown needs further checking.
+
+## Why the local app looks different
+
+The code here preserves the TF-IDF version I tested in November. That app recalculates a ranking when the list is read. The hosted website reads a saved Qwen batch. The [walkthrough](../walkthrough/README.md) lets you test both approaches with your own company descriptions.
+
+The remaining sections describe the earlier TF-IDF implementation for maintainers. Its command-line checks and November example apply to the code in this repository.
+
+## TF-IDF reference implementation
 
 The home page ranks evidence-ready companies from the current Monday–Sunday UTC
 funding week. The link to funding search covers the wider signal pool. The same
@@ -11,9 +33,9 @@ source signals from evidence-ready companies. Issuer dates and feed discovery da
 The November study supplies a clearly dated example if the feed is unavailable
 or the feed has no signals for the week.
 
-## Unattended refresh
+### Refreshing evidence for the reference implementation
 
-Use the linked Site (Venture Sourcing Lab) to obtain its current service access.
+For a separately configured test deployment, use that deployment’s authorized service access.
 The existing owner-authorized writer accepts the platform access credential for
 this Site and its configured matching refresh credential. Follow the request
 headers and batch handling in `scripts/refresh-funding.mjs`. Pass credentials
@@ -40,7 +62,7 @@ errors if the configured credential no longer matches.
    scores and evidence links. Record the remaining evidence gaps. The Site
    recomputes ranks when read; routine refreshes need no deployment.
 
-## Finding the actual announcement and customer
+### Finding the announcement and customer
 
 Use the first stored collection timestamp (UTC) for discovery. The feed story's
 date is separate. For the issuer date, open the issuer's dated announcement or
@@ -67,7 +89,7 @@ issuer or documented post-Series B company, submit source, name, exclusion
 (not-financing, listed-issuer or post-series-b), and exclusionUrl. Apply the same
 check to repeat coverage of the same event. Keep ambiguous stages visible.
 
-## Founder LinkedIn profiles
+### Founder LinkedIn profiles
 
 For each shortlisted company, check the issuer's team page, announcement or lead
 investor's portfolio page for named founders. Match each person to a direct

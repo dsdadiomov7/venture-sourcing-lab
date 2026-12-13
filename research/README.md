@@ -2,7 +2,19 @@
 
 [Project overview](../README.md) · [Run the models](../walkthrough/README.md) · [Company review protocol](docs/company_review_pilot.md)
 
-## Evaluations
+## Weekly comparison
+
+I treated each list as a decision about where to spend my time. I gave each method ten names per week and asked how many companies I’d explore for Unum or Colonial Life. I used High for a strong fit, Medium for a lead I’d explore and Low for a weak fit. I checked the financing separately.
+
+- **November 23–29, 2026.** I combined the three original top tens, removed duplicates and graded 22 of 40 companies with ranks hidden. Six earned Medium and 16 earned Low. Workflow TF-IDF found four relevant names. Keywords and MiniLM found three each. My notes questioned two Medium grades. When I counted both as Low in a separate check, TF-IDF and MiniLM tied at three. I kept my submitted grades in the main results.
+- **November 30–December 6.** The original lists gave me 22 distinct names out of 58. I mixed in eight companies drawn at random from the other 36 before grading. I rated all eight Low. With such a small sample, I could still have missed relevant companies below tenth place.
+- **Later Qwen comparison.** I used those same 98 profiles, without supplying my grades or the other models’ ranks. I kept all 52 original grades and graded seven more companies with their rankings hidden. I ended up with 27 grades for November and 32 for December. This let me measure precision at ten for every method. I can’t measure full recall across both weeks because 39 companies remain unreviewed.
+
+I also asked Qwen for an exact quote of 20 words or fewer from each profile. Only 49 of 98 responses passed all the checks. Putting failed responses last cost two relevant picks across the two weeks. I use Qwen’s raw score to order the shortlist and check the source myself before passing a lead along.
+
+[Two-week results](../README.md#what-i-found) · [Company rankings on the live site](https://venture-sourcing-lab.dsdadio.chatgpt.site/weekly-review) · [How to reproduce the results](../walkthrough/README.md#check-the-weekly-results)
+
+## Earlier evaluations
 
 | Study | Question | Where to look |
 | --- | --- | --- |
@@ -10,27 +22,28 @@
 | November workflow model | How many useful leads survive a classification cutoff? | [Ranks and predictions on 21 operating companies](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/h14_evaluation_2026-11-16/README.md) |
 | November model experiments | How do buyer information and workflow descriptions affect ranking? | [Experiment summary and comparison results](https://github.com/dsdadiomov7/venture-sourcing-lab/blob/d27e2ceaa81680a5cb448cba0bb03519a7e980be/research/outputs/h14_workflow_experiment_summary_2026-11-18/README.md) |
 
-One reviewer supplied the grades. Read each evaluation with its own sample, scoring rule and definition of relevance. The original records for these comparisons are linked at fixed Git revisions.
+I was the sole reviewer. The samples and scoring rules changed as I tested different questions. The links above preserve the results at the Git revisions used for each comparison.
 
 ## Quick start
 
-Requires Python 3.11 or newer.
+From the repository root, use Python 3.11 or newer to run the original pipeline on synthetic records.
 
 ```bash
-python -m venv .venv
+cd research
+python3 -m venv .venv
 source .venv/bin/activate
-pip install -e ".[dev]"
+python -m pip install -e ".[dev]"
 python scripts/run_pipeline.py
 python -m unittest discover -s tests
 ```
 
-The pipeline reads `data/raw/sample_announcements.jsonl` and writes:
+The pipeline reads `data/raw/sample_announcements.jsonl` and writes three files.
 
 - `data/processed/canonical_announcements.csv`
 - `outputs/ranked_opportunities.csv`
 - `outputs/run_summary.json`
 
-Any metrics produced from the included synthetic records are smoke-test results only, not academic findings.
+I use these synthetic records to check that the software runs. The study results above come from the reviewed company samples.
 
 ## Repository map
 

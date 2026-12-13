@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Venture Sourcing Lab",
-  description: "Discover venture funding announcements and early-stage companies, explore founders and investors, and save a sourcing brief.",
+  description: "Find early-stage companies in insurance and employee benefits. Compare the weekly rankings with my reviews and check the funding sources.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",

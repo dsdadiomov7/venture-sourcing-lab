@@ -91,22 +91,12 @@ Run `node scripts/test-company-search.mjs`, `node scripts/test-funding-parser.mj
 and `pnpm exec tsc --noEmit --incremental false`. Schema migrations live in `drizzle/`.
 Deploy with Sites so database migrations and runtime bindings are applied together.
 
-## Weekly shortlist
+## Funding search and ranking
 
-The home page opens one ranked list. `GET /api/shortlist` reads the existing D1
-snapshot, scores this UTC calendar week's stored evidence with the frozen H14
-workflow-aware TF-IDF model, and returns at most ten companies. The pipeline
-uses sublinear unigram/bigram TF-IDF, six workflow indicators and the research
-score P(Medium) + 3 × P(High). No human grades enter the scoring path.
-Known later stages, pilot rows, amendments and filings with only an industry
-are excluded. Unknown funding stages stay visible for verification. Names
-are deduplicated across eligible records. Candidates need a linked website, buyer and workflow evidence. Signals missing these fields stay in Search. The saved November 23–29 example is dated
-separately when a live list is unavailable. The searchable feed is at
-`/funding-search` and the research comparison is at `/weekly-review`.
+I keep the funding signal and the company separate. A filing and a news article can point to the same business. The [funding search](https://venture-sourcing-lab.dsdadio.chatgpt.site/funding-search) shows the underlying records, ordered by date or company name. A company needs more evidence before it can enter the weekly ranking.
 
-See [weekly shortlist operations](WEEKLY_SHORTLIST.md) for the evidence writer and unattended refresh.
+The [hosted shortlist](https://venture-sourcing-lab.dsdadio.chatgpt.site/) shows Qwen’s most recent completed ranking. The web app in this repository preserves the earlier workflow TF-IDF implementation. Its `GET /api/shortlist` handler reads stored evidence and returns up to ten companies. The classifier uses unigrams, bigrams and six workflow indicators. I rank by P(Medium) + 3 × P(High) to give stronger fits more weight.
 
-Use `node scripts/test-weekly-shortlist.mjs` to check parity against all 40
-saved Python scores and test week boundaries, eligibility and duplicate handling.
-The existing authorized funding refresh endpoint supplies new signals. Reading
-the shortlist never initiates collection or asks viewers to rate companies.
+Run `node scripts/test-weekly-shortlist.mjs` to compare the original implementation with the 40 saved Python scores and check week boundaries, eligibility and duplicate handling. Opening the shortlist never triggers data collection.
+
+[Weekly eligibility and operating schedule](WEEKLY_SHORTLIST.md) · [Study results](../README.md#what-i-found)

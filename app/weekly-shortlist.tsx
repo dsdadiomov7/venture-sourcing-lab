@@ -35,7 +35,7 @@ function RankedRow({ company: c, index }: { company: Lead; index: number }) {
         <div className="sl-source-list"><Source url={c.source} label="Feed source" />{c.announcementUrl && <Source url={c.announcementUrl} label="Issuer announcement" />}{c.customerStoryUrl && <Source url={c.customerStoryUrl} label={c.customerName+" customer story"} />}{c.evidenceUrl && c.evidenceUrl!==c.website && c.evidenceUrl!==c.customerStoryUrl && <Source url={c.evidenceUrl} label="Product evidence" />}</div>
         <FounderProfiles founders={c.founders} /></div>
       </details>
-    </div><div className="sl-score"><span>Model score</span><b>{c.score.toFixed(2)}</b><small> / 3</small></div>
+    </div><div className="sl-score"><span>TF-IDF score</span><b>{c.score.toFixed(2)}</b><small> / 3</small></div>
   </li>;
 }
 
@@ -56,7 +56,7 @@ export function WeeklyShortlist({ live }: { live: LiveList | null }) {
     <header className="sl-banner"><div className="sl-banner-inner">
       <p className="sl-date"><CalendarDays size={16} aria-hidden="true"/>{date(list.start)} – {date(list.end)} UTC{!current && " · Saved study"}</p>
       <h1>Unum venture shortlist</h1>
-      <p>Weekly funding ranked for insurance operations and employee benefits.</p>
+      <p>This version uses the workflow TF-IDF model I tested in November. The <a className="underline" href="https://venture-sourcing-lab.dsdadio.chatgpt.site/">hosted shortlist</a> now uses Qwen.</p>
     </div></header>
     <div className="sl-layout"><section aria-labelledby="ranked-title" className="sl-ranked">
       {!current && <p className="sl-message">{live ? "No funding signals are available this week." : "The current feed is unavailable."} Showing the November study. {!live && <a href="/">Retry</a>}</p>}
@@ -72,7 +72,7 @@ export function WeeklyShortlist({ live }: { live: LiveList | null }) {
       {current && <section className="sl-more" aria-label="Other discoveries"><Discoveries title="Earlier financings" rows={current.earlier}/><Discoveries title="Awaiting issuer date" rows={current.pending}/></section>}
       <details className="sl-fold sl-how"><summary>How ranking works<ChevronDown size={17} aria-hidden="true"/></summary>
         <p>The workflow-aware TF-IDF model scores each company’s buyer, product and workflow. The score weights a Medium prediction by one and a High prediction by three. Higher scores appear first.</p>
-        <p>To enter the live ranking, a company needs sourced evidence and an issuer announcement dated this week. An unspecified funding stage still needs verification.</p><a className="sl-source" href="/weekly-review">Compare the models <ArrowRight size={16} aria-hidden="true"/></a>
+        <p>To enter this ranking, a company needs sourced evidence and an issuer announcement dated this week. An unspecified funding stage still needs verification.</p><a className="sl-source" href="/weekly-review">Compare the models <ArrowRight size={16} aria-hidden="true"/></a>
       </details>
     </aside></div>
   </main>;

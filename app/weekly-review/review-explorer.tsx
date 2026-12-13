@@ -24,7 +24,7 @@ export function ReviewExplorer() {
         <label>Show<select className="search-control" value={filter} onChange={e => setFilter(e.target.value)}>
           <option value="relevant">Medium and High fit</option><option value="all">All reviewed companies</option></select></label>
         <label>Order by<select className="search-control" value={order} onChange={e => setOrder(e.target.value as Order)}>
-          <option value="fit">Analyst fit</option>{methods.map(m => <option value={m.key} key={m.key}>{m.name} rank</option>)}</select></label>
+          <option value="fit">My grade</option>{methods.map(m => <option value={m.key} key={m.key}>{m.name} rank</option>)}</select></label>
       </div>
       <p className="review-key" aria-live="polite">Showing {shown.length} of {companies.length} reviewed companies. Ranks are positions in the full pool of 30.</p>
       {shown.map(c => <article className="review-row" key={c.company}>
@@ -34,6 +34,6 @@ export function ReviewExplorer() {
         <dl>{methods.map(m => <div key={m.key}><dt>{m.name}</dt><dd>#{c[m.key]}</dd></div>)}</dl>
       </article>)}
     </section>
-    <aside className="review-method"><h2>Reading the comparison</h2><p>Keyword rules matched terms in the company evidence. MiniLM used company descriptions to estimate fit. Both rankings were saved before the analyst saw the review. Twenty-eight companies shared the keyword score for positions 3–30, so a fixed tie-break set their displayed order. The 13 companies outside both top tens were unreviewed.</p></aside>
+    <aside className="review-method"><h2>Why the names mattered</h2><p>Keywords put Navierre first. MiniLM put Eight by Zero ninth. I rated both High, yet each method put the other company outside its first twenty. The keyword rules also gave 28 of the 30 companies the same score. A fixed order decided which of those companies made the list.</p><p>I graded the companies on the two shortlists with their ranks hidden. The other 13 companies still have no grade.</p></aside>
   </>;
 }
