@@ -2,6 +2,23 @@
 
 [Project overview](../README.md) · [Run the models](../walkthrough/README.md) · [Company review protocol](docs/company_review_pilot.md)
 
+## Semester review count
+
+From September through December 2026, I completed **547 manual reviews** covering an estimated **508 companies and issuers**. I revisited some companies as I refined the criteria for Unum and Colonial Life.
+
+| Review period | Manual reviews | Estimated additional companies and issuers |
+| --- | ---: | ---: |
+| Through November 20, across 19 batches | 488 | 449 |
+| Funding week of November 23–29 | 27 | 27 |
+| Funding week of November 30–December 6 | 32 | 32 |
+| **Semester total** | **547** | **508** |
+
+I matched names and earlier identity records to group reviews of the same company or issuer. By November 20, I had reviewed 24 groups more than once, accounting for 39 repeat reviews. The 17 ratings for November 13–19 were already in that count of 488.
+
+The final comparison added 59 ratings. I found no matching names in the earlier inventory after standardizing capitalization, punctuation and common legal suffixes. The estimate of 508 includes investment funds and some unresolved identities. I excluded the 39 profiles I did not grade in the final comparison and the separate December 9 audit of funding signals.
+
+Report page 12 and `Supporting-Materials/Evidence/README.md` in the course submission explain how to check these totals.
+
 ## Weekly comparison
 
 I treated each list as a decision about where to spend my time. I gave each method ten names per week and asked how many companies I’d explore for Unum or Colonial Life. I used High for a strong fit, Medium for a lead I’d explore and Low for a weak fit. I checked the financing separately.
