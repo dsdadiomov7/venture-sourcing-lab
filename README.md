@@ -4,6 +4,8 @@
 
 From September through December 2026, I built and tested the Venture Sourcing Lab to help Unum decide which newly funded startups to meet each week. I wanted to find products that could help us process claims, administer benefits or support brokers.
 
+I completed **547 manual reviews** covering an estimated **508 companies and issuers**, including investment funds. The [semester review count](research/README.md#semester-review-count) accounts for 39 repeat reviews. The final ranking comparison used 59 of those reviews to evaluate four methods on a pool of 98 companies.
+
 I look for companies from pre-seed through Series B in life and health insurance, employee benefits and back-office automation. Funding news and SEC filings tell me where to start. I group repeat coverage of a round, then look for evidence of who buys the product and what they use it for.
 
 Take Recoop Disaster Insurance. Its [SEC filing](https://www.sec.gov/Archives/edgar/data/1940874/000194087426000001/primary_doc.xml) gave me a legal name and an amount sold. Its [product page](https://www.recoopinsurance.com/) told me employers could offer the policy as a workplace benefit. That gave me a question for our brokers. Are employers asking for disaster coverage alongside the benefits they offer today?
