@@ -79,10 +79,12 @@ To check how scores, ties and missing responses are handled without installing a
 
 ## Check the weekly results
 
-The three examples above let you test the software. I used different inputs for the two-week comparison.
+Over the semester, I completed **547 manual reviews** covering an estimated **508 companies and issuers**. The [review count](../research/README.md#semester-review-count) explains how I grouped repeat entries. For the final comparison, four methods ranked 98 companies from two funding weeks. I graded 59 with the rankings hidden.
+
+The examples above use fictional companies. To check the study with the saved data, extract the full course ZIP. In the steps below, the **extracted course submission folder** means `Supporting-Materials`.
 
 1. Open the [results table](../README.md#what-i-found). With the course guest login, open [Model comparison](https://venture-sourcing-lab.dsdadio.chatgpt.site/weekly-review#weekly-positions) and choose a week. Compare the first five with the first ten. You can search by company name across the entire week.
-2. For the offline version, extract the course submission ZIP and open `START-HERE-Model-Explorer.html`. The explorer contains all 40 November and 58 December profiles and the earlier 16-company H15 comparison.
+2. For the offline version, open `START-HERE-Model-Explorer.html` in `Supporting-Materials`. The explorer contains all 40 November and 58 December profiles and the earlier 16-company H15 comparison.
 3. To check the totals without downloading a model, run these commands from the **extracted course submission folder**. The saved responses and grades are in that package.
 
 ```bash
