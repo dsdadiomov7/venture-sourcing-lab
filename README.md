@@ -2,7 +2,7 @@
 
 **David Dadiomov** · Master of Data Science · Northeastern University
 
-I built the Venture Sourcing Lab to give Unum a steady source of deal flow. Each week, I want to see which early-stage companies have just raised capital and what they’re building that might help us process claims, administer benefits or support brokers.
+From September through December 2026, I built and tested the Venture Sourcing Lab to help Unum decide which newly funded startups to meet each week. I wanted to find products that could help us process claims, administer benefits or support brokers.
 
 I look for companies from pre-seed through Series B in life and health insurance, employee benefits and back-office automation. Funding news and SEC filings tell me where to start. I group repeat coverage of a round, then look for evidence of who buys the product and what they use it for.
 
@@ -16,7 +16,9 @@ The examples here are public. The live site uses the guest login included in the
 
 ## What I found
 
-I compared four methods on 98 company profiles over two weeks in 2026. Each method had ten spots a week. I also checked how Qwen performed when I required a supporting quote. I counted a company as relevant if I rated it Medium or High for Unum or Colonial Life.
+I started with a pilot in September. In October, my keyword rules missed all seven companies I considered relevant. In November, I tested whether describing who buys a product and how they use it would improve the rankings.
+
+For the final comparison, all four methods ranked the same 98 companies from two funding weeks in 2026. There were 40 companies from November 23–29 and 58 from November 30–December 6. I compared each method’s top ten picks per week and also checked how Qwen performed when I required a supporting quote. I graded 59 profiles with the rankings hidden and counted High or Medium ratings for Unum or Colonial Life as relevant.
 
 | Ranking method | Nov 23–29 | Nov 30–Dec 6 | Both weeks |
 | --- | ---: | ---: | ---: |
